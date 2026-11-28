@@ -1,0 +1,289 @@
+
+### North Korea:1
+col1: North Korea
+HEADER (sheet row 2): Common Name | CrowdStrike | Talos Group | Dell Secure Works | Other Name 1 | Other Name 2 | Other Name 3 | Other Name 4 | Other Name 5 | Other Name 6 | Other Name 7 | Other Name 8 | Rep. of Korea FSI | MITRE AT&CK | Operation 1 | Operation 2 | Operation 3 | Operation 4 | Operation 5 | Operation 6 | Operation 7 | Operation 8 | Operation 9 | Toolset / Malware | Targets | Modus Operandi | Comment | Link 1 | Link 2 | Link 3 | Link 4 | Link 5 | Link 6 | Link 7 | Link 8 | Link 9 | Link 10 | Link 11 | Link 12 | Link 13 | Link 14 | Link 15 | Link 16 | Link 17 | Link 18 | Link 19 | Link 20 | Link 21 | Link 22 | Link 23 | Link 24 | Link 25 | Link 26 | Link 27 | Link 28 | Link 29 | Link 30 | Link 31 | Link 32 | Link 33 | Link 34 | Link 35 | Link 36 | Link 37 | Link 38 | Link 39 | Link 40 | Link 41 | Link 42 | Link 43 | Link 44 | Link 45
+
+### North Korea:3
+Common Name: Lazarus Group
+CrowdStrike: Labyrinth Chollima
+Talos Group: Group 77
+Dell Secure Works: Hastati Group
+Other Name 1: Bureau 121,BeagleBoyzBureau121,BeagleBoyz
+Other Name 2: Unit 121,Unit121
+Other Name 3: Whois Hacking Team,WHOis Team
+Other Name 4: NewRomanic Cyber Army Team
+Other Name 5: ZINC,APT-C-26,UNC2970,UNC577,UNC4736
+Other Name 6: Appleworm,NICKEL GLADSTONE,COVELLITE,ATK3
+Other Name 7: Hidden Cobra,Diamond Sleet,Black Artemis,
+Other Name 8: Nickel Academy, LolZarus
+MITRE AT&CK: G0032
+Operation 1: Troy
+Operation 2: Blockbuster
+Operation 3: Dark Seoul
+Operation 4: Applejeus
+Operation 5: Inception
+Operation 6: NorthStar
+Operation 7: Dream Job
+Operation 8: KuCoin Hack
+Operation 9: ThreatNeedle
+Toolset / Malware: Tdrop, Tdrop2, Troy, Destover, FallChill RAT, Volgmer, Hawup, Manuscrypt, WolfRAT, SheepRAT, HtDnDownLoader, ThreatNeedle
+Targets: Believed to be responsible for Dark Seoul, Ten Days of Rain, the Sony Pictures Entertainment attack, the SWIFT-related bank heists, and WannaCry. Known to the U.S. government as Hidden Cobra. Targeting also BitCoin Exchanges, financial sector, technology/engineering sector
+Modus Operandi: Delivery: usually via spear phishing email.
+Infrastructure: C2 often based on compromised servers,moving to own servers paid by bitcoin to preserve anonymity
+Persistency: tipically launching ransomware after operation to destroy evidences
+Comment: Threat Recon.nshc.net alias=SectorA01
+Link 1: http://www.mcafee.com/us/resources/white-papers/wp-dissecting-operation-troy.pdf
+Link 2: http://researchcenter.paloaltonetworks.com/2015/11/tdrop2-attacks-suggest-dark-seoul-attackers-return/
+Link 3: https://www.operationblockbuster.com/wp-content/uploads/2016/02/Operation-Blockbuster-Report.pdf
+Link 4: https://www.alienvault.com/open-threat-exchange/blog/operation-blockbuster-unveils-the-actors-behind-the-sony-attacks
+Link 5: https://www.us-cert.gov/ncas/alerts/TA17-164A
+Link 6: http://www.fsec.or.kr/common/proc/fsec/bbs/21/fileDownLoad/1235.do
+Link 7: https://researchcenter.paloaltonetworks.com/2017/08/unit42-blockbuster-saga-continues/
+Link 8: https://www.crowdstrike.com/blog/unprecedented-announcement-fbi-implicates-north-korea-destructive-attacks/
+Link 9: https://www.us-cert.gov/ncas/alerts/TA17-318A
+Link 10: https://www.us-cert.gov/ncas/alerts/TA17-318B
+Link 11: https://www.proofpoint.com/sites/default/files/pfpt-us-wp-north-korea-bitten-by-bitcoin-bug.pdf
+Link 12: https://securingtomorrow.mcafee.com/mcafee-labs/lazarus-resurfaces-targets-global-banks-bitcoin-users/
+Link 13: https://www.darkreading.com/vulnerabilities---threats/lazarus-group-fancy-bear-most-active-threat-groups-in-2017/d/d-id/1330954?print=yes
+Link 14: https://www.us-cert.gov/HIDDEN-COBRA-North-Korean-Malicious-Cyber-Activity
+Link 15: https://securelist.com/operation-applejeus/87553/
+Link 16: https://blogs.microsoft.com/on-the-issues/2017/12/19/microsoft-facebook-disrupt-zinc-malware-attack-protect-customers-internet-ongoing-cyberthreats/
+Link 17: https://www.secureworks.com/about/press/media-alert-secureworks-discovers-north-korean-cyber-threat-group-lazarus-spearphishing
+Link 18: https://threatrecon.nshc.net/2019/01/23/sectora01-custom-proxy-utility-tool-analysis/
+Link 19: https://objective-see.com/blog/blog_0x49.html
+Link 20: https://www.sentinelone.com/blog/lazarus-apt-targets-mac-users-poisoned-word-document/
+Link 21: https://blog.alyac.co.kr/2827
+Link 22: https://www.sentinelone.com/blog/four-distinct-families-of-lazarus-malware-target-apples-macos-platform/
+Link 23: https://securelist.com/lazarus-on-the-hunt-for-big-game/97757/
+Link 24: https://www.welivesecurity.com/2020/06/17/operation-interception-aerospace-military-companies-cyberspies/
+Link 25: https://www.mcafee.com/blogs/other-blogs/mcafee-labs/operation-north-star-a-job-offer-thats-too-good-to-be-true/
+Link 26: https://www.clearskysec.com/operation-dream-job/
+Link 27: https://blogs.jpcert.or.jp/en/2020/08/Lazarus-malware.html
+Link 28: https://medium.com/s2wlab/analysis-of-threatneedle-c-c-communication-feat-google-tag-warning-to-researchers-782aa51cf74
+Link 29: https://blog.google/threat-analysis-group/new-campaign-targeting-security-researchers/
+Link 30: https://www.microsoft.com/security/blog/2021/01/28/zinc-attacks-against-security-researchers/
+Link 31: https://www.hvs-consulting.de/lazarus-report/
+Link 32: https://blog.chainalysis.com/reports/lazarus-group-kucoin-exchange-hack
+Link 33: https://securelist.com/lazarus-threatneedle/100803/
+Link 34: https://www.clearskysec.com/wp-content/uploads/2021/05/CryptoCore-Lazarus-Clearsky.pdf
+Link 35: https://blog.alyac.co.kr/3814
+Link 36: https://www.cisa.gov/uscert/ncas/alerts/aa22-108a
+Link 37: https://www.sentinelone.com/blog/lazarus-operation-interception-targets-macos-users-dreaming-of-jobs-in-crypto/
+Link 38: https://www.microsoft.com/security/blog/2022/09/29/zinc-weaponizing-open-source-software/
+Link 39: https://securelist.com/dtrack-targeting-europe-latin-america/107798/
+Link 40: https://www.volexity.com/blog/2022/12/01/buyer-beware-fake-cryptocurrency-applications-serving-as-front-for-applejeus-malware/
+Link 41: https://www.microsoft.com/en-us/security/blog/2022/12/06/dev-0139-launches-targeted-attacks-against-the-cryptocurrency-industry/
+Link 42: https://labs.withsecure.com/content/dam/labs/docs/WithSecure-Lazarus-No-Pineapple-Threat-Intelligence-Report-2023.pdf
+Link 43: https://www.reddit.com/r/crowdstrike/comments/125r3uu/20230329_situational_awareness_crowdstrike/
+Link 44: https://www.crowdstrike.com/blog/crowdstrike-detects-and-prevents-active-intrusion-campaign-targeting-3cxdesktopapp-customers/
+Link 45: https://www.welivesecurity.com/en/eset-research/lazarus-luring-employees-trojanized-coding-challenges-case-spanish-aerospace-company/
+
+### North Korea:4
+Common Name: APT37
+CrowdStrike: Ricochet Chollima
+Talos Group: Group 123
+Dell Secure Works: ScarCruft
+Other Name 1: APT37
+Other Name 2: Red Eyes
+Other Name 3: Reaper
+Other Name 4: Venus 121 
+(금성121)
+Other Name 5: THALLIUM
+MITRE AT&CK: G0067
+Operation 1: Reaper
+Operation 2: Erebus
+Operation 3: Golden Time
+Operation 4: Evil New Year
+Operation 5: Are you Happy?
+Operation 6: FreeMilk
+Operation 7: North Korean Human Rights
+Operation 8: Evil New Year 2018
+Operation 9: Operation Earth Kitsune
+Toolset / Malware: KARAE, SOUNDWAVE, ZUMKONG, RICECURRY, CORALDECK, POORAIM, SLOWDRIFT, MILKDROP, GELCAPSULE, DOGCALL, HAPPYWORK, RUHAPPY, SHUTTERSPEED, Flash Exploit CVE-2016-4117, ROKRAT, KEVDROID, BabyShark, KimJongRAT, GOLDBACKDOOR, KoSpy
+Targets: Primarily South Korea – though also Japan, Vietnam and the Middle East – in various industry verticals, including chemicals, electronics, manufacturing, aerospace, automotive, and healthcare; Scarcruft Tracking: Russia, Nepal, South Korea, China, India, Kuwait and Romania
+Comment: FireEye iSIGHT Intelligence believes that APT37 is aligned with the activity publicly reported as Scarcruft and Group123
+Link 1: https://www.fireeye.com/blog/threat-research/2018/02/apt37-overlooked-north-korean-actor.html
+Link 2: http://blog.talosintelligence.com/2018/01/korea-in-crosshairs.html
+Link 3: https://securelist.com/blog/research/75082/cve-2016-4171-adobe-flash-zero-day-used-in-targeted-attacks/
+Link 4: https://exchange.xforce.ibmcloud.com/collection/Fear-The-Reaper-North-Korean-Group-APT37-dc96e8bdff7573efb87d43d7584c1fbc
+Link 5: https://unit42.paloaltonetworks.com/unit42-nokki-almost-ties-the-knot-with-dogcall-reaper-group-uses-new-malware-to-deploy-rat/
+Link 6: https://unit42.paloaltonetworks.com/unit42-reaper-groups-updated-mobile-arsenal/
+Link 7: https://blog.alyac.co.kr/1985
+Link 8: https://unit42.paloaltonetworks.com/new-babyshark-malware-targets-u-s-national-security-think-tanks/
+Link 9: https://securelist.com/scarcruft-continues-to-evolve-introduces-bluetooth-harvester/90729/
+Link 10: https://blogs.microsoft.com/on-the-issues/2019/12/30/microsoft-court-action-against-nation-state-cybercrime/
+Link 11: https://www.zdnet.com/article/microsoft-takes-down-50-domains-operated-by-north-korean-hackers/?mid=1#cid=8960026
+Link 12: https://blog.malwarebytes.com/threat-analysis/2021/01/retrohunting-apt37-north-korean-apt-used-vba-self-decode-technique-to-inject-rokrat/
+Link 13: https://blog.alyac.co.kr/3489
+Link 14: https://www.volexity.com/blog/2021/08/17/north-korean-apt-inkysquid-infects-victims-using-browser-exploits/?utm_source=rss&utm_medium=rss&utm_campaign=north-korean-apt-inkysquid-infects-victims-using-browser-exploits
+Link 15: https://blog.malwarebytes.com/threat-intelligence/2021/08/new-variant-of-konni-malware-used-in-campaign-targetting-russia/
+Link 16: https://www.volexity.com/blog/2021/08/24/north-korean-bluelight-special-inkysquid-deploys-rokrat/
+Link 17: https://0xthreatintel.medium.com/static-analysis-of-bluelight-malware-7bb0a399a54e
+Link 18: https://securelist.com/scarcruft-surveilling-north-korean-defectors-and-human-rights-activists/105074/
+Link 19: https://securelist.com/scarcruft-surveilling-north-korean-defectors-and-human-rights-activists/105074/
+Link 20: https://securelist.com/scarcruft-surveilling-north-korean-defectors-and-human-rights-activists/105074/
+Link 21: https://stairwell.com/wp-content/uploads/2022/04/Stairwell-threat-report-The-ink-stained-trail-of-GOLDBACKDOOR.pdf
+Link 22: https://www.securonix.com/blog/stiffbizon-detection-new-attack-campaign-observed/
+Link 23: https://blog.google/threat-analysis-group/internet-explorer-0-day-exploited-by-north-korean-actor-apt37/
+Link 24: https://blog.alyac.co.kr/5009
+Link 25: https://documents.trendmicro.com/assets/white_papers/wp-operation-earth-kitsune.pdf
+Link 26: https://www.trendmicro.com/en_us/research/20/l/who-is-the-threat-actor-behind-operation-earth-kitsune-.html
+Link 27: https://www.trendmicro.com/en_us/research/23/b/earth-kitsune-delivers-new-whiskerspy-backdoor.html
+Link 28: https://interlab.or.kr/archives/2567
+Link 29: https://www.verfassungsschutz.de/SharedDocs/publikationen/DE/wirtschafts-wissenschaftsschutz/2023-03-20-sicherheitshinweis-cyberaktivitaeten.pdf?__blob=publicationFile&v=2
+Link 30: https://asec.ahnlab.com/en/51751/
+Link 31: https://research.checkpoint.com/2023/chain-reaction-rokrats-missing-link/
+Link 32: https://asec.ahnlab.com/en/54349/
+Link 33: https://www.lookout.com/threat-intelligence/article/lookout-discovers-new-spyware-by-north-korean-apt37
+
+### North Korea:5
+Common Name: Andariel
+CrowdStrike: Silent Chollima
+Other Name 1: DEV-0530,DEV0530, APT45, Jumpy Pisces
+Other Name 2: DarkSeoul,Dark Seoul
+Other Name 3: PLUTONIUM
+Other Name 4: Guardian of Peace
+Other Name 5: GOP
+Other Name 6: Onyx Sleet
+Other Name 7: Storm-0530
+Other Name 8: H0lyGh0st
+Rep. of Korea FSI: Andariel
+MITRE AT&CK: G0138
+Operation 1: Dark Hotel
+Operation 2: DesertWolf
+Operation 3: Vanxatm
+Operation 4: Mayday
+Operation 5: INITROY
+Operation 6: XEDA
+Operation 7: Sony
+Toolset / Malware: RifDoor,Phandoor,H0lyGh0st
+Targets: Information gathering and profit
+Comment: Lazarus subgroup
+Link 1: https://www.scmagazineuk.com/war-plans-including-assassination-plan-stolen-by-north-korean-hackers/article/699089/
+Link 2: https://gsec.hitb.org/materials/sg2017/D1%20-%20Ashley%20Shen%20and%20Moonbeom%20Park%20-%20A%20Deep%20Dive%20into%20the%20Digital%20Weapons%20of%20the%20North%20Korean%20Cyber%20Army.pdf
+Link 3: http://www.fsec.or.kr/user/bbs/fsec/21/13/bbsDataView/910.do
+Link 4: http://online.wsj.com/public/resources/documents/print/WSJ_-A006-20170728.pdf <https://www.google.com/url?q=http://online.wsj.com/public/resources/documents/print/WSJ_-A006-20170728.pdf&sa=D&ust=1509094301793000&usg=AFQjCNFlouY0hpxcUpA4aCliStqjQyOZCA>
+Link 5: https://blog.trendmicro.com/trendlabs-security-intelligence/new-andariel-reconnaissance-tactics-hint-at-next-targets/
+Link 6: https://asec.ahnlab.com/en/48198/
+
+### North Korea:6
+Common Name: Kimsuky
+CrowdStrike: Velvet Chollima
+Other Name 1: Kimsuki
+Other Name 2: Thallium,TA408,TA427, TAG-115
+Other Name 3: CloudDragon,Cloud Dragon
+Other Name 4: TA406,TA-406
+Other Name 5: SharpTongue
+Other Name 6: Crooked Pisces,Osmium
+Other Name 7: Cerium,Emerald Sleet
+Other Name 8: Black Banshee,APT43,Archipelago,Ruby Sleet
+MITRE AT&CK: G0094
+Operation 1: Campaign Rifle
+Toolset / Malware: KPortScan, PsExec, Procdump, Mimikatz, Eternal suite of exploits, NirSoft MailPassView/Network Password Recovery/Remote Desktop PassView/SniffPass/WebBrowserPassView, Mechanical, Grease, KGH_SPY
+Targets: This threat actor targets South Korean think tanks, industry, nuclear power operators, and the Ministry of Unification for espionage purposes.
+Link 1: http://securelist.com/analysis/57915/the-kimsuky-operation-a-north-korean-apt/
+Link 2: http://www.reuters.com/article/us-nuclear-southkorea-northkorea-idUSKBN0MD0GR20150317
+Link 3: https://asert.arbornetworks.com/stolen-pencil-campaign-targets-academia/
+Link 4: https://apt.securelist.com/#!/threat/972
+Link 5: https://www.anomali.com/blog/suspected-north-korean-cyber-espionage-campaign-targets-multiple-foreign-ministries-and-think-tanks#When:14:00:00Z
+Link 6: https://crowdstrike.lookbookhq.com/web-global-threat-report-2019/crowdstrike-2019-gtr
+Link 7: https://www.zdnet.com/article/cyber-espionage-group-uses-chrome-extension-to-infect-victims/
+Link 8: https://www.cert.ssi.gouv.fr/uploads/CERTFR-2019-ACT-009.pdf
+Link 9: https://blog.alyac.co.kr/2243
+Link 10: https://blog.alyac.co.kr/attachment/cfile5.uf@99A0CD415CB67E210DCEB3.pdf
+Link 11: https://blog.prevailion.com/2019/09/autumn-aperture-report.html
+Link 12: https://www.dailynk.com/english/north-korean-hackers-mount-phishing-attack-nkhr-groups/
+Link 13: https://blog.yoroi.company/research/the-north-korean-kimsuky-apt-keeps-threatening-south-korea-evolving-its-ttps/
+Link 14: https://asec.ahnlab.com/1313?category=342979
+Link 15: https://blog.alyac.co.kr/2906
+Link 16: https://www.cybereason.com/blog/back-to-the-future-inside-the-kimsuky-kgh-spyware-suite
+Link 17: https://blog.alyac.co.kr/3368
+Link 18: http://i.blackhat.com/asia-21/Friday-Handouts/as-21-Kuo-We-Are-About-To-Land-How-CloudDragon-Turns-A-Nightmare-Into-Reality.pdf
+Link 19: https://blog.alyac.co.kr/3799
+Link 20: https://blog.malwarebytes.com/threat-analysis/2021/06/kimsuky-apt-continues-to-target-south-korean-government-using-appleseed-backdoor/
+Link 21: https://cybleinc.com/2021/06/03/kimsuky-apt-group-distributes-fake-security-app-disguised-as-kisa-security-program/
+Link 22: https://teamt5.org/en/posts/clouddragon-campaign-vpn-zero-day-vulnerability-new-backdoor/
+Link 23: https://blog.alyac.co.kr/4130
+Link 24: https://www.proofpoint.com/sites/default/files/threat-reports/pfpt-us-tr-threat-insight-paper-triple-threat-N-Korea-aligned-TA406-steals-scams-spies.pdf
+Link 25: https://securelist.com/kimsukys-golddragon-cluster-and-its-c2-operations/107258/
+Link 26: https://ti.qianxin.com/blog/articles/spikes-from-the-kimsuky-organization-targeted-killing-of-south-korea-with-multiple-assault-weapons/
+Link 27: https://asec.ahnlab.com/en/54678/
+
+### North Korea:7
+Common Name: OnionDog
+Targets: This threat actor targets the South Korean government, transportation, and energy sectors.
+Comment: False Positive. APT Training by SK Government
+Link 1: http://news.softpedia.com/news/korean-energy-and-transportation-targets-attacked-by-oniondog-apt-501534.shtml
+Link 2: http://zhuiri.360.cn/upload/APT-C-03-en.pdf
+Link 3: http://www.chinadaily.com.cn/china/2016-03/09/content_23794129.htm
+Link 4: http://news.softpedia.com/news/korean-energy-and-transportation-targets-attacked-by-oniondog-apt-501534.shtml
+
+### North Korea:8
+Common Name: TEMP.Hermit
+Other Name 1: APT38
+MITRE AT&CK: G0082
+Toolset / Malware: VOLGMER, PEACHPIT
+Targets: Korean Peninsula, US Aerospace, SWIFT-fraud operations in East Asia
+Modus Operandi: Media, government, but mainly financial institutions in order to raise money for the North Korean regime: Russia, Turkey, US, Poland, Mexico, Brazil, Ururguay, Taiwan, Malaysia, Chile, Vietnam, Philippines
+Link 1: https://www.isightpartners.com/2016/02/threatscape-media-highlights-update-week-of-february-17th/
+Link 2: http://www.scmagazine.com/sony-hackers-are-still-hacking-researchers-say/article/474166/
+Link 3: https://www.fireeye.com/blog/threat-research/2018/10/apt38-details-on-new-north-korean-regime-backed-threat-group.html
+
+### North Korea:9
+Common Name: ?
+Toolset / Malware: MaoCheng Dropper
+Targets: Humanitarian Aid Groups
+Link 1: https://securingtomorrow.mcafee.com/mcafee-labs/mcafee-uncovers-operation-honeybee-malicious-document-campaign-targeting-humanitarian-aid-groups/
+
+### North Korea:10
+Common Name: Stardust Chollima
+CrowdStrike: Stardust Chollima
+Other Name 1: APT38
+Other Name 2: ElectricFish
+Other Name 3: BlueNoroff
+Other Name 4: TA444 
+(Proofpoint)
+Other Name 5: COPERNICIUM 
+(Microsoft) <https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE5bUvv?culture=en-us&country=us>
+Other Name 6: TAG-71
+MITRE AT&CK: G0082
+Operation 2: Far Eastern International Bank
+Toolset / Malware: Dimens, MBR Killer, ElectricFish
+Targets: Latin America, Mexico, Costa Rica, Chile, Argentina, financial institutions in Asia and Africa in 2018
+Link 1: https://app.cdn.lookbookhq.com/lbhq-production/10339/content/original/9dd0e31a-c9c0-4e1c-aea1-f35d3e930f3d/CrowdStrike_GTR_2019_.pdf
+Link 2: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-april-stardust-chollima/
+Link 3: https://www.crowdstrike.com/blog/big-game-hunting-with-ryuk-another-lucrative-targeted-ransomware/
+Link 4: https://baesystemsai.blogspot.com/2017/10/taiwan-heist-lazarus-tools.html <https://www.google.com/url?q=https://baesystemsai.blogspot.com/2017/10/taiwan-heist-lazarus-tools.html&sa=D&ust=1553509977953000&usg=AFQjCNGFkVjv-1mtc5D1SQeNRIdVHTtEKw>
+Link 5: https://techcrunch.com/2019/08/15/cyber-command-north-korea-malware/
+Link 6: https://www.thedailybeast.com/north-korean-hackers-caught-snooping-on-chinas-cyber-squad
+Link 7: https://www.cisa.gov/uscert/ncas/alerts/aa22-108a
+Link 8: https://securelist.com/bluenoroff-methods-bypass-motw/108383/
+Link 9: https://www.proofpoint.com/us/blog/threat-insight/ta444-apt-startup-aimed-at-your-funds
+
+### North Korea:11
+Common Name: APT43
+CrowdStrike: Archipelago
+Operation 1: Honeybee
+Link 1: https://www.mandiant.com/resources/reports/apt43-north-korea-cybercrime-espionage
+Link 2: https://blog.google/threat-analysis-group/how-were-protecting-users-from-government-backed-attacks-from-north-korea/
+Link 3: https://blog.virustotal.com/2023/04/apt43-investigation-into-north-korean.html <https://www.google.com/url?q=https://blog.virustotal.com/2023/04/apt43-investigation-into-north-korean.html&sa=D&source=editors&ust=1689053536694358&usg=AOvVaw0fobA80rPkcSkQ7FRJhtvq>
+
+### North Korea:12
+Common Name: WASSONITE
+Operation 1: FASTCash
+Toolset / Malware: DTrack
+Targets: WASSONITE targeting focuses on Asian entities, largely in India, as well as possibly Japan and South Korea. At this time, WASSONITE does not appear to have an ICS-specific disruptive or destructive capability. All the activity represents Stage 1 ICS kill-chain: access operations within IT networks.
+
+WASSONITE operations rely on deploying DTrack malware for remote access to victim machines, capturing credentials via Mimikatz and publicly available tools, and utilizing system tools to transfer files and move laterally within the enterprise system. Researchers first disclosed DTrack in late September 2019, and identified the tool targeting Indian financial institutions and research centers. DTrack is loosely connected to an earlier observed malware family, ATMDTrack, used for robbing ATM machines.
+
+Third-party security firms associate DTrack and its related malware to the Lazarus Group. Dragos also associates the activity group COVELLITE to Lazarus Group. However, while COVELLITE is also linked to broader Lazarus activity, this group leveraged substantially different capabilities and infrastructure to pursue a target set that does not overlap with observed WASSONITE activity.
+Comment: Overlaps Lazarus Group
+Link 1: https://www.dragos.com/threat/wassonite/
+
+### North Korea:13
+Common Name: Moonstone Sleet
+Other Name 1: Storm-1789
+MITRE AT&CK: G1036 <https://attack.mitre.org/groups/G1036/>
+Modus Operandi: Moonstone Sleet is a North Korean-linked threat actor executing both financially motivated attacks and espionage operations. The group previously overlapped significantly with another North Korean-linked entity, Lazarus Group, but has differentiated its tradecraft since 2023. Moonstone Sleet is notable for creating fake companies and personas to interact with victim entities, as well as developing unique malware such as a variant delivered via a fully functioning game. (MITRE)
+Comment: Overlaps Lazarus Group
+Link 1: https://www.microsoft.com/en-us/security/blog/2024/05/28/moonstone-sleet-emerges-as-new-north-korean-threat-actor-with-new-bag-of-tricks/

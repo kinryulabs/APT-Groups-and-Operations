@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the APT sheet refresh every two weeks
+
+[Timer]
+# 1st and 15th of each month, 04:00 local: "every two weeks" without a drifting anchor date
+OnCalendar=*-*-01,15 04:00:00
+RandomizedDelaySec=20min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

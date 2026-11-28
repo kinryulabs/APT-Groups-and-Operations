@@ -1,0 +1,2150 @@
+{
+ "vendors": [
+  {
+   "vendor": "Microsoft",
+   "scheme": "Weather events (April 2023-): <adjective> + weather family. Nation-state families per the naming page as of Nov 2026: Typhoon=China, Blizzard=Russia, Sleet=North Korea, Sandstorm=Iran, Rain=Lebanon, Dust=Turkiye, Cyclone=Vietnam, Hail=South Korea, Monsoon=India, Vortex=Pakistan, Lightning=Palestinian Authority, Haze=Syria, Gust=United Arab Emirates, Heatwave=Israel, Squall=Singapore, Derecho=Spain, Frost=Ukraine, Tornado=United States, Fog=United Kingdom, Gale=Germany, Freeze=Canada, Waterspout=Australia, Swell=New Zealand. Non-state: Tempest=financially motivated, Tsunami=private sector offensive actors, Flood=influence operations.",
+   "generic_or_temp": "Storm-#### (groups in development; replaced DEV-#### in 2023); CovertNetwork-#### for covert/ORB networks",
+   "source_url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+   "notes": "Replaced the 2014-2023 scheme (chemical elements for nation-state, volcanoes for eCrime, plants/trees for PSOAs, DEV-#### for developing clusters). Page last updated 2026-11; machine-readable mapping at github.com/microsoft/mstic (PublicFeeds/ThreatActorNaming/MicrosoftMapping.json). Since June 2025 the page also carries CrowdStrike equivalents from the joint deconfliction effort."
+  },
+  {
+   "vendor": "Microsoft + CrowdStrike alignment (June 2025)",
+   "scheme": "Not a new naming scheme: a jointly maintained mapping ('Rosetta Stone') between Microsoft weather names and CrowdStrike animal names, analyst-led, 80+ adversaries deconflicted at launch (2025-06-02).",
+   "generic_or_temp": "",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2025/06/02/announcing-a-new-strategic-collaboration-to-bring-clarity-to-threat-actor-naming/",
+   "notes": "Each vendor keeps its own names. Microsoft's announcement said Google/Mandiant and Palo Alto Networks Unit 42 would also contribute. CrowdStrike post: https://www.crowdstrike.com/en-us/blog/crowdstrike-and-microsoft-unite-to-deconflict-cyber-threat-attribution/"
+  },
+  {
+   "vendor": "CrowdStrike",
+   "scheme": "<adjective> + animal. Nation-state animals: Panda=China, Bear=Russia, Chollima=North Korea, Kitten=Iran, Tiger=India, Leopard=Pakistan, Buffalo=Vietnam, Crane=South Korea, Wolf=Turkiye, Hawk=Syria, Lynx=Georgia, Saiga=Kazakhstan, Ocelot=Colombia, Sphinx=Egypt, Bison=Belarus (e.g. UMBRAL BISON = UNC1151/Ghostwriter). Non-state: Spider=eCrime, Jackal=hacktivist.",
+   "generic_or_temp": "Unnamed activity clusters carry one-word CamelCase labels until promoted (e.g. RepeatingUmbra became UMBRAL BISON)",
+   "source_url": "https://www.crowdstrike.com/en-us/adversaries/",
+   "notes": "Naming explainer: https://www.crowdstrike.com/en-us/blog/naming-adversaries-and-why-it-matters-to-security-teams/ . 'Bat' (generic espionage, e.g. Evanescent Bat) is no longer used. Some Jackal names were reclassified once a state nexus was assessed (DEADEYE JACKAL became DEADEYE HAWK). Full animal list could not be confirmed against a single CrowdStrike page in this session; Bison was confirmed from the Adversary Universe profile."
+  },
+  {
+   "vendor": "Mandiant (legacy, to 2026)",
+   "scheme": "APT<n> = state-sponsored espionage group; FIN<n> = financially motivated group; no country encoded in the name.",
+   "generic_or_temp": "UNC<nnnn> (uncategorized cluster); TEMP.<Name> (older temporary names)",
+   "source_url": "https://cloud.google.com/security/resources/insights/apt-groups",
+   "notes": "Original sheet link https://www.mandiant.com/resources/blog/how-mandiant-tracks-uncategorized-threat-actors now redirects to a generic Google Cloud Mandiant page. Google TAG used separate one-word names (e.g. FROZENLAKE, COLDRIVER, ICECAP, FROZENBARENTS)."
+  },
+  {
+   "vendor": "Google Threat Intelligence Group (2026-)",
+   "scheme": "Two-word cryptonyms announced 2026-07-25: <unique word> + category word. CASTLE=People's Republic of China, RELIC=Russia, ION=Iran, NEPTUNE=North Korea, COMET=cybercriminal. Examples: APT28/FROZENLAKE=LAKE RELIC, APT29/ICECAP=ICE RELIC, APT44=SANDWORM RELIC, Turla Team=TURLA RELIC, COLDRIVER/UNC4057=COLD RELIC, APT41=SPIRE CASTLE, APT40=ISLAND CASTLE, APT31=TIDE CASTLE, APT27=SHORE CASTLE, APT15=RIVER CASTLE, APT5=BASALT CASTLE, TEMP.Hex=BASIN CASTLE, APT33=BLEAK ION, APT34=SOLAR ION, APT35=RICH ION, APT42=CALANQUE ION, TEMP.Zagros=MUDDY ION, APT37=PLAIN NEPTUNE, APT45=GRASS NEPTUNE, TEMP.Hermit=HERMIT NEPTUNE, UNC1069=MIDNIGHT NEPTUNE, FIN7=WILD COMET, FIN6=SQUID COMET, FIN8=PUNCH COMET, FIN11=RAZOR COMET.",
+   "generic_or_temp": "UNC<nnnn> retained for clusters still under investigation",
+   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/",
+   "notes": "Fuses the Mandiant (APT/FIN/UNC/TEMP) and Google TAG naming schemes. Only a sample of category words was published; several dozen of the most active groups renamed first, rest on a rolling basis. Previous names stay searchable."
+  },
+  {
+   "vendor": "Palo Alto Networks Unit 42",
+   "scheme": "<modifier> + constellation (July 2022-). Published decoder: Taurus=China, Ursa=Russia, Pisces=North Korea, Serpens=Iran, Draco=Pakistan, Lynx=Belarus; Libra=cybercrime (general), Scorpius=ransomware, Orion=BEC, Virgo=hacktivism. Gemini=India per the original sheet (not in the published decoder).",
+   "generic_or_temp": "CL-STA-#### / CL-CRI-#### / CL-UNK-#### activity clusters (state / crime / unknown motivation); TGR-STA-#### etc. for temporary threat groups; CLU### in the 2022 post",
+   "source_url": "https://unit42.paloaltonetworks.com/unit-42-threat-group-naming-update/",
+   "notes": "Current group list: https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/ . Attribution framework: https://unit42.paloaltonetworks.com/unit-42-attribution-framework/ . Unit 42 says further constellations exist that were not published."
+  },
+  {
+   "vendor": "Secureworks CTU / Sophos",
+   "scheme": "<ELEMENT> + word. BRONZE=China, IRON=Russia, NICKEL=North Korea, COBALT=Iran, ZINC=India, COPPER=Pakistan, TIN=Vietnam, TUNGSTEN=South Korea, ALUMINUM=Palestine, GOLD=financially motivated.",
+   "generic_or_temp": "TG-#### (legacy Dell SecureWorks Threat Group numbers); Sophos X-Ops uses STAC#### (security threat activity cluster)",
+   "source_url": "https://www.sophos.com/en-us/threat-profiles",
+   "notes": "Sophos completed its acquisition of Secureworks in February 2025; https://www.secureworks.com/research/threat-profiles now redirects to the Sophos threat-profiles page, which continues the CTU element names (182 profiles listed when fetched 2026-11)."
+  },
+  {
+   "vendor": "Proofpoint",
+   "scheme": "TA<nnn/nnnn> numbered threat actors, no country in the name (by convention TA4xx are state-aligned and TA5xx and above are mostly cybercrime).",
+   "generic_or_temp": "UNK_<CamelCase> for unattributed clusters (e.g. UNK_SweetSpecter, UNK_SteadySplit)",
+   "source_url": "https://www.proofpoint.com/us/blog/threat-insight",
+   "notes": "The TA4xx/TA5xx convention is community knowledge, not from a fetched Proofpoint page."
+  },
+  {
+   "vendor": "Trend Micro",
+   "scheme": "<Element> + mythical creature: Earth=espionage/state, Water=financially motivated, Fire=destructive, Wind=hacktivist, Void=mixed or unclear motivation (incl. mercenary).",
+   "generic_or_temp": "SHADOW-EARTH-### / SHADOW-WATER-### / SHADOW-AETHER-### style temporary intrusion-set IDs seen in 2025-2026 reporting",
+   "source_url": "https://www.trendmicro.com/en_us/research.html",
+   "notes": "No single public decoder page was verified; mapping follows the original sheet plus observed usage."
+  },
+  {
+   "vendor": "Recorded Future (Insikt Group)",
+   "scheme": "Colour + NATO phonetic word: Red=China (RedAlpha, RedDelta), Blue=Russia (BlueDelta, BlueCharlie), Green=Iran (GreenCharlie), Purple=North Korea (PurpleBravo); Gray used for criminal clusters (GrayAlpha, GrayCharlie).",
+   "generic_or_temp": "TAG-## (threat activity group)",
+   "source_url": "https://www.recordedfuture.com/research/insikt-group",
+   "notes": "Colour mapping beyond Red/Blue is inferred from published names, not from a decoder page."
+  },
+  {
+   "vendor": "Cisco Talos",
+   "scheme": "No thematic scheme; uses community names or its own descriptive names.",
+   "generic_or_temp": "UAT-#### (uncategorized/unattributed threat cluster, 2023-); 'Group ##' in the 2010s (e.g. Group 72, Group 74)",
+   "source_url": "https://blog.talosintelligence.com/",
+   "notes": "Site blocks automated fetches (HTTP 403 to scripts); URL from the original sheet domain."
+  },
+  {
+   "vendor": "Kaspersky (GReAT)",
+   "scheme": "No formal taxonomy; descriptive or malware-derived names (Equation, ProjectSauron, GoldenJackal, TetrisPhantom). In Russian-market reporting the suffix 'Likho' marks actors targeting Russia (Awaken Likho, Angry Likho, Mythic Likho, Armored Likho). Historic '<x> Duke' / '<x> Dragon' usage in the original sheet was malware-focused and never consistent.",
+   "generic_or_temp": "",
+   "source_url": "https://securelist.com/",
+   "notes": "Targeted attack logbook: https://apt.securelist.com/"
+  },
+  {
+   "vendor": "ESET",
+   "scheme": "No taxonomy; one-word descriptive names (Sednit, Gelsemium, MirrorFace, GoldenJackal), states alignment in prose ('China-aligned', 'Russia-aligned').",
+   "generic_or_temp": "",
+   "source_url": "https://www.eset.com/blog/en/research/",
+   "notes": "welivesecurity.com research now redirects to eset.com/blog/en/research/."
+  },
+  {
+   "vendor": "Symantec (Broadcom)",
+   "scheme": "Insects and other small creatures (arthropods, fish, etc.): Sowbug, Gallmaker, Whitefly, Lancefly, Grayling, Carderbee, Budworm, Billbug. No country encoded.",
+   "generic_or_temp": "",
+   "source_url": "https://www.security.com/threat-intelligence/gallmaker-attack-group",
+   "notes": "Blogs moved from symantec.com / symantec-enterprise-blogs.security.com to www.security.com."
+  },
+  {
+   "vendor": "Dragos",
+   "scheme": "Minerals (ICS/OT threat groups): ELECTRUM, KAMACITE, XENOTIME, VOLTZITE, STIBNITE, BAUXITE, GRAPHITE... Dragos explicitly does not attribute to states.",
+   "generic_or_temp": "TAT<yy>-<n> (temporary activity threat)",
+   "source_url": "https://www.dragos.com/threat-groups",
+   "notes": "Original link https://dragos.com/adversaries.html is dead; use /threat-groups."
+  },
+  {
+   "vendor": "IBM X-Force",
+   "scheme": "ITG## (IBM Threat Group) for established groups.",
+   "generic_or_temp": "Hive#### for unattributed/developing clusters (e.g. Hive0154, Hive0163)",
+   "source_url": "https://www.ibm.com/think/x-force",
+   "notes": ""
+  },
+  {
+   "vendor": "CERT-UA",
+   "scheme": "UAC-#### sequential cluster numbers for all activity affecting Ukraine, no attribution in the name.",
+   "generic_or_temp": "UAC-####",
+   "source_url": "https://cert.gov.ua/",
+   "notes": ""
+  },
+  {
+   "vendor": "Qihoo 360",
+   "scheme": "APT-C-## sequential numbers plus a Chinese nickname.",
+   "generic_or_temp": "",
+   "source_url": "",
+   "notes": "Other Chinese vendors: QiAnXin APT-Q-##, plus NSFOCUS and Antiy descriptive names. No source page fetched in this session."
+  },
+  {
+   "vendor": "BI.ZONE",
+   "scheme": "<word> + Werewolf = state-sponsored/espionage clusters, Wolf = financially motivated, Hyena = hacktivists (actors targeting Russia/CIS).",
+   "generic_or_temp": "",
+   "source_url": "https://bi.zone/eng/expertise/blog/",
+   "notes": "Werewolf names confirmed via MISP galaxy aliases (Core, Sticky, Cavalry, Arcane, Eagle Werewolf); Wolf/Hyena mapping from the vendor's published convention as recalled, not re-fetched."
+  },
+  {
+   "vendor": "Sophos X-Ops",
+   "scheme": "See Secureworks CTU / Sophos for named groups.",
+   "generic_or_temp": "STAC#### (security threat activity cluster)",
+   "source_url": "https://www.sophos.com/en-us/threat-profiles",
+   "notes": ""
+  },
+  {
+   "vendor": "Elastic Security Labs",
+   "scheme": "No named-actor taxonomy.",
+   "generic_or_temp": "REF#### intrusion sets",
+   "source_url": "https://www.elastic.co/security-labs",
+   "notes": ""
+  },
+  {
+   "vendor": "Check Point Research",
+   "scheme": "Mythical-creature suffixes: Manticore=Iran (Scarred, Void, Educated, Nimbus, Cavern Manticore), Dragon=China (Camaro Dragon, Sharp Dragon); earlier Cedar=Lebanon (Volatile Cedar).",
+   "generic_or_temp": "",
+   "source_url": "https://research.checkpoint.com/",
+   "notes": "Inferred from published names; no decoder page."
+  },
+  {
+   "vendor": "PwC",
+   "scheme": "Colour + mythical creature: Red=China, Blue=Russia, Yellow=Iran, Black=North Korea, Teal=Turkiye (Teal Kurma), White=not yet attributed to a geography (White Tur).",
+   "generic_or_temp": "<Colour> Dev ## (e.g. Red Dev 40, White Dev 55)",
+   "source_url": "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/threat-actor-of-in-tur-est.html",
+   "notes": "'White = not formally attributed' is stated in PwC's White Tur write-up (original sheet link; site blocks automated fetches). Other colours inferred from published names."
+  },
+  {
+   "vendor": "SentinelOne (SentinelLabs)",
+   "scheme": "No taxonomy; descriptive names (Metador, Sandman).",
+   "generic_or_temp": "WIP## (work-in-progress, unattributed activity; e.g. WIP26)",
+   "source_url": "https://www.sentinelone.com/labs/wip26-espionage-threat-actors-abuse-cloud-infrastructure-in-targeted-telco-attacks/",
+   "notes": ""
+  },
+  {
+   "vendor": "Volexity",
+   "scheme": "Named actors use weather + plant style names (e.g. StormBamboo).",
+   "generic_or_temp": "UTA#### (unattributed threat actor; e.g. UTA0178, UTA0533, UTA0576)",
+   "source_url": "https://www.volexity.com/blog/2026/10/13/a-series-of-unauthenticated-events-chained-exploitation-of-ivanti-connect-secure-zero-days/",
+   "notes": ""
+  },
+  {
+   "vendor": "Thales",
+   "scheme": "ATK## / ATK### sequential.",
+   "generic_or_temp": "",
+   "source_url": "",
+   "notes": "Original link https://cyberthreathitmap.thalesgroup.com/attackers did not respond when checked 2026-11-27 (dead)."
+  },
+  {
+   "vendor": "Anthropic",
+   "scheme": "GTG-##### numbered clusters for AI-misuse threat actors (2025-).",
+   "generic_or_temp": "GTG-#####",
+   "source_url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+   "notes": "Seen in MISP galaxy and Microsoft's alias column (Storm-2634 = GTG-1002)."
+  },
+  {
+   "vendor": "AhnLab (ASEC)",
+   "scheme": "Larva-##### numbered clusters.",
+   "generic_or_temp": "Larva-#####",
+   "source_url": "",
+   "notes": "Observed in MISP galaxy; no AhnLab page fetched."
+  },
+  {
+   "vendor": "Verisign iDefense (historic)",
+   "scheme": "Fish names (per original sheet).",
+   "generic_or_temp": "",
+   "source_url": "",
+   "notes": "Historic; carried over from the original sheet."
+  },
+  {
+   "vendor": "NSHC ThreatRecon",
+   "scheme": "Sector<Letter><nn>: the letter is the suspected state. SectorA=North Korea (A01 Lazarus, A02 APT37, A04 Andariel, A05 Kimsuky, A06 BlueNoroff, A07 Konni), SectorB=China, SectorC=Russia (C08 Gamaredon), SectorD=Iran (D02 MuddyWater), SectorE=India (E02 Donot), SectorF=Vietnam (F01 OceanLotus), SectorJ=cybercrime (J04 TA505).",
+   "generic_or_temp": "",
+   "source_url": "",
+   "notes": "NSHC publishes no key; the SectorA mapping comes from a DPRK-tracking aggregator's alias tables, the others from Microsoft's naming table and MISP. Letters H, Q, R, S, U have no stated country."
+  },
+  {
+   "vendor": "S2W TALON",
+   "scheme": "puNK-nnn = 'partially unidentified North Korean' cluster (puNK-001/003 Konni-related, puNK-004 DocSwap operators, puNK-006 ScarCruft, puNK-012 Andariel-linked); named sub-clusters ChinopuNK, DogpuNK (ScarCruft), SeedpuNK (Kimsuky).",
+   "generic_or_temp": "UNSI-nnn (non-DPRK unknowns)",
+   "source_url": "",
+   "notes": "s2w.inc returned 403 from this box; mappings from linked originals via aggregator."
+  },
+  {
+   "vendor": "TeamT5 (Taiwan)",
+   "scheme": "Own names for China-nexus actors: Huapi=BlackTech, Amoeba=APT41, Polaris=Mustang Panda, GouShe=Tropic Trooper, GreedyTaotie=APT27, CamoFei=ChamelGang, TianWu, Teleboyi; SLIME<nn> for clusters under investigation (SLIME34=Bronze Starlight, SLIME40=Salt Typhoon, SLIME57=UNC4841, SLIME61=UTA0218).",
+   "generic_or_temp": "SLIME<nn>",
+   "source_url": "https://teamt5.org/tw/blog/",
+   "notes": "Compiled during the Traditional Chinese pass, 2026-11-27. SLIME29 is described by TeamT5 as purely financially motivated."
+  },
+  {
+   "vendor": "Solar 4RAYS (Russia)",
+   "scheme": "<Modifier> Zmiy for pro-Ukrainian or Eastern European clusters (Shedding Zmiy, Lifting Zmiy=BO Team, Partisan Zmiy=Cyber Partisans); <Modifier> Mogwai for Asia-nexus clusters (Erudite Mogwai=Space Pirates, Snowy Mogwai=UNC5174, Obstinate Mogwai).",
+   "generic_or_temp": "NGC<nnnn> (new generic cluster)",
+   "source_url": "",
+   "notes": "rt-solar.ru was unreachable from this box; mappings from Habr and press coverage."
+  }
+ ],
+ "matrix": [
+  {
+   "selector": "Name space",
+   "Microsoft": "Weather events",
+   "CrowdStrike": "Animals",
+   "Mandiant/Google (legacy)": "Numbers (APT/FIN/UNC)",
+   "Google GTIG (2026-)": "Category noun (CASTLE, RELIC, ION...)",
+   "Unit 42": "Constellations + modifier",
+   "Secureworks/Sophos": "Metals / elements",
+   "Trend Micro": "Classical elements + mythical creature",
+   "Recorded Future": "Colour + NATO phonetic",
+   "PwC": "Colour + mythical creature",
+   "Check Point": "Mythical creatures",
+   "Other": "Symantec: insects; Dragos: minerals; BI.ZONE: Werewolf/Wolf/Hyena; iDefense: fish"
+  },
+  {
+   "selector": "Generic / numbered",
+   "Microsoft": "Storm-####",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "APT[n]",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": "Proofpoint TA[n]; Qihoo 360 APT-C-[n]; QiAnXin APT-Q-[n]; Thales ATK[n]; IBM ITG[n]; Talos Group [n] (old); Secureworks TG-[n] (old)"
+  },
+  {
+   "selector": "China",
+   "Microsoft": "Typhoon",
+   "CrowdStrike": "Panda",
+   "Mandiant/Google (legacy)": "APTn",
+   "Google GTIG (2026-)": "CASTLE",
+   "Unit 42": "Taurus",
+   "Secureworks/Sophos": "BRONZE",
+   "Trend Micro": "Earth",
+   "Recorded Future": "Red",
+   "PwC": "Red",
+   "Check Point": "Dragon",
+   "Other": "Kaspersky [x] Dragon (not consistent)"
+  },
+  {
+   "selector": "Russia",
+   "Microsoft": "Blizzard",
+   "CrowdStrike": "Bear",
+   "Mandiant/Google (legacy)": "APTn",
+   "Google GTIG (2026-)": "RELIC",
+   "Unit 42": "Ursa",
+   "Secureworks/Sophos": "IRON",
+   "Trend Micro": "Earth",
+   "Recorded Future": "Blue",
+   "PwC": "Blue",
+   "Check Point": "",
+   "Other": "Kaspersky [x] Duke (malware-focused, not consistent)"
+  },
+  {
+   "selector": "North Korea",
+   "Microsoft": "Sleet",
+   "CrowdStrike": "Chollima",
+   "Mandiant/Google (legacy)": "APTn",
+   "Google GTIG (2026-)": "NEPTUNE",
+   "Unit 42": "Pisces",
+   "Secureworks/Sophos": "NICKEL",
+   "Trend Micro": "Earth",
+   "Recorded Future": "Purple",
+   "PwC": "Black",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Iran",
+   "Microsoft": "Sandstorm",
+   "CrowdStrike": "Kitten",
+   "Mandiant/Google (legacy)": "APTn",
+   "Google GTIG (2026-)": "ION",
+   "Unit 42": "Serpens",
+   "Secureworks/Sophos": "COBALT",
+   "Trend Micro": "Earth",
+   "Recorded Future": "Green",
+   "PwC": "Yellow",
+   "Check Point": "Manticore",
+   "Other": ""
+  },
+  {
+   "selector": "India",
+   "Microsoft": "Monsoon",
+   "CrowdStrike": "Tiger",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "Gemini",
+   "Secureworks/Sophos": "ZINC",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Pakistan",
+   "Microsoft": "Vortex",
+   "CrowdStrike": "Leopard",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "Draco",
+   "Secureworks/Sophos": "COPPER",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Vietnam",
+   "Microsoft": "Cyclone",
+   "CrowdStrike": "Buffalo",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "TIN",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "South Korea",
+   "Microsoft": "Hail",
+   "CrowdStrike": "Crane",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "TUNGSTEN",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Turkiye",
+   "Microsoft": "Dust",
+   "CrowdStrike": "Wolf",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "Teal",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Lebanon",
+   "Microsoft": "Rain",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "Cedar",
+   "Other": ""
+  },
+  {
+   "selector": "Palestine / Palestinian Authority",
+   "Microsoft": "Lightning",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "ALUMINUM",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": "CrowdStrike tracks several as Jackal (e.g. RENEGADE JACKAL)"
+  },
+  {
+   "selector": "Syria",
+   "Microsoft": "Haze",
+   "CrowdStrike": "Hawk",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "United Arab Emirates",
+   "Microsoft": "Gust",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Israel",
+   "Microsoft": "Heatwave",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Belarus",
+   "Microsoft": "",
+   "CrowdStrike": "Bison",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "Lynx",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Georgia",
+   "Microsoft": "",
+   "CrowdStrike": "Lynx",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Kazakhstan",
+   "Microsoft": "",
+   "CrowdStrike": "Saiga",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Egypt",
+   "Microsoft": "",
+   "CrowdStrike": "Sphinx",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Colombia",
+   "Microsoft": "",
+   "CrowdStrike": "Ocelot",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Ukraine",
+   "Microsoft": "Frost",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Singapore",
+   "Microsoft": "Squall",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Spain",
+   "Microsoft": "Derecho",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "United States",
+   "Microsoft": "Tornado",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "United Kingdom",
+   "Microsoft": "Fog",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Germany",
+   "Microsoft": "Gale",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Canada",
+   "Microsoft": "Freeze",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Australia",
+   "Microsoft": "Waterspout",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "New Zealand",
+   "Microsoft": "Swell",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Arab countries (historic)",
+   "Microsoft": "",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": "Kaspersky [x] Falcon; Trend Micro [x] Viper (no longer used)"
+  },
+  {
+   "selector": "Criminal / financial",
+   "Microsoft": "Tempest",
+   "CrowdStrike": "Spider",
+   "Mandiant/Google (legacy)": "FIN[n]",
+   "Google GTIG (2026-)": "COMET",
+   "Unit 42": "Libra",
+   "Secureworks/Sophos": "GOLD",
+   "Trend Micro": "Water",
+   "Recorded Future": "Gray",
+   "PwC": "",
+   "Check Point": "",
+   "Other": "BI.ZONE [x] Wolf"
+  },
+  {
+   "selector": "Ransomware",
+   "Microsoft": "Tempest",
+   "CrowdStrike": "Spider",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "Scorpius",
+   "Secureworks/Sophos": "GOLD",
+   "Trend Micro": "Water",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "BEC",
+   "Microsoft": "",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "Orion",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Hacktivists",
+   "Microsoft": "",
+   "CrowdStrike": "Jackal",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "Virgo",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "Wind",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": "BI.ZONE [x] Hyena"
+  },
+  {
+   "selector": "Espionage (no country)",
+   "Microsoft": "",
+   "CrowdStrike": "Bat (no longer used)",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "Earth",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": "BI.ZONE [x] Werewolf"
+  },
+  {
+   "selector": "Destructive",
+   "Microsoft": "",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "Fire",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Private sector offensive actors",
+   "Microsoft": "Tsunami",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "Void",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Influence operations",
+   "Microsoft": "Flood",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Covert / ORB networks",
+   "Microsoft": "CovertNetwork-####",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "",
+   "Google GTIG (2026-)": "",
+   "Unit 42": "",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "",
+   "Recorded Future": "",
+   "PwC": "",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Temporary / in development",
+   "Microsoft": "Storm-#### (was DEV-####)",
+   "CrowdStrike": "CamelCase cluster label",
+   "Mandiant/Google (legacy)": "TEMP.[x] (old)",
+   "Google GTIG (2026-)": "UNC[n]",
+   "Unit 42": "CL-STA-/CL-CRI-/CL-UNK-####, TGR-*",
+   "Secureworks/Sophos": "",
+   "Trend Micro": "SHADOW-EARTH-### etc.",
+   "Recorded Future": "TAG-[n]",
+   "PwC": "[Colour] Dev [n]",
+   "Check Point": "",
+   "Other": ""
+  },
+  {
+   "selector": "Uncategorized intrusion clusters",
+   "Microsoft": "",
+   "CrowdStrike": "",
+   "Mandiant/Google (legacy)": "UNC[n]",
+   "Google GTIG (2026-)": "UNC[n]",
+   "Unit 42": "CL-UNK-####",
+   "Secureworks/Sophos": "STAC[n] (Sophos); TG[n] (old)",
+   "Trend Micro": "Void [x]",
+   "Recorded Future": "TAG-[n]",
+   "PwC": "White [x]",
+   "Check Point": "",
+   "Other": "Talos UAT-[n]; Proofpoint UNK_[x]; IBM Hive[n]; Elastic REF[n]; Dragos TAT[n]; Volexity UTA[n]; SentinelOne WIP[n]; CERT-UA UAC-[n]; AhnLab Larva-[n]; Anthropic GTG-[n]"
+  }
+ ],
+ "microsoft_renames": [
+  {
+   "previous": "",
+   "current": "Amethyst Rain",
+   "origin": "Lebanon",
+   "other_names": "VolcanicTimber, Volatile Cedar",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0558",
+   "current": "Antique Typhoon",
+   "origin": "China",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "ACTINIUM",
+   "current": "Aqua Blizzard",
+   "origin": "Russia",
+   "other_names": "UNC530, Primitive Bear, Gamaredon, Armageddon, shuckworm, SectorC08",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0852",
+   "current": "Berry Sandstorm",
+   "origin": "Iran",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Blue Tsunami",
+   "origin": "Israel, Private sector offensive actor",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "BARIUM",
+   "current": "Brass Typhoon",
+   "origin": "China",
+   "other_names": "APT41, WICKED PANDA",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "BORON",
+   "current": "Brocade Typhoon",
+   "origin": "China",
+   "other_names": "GOTHIC PANDA, UPS, APT3, OLDCARP, TG-0110, Red Sylvan, CYBRAN",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Burgundy Sandstorm",
+   "origin": "Iran",
+   "other_names": "REMIX KITTEN, Cadelle, Chafer",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0586",
+   "current": "Cadet Blizzard",
+   "origin": "Russia",
+   "other_names": "EMBER BEAR",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "TAAL",
+   "current": "Camouflage Tempest",
+   "origin": "Financially motivated",
+   "other_names": "FIN6, Skeleton Spider",
+   "source": "2023 sheet only (not on Microsoft page as of 2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Canary Typhoon",
+   "origin": "China",
+   "other_names": "CIRCUIT PANDA, APT24, Palmerworm, BlackTech",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "BISMUTH",
+   "current": "Canvas Cyclone",
+   "origin": "Vietnam",
+   "other_names": "APT32, OceanLotus, OCEAN BUFFALO",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "SOURGUM, DEV-0236",
+   "current": "Caramel Tsunami",
+   "origin": "Israel, Private sector offensive actor",
+   "other_names": "Candiru",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0196",
+   "current": "Carmine Tsunami",
+   "origin": "Private sector offensive actor",
+   "other_names": "QuaDream",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "CHROMIUM",
+   "current": "Charcoal Typhoon",
+   "origin": "China",
+   "other_names": "ControlX, AQUATIC PANDA, RedHotel, BRONZE UNIVERSITY",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "CHLORINE",
+   "current": "Checkered Typhoon",
+   "origin": "China",
+   "other_names": "DEEP PANDA, ATG50, APT19, TG-3551, Red Gargoyle",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0401",
+   "current": "Cinnamon Tempest",
+   "origin": "China, Financially motivated",
+   "other_names": "Emperor Dragonfly, Bronze Starlight, HighGround",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0322",
+   "current": "Circle Typhoon",
+   "origin": "China",
+   "other_names": "EMISSARY PANDA, APT6, APT27",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0139, Storm-1222",
+   "current": "Citrine Sleet",
+   "origin": "North Korea",
+   "other_names": "LABYRINTH CHOLLIMA, HIDDEN COBRA, AppleJeus, UNC4736",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-2416",
+   "current": "Clay Typhoon",
+   "origin": "China",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Copper Typhoon",
+   "origin": "China",
+   "other_names": "Tonto Team, Earth Akhlut, Sharp-R",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-1877",
+   "current": "Coral Sleet",
+   "origin": "North Korea",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0198, NEPTUNIUM",
+   "current": "Cotton Sandstorm",
+   "origin": "Iran",
+   "other_names": "Vice Leaker, HAYWIRE KITTEN",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "CESIUM",
+   "current": "Crescent Typhoon",
+   "origin": "China",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "CURIUM",
+   "current": "Crimson Sandstorm",
+   "origin": "Iran",
+   "other_names": "TA456, Tortoise Shell, IMPERIAL KITTEN, HOUSEBLEND",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-1849",
+   "current": "Crystal Typhoon",
+   "origin": "China",
+   "other_names": "UAT4356",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0228",
+   "current": "Cuboid Sandstorm",
+   "origin": "Iran",
+   "other_names": "IMPERIAL KITTEN",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Daffodil Gust",
+   "origin": "United Arab Emirates",
+   "other_names": "Stealth Falcon, Fruity Armor, Project Raven",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "KNOTWEED, DEV-0291",
+   "current": "Denim Tsunami",
+   "origin": "Austria, Private sector offensive actor",
+   "other_names": "DSIRF",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "ZINC",
+   "current": "Diamond Sleet",
+   "origin": "North Korea",
+   "other_names": "Labyrinth Chollima, Lazarus, Black Artemis",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "THALLIUM",
+   "current": "Emerald Sleet",
+   "origin": "North Korea",
+   "other_names": "Kimsuky, Velvet Chollima, RGB-D5, Black Banshee, Greendinosa",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "PLATINUM",
+   "current": "Fallow Squall",
+   "origin": "Singapore",
+   "other_names": "PARASITE, RUBYVINE, GINGERSNAP",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0919",
+   "current": "Flax Typhoon",
+   "origin": "China",
+   "other_names": "ETHEREAL PANDA",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "STRONTIUM",
+   "current": "Forest Blizzard",
+   "origin": "Russia",
+   "other_names": "APT28, Fancy Bear, Sednit, ATG2, Sofacy, Blue Athena, Z-Lom Team, Operation Pawn Storm, Tsar Team, CrisisFour, HELLFIRE",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Fox Tempest",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Frontier Blizzard",
+   "origin": "Russia",
+   "other_names": "UNC5792",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "BROMINE",
+   "current": "Ghost Blizzard",
+   "origin": "Russia",
+   "other_names": "Energetic Bear, Crouching Yeti, BERSERK BEAR, TG-4192, Koala Team, Blue Kraken, Dragonfly",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "GADOLINIUM",
+   "current": "Gingham Typhoon",
+   "origin": "China",
+   "other_names": "APT40, Leviathan, TEMP.Periscope, Kryptonite Panda, JJDoor, Feverdream",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "GALLIUM",
+   "current": "Granite Typhoon",
+   "origin": "China",
+   "other_names": "PHANTOM PANDA",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0343",
+   "current": "Gray Sandstorm",
+   "origin": "Iran",
+   "other_names": "",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "EUROPIUM",
+   "current": "Hazel Sandstorm",
+   "origin": "Iran",
+   "other_names": "Cobalt Gypsy, APT34, OilRig, HELIX KITTEN, Crambus",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "HELIUM",
+   "current": "Heart Typhoon",
+   "origin": "China",
+   "other_names": "AURORA PANDA, APT17, Hidden Lynx, ATG3, Red Typhoon, KAOS, TG-8153, SportsFans, DeputyDog, Tailgater",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "HYDROGEN",
+   "current": "Hexagon Typhoon",
+   "origin": "China",
+   "other_names": "NUMBERED PANDA, Calc Team, Red Anubis, APT12, DNS-Calc, HORDE",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "HASSIUM",
+   "current": "Houndstooth Typhoon",
+   "origin": "China",
+   "other_names": "DRAGNET PANDA, isoon, deepclif",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0954",
+   "current": "Jade Sleet",
+   "origin": "North Korea",
+   "other_names": "LABYRINTH CHOLLIMA",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0287",
+   "current": "Jasper Sleet",
+   "origin": "North Korea",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0950",
+   "current": "Lace Tempest",
+   "origin": "Financially motivated",
+   "other_names": "FIN11, TA505",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "RUBIDIUM",
+   "current": "Lemon Sandstorm",
+   "origin": "Iran",
+   "other_names": "Fox Kitten, UNC757, PioneerKitten, PIONEER KITTEN",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "LEAD",
+   "current": "Leopard Typhoon",
+   "origin": "China",
+   "other_names": "WICKED PANDA, TG-2633, TG-3279, Mana, KAOS, Red Diablo, Winnti Group",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0234",
+   "current": "Lilac Typhoon",
+   "origin": "China",
+   "other_names": "",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "IODINE",
+   "current": "Linen Typhoon",
+   "origin": "China",
+   "other_names": "EMISSARY PANDA, Red Phoenix, Hippo, Lucky Mouse, BOWSER, APT27, Wekby2, UNC215, TG-3390",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Luna Tempest",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "PROMETHIUM",
+   "current": "Magenta Dust",
+   "origin": "Türkiye",
+   "other_names": "StrongPity, SmallPity",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0243",
+   "current": "Manatee Tempest",
+   "origin": "Russia",
+   "other_names": "EvilCorp, UNC2165, Indrik Spider",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "MERCURY",
+   "current": "Mango Sandstorm",
+   "origin": "Iran",
+   "other_names": "MuddyWater, SeedWorm, Static Kitten, TEMP.Zagros",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "SILICON",
+   "current": "Marbled Dust",
+   "origin": "Türkiye",
+   "other_names": "Sea Turtle, COSMIC WOLF, UNC1326",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0500",
+   "current": "Marigold Sandstorm",
+   "origin": "Iran",
+   "other_names": "Moses Staff, VENGEFUL KITTEN",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "NOBELIUM",
+   "current": "Midnight Blizzard",
+   "origin": "Russia",
+   "other_names": "APT29, Cozy Bear, UNC2452, The Dukes, Dark Halo",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "PHOSPHORUS",
+   "current": "Mint Sandstorm",
+   "origin": "Iran",
+   "other_names": "APT35, Charming Kitten, Parastoo, Newscaster",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-1789",
+   "current": "Moonstone Sleet",
+   "origin": "North Korea",
+   "other_names": "LABYRINTH CHOLLIMA",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "MANGANESE",
+   "current": "Mulberry Typhoon",
+   "origin": "China",
+   "other_names": "APT5, Keyhole Panda, TABCTENG, Backdoor-DPD, COVENANT, CYSERVICE, Bottle, Red Horus, Red Naga, Auriga, ATG48, TG-2754",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0206",
+   "current": "Mustard Tempest",
+   "origin": "Financially motivated",
+   "other_names": "Purple Vallhund, INDRIK SPIDER",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-1516",
+   "current": "Neva Flood",
+   "origin": "Russia, Influence operations",
+   "other_names": "CopyCop",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0336",
+   "current": "Night Tsunami",
+   "origin": "Israel",
+   "other_names": "NSO Group",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "NICKEL",
+   "current": "Nylon Typhoon",
+   "origin": "China",
+   "other_names": "ke3chang, APT15, Vixen Panda, Playful Dragon, RedRiver, Mirage",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Obsidian Sandstorm",
+   "origin": "Iran",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Octo Tempest",
+   "origin": "Financially motivated",
+   "other_names": "SCATTERED SPIDER, 0ktapus",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-1679",
+   "current": "Oka Flood",
+   "origin": "Russia, Influence operations",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "PLUTONIUM",
+   "current": "Onyx Sleet",
+   "origin": "North Korea",
+   "other_names": "SILENT CHOLLIMA, StoneFly, Tdrop2 campaign, DarkSeoul, Black Chollima, Andariel, APT45",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "OSMIUM",
+   "current": "Opal Sleet",
+   "origin": "North Korea",
+   "other_names": "Konni, VELVET CHOLLIMA, Planedown, APT43",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0113",
+   "current": "Patched Lightning",
+   "origin": "",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "HOLMIUM",
+   "current": "Peach Sandstorm",
+   "origin": "Iran",
+   "other_names": "APT33, Refined Kitten, Elfin",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0215, LAWRENCIUM",
+   "current": "Pearl Sleet",
+   "origin": "North Korea",
+   "other_names": "",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Pepper Typhoon",
+   "origin": "China",
+   "other_names": "LIMINAL PANDA, CL-STA-0969",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0193",
+   "current": "Periwinkle Tempest",
+   "origin": "Russia",
+   "other_names": "Wizard Spider, UNC2053",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0796",
+   "current": "Phlox Tempest",
+   "origin": "Israel, Financially motivated",
+   "other_names": "ClickPirate, Chrome Loader, Choziosi loader",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "AMERICIUM, DEV-0227",
+   "current": "Pink Sandstorm",
+   "origin": "Iran",
+   "other_names": "Agrius, Deadwood, BlackShadow, SharpBoys, SPECTRAL KITTEN, FireAnt, Justice Blade",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "NIOBIUM",
+   "current": "Pinstripe Lightning",
+   "origin": "",
+   "other_names": "RENEGADE JACKAL, Desert Falcons, Scimitar, Arid Viper",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0237",
+   "current": "Pistachio Tempest",
+   "origin": "Financially motivated",
+   "other_names": "FIN12",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "POLONIUM",
+   "current": "Plaid Rain",
+   "origin": "Lebanon",
+   "other_names": "INCENDIARY JACKAL",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0146",
+   "current": "Pumpkin Sandstorm",
+   "origin": "Iran",
+   "other_names": "ZeroCleare",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "POTASSIUM",
+   "current": "Purple Typhoon",
+   "origin": "China",
+   "other_names": "STONE PANDA, GOLEM, Evilgrab, AEON, LIVESAFE, ChChes, APT10, Haymaker, Webmonder, Foxtrot, Foxmail, MenuPass, Red Apollo",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "RADIUM",
+   "current": "Raspberry Typhoon",
+   "origin": "China",
+   "other_names": "APT30, LotusBlossom, LOTUS PANDA",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0842",
+   "current": "Red Sandstorm",
+   "origin": "Iran",
+   "other_names": "BANISHED KITTEN, Void Manticore",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "CERIUM",
+   "current": "Ruby Sleet",
+   "origin": "North Korea",
+   "other_names": "VELVET CHOLLIMA",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Ruza Flood",
+   "origin": "Russia, Influence operations",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "SODIUM",
+   "current": "Salmon Typhoon",
+   "origin": "China",
+   "other_names": "MAVERICK PANDA, APT4",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Salt Typhoon",
+   "origin": "China",
+   "other_names": "OPERATOR PANDA, GhostEmperor, FamousSparrow",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "ELBRUS",
+   "current": "Sangria Tempest",
+   "origin": "Ukraine, Financially motivated",
+   "other_names": "Carbon Spider, FIN7",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "COPERNICIUM",
+   "current": "Sapphire Sleet",
+   "origin": "North Korea",
+   "other_names": "Genie Spider, BlueNoroff, UNC1069, STARDUST CHOLLIMA, Alluring Pisces, CageyChameleon, CryptoCore",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "SCANDIUM",
+   "current": "Satin Typhoon",
+   "origin": "China",
+   "other_names": "DYNAMITE PANDA, COMBINE, TG-0416, SILVERVIPER, Red Wraith, APT18, Elderwood Group, Wekby",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "IRIDIUM",
+   "current": "Seashell Blizzard",
+   "origin": "Russia",
+   "other_names": "Sandworm, VOODOO BEAR, BE2, UAC-0113, Blue Echidna, PHANTOM, BlackEnergy Lite, APT44",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "KRYPTON",
+   "current": "Secret Blizzard",
+   "origin": "Russia",
+   "other_names": "Venomous Bear, Turla, Snake, Uroburos, Blue Python, WRAITH, ATG26",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Sefid Flood",
+   "origin": "Iran, Influence operations",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0062",
+   "current": "Shadow Typhoon",
+   "origin": "China",
+   "other_names": "DarkShadow, Oro0lxy",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "HAFNIUM",
+   "current": "Silk Typhoon",
+   "origin": "China",
+   "other_names": "MURKY PANDA, timmy",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "BOHRIUM",
+   "current": "Smoke Sandstorm",
+   "origin": "Iran",
+   "other_names": "IMPERIAL KITTEN, UNC1549, PULSAR KITTEN",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "CHIMBORAZO",
+   "current": "Spandex Tempest",
+   "origin": "Financially motivated",
+   "other_names": "TA505, MONTY SPIDER",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "SEABORGIUM",
+   "current": "Star Blizzard",
+   "origin": "Russia",
+   "other_names": "Callisto, Reuse Team, COLDRIVER, Callisto Group, BlueCharlie, TA446",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0537",
+   "current": "Strawberry Tempest",
+   "origin": "Financially motivated",
+   "other_names": "LAPSUS$, SLIPPY SPIDER",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0665",
+   "current": "Sunglow Blizzard",
+   "origin": "Russia",
+   "other_names": "",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "TELLURIUM",
+   "current": "Swirl Typhoon",
+   "origin": "China",
+   "other_names": "STALKER PANDA, Tick, Bronze Butler, REDBALDKNIGHT",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "TECHNETIUM",
+   "current": "Taffeta Typhoon",
+   "origin": "China",
+   "other_names": "TURBINE PANDA, TG-0055, Red Kobold, JerseyMikes, APT26, BEARCLAW",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Taizi Flood",
+   "origin": "China, Influence operations",
+   "other_names": "Dragonbridge, Spamouflage",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "SPURR",
+   "current": "Tomato Tempest",
+   "origin": "Financially motivated",
+   "other_names": "Vatet",
+   "source": "2023 sheet only (not on Microsoft page as of 2026-11)"
+  },
+  {
+   "previous": "THORIUM",
+   "current": "Tumbleweed Typhoon",
+   "origin": "China",
+   "other_names": "Karst",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "TANTALUM",
+   "current": "Twill Typhoon",
+   "origin": "China",
+   "other_names": "MUSTANG PANDA, BRONZE PRESIDENT, LuminousMoth",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0832",
+   "current": "Vanilla Tempest",
+   "origin": "Financially motivated",
+   "other_names": "VICE SPIDER, Vice Society",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0504",
+   "current": "Velvet Tempest",
+   "origin": "Financially motivated",
+   "other_names": "ALPHA SPIDER",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "ZIRCONIUM",
+   "current": "Violet Typhoon",
+   "origin": "China",
+   "other_names": "APT31, JUDGMENT PANDA, Chameleon, WebFans",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-0156",
+   "current": "Viridian Vortex",
+   "origin": "Pakistan",
+   "other_names": "MYTHIC LEOPARD, APT36, SideCopy, Transparent Tribe",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-1957",
+   "current": "Void Blizzard",
+   "origin": "Russia",
+   "other_names": "Laundry Bear",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-1841",
+   "current": "Volga Flood",
+   "origin": "Russia, Influence operations",
+   "other_names": "Rybar",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Volt Typhoon",
+   "origin": "China",
+   "other_names": "VANGUARD PANDA, BRONZE SILHOUETTE",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "GOLD",
+   "current": "Wheat Tempest",
+   "origin": "Financially motivated",
+   "other_names": "Gatak",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "PARINACOTA",
+   "current": "Wine Tempest",
+   "origin": "Financially motivated",
+   "other_names": "Wadhrama",
+   "source": "2023 sheet only (not on Microsoft page as of 2026-11)"
+  },
+  {
+   "previous": "DEV-0605",
+   "current": "Wisteria Tsunami",
+   "origin": "India, Private sector offensive actor",
+   "other_names": "CyberRoot, MintedSoil",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "Storm-1852",
+   "current": "Yulong Flood",
+   "origin": "China, Influence operations",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DUBNIUM",
+   "current": "Zigzag Hail",
+   "origin": "Korea",
+   "other_names": "Dark Hotel, Tapaoux, SHADOW CRANE, Nemim, TEMPLAR, TieOnJoe, Fallout Team, Purple Pygmy, Egobot, PALADIN, APT-C-60",
+   "source": "2023 sheet + Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "CovertNetwork-1658",
+   "origin": "Covert network",
+   "other_names": "ORB07",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0133",
+   "origin": "Iran",
+   "other_names": "HEXANE, Lyceum, Siamesekitten, Spirlin",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0216",
+   "origin": "Financially motivated",
+   "other_names": "TUNNEL SPIDER, UNC2198, TWISTED SPIDER",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0230",
+   "origin": "Group in development",
+   "other_names": "WIZARD SPIDER, Conti Team 1",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0247",
+   "origin": "China",
+   "other_names": "ToddyCat, Websiic",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0249",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0252",
+   "origin": "Group in development",
+   "other_names": "CHATTY SPIDER",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0257",
+   "current": "Storm-0257",
+   "origin": "Group in development",
+   "other_names": "UNC1151",
+   "source": "2023 sheet only (not on Microsoft page as of 2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0259",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0288",
+   "origin": "Group in development",
+   "other_names": "FIN8",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0302",
+   "origin": "Group in development",
+   "other_names": "NARWHAL SPIDER, TA544",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0408",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0485",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0501",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "DEV-0530",
+   "current": "Storm-0530",
+   "origin": "North Korea",
+   "other_names": "H0lyGh0st",
+   "source": "2023 sheet only (not on Microsoft page as of 2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0538",
+   "origin": "Group in development",
+   "other_names": "SKELETON SPIDER, FIN6",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0539",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0569",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0593",
+   "origin": "Russia",
+   "other_names": "InvisiMole",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0671",
+   "origin": "Group in development",
+   "other_names": "UNC2596, Tropicalscorpius",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0940",
+   "origin": "China",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-0978",
+   "origin": "Russia",
+   "other_names": "RomCom, Underground Team",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1101",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1113",
+   "origin": "Financially motivated",
+   "other_names": "APOTHECARY SPIDER",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1125",
+   "origin": "Belarus",
+   "other_names": "MoustachedBouncer",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1152",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1175",
+   "origin": "China, Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1194",
+   "origin": "Group in development",
+   "other_names": "MONTI",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1249",
+   "origin": "China",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1516",
+   "origin": "Russia, Influence operations",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1567",
+   "origin": "Financially motivated",
+   "other_names": "PUNK SPIDER",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1575",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1607",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1674",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1747",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1811",
+   "origin": "Financially motivated",
+   "other_names": "CURLY SPIDER",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1865",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-1982",
+   "origin": "China",
+   "other_names": "SneakyCheff, UNK_SweetSpecter",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2035",
+   "origin": "Iran, Influence operations",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2077",
+   "origin": "China",
+   "other_names": "TAG-100",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2195",
+   "origin": "Group in development",
+   "other_names": "Hive0163",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2227",
+   "origin": "United Arab Emirates",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2246",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2372",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2380",
+   "origin": "Group in development",
+   "other_names": "DragonForce, Hackledorb",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2460",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2470",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2477",
+   "origin": "Group in development",
+   "other_names": "Lumma Stealer",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2561",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2570",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2581",
+   "origin": "Financially motivated",
+   "other_names": "UNC6040",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2603",
+   "origin": "China",
+   "other_names": "GOLD SALEM",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2634",
+   "origin": "China",
+   "other_names": "GTG-1002",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2657",
+   "origin": "United States, Financially motivated",
+   "other_names": "Payroll Pirates",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2697",
+   "origin": "Financially motivated",
+   "other_names": "The Gentlemen ransomware",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2755",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2945",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2949",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2981",
+   "origin": "Financially motivated",
+   "other_names": "Coinbase Cartel",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2990",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2992",
+   "origin": "Group in development",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-2999",
+   "origin": "Financially motivated",
+   "other_names": "TeamPCP",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-3069",
+   "origin": "China",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-3075",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-3119",
+   "origin": "China",
+   "other_names": "YAM Store",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-3127",
+   "origin": "Financially motivated",
+   "other_names": "UNC6240",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-3168",
+   "origin": "Group in development",
+   "other_names": "JADEPUFFER",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-3189",
+   "origin": "Group in development",
+   "other_names": "ExfilSquad",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-3202",
+   "origin": "Group in development",
+   "other_names": "ReDact, UNC6671",
+   "source": "Microsoft page (2026-11)"
+  },
+  {
+   "previous": "",
+   "current": "Storm-3358",
+   "origin": "Financially motivated",
+   "other_names": "",
+   "source": "Microsoft page (2026-11)"
+  }
+ ]
+}

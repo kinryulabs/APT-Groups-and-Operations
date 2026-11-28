@@ -1,0 +1,47 @@
+[
+ {
+  "common_name": "Aquatic Panda",
+  "set": {
+   "microsoft": "Charcoal Typhoon; Houndstooth Typhoon (i-Soon itself)"
+  },
+  "add_aliases": "Houndstooth Typhoon, HASSIUM (Microsoft legacy), DRAGNET PANDA, deepclif",
+  "recent_add": "2026-11: Microsoft's naming page lists Houndstooth Typhoon (ex HASSIUM; other names DRAGNET PANDA, isoon, deepclif) as a China actor separate from Charcoal Typhoon (CHROMIUM, AQUATIC PANDA, RedHotel); the i-Soon company cluster therefore carries its own Microsoft name.",
+  "links": [
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "SneakyChef",
+  "set": {
+   "microsoft": "Storm-1982"
+  },
+  "add_aliases": "UNK_SweetSpecter",
+  "recent_add": "2026-11: Microsoft's naming page lists Storm-1982 (origin China) with other names SneakyChef and UNK_SweetSpecter, treating the Talos and Proofpoint clusters as one actor.",
+  "links": [
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "Black Cube",
+  "set": {
+   "microsoft": "Blue Tsunami",
+   "last_seen": "2023"
+  },
+  "recent_add": "2023-11: Microsoft stated at CYBERWARCON 2023 that it tracks Black Cube as Blue Tsunami and described its use of honeypot profiles, fake jobs and fake companies on LinkedIn for HUMINT against people with access to organisations of interest to its clients.",
+  "links": [
+   "https://www.microsoft.com/en-us/security/blog/2023/11/09/microsoft-shares-threat-intelligence-at-cyberwarcon-2023/",
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "Interlock",
+  "set": {
+   "microsoft": "Storm-2195"
+  },
+  "add_aliases": "Hive0163 (IBM X-Force)",
+  "recent_add": "2026-11: Microsoft's naming page lists Storm-2195 (group in development) with other name Hive0163, IBM X-Force's name for the group deploying Interlock ransomware.",
+  "links": [
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+  ]
+ }
+]

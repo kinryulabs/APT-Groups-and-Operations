@@ -1,0 +1,200 @@
+[
+ {
+  "common_name": "Bloody Wolf",
+  "field": "summary",
+  "old_text": " Added from analyst knowledge; no source link retrieved in this revision.",
+  "new_text": "",
+  "reason": "The summary claims no source link was retrieved, but the row carries several source links (now the row's sourcing); the statement is false.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Hellhounds",
+  "field": "summary",
+  "old_text": " Added from analyst knowledge; no source link retrieved in this revision.",
+  "new_text": "",
+  "reason": "The summary claims no source link was retrieved, but the row carries several source links (now the row's sourcing); the statement is false.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Rare Werewolf",
+  "field": "summary",
+  "old_text": " Added from analyst knowledge; no source link retrieved in this revision.",
+  "new_text": "",
+  "reason": "The summary claims no source link was retrieved, but the row carries several source links (now the row's sourcing); the statement is false.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Sapphire Werewolf",
+  "field": "summary",
+  "old_text": " Added from analyst knowledge; no source link retrieved in this revision.",
+  "new_text": "",
+  "reason": "The summary claims no source link was retrieved, but the row carries several source links (now the row's sourcing); the statement is false.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "DeathStalker",
+  "field": "summary",
+  "old_text": " Added from analyst knowledge; no source link retrieved in this revision.",
+  "new_text": "",
+  "reason": "The summary claims no source link was retrieved, but the row carries several source links (now the row's sourcing); the statement is false.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Paper Werewolf",
+  "field": "recent",
+  "old_text": " (from analyst knowledge; no source link retrieved in this revision)",
+  "new_text": "",
+  "reason": "The row's links include the BI.ZONE article on Paper Werewolf's WinRAR zero-day, so the 'no source link' note is false.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "El Machete",
+  "field": "country",
+  "old_text": "",
+  "new_text": "Colombia",
+  "reason": "CrowdStrike's adversary profile for GALACTIC OCELOT (El Machete, APT-C-43) states it is a targeted intrusion adversary 'with a nexus to the Colombian government' and lists Colombia as its location. A credible (single-vendor) public attribution exists, so Unattributed is wrong; confidence stays Low.",
+  "certainty": "likely",
+  "source_url": "https://www.crowdstrike.com/en-us/adversaries/galactic-ocelot/"
+ },
+ {
+  "common_name": "El Machete",
+  "field": "sponsor",
+  "old_text": "",
+  "new_text": "Colombian government nexus (CrowdStrike assessment; no unit named)",
+  "reason": "CrowdStrike explicitly assesses a Colombian-government nexus; the sponsor field was blank.",
+  "certainty": "likely",
+  "source_url": "https://www.crowdstrike.com/en-us/adversaries/galactic-ocelot/"
+ },
+ {
+  "common_name": "El Machete",
+  "field": "summary",
+  "old_text": "; 360 claimed the stolen data served Venezuela's opposition, but no vendor names a sponsoring state, hence Unattributed.",
+  "new_text": "; 360 claimed the stolen data served Venezuela's opposition, and CrowdStrike (as GALACTIC OCELOT) assesses a nexus to the Colombian government. Single-vendor attribution, hence Low confidence.",
+  "reason": "'No vendor names a sponsoring state' is false: CrowdStrike names a Colombian-government nexus.",
+  "certainty": "likely",
+  "source_url": "https://www.crowdstrike.com/en-us/adversaries/galactic-ocelot/"
+ },
+ {
+  "common_name": "El Machete",
+  "field": "recent",
+  "old_text": " Country should be reconsidered from Unattributed to Colombia (single-vendor attribution).",
+  "new_text": "",
+  "reason": "Editorial note to self left in the data field; resolved by the country correction.",
+  "certainty": "certain",
+  "source_url": "https://www.crowdstrike.com/en-us/adversaries/galactic-ocelot/"
+ },
+ {
+  "common_name": "IAmTheKing",
+  "field": "first_seen",
+  "old_text": "",
+  "new_text": "2014",
+  "reason": "Kaspersky says KingOfHearts traces date back to 2014 (QueenOfHearts appeared ~2017), so first_seen 2017 is too late.",
+  "certainty": "likely",
+  "source_url": "https://securelist.com/iamtheking-and-the-slothfulmedia-malware-family/99000/"
+ },
+ {
+  "common_name": "IAmTheKing",
+  "field": "summary",
+  "old_text": ", and nothing has been published since 2020.",
+  "new_text": ". Reporting paused after 2020, but Positive Technologies counted IAmTheKing samples again in Q2 2026.",
+  "reason": "Internal contradiction: the summary says nothing has been published since 2020 while 'recent', last_seen and the PT link (Q2 2026 review, 72 samples, rank 3, verified) show 2026 activity.",
+  "certainty": "certain",
+  "source_url": "https://habr.com/ru/companies/pt/articles/1060330/"
+ },
+ {
+  "common_name": "APT-C-12 (Sapphire Mushroom)",
+  "field": "last_seen",
+  "old_text": "",
+  "new_text": "2022",
+  "reason": "The row's own 'recent' field (360 2022 annual report) describes renewed attacks from Oct 2021 with victims still seen in 2022, so last_seen 2018 contradicts it.",
+  "certainty": "certain",
+  "source_url": "https://cdn.isc.360.com/iscvideo-bucket/360_APT_Annual_Research_Report_2022.pdf"
+ },
+ {
+  "common_name": "APT-C-12 (Sapphire Mushroom)",
+  "field": "status",
+  "old_text": "",
+  "new_text": "Dormant",
+  "reason": "With activity reported into 2022, the spec's scale gives Dormant (nothing since ~2021-2023), not Historic (nothing for 5+ years).",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "UTG-Q-008",
+  "field": "recent",
+  "old_text": " No later public reporting found.",
+  "new_text": "",
+  "reason": "Internal contradiction: the same field then lists a 2025-12 Qi An Xin report naming UTG-Q-008, which is also the row's last_seen.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "StingyBasilisk",
+  "field": "summary",
+  "old_text": " The originating vendor report could not be located, so treat details as weakly sourced.",
+  "new_text": "",
+  "reason": "The originating report is in the row: Positive Technologies' 2026-11-12 PT ESC analysis (habr link) is cited in 'recent' and links, so the claim it could not be located is false.",
+  "certainty": "certain",
+  "source_url": "https://habr.com/ru/companies/pt/articles/1106872/"
+ },
+ {
+  "common_name": "Armored Likho",
+  "field": "recent",
+  "old_text": "2026-08-13: Kaspersky attributed with high confidence a fake charity-donation app campaign",
+  "new_text": "2026-08-13: Kaspersky attributed a fake charity-donation app campaign",
+  "reason": "Could not open the cited securelist.ru follow-up; the July Securelist report gives only 'medium confidence' for its campaign attribution and describes the Eagle Werewolf equivalence as 'based on circumstantial evidence', which the 'also known as Eagle Werewolf' phrasing plus 'high confidence' overstates. Drop the unverified 'with high confidence' unless the Russian article is checked.",
+  "certainty": "unsure",
+  "source_url": "https://securelist.com/tr/armored-likho-apt-with-busysnake-stealer/120292/"
+ },
+ {
+  "common_name": "Rare Werewolf",
+  "field": "other_names",
+  "old_text": ", Librarian Likho",
+  "new_text": "",
+  "reason": "Kaspersky's Librarian Ghouls report lists only 'Rare Werewolf' and 'Rezet' as aliases; 'Librarian Likho' does not appear there and was found in no source this session (possibly a garbled blend of Librarian Ghouls and Kaspersky's 'Likho' naming).",
+  "certainty": "unsure",
+  "source_url": "https://securelist.com/librarian-ghouls-apt-wakes-up-computers-to-steal-data-and-mine-crypto/116536/"
+ },
+ {
+  "common_name": "Cloud Atlas",
+  "field": "summary",
+  "old_text": ", and no vendor has attributed it,",
+  "new_text": ", and no vendor has published an explicit country attribution (although Unit 42's name Clean Ursa uses its Russia suffix),",
+  "reason": "Unit 42's constellation suffix 'Ursa' denotes Russia, so the row's own unit42 name (confirmed on Malpedia's alias list) implies a Unit 42 Russia nexus; 'no vendor has attributed it' may be wrong. Owner should decide whether Unit 42's naming counts as an attribution.",
+  "certainty": "unsure",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/inception_framework"
+ },
+ {
+  "common_name": "ZooPark",
+  "field": "secureworks",
+  "old_text": "",
+  "new_text": "COBALT JUNO",
+  "reason": "ETDA's ZooPark card lists TG-2884 / Cobalt Juno (Secureworks) as aliases. Secureworks' COBALT prefix denotes Iran, so if correct this is a missing vendor name implying an Iran nexus. Not confirmed on a Secureworks page.",
+  "certainty": "unsure",
+  "source_url": "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=ZooPark"
+ },
+ {
+  "common_name": "Evanescent Bat",
+  "field": "summary",
+  "old_text": "CrowdStrike cryptonym from its retired 'Bat' (generic espionage, no country) series.",
+  "new_text": "CrowdStrike cryptonym.",
+  "reason": "No source supports the existence of a CrowdStrike 'Bat' series meaning generic espionage with no country; the row itself says no public reporting was found, so this explanation looks invented.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "ProjectSauron",
+  "field": "summary",
+  "old_text": "but no credible public attribution exists, so it is recorded as Unattributed",
+  "new_text": "and the only explicit country attribution is Qihoo 360's (United States, as APT-C-16), so it is recorded as Unattributed pending the owner's decision",
+  "reason": "Contradicts the row's own 'recent' field: 360 attributes ProjectSauron/Strider to the United States. Under the owner's symmetric-confidence rule a single vendor naming a country usually gives country = that country at Low confidence, so the country may need to be United States (Low).",
+  "certainty": "unsure",
+  "source_url": "https://cdn.isc.360.com/iscvideo-bucket/APT_organization_analysis.pdf"
+ }
+]

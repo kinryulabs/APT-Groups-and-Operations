@@ -1,0 +1,80 @@
+
+### _Sources:1
+col1: Sources
+HEADER (sheet row 2): Source | Link
+
+### _Sources:3
+Source: APTNotes - Github Repo
+Link: https://github.com/kbandla/APTnotes
+
+### _Sources:4
+Source: APTNotes - Website
+Link: https://aptnotes.malwareconfig.com/
+
+### _Sources:5
+Source: Targeted Cyber Attacks Logbook (Kaspersky)
+Link: https://apt.securelist.com/
+
+### _Sources:6
+Source: Cyber Campaigns
+Link: http://cybercampaigns.net/
+
+### _Sources:7
+Source: (Slides) Cyber Espionage Nation-State APT Attacks on the Rise
+Link: http://www.slideshare.net/Cyphort/cyber-espionage-nation-stateaptattacksontherise
+
+### _Sources:8
+Source: (Slides) CrowdCasts Monthly: You Have an Adversary Problem
+Link: http://www.slideshare.net/CrowdStrike/crowd-casts-monthly-you-have-an-adversary-problem
+
+### _Sources:9
+Source: CrowdStrike Blog
+Link: http://www.crowdstrike.com/blog/
+
+### _Sources:10
+Source: Securelist.com Blog (Kaspersky)
+Link: https://securelist.com/
+
+### _Sources:11
+Source: Cyber Operations by CFR
+Link: https://www.cfr.org/interactive/cyber-operations
+
+### _Sources:12
+Source: Symantec Health Care Attacks
+Link: https://www.symantec.com/content/dam/symantec/docs/reports/istr-healthcare-2017-en.pdf
+
+### _Sources:13
+Source: FireEye Threat Actors
+Link: https://www.fireeye.com/current-threats/apt-groups.html
+
+### _Sources:14
+Source: MITRE ATT&CK Groups
+Link: https://attack.mitre.org/wiki/Groups
+
+### _Sources:15
+Source: APT_CyberCriminal_Campagin_Collections
+Link: https://github.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections
+
+### _Sources:16
+Source: Dragos' Adversary Groups (ICS Specialists)
+Link: https://dragos.com/adversaries.html
+
+### _Sources:17
+Source: ClearSky Raw Threat Intel
+Link: https://docs.google.com/document/u/1/d/e/2PACX-1vR2TWm68bLidO3e2X0wTCqs0609vo5RXB85f6VL_Zm79wtTK59xADKh6MG0G7hSBZi8cPOiQVWAIie0/pub
+
+### _Sources:18
+Source: MISP Galaxy
+Link: https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json
+
+### _Sources:19
+Source: Electronic Transactions Development Agency (formerly ThaiCERT; Thailand)
+Link: https://apt.etda.or.th/cgi-bin/listgroups.cgi
+
+### _Sources:20
+Source: Malpedia
+Link: https://malpedia.caad.fkie.fraunhofer.de/actors
+
+### _Sources:21
+Source: Threat Group Cards
+Link: https://apt.etda.or.th/cgi-bin/listgroups.cgi

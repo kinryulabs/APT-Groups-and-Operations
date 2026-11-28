@@ -1,0 +1,482 @@
+#!/usr/bin/env python3
+"""Assemble data/*.json into APT_Groups_and_Operations_V2.xlsx (one tab per country)."""
+import json, re, sys, datetime
+from pathlib import Path
+from collections import defaultdict, Counter
+from openpyxl import Workbook
+from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+from openpyxl.utils import get_column_letter
+import fixups
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+ACTOR_FILES = ["china_a", "china_b", "china_new", "russia_cis", "korea_sea", "iran", "mena",
+               "south_asia", "west_latam_africa", "ecrime", "unattributed"]
+ACTOR_FILES += sorted(p.stem for p in (Path(__file__).resolve().parent.parent / "data").glob("add_*.json") if not p.stem.endswith("_updates"))
+ORIG_ACTOR_TABS = ["China", "Russia", "North Korea", "Iran", "Israel", "NATO", "Middle East", "Others", "Unknown"]
+import datetime
+from openpyxl.worksheet.hyperlink import Hyperlink
+TODAY = datetime.date.today().isoformat()
+MAX_LINKS = 8
+
+COLS = [  # (header, key, width, wrap) - identity first, then what an analyst reads, then names, then detail
+    ("Common Name", "common_name", 26, True),
+    ("Type", "actor_type", 16, True),
+    ("Sponsor / Unit (assessed)", "sponsor", 28, True),
+    ("Attribution confidence", "confidence", 22, True),
+    ("Status", "status", 10, False),
+    ("Row last updated", "updated", 11, False),
+    ("First seen", "first_seen", 7, False),
+    ("Last seen", "last_seen", 7, False),
+    ("Summary", "summary", 55, True),
+    ("Latest (newest first)", "recent", 70, True),
+    ("Microsoft", "microsoft", 18, True),
+    ("CrowdStrike", "crowdstrike", 18, True),
+    ("Mandiant / Google (legacy)", "mandiant", 16, True),
+    ("Google GTIG (2026 name)", "gtig", 16, True),
+    ("Palo Alto Unit 42", "unit42", 16, True),
+    ("Secureworks / Sophos", "secureworks", 16, True),
+    ("Proofpoint", "proofpoint", 12, True),
+    ("Kaspersky", "kaspersky", 15, True),
+    ("ESET", "eset", 15, True),
+    ("Symantec", "symantec", 14, True),
+    ("Trend Micro", "trendmicro", 15, True),
+    ("Recorded Future", "recordedfuture", 15, True),
+    ("Cisco Talos", "talos", 13, True),
+    ("Other names", "other_names", 36, True),
+    ("MITRE ATT&CK", "mitre_id", 9, False),
+    ("Toolset / malware", "tools", 40, True),
+    ("Operations / incidents", "operations", 45, True),
+    ("Target sectors", "target_sectors", 32, True),
+    ("Target regions", "target_regions", 28, True),
+    ("Modus operandi", "ttps", 45, True),
+    ("Overlaps / related", "overlaps", 34, True),
+    ("Curation notes (how the community sheet filed it)", "notes", 40, True),
+]
+ROW_HEIGHT = 84          # fixed, so one long cell cannot make a row a screen tall; click a cell to read all of it
+POS = {}                 # common name -> (sheet title, row), for the Index links
+
+
+def fmt_recent(text):
+    """One dated item per line, newest first."""
+    if not text:
+        return text
+    parts = re.split(r"(?<![\d-])(?=(?:Late |Early |Mid-)?20\d\d(?:-\d\d){0,2}(?: \([^)]{0,20}\))?:)", text)
+    items = [x.strip(" ;") for x in parts if x.strip(" ;")]
+    if len(items) < 2:
+        return text
+    def key(x):
+        m = re.search(r"20\d\d(?:-\d\d){0,2}", x[:24])
+        return m.group(0) if m and x[:24].find(m.group(0)) < 8 else ""
+    dated = sorted([x for x in items if key(x)], key=key, reverse=True)
+    return "\n".join(dated + [x for x in items if not key(x)])
+
+
+def link_label(url):
+    h = re.sub(r"^https?://(www\.)?", "", url).split("/")[0]
+    return h[:28]
+KEYS = [c[1] for c in COLS] + ["country", "links", "orig_ref"]
+VENDOR_KEYS = ["microsoft", "crowdstrike", "mandiant", "gtig", "unit42", "secureworks", "proofpoint", "kaspersky",
+               "eset", "symantec", "trendmicro", "recordedfuture", "talos"]
+
+HDR_FILL = PatternFill("solid", fgColor="1F2937")
+HDR_FONT = Font(bold=True, color="FFFFFF", size=10)
+TITLE_FONT = Font(bold=True, size=14)
+BODY_FONT = Font(size=10)
+LINK_FONT = Font(size=10, color="1155CC", underline="single")
+THIN = Side(style="thin", color="D1D5DB")
+BORDER = Border(bottom=THIN, right=THIN)
+STATUS_FILL = {"Active": "D1FAE5", "Dormant": "FEF3C7", "Historic": "E5E7EB", "Merged": "DBEAFE"}
+CONF_FILL = {"Confirmed": "BBF7D0", "High": "D9F99D", "Medium": "FEF08A", "Low": "FED7AA", "Not attributed": "E5E7EB"}
+CONF_LABEL = {"Confirmed": "Confirmed (government)", "High": "High (several sources)", "Medium": "Medium (partly corroborated)",
+              "Low": "Low (single source)", "Not attributed": "Not attributed"}
+
+
+def conf_of(a):
+    """The column grades the attribution to a country. A row with no country has nothing to grade."""
+    return "Not attributed" if a["country"] == "Unattributed" else a["confidence"]
+TYPE_FILL = {"eCrime": "FCE7F3", "Hacktivist": "E0E7FF", "Hacktivist persona (state-linked)": "E0E7FF",
+             "Private-sector offensive actor": "FAE8FF"}
+ILLEGAL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+COUNTRY_FIX = {"usa": "United States", "us": "United States", "united states of america": "United States",
+               "uk": "United Kingdom", "dprk": "North Korea", "prc": "China", "gaza": "Palestine",
+               "palestinian territories": "Palestine", "russian federation": "Russia", "türkiye": "Turkey",
+               "turkiye": "Turkey", "uae": "United Arab Emirates", "unknown": "Unattributed", "": "Unattributed",
+               "republic of korea": "South Korea"}
+PRIORITY = ["China", "Russia", "North Korea", "Iran"]
+
+
+def clean(v):
+    if v is None:
+        return ""
+    if isinstance(v, (list, tuple)):
+        v = ", ".join(str(x) for x in v if x)
+    v = ILLEGAL.sub(" ", str(v)).replace("\r", " ").replace("\n", " ").strip()
+    if v.startswith("="):
+        v = "'" + v
+    return v
+
+
+def norm_country(c):
+    c = clean(c)
+    return COUNTRY_FIX.get(c.lower(), c)
+
+
+def load_actors():
+    actors, problems = [], []
+    for f in ACTOR_FILES:
+        p = DATA / f"{f}.json"
+        if not p.exists():
+            problems.append(f"MISSING FILE {p.name}")
+            continue
+        rows = json.loads(p.read_text())
+        for i, r in enumerate(rows):
+            extra = set(r) - set(KEYS)
+            if extra:
+                problems.append(f"{f}[{i}] extra keys {sorted(extra)}")
+            a = {k: clean(r.get(k, "")) for k in KEYS if k != "links"}
+            links = r.get("links") or []
+            if isinstance(links, str):
+                links = re.split(r"[\s,]+", links)
+            a["links"] = [l.strip() for l in links if isinstance(l, str) and l.strip().startswith("http")][:MAX_LINKS]
+            a["country"] = norm_country(a["country"])
+            a["_file"] = f
+            if not a["common_name"]:
+                problems.append(f"{f}[{i}] no common_name")
+                continue
+            actors.append(a)
+    return actors, problems
+
+
+def coverage(actors):
+    orig = json.loads((ROOT / "source" / "original.json").read_text())
+    claimed = Counter()
+    for a in actors:
+        for tab, row in re.findall(r"([A-Za-z ]+?)\s*:\s*(\d+)", a["orig_ref"]):
+            claimed[(tab.strip().lower(), int(row))] += 1
+    missing = []
+    total = 0
+    for tab in ORIG_ACTOR_TABS:
+        rows = orig[tab]
+        for i, r in enumerate(rows, start=1):
+            if i <= 2 or not any(r):
+                continue
+            total += 1
+            if claimed[(tab.lower(), i)] == 0:
+                missing.append(f"{tab}:{i}  {(r[0] or '?')[:40]} | {' | '.join(str(c)[:25] for c in r[1:4] if c)}")
+    return total, missing
+
+
+def sheet_title(name, used):
+    t = re.sub(r"[\[\]\*\?/\\:]", "-", name)[:31]
+    base, n = t, 2
+    while t.lower() in used:
+        t = f"{base[:28]} {n}"; n += 1
+    used.add(t.lower())
+    return t
+
+
+def write_actor_sheet(wb, title, heading, rows, used, lead_country=False):
+    ws = wb.create_sheet(sheet_title(title, used))
+    cols = ([("Country (operator base)", "country", 18, False)] if lead_country else []) + COLS
+    nlinks = max((len(r["links"]) for r in rows), default=0)
+    ncol = len(cols) + nlinks + 1
+    ws.cell(1, 1, heading).font = TITLE_FONT
+    ws.cell(1, 4, f"{len(rows)} actors - updated {TODAY}").font = Font(italic=True, size=10, color="6B7280")
+    hdrs = [c[0] for c in cols] + [f"Source {i+1}" for i in range(nlinks)] + ["Original sheet ref"]
+    for j, h in enumerate(hdrs, start=1):
+        c = ws.cell(2, j, h); c.fill = HDR_FILL; c.font = HDR_FONT
+        c.alignment = Alignment(vertical="center", wrap_text=True)
+    ws.row_dimensions[2].height = 30
+    for i, r in enumerate(rows, start=3):
+        for j, (h, k, w, wrap) in enumerate(cols, start=1):
+            v = fmt_recent(r[k]) if k == "recent" else r[k]
+            raw = conf_of(r) if k == "confidence" else None
+            if raw:
+                v = CONF_LABEL[raw]
+            c = ws.cell(i, j, v if v else None)
+            c.font = Font(size=10, bold=True) if k == "common_name" else BODY_FONT
+            c.alignment = Alignment(vertical="top", wrap_text=wrap)
+            c.border = BORDER
+            if k == "status" and v in STATUS_FILL:
+                c.fill = PatternFill("solid", fgColor=STATUS_FILL[v])
+            elif k == "confidence" and raw in CONF_FILL:
+                c.fill = PatternFill("solid", fgColor=CONF_FILL[raw])
+            elif k == "actor_type" and v in TYPE_FILL:
+                c.fill = PatternFill("solid", fgColor=TYPE_FILL[v])
+            elif k == "mitre_id" and re.fullmatch(r"G\d{4}", v or ""):
+                c.hyperlink = f"https://attack.mitre.org/groups/{v}/"; c.font = LINK_FONT
+        base = len(cols)
+        for n, url in enumerate(r["links"], start=1):
+            c = ws.cell(i, base + n, link_label(url))
+            try:
+                c.hyperlink = url
+            except Exception:
+                pass
+            c.font = LINK_FONT; c.alignment = Alignment(vertical="top"); c.border = BORDER
+        c = ws.cell(i, ncol, r["orig_ref"] or None); c.font = Font(size=9, color="6B7280")
+        c.alignment = Alignment(vertical="top")
+        ws.row_dimensions[i].height = ROW_HEIGHT
+        POS[r["common_name"]] = (ws.title, i)
+    for j, (h, k, w, wrap) in enumerate(cols, start=1):
+        ws.column_dimensions[get_column_letter(j)].width = w
+    for n in range(nlinks):
+        ws.column_dimensions[get_column_letter(len(cols) + n + 1)].width = 20
+    ws.column_dimensions[get_column_letter(ncol)].width = 16
+    ws.freeze_panes = ws.cell(3, 3 if lead_country else 2)
+    ws.auto_filter.ref = f"A2:{get_column_letter(ncol)}{max(2, len(rows) + 2)}"
+    return ws
+
+
+def simple_sheet(wb, title, heading, headers, rows, widths, used, link_cols=()):
+    ws = wb.create_sheet(sheet_title(title, used))
+    ws.cell(1, 1, heading).font = TITLE_FONT
+    for j, h in enumerate(headers, start=1):
+        c = ws.cell(2, j, h); c.fill = HDR_FILL; c.font = HDR_FONT
+        c.alignment = Alignment(vertical="center", wrap_text=True)
+    for i, r in enumerate(rows, start=3):
+        for j, v in enumerate(r, start=1):
+            v = clean(v)
+            c = ws.cell(i, j, v if v else None)
+            c.font = BODY_FONT; c.alignment = Alignment(vertical="top", wrap_text=True); c.border = BORDER
+            if (j - 1) in link_cols and v.startswith("http"):
+                try:
+                    c.hyperlink = v
+                except Exception:
+                    pass
+                c.font = LINK_FONT; c.alignment = Alignment(vertical="top")
+    for j, w in enumerate(widths, start=1):
+        ws.column_dimensions[get_column_letter(j)].width = w
+    ws.freeze_panes = "A3"
+    if rows:
+        ws.auto_filter.ref = f"A2:{get_column_letter(len(headers))}{len(rows) + 2}"
+    return ws
+
+
+def all_names(a):
+    parts = [a[k] for k in VENDOR_KEYS if a[k]] + ([a["other_names"]] if a["other_names"] else [])
+    return ", ".join(parts)
+
+
+def main():
+    actors, problems = load_actors()
+    fixlog = fixups.apply(actors, [k for k in KEYS if k != 'links'])
+    # Per-row "last updated": the date a row's content last changed, kept across builds in data/row_dates.json.
+    import hashlib
+    dpath = DATA / "row_dates.json"
+    dates = json.loads(dpath.read_text()) if dpath.exists() else {}
+    for a in actors:
+        body = json.dumps({k: v for k, v in sorted(a.items()) if k not in ("updated", "_file") and not (k == "notes" and not v)}, ensure_ascii=False, sort_keys=True)
+        h = hashlib.sha256(body.encode()).hexdigest()[:16]
+        d = dates.get(a["common_name"])
+        if not d or d["hash"] != h:
+            d = dates[a["common_name"]] = {"hash": h, "date": TODAY, "added": (d or {}).get("added", TODAY)}
+        a["updated"] = d["date"]
+    dpath.write_text(json.dumps({k: dates[k] for k in sorted(dates)}, ensure_ascii=False, indent=0))
+    total, missing = coverage(actors)
+    dup = [n for n, c in Counter(a["common_name"].lower() for a in actors).items() if c > 1]
+
+    # Focus is state-sponsored activity: country tabs hold state, contractor, state-aligned, state-linked
+    # persona, spyware-vendor and unknown-sponsor espionage rows. Criminal and independent hacktivist
+    # groups are kept, but in two tabs at the back.
+    ecrime = [a for a in actors if a["actor_type"] == "eCrime"]
+    hackt = [a for a in actors if a["actor_type"] == "Hacktivist"]
+    rest = [a for a in actors if a["actor_type"] not in ("eCrime", "Hacktivist")]
+    by_country = defaultdict(list)
+    for a in rest:
+        by_country[a["country"]].append(a)
+    unattr = by_country.pop("Unattributed", [])
+    order = sorted(by_country, key=lambda c: (-len(by_country[c]), c))     # biggest country first
+    status_rank = {"Active": 0, "Dormant": 1, "Merged": 2, "Historic": 3}
+    sk = lambda a: (status_rank.get(a["status"], 4), a["common_name"].lower())
+
+    wb = Workbook(); wb.remove(wb.active); used = set()
+
+    # README
+    ws = rws = wb.create_sheet(sheet_title("README", used))
+    ws.column_dimensions["A"].width = 26; ws.column_dimensions["B"].width = 120
+    readme = [
+        ("APT Groups and Operations V2", None),
+        ("Updated", TODAY),
+        ("What this is", "A lookup table for threat actor names. Vendors call the same group different things. This sheet lines the names up, "
+                         "says who the group is believed to work for, and keeps a short note on what it did recently.\n"
+                         "It picks up where Florian Roth's 'APT Groups and Operations' sheet (https://apt.threattracking.com) left off. "
+                         "Kinryu Labs rebuilt it in November 2026 and refreshes it every two weeks."),
+        ("Finding a group", "Open the Index tab and press Ctrl+F. Every name and alias is on one line there. Click the group name to jump to its row."),
+        ("Tabs", "One tab per country, biggest first. A group sits under the country it is attributed to, not the country it attacks.\n"
+                 "After the countries come four more:\n"
+                 "Unattributed - espionage groups nobody has placed.\n"
+                 "Offensive vendors - zero-day and spyware companies. The list is xorl's; the last column points to our row where we have one.\n"
+                 "Hacktivists and eCrime - not what this sheet is about, kept so the names still resolve.\n"
+                 "Tabs starting with an underscore are reference tables: naming schemes, Microsoft's old and new names, malware families, sources."),
+        ("Reading a row", "Left to right: who it is and how sure anyone is, a short summary, what happened lately (newest first), each vendor's name "
+                          "for it, then tools, operations, targets and sources.\n"
+                          "Rows are a fixed height. Click a cell to read the whole thing."),
+        ("Confidence", "This column grades how well the link to a country is corroborated. It does not grade how likely the link is to be true.\n"
+                       "Confirmed (government) - a government has formally named the group: indictment, sanctions, advisory, official report or wanted notice. "
+                       "Any government counts. A Chinese or Russian attribution is treated like an American one, and the row says who made it. "
+                       "It means formally accused, not proven.\n"
+                       "High (several sources) - several vendors got there independently.\n"
+                       "Medium (partly corroborated) - a second source supports part of it.\n"
+                       "Low (single source) - one vendor or one report, or the link is disputed. Plenty of these are sound: "
+                       "a cluster only Microsoft or Google tracks sits here until someone else reports on it. Read the sponsor cell for who made the call.\n"
+                       "Not attributed - nobody has tied the activity to a country.\n"
+                       "One grade covers the whole row. A Confirmed group can still carry a single incident that only one vendor pins on it, and the Latest cell says so where that applies."),
+        ("Status", "Active - reported on since 2024.\n"
+                   "Dormant - quiet since about 2021-2023.\n"
+                   "Historic - older than that, or disbanded.\n"
+                   "Merged - now tracked under another row."),
+        ("Dates", "'Last seen' is the group's most recent reported activity. 'Row last updated' is when we last changed the row. Sort by it to see what is new."),
+        ("Caveats", "Attribution is hard and vendors disagree. Two names in one row means the clusters overlap, not that they are the same thing.\n"
+                    "Some rows are thin: a name in a vendor's catalogue and little else.\n"
+                    "Some source links are dead, mostly old FireEye and Kaspersky URLs inherited from the original.\n"
+                    "Coverage follows what vendors publish, so it is deepest for China, Russia, Iran and North Korea."),
+        ("License", "CC BY 4.0, same as the original. https://creativecommons.org/licenses/by/4.0/"),
+        ("Original sheet", "https://docs.google.com/spreadsheets/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/"),
+        ("", None),
+        ("Contributors", None),
+        ("V2", "Kinryu Labs"),
+        ("Original sheet", "Florian Roth (@cyb3rops), Pasquale Stirparo (@pstirparo), David Bizeul (@davidbizeul), Brian Bell, Ziv Chang (@Gasgas4Ggyy), "
+                           "Joel Esler (@joelesler), Kristopher Bleich (@kc0iqx_bleich), Maite Moreno (@mmorenog), Monnappa K A (@monnappa22), "
+                           "J. Capmany (@theweeZ), Paul Hutchinson (@AllAboutAPT), Boris Ivanov (@BlackCaesar1973), Andre Gironda (@andregironda), "
+                           "Devon Ackerman (@aboutdfir), Carlos Fragoso (@cfragoso), Eyal Sela (@eyalsela), Florian Egloff (@egflo), "
+                           "Ohad Zaidenberg (@ohad_mz), Gary Warner (@GarWarner), Efi Pecani (@Excited_Efi), and everyone who left comments on cells."),
+    ]
+    for i, (k, v) in enumerate(readme, start=1):
+        a = ws.cell(i, 1, k); a.font = TITLE_FONT if i == 1 else Font(bold=True, size=11 if k == "Contributors" else 10)
+        a.alignment = Alignment(vertical="top")
+        if v:
+            b = ws.cell(i, 2, v); b.font = BODY_FONT; b.alignment = Alignment(vertical="top", wrap_text=True)
+    r0 = len(readme) + 2
+    ws.cell(r0, 1, "Tabs").font = Font(bold=True, size=11)
+    for j, h in enumerate(["Tab", "Actors (active)"], start=1):
+        c = ws.cell(r0 + 1, j, h); c.fill = HDR_FILL; c.font = HDR_FONT
+    tab_rows = [(c, by_country[c]) for c in order] + [("Unattributed", unattr), ("Hacktivists", hackt), ("eCrime", ecrime)]
+    tab_cells = []
+    for i, (name, rows) in enumerate(tab_rows, start=r0 + 2):
+        ws.cell(i, 1, name).font = LINK_FONT
+        tab_cells.append((i, name))
+        act = sum(1 for a in rows if a["status"] == "Active")
+        c = ws.cell(i, 2, f"{len(rows)} ({act} active)"); c.font = BODY_FONT
+
+    # Index
+    idx = sorted(actors, key=lambda a: a["common_name"].lower())
+    tab_of = lambda a: "eCrime" if a["actor_type"] == "eCrime" else "Hacktivists" if a["actor_type"] == "Hacktivist" else a["country"]
+    idx_rows = [[a["common_name"], all_names(a), tab_of(a), a["country"], a["actor_type"], CONF_LABEL[conf_of(a)], a["status"], a["last_seen"],
+                 a["updated"], a["mitre_id"], a["sponsor"]] for a in idx]
+    iws = simple_sheet(wb, "Index", f"Index - all {len(actors)} actors. Ctrl+F for any name, click the group to open its row.",
+                       ["Common Name", "Also known as", "Tab", "Country", "Type", "Attribution confidence", "Status", "Last seen",
+                        "Row last updated", "MITRE", "Sponsor / Unit (assessed)"], idx_rows, [30, 95, 16, 18, 20, 24, 10, 8, 11, 8, 50], used)
+    for i, a in enumerate(idx, start=3):
+        if a["status"] in STATUS_FILL:
+            iws.cell(i, 7).fill = PatternFill("solid", fgColor=STATUS_FILL[a["status"]])
+        iws.cell(i, 6).fill = PatternFill("solid", fgColor=CONF_FILL[conf_of(a)])
+        for j in range(1, 12):
+            iws.cell(i, j).alignment = Alignment(vertical="top", wrap_text=(j in (2, 11)))
+        iws.row_dimensions[i].height = 28
+    iws.freeze_panes = "B3"
+
+    for c in order:
+        write_actor_sheet(wb, c, c, sorted(by_country[c], key=sk), used)
+    write_actor_sheet(wb, "Unattributed", "Unattributed espionage actors (no credible country)", sorted(unattr, key=sk), used)
+    write_actor_sheet(wb, "Hacktivists", "Hacktivist groups with no established state link (not the focus of this sheet)", sorted(hackt, key=sk), used, lead_country=True)
+    write_actor_sheet(wb, "eCrime", "eCrime and ransomware (financially motivated, not the focus of this sheet)", sorted(ecrime, key=sk), used, lead_country=True)
+    # internal links: Index name -> its row; README tab list -> tab
+    for i, a in enumerate(idx, start=3):
+        if a["common_name"] in POS:
+            t, r = POS[a["common_name"]]
+            c = iws.cell(i, 1); c.hyperlink = Hyperlink(ref=c.coordinate, location=f"'{t}'!A{r}"); c.font = Font(size=10, bold=True, color="1155CC")
+    for i, name in tab_cells:
+        if name in wb.sheetnames:
+            rws.cell(i, 1).hyperlink = Hyperlink(ref=rws.cell(i, 1).coordinate, location=f"'{name}'!A1")
+
+    # reference tabs
+    tp = DATA / "taxonomies.json"
+    if tp.exists():
+        t = json.loads(tp.read_text())
+        v = t.get("vendors", [])
+        simple_sheet(wb, "_Naming schemes", "Vendor naming schemes", ["Vendor", "Scheme", "Generic / temporary clusters", "Notes", "Source"],
+                     [[x.get("vendor"), x.get("scheme"), x.get("generic_or_temp"), x.get("notes"), x.get("source_url")] for x in v],
+                     [24, 45, 28, 70, 50], used, link_cols=(4,))
+        m = t.get("matrix", [])
+        if m:
+            vend = []
+            for row in m:
+                for k in row:
+                    if k != "selector" and k not in vend:
+                        vend.append(k)
+            simple_sheet(wb, "_Naming matrix", "Naming matrix - country / motivation by vendor", ["Country / selector"] + vend,
+                         [[row.get("selector")] + [row.get(k, "") for k in vend] for row in m], [24] + [18] * len(vend), used)
+        mr = t.get("microsoft_renames", [])
+        if mr:
+            simple_sheet(wb, "_Microsoft names", "Microsoft threat actor names - previous to current", ["Previous name", "Current name", "Origin / threat", "Other names"],
+                         [[x.get("previous"), x.get("current"), x.get("origin"), x.get("other_names")] for x in mr], [26, 26, 30, 70], used)
+    rp = DATA / "reference.json"
+    if rp.exists():
+        t = json.loads(rp.read_text())
+        mal = t.get("malware", [])
+        if mal:
+            nl = min(4, max((len(x.get("links") or []) for x in mal), default=0))
+            simple_sheet(wb, "_Malware", "Malware / tool families and aliases", ["Name", "Aliases", "Family / type", "Used by", "Comment"] + [f"Link {i+1}" for i in range(nl)],
+                         [[(x.get("names") or [""])[0], ", ".join((x.get("names") or [])[1:]), x.get("family"), x.get("used_by"), x.get("comment")]
+                          + ((x.get("links") or []) + [""] * nl)[:nl] for x in mal], [24, 50, 26, 40, 60] + [30] * nl, used, link_cols=tuple(range(5, 5 + nl)))
+        src = t.get("sources", [])
+        if src:
+            simple_sheet(wb, "_Sources", "Sources and standing references", ["Source", "URL", "What it is", "Status"],
+                         [[x.get("name"), x.get("url"), x.get("what"), x.get("status")] for x in src], [44, 70, 70, 10], used, link_cols=(1,))
+
+    # zero-day / spyware vendor inventory (xorl), cross-referenced to rows in this workbook
+    vp = DATA / "vendors_xorl.txt"
+    if vp.exists():
+        norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+        STOP = ("ltd", "inc", "gmbh", "spa", "srl", "llc", "group", "technologies", "holdings", "zrt", "sl", "ag", "bv", "pty", "cjsc")
+        def core(name):
+            w = [x for x in re.sub(r"\(.*?\)", "", name).replace(",", " ").replace(".", "").split() if x.lower() not in STOP]
+            return norm(" ".join(w))
+        idxn = sorted(((a, norm(a["common_name"] + " " + all_names(a))) for a in actors
+                       if a["actor_type"] in ("Private-sector offensive actor", "State-sponsored contractor")),
+                      key=lambda x: len(x[1]))
+        vrows, matched = [], 0
+        for line in vp.read_text().splitlines():
+            name, country, status, note = (line.split("|") + ["", "", ""])[:4]
+            c = core(name)
+            hit = [a["common_name"] for a, n in idxn if c and (c == core(a["common_name"]) or (len(c) >= 5 and c in n and name != "iDefense"))][:2]
+            matched += bool(hit)
+            vrows.append([name, country, status, note, "; ".join(hit)])
+        vws = simple_sheet(wb, "Offensive vendors", f"Zero-day and spyware vendors ({len(vrows)}) - from xorl's Offensive Security Private Companies Inventory, "
+                     "https://xorl.wordpress.com/offensive-security-private-companies-inventory/ (page dated 2026-03-07)",
+                     ["Company", "Country (per xorl)", "Status (per xorl)", "Note", "Row in this workbook"], vrows, [36, 18, 40, 34, 44], used)
+        for i, r in enumerate(vrows, start=3):          # rows that link to a full entry stand out
+            if r[4]:
+                vws.cell(i, 1).font = Font(size=10, bold=True)
+        wb.move_sheet(vws, offset=wb.sheetnames.index("Unattributed") + 1 - wb.sheetnames.index(vws.title))
+        print(f"vendor inventory: {len(vrows)} companies, {matched} matched to a row")
+
+    out = ROOT / "APT_Groups_and_Operations_V2.xlsx"
+    wb.save(out)
+    # snapshot of the merged data for the harness (scripts/apt.py)
+    bdir = ROOT / "build"; bdir.mkdir(exist_ok=True)
+    (bdir / "actors.json").write_text(json.dumps(actors, ensure_ascii=False, indent=1))
+    (DATA / "existing_names.txt").write_text("\n".join(sorted(
+        (f"{a['common_name']} [{a['country']}; {a['actor_type']}] :: {all_names(a)}" for a in actors), key=str.lower)) + "\n")
+
+    print(f"actors: {len(actors)}  (new: {sum(1 for a in actors if a['orig_ref'].strip().lower() == 'new')})")
+    print(f"tabs: {len(wb.sheetnames)} -> {out}")
+    print("per tab:", ", ".join(f"{n}={len(r)}" for n, r in tab_rows))
+    print(f"coverage: {total - len(missing)}/{total} original rows claimed; missing {len(missing)}")
+    for m in missing:
+        print("  MISSING", m)
+    print(f"duplicate common names: {len(dup)}")
+    for d in dup:
+        print("  DUP", d, [(a['_file'], a['country']) for a in actors if a['common_name'].lower() == d])
+    for p in problems:
+        print("  PROBLEM", p)
+    for l in fixlog:
+        print('  FIX', l)
+    odd = Counter(a["actor_type"] for a in actors); print("types:", dict(odd))
+    print("status:", dict(Counter(a["status"] for a in actors)), "confidence:", dict(Counter(a["confidence"] for a in actors)))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,759 @@
+
+### Russia:1
+col1: Russia
+HEADER (sheet row 2): Common Name | Other Name 1 | Other Name 2 | Other Name 3 | Other Name 4 | Other Name 5 | Other Name 6 | Other Name 7 | Other Name 8 | Other Name 9 | Other Name 10 | Other Name 11 | Other Name 12 | MITRE ATT&CK | Secureworks | Operation 1 | Operation 2 | Operation 3 | Operation 4 | Operation 5 | Operation 6 | Operation 7 | Toolset / Malware | Targets | Modus Operandi | Comment | Link 1 | Link 2 | Link 3 | Link 4 | Link 5 | Link 6 | Link  7 | Link 8 | Link 9 | Link 10 | Link 11 | Link 12 | Link 13 | Link 14 | Link 15 | Link 16 | Link 17 | Link 18 | Link 19 | Link 20 | Link 21 | Link 22 | Link 23 | Link 24 | Link 25 | Link 26 | Link 27 | Link 28 | Link 29 | Link 30 | Link 31 | Link 32 | Link 33 | Link 34 | Link 35
+
+### Russia:3
+Common Name: Sofacy
+Other Name 1: APT28
+Other Name 2: Sednit
+Other Name 3: Pawn Storm
+Other Name 4: Group 74
+Other Name 5: Tsar Team
+Other Name 6: Fancy Bear
+Other Name 7: Strontium
+Other Name 8: Swallowtail
+Other Name 9: SIG40
+Other Name 10: Grizzly Steppe
+Other Name 11: TG-4127
+Other Name 12: SNAKEMACKEREL,Armada Collective, Dark Power, G0007, ATK5,Fighting Ursa, ITG05,Blue Athena,FROZENLAKE
+MITRE ATT&CK: G0007
+Secureworks: IRON TWILIGHT
+Operation 1: Russian Doll
+Operation 2: Bundestag
+Operation 3: TV5 Monde "Cyber Caliphate"
+Operation 4: EFF Attack
+Operation 5: DNC Hack
+Operation 6: OpOlympics
+Operation 7: Burisma
+Toolset / Malware: CHOPSTICK, CORESHELL, Winexe, SOURFACE, OLDBAIT, Sofacy, XAgent, XTunnel, WinIDS, Foozer, DownRange, Sedreco Dropper, Komplex, DealersChoice, Downdelph, Sednit, USBStealer, Sedkit, HideDrv (Rootkit), LoJax, Sofacy, SeduUploader,Promptsteal,Promptflux
+Targets: United States government, Romania, Poland, Jordan, Ukraine, Turkey
+Comment: Called out by DHS & FBI as responsible for cyber attacks associated with US election 2016.
+
+Allegedly attributed the first UEFI rootkit seen in the wild: LoJax (2018), Overlaps with Zebrocy
+Link 1: https://aptnotes.malwareconfig.com/web/viewer.html?file=../APTnotes/2014/apt28.pdf
+Link 2: https://app.box.com/s/g55oxdd3q63hyngbjm4fbipfct94wrye
+Link 3: https://netzpolitik.org/2015/digital-attack-on-german-parliament-investigative-report-on-the-hack-of-the-left-party-infrastructure-in-bundestag/
+Link 4: http://www.trendmicro.com/cloud-content/us/pdfs/security-intelligence/white-papers/wp-operation-pawn-storm.pdf
+Link 5: https://www2.fireeye.com/rs/848-DID-242/images/wp-mandiant-matryoshka-mining.pdf
+Link 6: https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/
+Link  7: http://researchcenter.paloaltonetworks.com/2016/06/unit42-new-sofacy-attacks-against-us-government-agency/
+Link 8: https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/
+Link 9: http://fancybear.net/
+Link 10: http://researchcenter.paloaltonetworks.com/2016/09/unit42-sofacys-komplex-os-x-trojan/
+Link 11: http://www.welivesecurity.com/2016/10/20/new-eset-research-paper-puts-sednit-under-the-microscope/
+Link 12: https://www.crowdstrike.com/blog/danger-close-fancy-bear-tracking-ukrainian-field-artillery-units/
+Link 13: https://www.us-cert.gov/sites/default/files/publications/JAR_16-20296.pdf
+Link 14: https://www.us-cert.gov/sites/default/files/publications/AR-17-20045_Enhanced_Analysis_of_GRIZZLY_STEPPE_Activity.pdf
+Link 15: http://blog.talosintelligence.com/2017/10/cyber-conflict-decoy-document.html
+Link 16: https://apnews.com/3bca5267d4544508bb523fa0db462cb2?utm_campaign=SocialFlow&utm_source=Twitter&utm_medium=AP
+Link 17: https://blog.trendmicro.com/trendlabs-security-intelligence/update-pawn-storm-new-targets-politically-motivated-campaigns/
+Link 18: https://researchcenter.paloaltonetworks.com/2018/06/unit42-sofacy-groups-parallel-attacks/
+Link 19: https://www.welivesecurity.com/2018/09/27/lojax-first-uefi-rootkit-found-wild-courtesy-sednit-group/
+Link 20: https://securelist.com/a-slice-of-2017-sofacy-activity/83930/
+Link 21: https://securelist.com/masha-and-these-bears/84311/
+Link 22: https://cdn.area1security.com/reports/Area-1-Security-PhishingBarismaHoldings.pdf
+Link 23: https://www.intezer.com/blog/research/russian-apt-uses-covid-19-lures-to-deliver-zebrocy/
+Link 24: https://cybergeeks.tech/skinnyboy-apt28/
+Link 25: https://www.trellix.com/en-us/about/newsroom/stories/threat-labs/prime-ministers-office-compromised.html
+Link 26: https://www.bloomberg.com/news/articles/2022-03-07/hackers-targeted-u-s-lng-producers-in-run-up-to-war-in-ukraine?sref=ExbtjcSG
+Link 27: https://blog.cluster25.duskrise.com/2022/09/23/in-the-footsteps-of-the-fancy-bear-powerpoint-graphite/
+Link 28: https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-outlook-zero-day-used-by-russian-hackers-since-april-2022/
+Link 29: https://www.deepinstinct.com/blog/cve-2023-23397-exploitations-in-the-wild-what-you-need-to-know
+Link 30: https://www.bleepingcomputer.com/news/security/hackers-breach-us-firm-over-wi-fi-from-russia-in-nearest-neighbor-attack/
+Link 31: https://services.google.com/fh/files/misc/advances-in-threat-actor-usage-of-ai-tools-en.pdf
+
+### Russia:4
+Common Name: APT29
+Other Name 1: Dukes
+Other Name 2: Group 100
+Other Name 3: Cozy Duke
+Other Name 4: EuroAPT
+Other Name 5: Cozy Bear
+Other Name 6: CozyCar
+Other Name 7: Cozer
+Other Name 8: Office Monkeys / TEMP.Monkeys
+Other Name 9: Minidionis
+Other Name 10: SeaDuke
+Other Name 11: Hammer Toss
+Other Name 12: Fritillary, Yttrium, StellarParticle, UNC3524, Cranefly
+MITRE ATT&CK: G0016
+Secureworks: IRON HEMLOCK
+Operation 1: Operation Ghost
+Toolset / Malware: Hammertoss, OnionDuke, CosmicDuke, MiniDuke, CozyDuke, SeaDuke, SeaDaddy implant developed in Python and compiled with py2exe, AdobeARM, ATI-Agent, MiniDionis, Grizzly Steppe, Vernaldrop, Tadpole, Spikerush, POSHSPY, PolyglotDuke, RegDuke, FatDuke
+Targets: This threat actor targets government ministries and agencies in Europe, the US, Central Asia, East Africa, and the Middle East, associated with DNC attacks
+Modus Operandi: phishing emails
+Comment: Active campaign post 2016 US presidential election
+Link 1: https://aptnotes.malwareconfig.com/web/viewer.html?file=../APTnotes/2015/apt29-hammertoss-stealthy-tactics-define-a.pdf
+Link 2: https://labsblog.f-secure.com/2015/09/17/the-dukes-7-years-of-russian-cyber-espionage/
+Link 3: https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/
+Link 4: https://www2.fireeye.com/rs/848-DID-242/images/rpt-apt29-hammertoss.pdf
+Link 5: http://www.volexity.com/blog/
+Link 6: https://www.us-cert.gov/sites/default/files/publications/AR-17-20045_Enhanced_Analysis_of_GRIZZLY_STEPPE_Activity.pdf
+Link  7: https://www2.fireeye.com/rs/848-DID-242/images/RPT-M-Trends-2017.pdf
+Link 8: https://www.fireeye.com/blog/threat-research/2017/03/dissecting_one_ofap.html
+Link 9: https://www.fireeye.com/blog/threat-research/2018/11/not-so-cozy-an-uncomfortable-examination-of-a-suspected-apt29-phishing-campaign.html
+Link 10: https://securelist.com/the-cozyduke-apt/69731/
+Link 11: https://www.welivesecurity.com/2019/10/17/operation-ghost-dukes-never-left/
+Link 12: https://us-cert.cisa.gov/ncas/analysis-reports/ar21-105a
+Link 13: https://www.istrosec.com/blog/apt-sk-cobalt/
+Link 14: https://cybergeeks.tech/how-to-defeat-the-russian-dukes-a-step-by-step-analysis-of-miniduke-used-by-apt29-cozy-bear/
+Link 15: https://www.crowdstrike.com/blog/observations-from-the-stellarparticle-campaign/
+Link 16: https://www.mandiant.com/resources/blog/apt29-continues-targeting-microsoft
+Link 17: https://cluster25.io/2022/05/13/cozy-smuggled-into-the-box/
+Link 18: https://www.mandiant.com/resources/blog/unc3524-eye-spy-email
+Link 19: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/cranefly-new-tools-technique-geppei-danfuan
+Link 20: https://blog.eclecticiq.com/german-embassy-lure-likely-part-of-campaign-against-nato-aligned-ministries-of-foreign-affairs
+Link 21: https://go.recordedfuture.com/hubfs/reports/cta-2023-0727-1.pdf
+Link 22: https://www.mandiant.com/resources/blog/apt29-evolving-diplomatic-phishing
+
+### Russia:5
+Common Name: Turla Group
+Other Name 1: Snake
+Other Name 2: Venomous Bear
+Other Name 3: Group 88
+Other Name 4: Waterbug
+Other Name 5: Turla Team
+Other Name 6: Krypton
+Other Name 7: Uroburos
+Other Name 8: SIG23
+Other Name 9: MAKERSMARK
+Other Name 10: ITG12
+Other Name 11: SUMMIT,Турла
+Other Name 12: UNC4210,Blue Python,ATK13,Pfinet,TAG_0530,Pacifier APT,Popeye
+MITRE ATT&CK: G0010
+Secureworks: IRON HUNTER
+Operation 1: Satellite Turla
+Operation 2: Epic Turla
+Operation 3: The 'Penquin' Turla
+Operation 4: Witchcoven
+Operation 5: RUAG hack
+Operation 6: Mosquito
+Operation 7: Moonlight Maze
+Toolset / Malware: systeminfo, net, tasklist, gpresult, wce, pwdump, Uroburos, Turla, Agent.BTZ, Tavdig, Wipbot, Agent.dne, AdobeARM, ATI-Agent, MiniDionis, WhiteBear, Gazer, Neuron, Nautilus
+Targets: Targeting several governments and sensitive businesses such as the defense industry
+Comment: Turla also uses OilRig's (APT34) implants
+Link 1: https://securelist.com/analysis/publications/65545/the-epic-turla-operation/
+Link 2: https://securelist.com/blog/research/72081/satellite-turla-apt-command-and-control-in-the-sky/
+Link 3: https://securelist.com/blog/research/67962/the-penquin-turla-2/
+Link 4: https://www2.fireeye.com/rs/848-DID-242/images/rpt-witchcoven.pdf
+Link 5: https://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/waterbug-attack-group.pdf
+Link 6: https://www.welivesecurity.com/2017/03/30/carbon-paper-peering-turlas-second-stage-backdoor/
+Link  7: https://www.welivesecurity.com/2017/06/06/turlas-watering-hole-campaign-updated-firefox-extension-abusing-instagram/
+Link 8: https://securelist.com/kopiluwak-a-new-javascript-payload-from-turla/77429/
+Link 9: https://www.proofpoint.com/us/threat-insight/post/turla-apt-actor-refreshes-kopiluwak-javascript-backdoor-use-g20-themed-attack
+Link 10: https://www.welivesecurity.com/2017/08/30/eset-research-cyberespionage-gazer/
+Link 11: https://www.govcert.admin.ch/blog/22/technical-report-about-the-ruag-espionage-case
+Link 12: http://www.sueddeutsche.de/digital/it-sicherheit-einbrechen-ausbreiten-abgreifen-1.3887843
+Link 13: https://www.welivesecurity.com/2018/05/22/turla-mosquito-shift-towards-generic-tools/
+Link 14: https://www.ncsc.gov.uk/alerts/turla-group-malware
+Link 15: https://motherboard.vice.com/en_us/article/vvk83b/moonlight-maze-turla-link
+Link 16: https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/07180251/Penquins_Moonlit_Maze_PDF_eng.pdf
+Link 17: https://www.wired.com/2017/04/russian-hackers-used-backdoor-two-decades/
+Link 18: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-march-venomous-bear/
+Link 19: https://www.symantec.com/blogs/threat-intelligence/waterbug-espionage-governments
+Link 20: https://securelist.com/turla-renews-its-arsenal-with-topinambour/91687/
+Link 21: https://securelist.com/shedding-skin-turlas-fresh-faces/88069/
+Link 22: https://twitter.com/lehtior2/status/893085897226412036
+Link 23: https://www.ncsc.gov.uk/news/turla-group-exploits-iran-apt-to-expand-coverage-of-victims
+Link 24: https://medium.com/chronicle-blog/who-is-gossipgirl-3b4170f846c0
+Link 25: https://cybergeeks.tech/a-step-by-step-analysis-of-the-russian-apt-turla-backdoor-called-tinyturla/
+Link 26: https://blog.google/threat-analysis-group/update-on-cyber-activity-in-eastern-europe/
+Link 27: https://blog.sekoia.io/turla-new-phishing-campaign-eastern-europe/
+Link 28: https://blog.google/threat-analysis-group/continued-cyber-activity-in-eastern-europe-observed-by-tag/
+Link 29: https://www.ncsc.gov.uk/news/turla-group-exploits-iran-apt-to-expand-coverage-of-victims
+
+### Russia:6
+Common Name: Energetic Bear
+Other Name 1: Dragonfly
+Other Name 2: Crouching Yeti
+Other Name 3: Group 24
+Other Name 4: Koala Team
+Other Name 5: Berserk Bear
+Other Name 6: Anger Bear
+Other Name 7: Dymalloy
+Other Name 8: Havex
+Other Name 9: PEACEPIPE
+Other Name 10: Fertger
+Other Name 11: TEMP.Isotope
+Other Name 12: Blue Kraken,ITG15,BROMINE,Ghost Blizzard,ATK6
+MITRE ATT&CK: G0035
+Secureworks: IRON LIBERTY
+Toolset / Malware: Havex RAT, Oldrea, LightsOut ExploitKit, Inveigh, PsExec, Persistence through .LNK file manipulations, Nmap, Dirsearch, Sqlmap, Sublist3r, Wpscan, Impacket, SMBTrap, Commix, Subbrute, PHPMailer, Web Shells (PHP), MCMD
+Targets: This threat actor targets companies in the education, energy, construction, information technology, and pharmaceutical sectors for the purposes of espionage. It uses malware tailored to target industrial control systems. Energy, Middle East oil and natural gas as the goal, dedicated to gather relevant information, technology company in Western Europe that produces civil, military and critical infrastructure communications equipment
+Modus Operandi: Active
+Comment: Detected in Middle East networks in 2014, Compromise via spear phish or SWC, Motivation somewhat unclear; CrowdStrike lists Berserk Bear as separate group (evolution of Energetic) while Symantec sees Energetic Bear and Berserk Bear as single group named Dragonfly
+Link 1: http://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/Dragonfly_Threat_Against_Western_Energy_Suppliers.pdf
+Link 2: http://www.netresec.com/?page=Blog&month=2014-10&post=Full-Disclosure-of-Havex-Trojans
+Link 3: https://threatpost.com/energy-watering-hole-attack-used-lightsout-exploit-kit/104772/
+Link 4: https://www.symantec.com/connect/blogs/dragonfly-western-energy-sector-targeted-sophisticated-attack-group
+Link 5: https://securelist.com/blog/incidents/35520/the-teamspy-crew-attacks-abusing-teamviewer-for-cyberespionage-8/
+Link 6: https://www.us-cert.gov/ncas/alerts/TA17-293A
+Link  7: https://threatmatrix.cylance.com/en_us/home/energetic-dragonfly-dymalloy-bear-2-0.html
+Link 8: https://securelist.com/energetic-bear-crouching-yeti/85345/
+Link 9: https://www.fireeye.com/content/dam/fireeye-www/company/events/infosec/threat-landscape-overview-fireeye-summit-paris.pdf
+Link 10: https://insights.sei.cmu.edu/cert/2019/03/api-hashing-tool-imagine-that.html
+Link 11: https://www.secureworks.com/research/updated-karagany-malware-targets-energy-sector
+Link 12: https://www.secureworks.com/research/mcmd-malware-analysis
+Link 13: https://www.secureworks.com/blog/own-the-router-own-the-traffic
+Link 14: https://us-cert.cisa.gov/ncas/alerts/aa20-296a
+Link 15: https://theintercept.com/2020/12/17/russia-hack-austin-texas/
+Link 16: https://vblocalhost.com/uploads/VB2021-Slowik.pdf
+Link 17: https://www.dragos.com/blog/how-adversaries-use-spear-phishing-to-target-engineering-staff/
+
+### Russia:7
+Common Name: ALLANITE
+Other Name 1: Palmetto Fusion
+MITRE ATT&CK: G1000
+
+### Russia:8
+Common Name: APT44
+Other Name 1: Sandworm Team
+Other Name 2: TEMP.Noble
+Other Name 3: Electrum
+Other Name 4: TeleBots
+Other Name 5: Quedagh Group
+Other Name 6: BE2 APT
+Other Name 7: Black Energy
+Other Name 8: Iridium
+Other Name 9: Hades
+Other Name 10: Voodoo Bear
+Other Name 11: Quedagh
+Other Name 12: Iron Viking ,Grey Energy
+MITRE ATT&CK: G0034
+Secureworks: IRON VIKING
+Operation 1: Black Energy
+Operation 2: Ukrenergo
+Operation 3: NPetya, NotPetya
+Operation 4: Ukraine Power Grid 2016-12-17
+Toolset / Malware: CVE-2014-4114, Industroyer, CrashOverride, OlympicDestroyer, GreyEngergy Mini as their 1st-stage implant, GCat, Delphocy, Zebrocy, Zekapab
+Targets: This threat actor targets industrial control systems, using a tool called Black Energy, associated with electricity and power generation for espionage, denial of service, and data destruction purposes. Ukrainian energy sector, Eastern Europe.
+Comment: Linked to Kiev Dec2016 ICS cyberattack
+Link 1: http://www.isightpartners.com/2014/10/cve-2014-4114/
+Link 2: http://www.isightpartners.com/2016/01/ukraine-and-sandworm-team/
+Link 3: https://www.welivesecurity.com/wp-content/uploads/2017/06/Win32_Industroyer.pdf
+Link 4: https://www.us-cert.gov/ncas/alerts/TA17-163A
+Link 5: https://ics.sans.org/blog/2016/01/09/confirmation-of-a-coordinated-attack-on-the-ukrainian-power-grid
+Link 6: https://www.welivesecurity.com/2017/06/30/telebots-back-supply-chain-attacks-against-ukraine/
+Link  7: https://securelist.com/from-blackenergy-to-expetr/78937/
+Link 8: https://securelist.com/blackenergy-apt-attacks-in-ukraine-employ-spearphishing-with-word-documents/73440/
+Link 9: https://securelist.com/be2-custom-plugins-router-abuse-and-target-profiles/67353/
+Link 10: https://securelist.com/greyenergys-overlap-with-zebrocy/89506/
+Link 11: https://securelist.com/be2-extraordinary-plugins-siemens-targeting-dev-fails/68838/
+Link 12: https://www.secureworks.com/research/resurgent-iron-liberty-targeting-energy-sector
+Link 13: https://dragos.com/wp-content/uploads/CRASHOVERRIDE.pdf
+Link 14: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+Link 15: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-january-voodoo-bear/
+Link 16: https://securelist.com/olympicdestroyer-is-here-to-trick-the-industry/84295/
+Link 17: https://securelist.com/olympic-destroyer-is-still-alive/86169/
+Link 18: https://www.cert.ssi.gouv.fr/uploads/CERTFR-2021-CTI-005.pdf
+Link 19: https://www.domaintools.com/resources/blog/centreon-to-exim-and-back-on-the-trail-of-sandworm
+Link 20: https://cert.gov.ua/article/39518
+Link 21: https://www.welivesecurity.com/2022/04/12/industroyer2-industroyer-reloaded/
+Link 22: https://www.state.gov/rewards-for-justice-reward-offer-for-information-on-russian-military-intelligence-officers-conducting-malicious-activity-against-u-s-critical-infrastructure/
+Link 23: https://cert.gov.ua/article/6123309
+Link 24: https://www.mandiant.com/resources/blog/sandworm-disrupts-power-ukraine-operational-technology
+
+### Russia:9
+Common Name: FIN7
+Other Name 1: Carbanak
+Other Name 2: Anunak
+Other Name 3: Coried,Coreid
+Other Name 4: ELBRUS
+Other Name 5: Carbon Spider,CarbonSpider
+Other Name 6: GOLD NIAGARA
+Other Name 7: Sangria Tempest
+Other Name 8: Calcium
+Other Name 9: ITG14
+MITRE ATT&CK: G0046,G0008
+Toolset / Malware: PowerSource
+Targets: Bank of Valetta, Malta
+Comment: Overlaps with Carbanak (but not the same group)
+Link 1: https://www.icebrg.io/blog/footprints-of-fin7-tracking-actor-patterns
+Link 2: https://www.proofpoint.com/us/threat-insight/post/fin7carbanak-threat-actor-unleashes-bateleur-jscript-backdoor
+Link 3: https://blog.cyber4sight.com/2017/04/similarities-between-carbanak-and-fin7-malware-suggest-actors-are-closely-related/
+Link 4: https://www.fireeye.com/blog/threat-research/2018/08/fin7-pursuing-an-enigmatic-and-evasive-global-criminal-operation.html
+Link 5: https://www.rsa.com/content/dam/en/white-paper/the-carbanak-fin7-syndicate.pdf
+Link 6: https://www.rsa.com/content/dam/premium/en/white-paper/the-shadows-of-ghosts-carbanak-report.pdf
+Link  7: https://www.flashpoint-intel.com/blog/fin7-revisited-inside-astra-panel-and-sqlrat-malware/
+Link 8: https://securelist.com/fin7-5-the-infamous-cybercrime-rig-fin7-continues-its-activities/90703/
+Link 9: https://securityaffairs.co/wordpress/64083/apt/fin7-new-techniques.html
+Link 10: https://www.fireeye.com/blog/threat-research/2019/10/mahalo-fin7-responding-to-new-tools-and-techniques.html
+Link 11: https://blog.malwarebytes.com/threat-analysis/2019/10/the-forgotten-domain-exploring-a-link-between-magecart-group-5-and-the-carbanak-apt/
+Link 12: https://www.fortinet.com/blog/threat-research/bioload-fin7-boostwrite-lost-twin.html
+Link 13: https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/would-you-exchange-your-security-for-a-gift-card/
+Link 14: https://blog.morphisec.com/the-evolution-of-the-fin7-jssloader
+Link 15: https://www.esentire.com/security-advisories/notorious-cybercrime-gang-fin7-lands-malware-in-law-firm-using-fake-legal-complaint-against-jack-daniels-owner-brown-forman-inc
+Link 16: https://www.sentinelone.com/labs/black-basta-ransomware-attacks-deploy-custom-edr-evasion-tools-tied-to-fin7-threat-actor/
+Link 17: https://www.prodaft.com/m/reports/FIN7_TLPCLEAR.pdf
+
+### Russia:10
+Common Name: FIN8
+Toolset / Malware: PowerSniff, PUNCHBUGGY, PUNCHTRACK, ShellTea, BADHATCH, PoSlurp
+Targets: Hotel-Entertainment Industry, POS malware attack
+Link 1: https://unit42.paloaltonetworks.com/powersniff-malware-used-in-macro-based-attacks/
+Link 2: https://www.fireeye.com/blog/threat-research/2016/05/windows-zero-day-payment-cards.html
+Link 3: https://www.root9b.com/sites/default/files/whitepapers/PoS%20Malware%20ShellTea%20PoSlurp_YARA.pdf
+Link 4: https://www.fireeye.com/blog/threat-research/2017/06/obfuscation-in-the-wild.html
+Link 5: http://blog.morphisec.com/security-alert-fin8-is-back
+Link 6: https://atr-blog.gigamon.com/2019/07/23/abadbabe-8badf00d-discovering-badhatch-and-a-detailed-look-at-fin8s-tooling/
+Link  7: https://www.bitdefender.com/files/News/CaseStudies/study/394/Bitdefender-PR-Whitepaper-BADHATCH-creat5237-en-EN.pdf
+Link 8: https://businessinsights.bitdefender.com/deep-dive-into-a-fin8-attack-a-forensic-investigation
+
+### Russia:11
+Common Name: Inception Framework
+Other Name 1: Blue Odin
+MITRE ATT&CK: G0100 <https://attack.mitre.org/groups/G0100/>
+Operation 1: Red October
+Operation 2: Cloud Atlas
+Targets: This threat actor targets governments and diplomatic organizations for espionage purposes. Suspected Operator in Ukraine working for Russia or its allies.
+Link 1: https://securelist.com/blog/incidents/57647/the-red-october-campaign/
+Link 2: http://securelist.com/blog/research/68083/cloud-atlas-redoctober-apt-is-back-in-style/
+Link 3: https://www.symantec.com/blogs/threat-intelligence/inception-framework-hiding-behind-proxies
+Link 4: https://www.bluecoat.com/security-blog/2014-12-09/blue-coat-exposes-%E2%80%9C-inception-framework%E2%80%9D-very-sophisticated-layered-malware
+Link 5: https://unit42.paloaltonetworks.com/unit42-inception-attackers-target-europe-year-old-office-vulnerability/
+Link 6: https://securelist.com/recent-cloud-atlas-activity/92016/
+Link  7: https://www.ptsecurity.com/ww-en/analytics/pt-esc-threat-intelligence/apt-cloud-atlas-unbroken-threat/
+Link 8: https://research.checkpoint.com/2022/cloud-atlas-targets-entities-in-russia-and-belarus-amid-the-ongoing-war-in-ukraine/
+Link 9: https://therecord.media/cloud-atlas-targets-russian-orgs-war-phishing
+
+### Russia:12
+Common Name: TeamSpy Crew
+Other Name 1: SIG39
+Operation 1: TeamSpy
+Toolset / Malware: Malicious TeamViewer versions, JAVA RATs
+Targets: This threat actor primarily compromises government entities and human rights activists in Eastern Europe and Central Asia for espionage purposes. It has also compromised private and public sector entities in the Middle East and in Western countries.
+Link 1: http://kasperskycontenthub.com/wp-content/uploads/sites/43/vlpdfs/theteamspystory_final_t2.pdf
+Link 2: https://blog.crysys.hu/2018/03/territorial-dispute-nsas-perspective-on-apt-landscape/
+
+### Russia:13
+Common Name: BuhTrap
+Other Name 1: Ratopak
+Toolset / Malware: AmmyAdmin, LURK, NSIS, Mimikatz, CVE-2012-0158, PuntoSwitcher (like Keylogger)
+Link 1: https://www.welivesecurity.com/2015/04/09/operation-buhtrap/
+Link 2: http://www.welivesecurity.com/2015/11/11/operation-buhtrap-malware-distributed-via-ammyy-com/
+Link 3: http://www.group-ib.com/brochures/gib-buhtrap-report.pdf
+Link 4: https://www.netscout.com/blog/asert/diving-buhtrap-banking-trojan-activity
+Link 5: https://www.welivesecurity.com/2019/07/11/buhtrap-zero-day-espionage-campaigns/
+
+### Russia:14
+Common Name: Carberb
+Targets: USA
+Link 1: http://itlaw.wikia.com/wiki/Moonlight_Maze
+
+### Russia:15
+Common Name: ???
+Operation 1: RUAG Espionage
+Toolset / Malware: Turla Family, Uroburos, Snake (Carbon) Rootkit, Tavdig/Wipbot/Epic, Mimikatz, dsquery, dsget
+Targets: Swiss defence department
+Link 1: https://www.govcert.admin.ch/blog/22/technical-report-about-the-ruag-espionage-case
+
+### Russia:16
+Common Name: FSB 16th & 18th Centers
+Other Name 1: Gamaredon Group
+Other Name 2: BlueAlpha
+Other Name 3: Shuckworm
+Other Name 4: ACTINIUM
+Other Name 5: Primitive Bear
+Other Name 6: Trident Ursa
+Other Name 7: Iron Tilden
+Other Name 8: Hive0051
+(IBM)
+MITRE ATT&CK: G0047 <https://attack.mitre.org/groups/G0047/>
+Operation 1: OP Armageddon
+Operation 2: Op Gamework
+Toolset / Malware: Pterodo, QuietSieve, DessertDown, DinoTrain
+Comment: Hijack infrastructure of Iranian APT33, APT35 & Muddywater, overlap to Callisto
+Link 1: https://lookingglasscyber.com/wp-content/uploads/2015/08/Operation_Armageddon_FINAL.pdf
+Link 2: http://researchcenter.paloaltonetworks.com/2017/02/unit-42-title-gamaredon-group-toolset-evolution/
+Link 3: https://blog.yoroi.company/research/the-russian-shadow-in-eastern-europe-ukrainian-mod-campaign/
+Link 4: https://www.recordedfuture.com/bluealpha-iranian-apts/
+Link 5: https://blog.trendmicro.com/trendlabs-security-intelligence/gamaredon-apt-group-use-covid-19-lure-in-campaigns/
+Link 6: https://www.anomali.com/blog/primitive-bear-gamaredon-targets-ukraine-with-timely-themes
+Link  7: https://mp.weixin.qq.com/s/OfDTcrTVAgjACeh0Z5wi7w
+Link 8: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/shuckworm-gamaredon-espionage-ukraine
+Link 9: https://www.microsoft.com/security/blog/2022/02/04/actinium-targets-ukrainian-organizations/
+Link 10: https://unit42.paloaltonetworks.com/gamaredon-primitive-bear-ukraine-update-2021/#indicators-of-compromise
+Link 11: https://cert.gov.ua/article/39386
+Link 12: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/shuckworm-intense-campaign-ukraine
+Link 13: https://blogs.cisco.com/security/network-footprints-of-gamaredon-group
+Link 14: https://cert.gov.ua/article/1229152
+Link 15: https://cert.gov.ua/article/1229152
+Link 16: https://unit42.paloaltonetworks.com/trident-ursa/
+Link 17: https://www.secureworks.com/research/threat-profiles/iron-tilden
+Link 18: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/shuckworm-russia-ukraine-military
+
+### Russia:17
+Common Name: Cyber Berkut
+Targets: Bellingcat
+Comment: During Ukrainian Revolution
+Link 1: https://www.threatconnect.com/blog/russia-hacks-bellingcat-mh17-investigation/#.V-wnrubaeEU.twitter
+
+### Russia:18
+Common Name: WhiteBear
+Other Name 1: Skipper Turla
+Toolset / Malware: Kopiluwak
+Targets: embassies and diplomatic/foreign affair organizations, defense-related organizations
+Comment: Associated with Turla
+Link 1: https://securelist.com/introducing-whitebear/81638/
+
+### Russia:19
+Common Name: ???
+Operation 1: BugDrop
+Targets: This threat actor targets critical infrastructure entities in the oil and gas sector, primarily in Ukraine. The threat actors deploy the BugDrop malware to remotely access the microphones in their targets' computers to eavesdrop on conversations.
+Link 1: https://cyberx-labs.com/en/blog/operation-bugdrop-cyberx-discovers-large-scale-cyber-reconnaissance-operation/
+
+### Russia:20
+Common Name: GRU GTsST (Main Center for Special Technology)
+Toolset / Malware: NotPetya
+Link 1: https://www.washingtonpost.com/world/national-security/russian-military-was-behind-notpetya-cyberattack-in-ukraine-cia-concludes/2018/01/12/048d8506-f7ca-11e7-b34a-b85626af34ef_story.html?utm_term=.23e3c7810049
+
+### Russia:21
+Common Name: TEMP.Veles
+Other Name 1: Xenotime
+Other Name 2: Triton
+Toolset / Malware: Triton
+Targets: Oil refinery, other infrastructure
+Link 1: https://www.fireeye.com/blog/threat-research/2018/10/triton-attribution-russian-government-owned-lab-most-likely-built-tools.html
+Link 2: https://dragos.com/resource/xenotime/
+Link 3: https://dragos.com/resource/trisis-analyzing-safety-system-targeting-malware/
+Link 4: https://www.fireeye.com/blog/threat-research/2017/12/attackers-deploy-new-ics-attack-framework-triton.html
+Link 5: https://www.fireeye.com/blog/threat-research/2019/04/triton-actor-ttp-profile-custom-attack-tools-detections.html
+Link 6: https://www.fireeye.com/blog/threat-research/2018/06/totally-tubular-treatise-on-triton-and-tristation.html
+Link  7: https://dragos.com/wp-content/uploads/NA-EL-Threat-Perspective-2019.pdf
+Link 8: https://www.dragos.com/blog/industry-news/manufacturing-sector-cyber-threats/
+
+### Russia:22
+Common Name: Zebrocy
+Other Name 1: Zebrocy
+Targets: Germany, Indonesia, the United States, Taiwan, India, France, Serbia, Ecuador, Argentina, South Korea, Japan, China, Britain, South Africa, Italy, Hong Kong, Romania, Ukraine, Macedonia, Russia, Switzerland, Senegal, the Philippines, UAE, Qatar, Saudi Arabia, Pakistan, Thailand, Bahrain, Turkey, Bulgaria, Bangladesh
+Link 1: https://securelist.com/a-zebrocy-go-downloader/89419/
+Link 2: https://unit42.paloaltonetworks.com/sofacy-creates-new-go-variant-of-zebrocy-tool/
+Link 3: https://unit42.paloaltonetworks.com/dear-joohn-sofacy-groups-global-campaign/
+Link 4: https://unit42.paloaltonetworks.com/unit42-sofacy-continues-global-attacks-wheels-new-cannon-trojan/
+Link 5: https://securelist.com/zebrocys-multilanguage-malware-salad/90680/
+
+### Russia:23
+Common Name: TA505
+Other Name 1: CHIMBORAZO
+Other Name 2: SectorJ04
+Other Name 3: Dudear
+Other Name 4: Spandex Tempest
+Other Name 5: ATK103
+Other Name 6: Hive0065
+MITRE ATT&CK: G0092
+Toolset / Malware: Dridex, The Trick, Locky, Jaff, FlawedAmmyy, GraceWire    malicious software signed with valid digital signatures
+Comment: TTP indicates possibly TA505  Microsoft Security Intelligence and McAfee Teams have affiliated TA505 with SectorJ04 aka Evil Corp aka Dudear since 2014 - reference in Link2     Department of Justice issues warrant for arrest of Dridex member, whom is working for Russian FSB since 2017
+Link 1: https://threatrecon.nshc.net/2019/08/29/sectorj04-groups-increased-activity-in-2019/
+Link 2: https://www.bankinfosecurity.com/ta505-apt-group-returns-new-techniques-report-a-13678
+Link 3: https://www.databreachtoday.com/two-russians-indicted-over-100m-dridex-malware-thefts-a-13473
+Link 4: https://www.mcafee.com/enterprise/en-us/threat-center/threat-landscape-dashboard/campaigns-details.operation-sectorj04-2019.html
+
+### Russia:24
+Common Name: FullofDeep
+Toolset / Malware: QNAPCrypt ransomware
+Comment: Operates from Union State & Ukraine
+Link 1: https://www.intezer.com/blog-russian-cybercrime-group-fullofdeep-behind-qnapcrypt-ransomware-campaigns/
+
+### Russia:25
+Common Name: RedCurl
+Toolset / Malware: Powershell scripts
+Targets: Russia, ukraine, Canada, Germany, the united Kingdom, norway, mainly targeting sectors: construction companies, financial and consulting companies, retailers, banks, insurance companies, law firms, travel agencies
+Comment: Corporate espionage and theft of documents
+Link 1: https://www.group-ib.com/media/red-curl/
+
+### Russia:26
+Common Name: TA551
+Other Name 1: Shathak,Shatak
+Other Name 2: ATK236
+Other Name 3: Monster Libra
+MITRE ATT&CK: G0127
+Secureworks: Gold Cabin
+Toolset / Malware: IcedID, Valak, Sliver
+Link 1: https://unit42.paloaltonetworks.com/valak-evolution/
+Link 2: https://isc.sans.edu/diary/rss/26438
+Link 3: https://isc.sans.edu/forums/diary/More+TA551+Shathak+Word+docs+push+IcedID+Bokbot/26674
+Link 4: https://unit42.paloaltonetworks.com/ta551-shathak-icedid/
+Link 5: https://threatresearch.ext.hp.com/detecting-ta551-domains/
+Link 6: https://www.proofpoint.com/us/blog/security-briefs/ta551-uses-sliver-red-team-tool-new-activity
+
+### Russia:27
+Common Name: UNC2452
+Other Name 1: Dark Halo
+Other Name 2: NOBELIUM
+Other Name 3: Silver Fish
+Other Name 4: StellarParticle
+Other Name 5: Midnight Blizzard
+Operation 1: FireEye Compromise
+Operation 2: Solarwinds Supply Chain Attack
+Toolset / Malware: SUNBURST, TEARDROP, SUPERNOVA Webshell (likely by other unknown group), COSMICGALE PowerShell Tool, CobaltStrike
+Targets: IT sector
+Comment: High sophistication, overlap to APT29, SVR, YTTRIUM, Midnight Blizzard
+Link 1: https://www.fireeye.com/blog/products-and-services/2020/12/fireeye-shares-details-of-recent-cyber-attack-actions-to-protect-community.html
+Link 2: https://www.fireeye.com/blog/threat-research/2020/12/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor.html
+Link 3: https://www.volexity.com/blog/2020/12/14/dark-halo-leverages-solarwinds-compromise-to-breach-organizations/
+Link 4: https://blog.reversinglabs.com/blog/sunburst-the-next-level-of-stealth
+Link 5: https://github.com/eanmeyer/SolarwindsVulnerablityInfo
+Link 6: https://us-cert.cisa.gov/ncas/alerts/aa20-352a
+Link  7: https://github.com/center-for-threat-informed-defense/public-resources/tree/master/solorigate
+Link 8: https://www.microsoft.com/security/blog/2021/03/04/goldmax-goldfinder-sibot-analyzing-nobelium-malware/
+Link 9: https://malpedia.caad.fkie.fraunhofer.de/actor/unc2452 <https://www.google.com/url?q=https://malpedia.caad.fkie.fraunhofer.de/actor/unc2452&sa=D&source=editors&ust=1616141459629000&usg=AFQjCNG0yEztQeSPXnPZoDgtYzqVvV7c_w>
+Link 10: https://www.prodaft.com/m/uploads/SilverFish_TLPWHITE.pdf
+Link 11: https://www.riskiq.com/blog/external-threat-management/solarwinds-c2-servers-new-tactics/
+Link 12: https://www.microsoft.com/security/blog/2021/05/27/new-sophisticated-email-based-attack-from-nobelium/
+Link 13: https://blogs.microsoft.com/on-the-issues/2021/05/27/nobelium-cyberattack-nativezone-solarwinds/
+Link 14: https://labs.sentinelone.com/noblebaron-new-poisoned-installers-could-be-used-in-supply-chain-attacks/
+Link 15: https://www.microsoft.com/security/blog/2022/08/24/magicweb-nobeliums-post-compromise-trick-to-authenticate-as-anyone/
+Link 16: https://www.microsoft.com/en-us/security/blog/2023/02/08/solving-one-of-nobeliums-most-novel-attacks-cyberattack-series/
+Link 17: https://www.microsoft.com/en-us/security/blog/2023/08/02/midnight-blizzard-conducts-targeted-social-engineering-over-microsoft-teams/
+Link 18: https://msrc.microsoft.com/blog/2024/03/update-on-microsoft-actions-following-attack-by-nation-state-actor-midnight-blizzard/
+
+### Russia:28
+Common Name: Ember Bear
+Other Name 1: UAC-0056
+Other Name 2: Lorec53
+Other Name 3: Lorec Bear
+Other Name 4: Bleeding Bear
+Other Name 5: Saint Bear,SaintBear
+Other Name 6: UNC2589
+Other Name 7: TA471
+Other Name 8: DEV-0586
+Other Name 9: Nascent Ursa
+Other Name 10: EmberBear
+Other Name 11: Frozen Vista,FROZENVISTA
+Other Name 12: Ruinous Ursa,Nodaria
+MITRE ATT&CK: G1003
+Toolset / Malware: WhisperGate wiper, Elephant Framework,Graphiron
+Targets: Ukraine, limited evidence to suggest that the group has been involved in attacks on targets in Kyrgyzstan. Third-party reporting has also linked the group to attacks on Georgia.
+Link 1: https://www.microsoft.com/en-us/security/blog/2022/01/15/destructive-malware-targeting-ukrainian-organizations/
+Link 2: https://cert.gov.ua/article/37704
+Link 3: https://www.sentinelone.com/blog/threat-actor-uac-0056-targeting-ukraine-with-fake-translation-software/
+Link 4: https://socprime.com/blog/cobalt-strike-beacon-grimplant-and-graphsteel-malware-massively-spread-by-uac-0056-threat-actors-in-targeted-phishing-emails-cert-ua-alert/
+Link 5: https://www.crowdstrike.com/blog/who-is-ember-bear/
+Link 6: https://www.intezer.com/blog/research/elephant-malware-targeting-ukrainian-orgs/
+Link  7: https://cert.gov.ua/article/703548
+Link 8: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/nodaria-ukraine-infostealer
+Link 9: https://www.mandiant.com/resources/blog/russia-invasion-ukraine-retaliation
+Link 10: https://www.malwarebytes.com/blog/threat-intelligence/2021/04/a-deep-dive-into-saint-bot-downloader
+Link 11: https://unit42.paloaltonetworks.com/ukraine-cyber-conflict-cve-2021-32648-whispergate/
+Link 12: https://www.malwarebytes.com/blog/threat-intelligence/2022/07/cobalt-strikes-again-uac-0056-continues-to-target-ukraine-in-its-latest-campaign
+Link 13: https://www.malwarebytes.com/blog/threat-intelligence/2022/04/new-uac-0056-activity-theres-a-go-elephant-in-the-room
+Link 14: https://nsfocusglobal.com/apt-retrospection-lorec53-an-active-russian-hack-group-launched-phishing-attacks-against-georgian-government/
+Link 15: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/nodaria-ukraine-infostealer
+
+### Russia:29
+Common Name: COLDRIVER
+Other Name 1: Callisto
+Other Name 2: TA446
+Other Name 3: SEABORGIUM
+Other Name 4: Calisto
+Other Name 5: TAG-53
+Comment: Overlap w/Gamaredon
+Link 1: https://www.f-secure.com/documents/996508/1030745/callisto-group
+Link 2: https://natoassociation.ca/phishing-on-the-dnieper-russian-offensive-cyber-operations-in-ukraine/
+Link 3: https://blog.google/threat-analysis-group/tracking-cyber-activity-eastern-europe/
+Link 4: https://blog.google/threat-analysis-group/update-on-cyber-activity-in-eastern-europe/
+Link 5: https://blog.google/threat-analysis-group/continued-cyber-activity-in-eastern-europe-observed-by-tag/
+Link 6: https://www.microsoft.com/security/blog/2022/08/15/disrupting-seaborgiums-ongoing-phishing-operations/
+Link  7: blog.sekoia.io/calisto-show-interests-into-entities-involved-in-ukraine-war-support/ <http://blog.sekoia.io/calisto-show-interests-into-entities-involved-in-ukraine-war-support/>
+Link 8: https://www.recordedfuture.com/exposing-tag-53-credential-harvesting-infrastructure-for-russia-aligned-espionage-operations
+Link 9: https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/blue-callisto-orbits-around-us.html
+Link 10: https://www.recordedfuture.com/exposing-tag-53-credential-harvesting-infrastructure-for-russia-aligned-espionage-operations
+Link 11: https://6068438.fs1.hubspotusercontent-na1.net/hubfs/6068438/Nisos-Research-Coldriver-Group.pdf
+Link 12: https://blog.google/threat-analysis-group/google-tag-coldriver-russian-phishing-malware/
+
+### Russia:30
+Common Name: Vice Society
+Other Name 1: VICE SPIDER
+Other Name 2: DEV-0832
+Other Name 3: Vanilla Tempest
+Other Name 4: Vicesociety
+Toolset / Malware: PrintNightmare, HelloKitty and Zeppelin ransomware
+Targets: Education and research institutes
+Link 1: https://socradar.io/dark-web-profile-vice-society/
+Link 2: https://www.cybersecuritydive.com/news/microsoft-leaks-vice-society-playbook/634964/
+Link 3: https://www.wired.com/story/vice-society-ransomware-gang/
+Link 4: https://blog.sekoia.io/vice-society-a-discreet-but-steady-double-extortion-ransomware-group/
+Link 5: https://www.cisa.gov/uscert/ncas/alerts/aa22-249a
+
+### Russia:31
+Common Name: Karakurt
+Other Name 1: Karakurt Lair
+Other Name 2: Karakurt Team
+Link 1: https://www.cisa.gov/uscert/ncas/alerts/aa22-152a
+
+### Russia:32
+Common Name: Killnet
+Other Name 1: Legion Spetsnaz RF
+Other Name 2: CYBER SPETSNAZ
+Other Name 3: Cyber Special Forces RF
+Other Name 4: Killmilk
+Other Name 5: Blackside
+Other Name 6: Phoenix, Rayd, Vera, FasoninnGung, Mirai, Jacky
+Other Name 7: Sakurajima,Kratos,Phoenix squad,AKUR,XakNet
+Other Name 8: Legion
+Other Name 9: DDOSGUNG,Impulse
+Toolset / Malware: killnet,aura,aura ddos,Mirai,Bobik
+Targets: USA,Ukraine,Nato,Latvia,Norway,Romania,Italy Pro-Russian Hacktivism
+Link 1: https://cyware.com/news/cyber-spetsnazs-operation-panopticon-launches-espionage-attacks-3d49eade
+Link 2: https://decoded.avast.io/martinchlumecky/bobik/ <https://www.google.com/url?q=https://decoded.avast.io/martinchlumecky/bobik/&sa=D&source=editors&ust=1689053536671305&usg=AOvVaw10HPGGo7BCdq8Da6Xvlybw>
+Link 3: https://www.google.com/url?q=https://www.bleepingcomputer.com/news/security/russian-hacktivists-take-down-norway-govt-sites-in-ddos-attacks/&sa=D&source=editors&ust=1689053536672341&usg=AOvVaw1CVKTzlK09YdPEyRlvYRhP
+Link 4: https://threatmon.io/killnet-in-depth-analysis-on-the-roles-of-threat-actors-and-attacks-in-the-ukraine-russia-war/ <https://www.google.com/url?q=https://threatmon.io/killnet-in-depth-analysis-on-the-roles-of-threat-actors-and-attacks-in-the-ukraine-russia-war/&sa=D&source=editors&ust=1689053536672961&usg=AOvVaw1B-s2D85VBtyaoPbNNv6ON>
+Link 5: https://socradar.io/dark-web-profile-killnet-russian-hacktivist-group/
+Link 6: https://www.reliaquest.com/blog/killnet-the-hactivist-group-that-started-a-global-cyber-war/
+
+### Russia:33
+Common Name: Royal
+Other Name 1: DEV-0569
+Other Name 2: Conti
+Other Name 3: Quantum
+Other Name 4: Black Byte
+Other Name 5: Diavol
+Other Name 6: Black Basta,blackbasta
+Other Name 7: Ryuk (as FIN12)
+Other Name 8: Wizard Spider (DEV-0193)
+Operation 1: BazarCall Campaign
+Toolset / Malware: BATLOADER, Royal Ransomware, Ursnif, Gozi, Vidar Stealer & Cobals Strike as well as legitimate synchro remote monitoring and management (RMM) tools.
+Targets: Healthcare, manifacturing, professional, scientific, technical services, wholesale, education
+Comment: Former Conti and other groups around Wizard Spider
+Link 1: https://blog.bushidotoken.net/2022/11/the-continuity-of-conti.html
+Link 2: https://socradar.io/dark-web-profile-royal-ransomware/
+Link 3: https://www.bleepingcomputer.com/news/security/new-royal-ransomware-emerges-in-multi-million-dollar-attacks/
+Link 4: https://unit42.paloaltonetworks.com/bazarloader-malware/
+Link 5: https://www.trendmicro.com/de_de/research/22/l/conti-team-one-splinter-group-resurfaces-as-royal-ransomware-wit.html
+Link 6: https://github.com/pan-unit42/tweets/blob/master/2023-02-07-IOCs-for-probable-Matanbuchus-activity.txt
+Link  7: https://twitter.com/Unit42_Intel/status/1623349272061136900
+
+### Russia:34
+Common Name: Revil
+Other Name 1: Water Mare
+Other Name 2: GrandCrab
+Operation 1: Medibank November 2022
+Toolset / Malware: Sodinokibi, IcedID, Qakbot, PsExec, FileZilla
+Targets: Transportation, Financial, Oil and Gas, Technology, Healthcare, in United States, Mexico, Germany, Japan, Israel
+Comment: They are again active since November 2022 attacking Medibank in Australia
+Link 1: https://www.cyjax.com/2021/07/09/revilevolution/
+Link 2: https://www.nomios.com/resources/what-is-revil-ransomware/
+Link 3: https://img.nomios.com/images/Resources/2021/revil-ransomware-execution-flaw.png?auto=compress%2Cformat&fit=max&fm=jpg&q=70&w=2800&s=48724d52aa9478208925e681d6a332d6
+Link 4: https://unit42.paloaltonetworks.com/tutorial-qakbot-infection/
+Link 5: https://de.tenable.com/blog/cve-2019-11510-critical-pulse-connect-secure-vulnerability-used-in-sodinokibi-ransomware
+Link 6: https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-revil
+Link  7: https://thedfirreport.com/2021/03/29/sodinokibi-aka-revil-ransomware/
+Link 8: https://www.hhs.gov/sites/default/files/revil-update-tlpwhite.pdf
+
+### Russia:35
+Common Name: Bl00dy
+Other Name 1: Bloody Gang
+Toolset / Malware: Babuk,Conti,LockBit 3.0
+Link 1: https://www.bleepingcomputer.com/news/security/leaked-lockbit-30-builder-used-by-bl00dy-ransomware-gang-in-attacks/
+Link 2: https://radetskiy.wordpress.com/2022/09/26/bl00dy-ransomware-en/
+
+### Russia:36
+Common Name: NoName057(16)
+Other Name 1: Nnm05716
+Other Name 2: NoName057
+Other Name 3: NoName05716
+Other Name 4: 05716nnm
+Other Name 5: NoName
+Toolset / Malware: mySingleMessenger
+Comment: NorthKorea vs Samsung
+Link 1: http://securityfactory.tistory.com/332
+Link 2: https://www.tagesanzeiger.ch/wir-haben-ddos-raketen-gegen-die-website-des-schweizer-parlaments-geschickt-250307088918
+Link 3: https://www.admin.ch/gov/en/start/documentation/media-releases.msg-id-95641.html
+Link 4: https://www.sentinelone.com/labs/noname05716-the-pro-russian-hacktivist-group-targeting-nato/
+
+### Russia:37
+Common Name: DoppelPaymer
+Toolset / Malware: PowerShell Empire, Cobalt Strike, PsExec,Mimikatz,BitPaymer ransomware
+Comment: Overlap EvilCorp
+Link 1: https://www.trendmicro.com/en_dk/research/21/a/an-overview-of-the-doppelpaymer-ransomware.html
+Link 2: https://www.malwarebytes.com/blog/news/2023/03/doppelpaymer-ransomware-group-disrupted-by-fbi-and-european-police-agencies
+
+### Russia:38
+Common Name: Anonymous Sudan
+Other Name 1: storm-1359
+Link 1: https://thehackernews.com/2023/05/romcom-rat-using-deceptive-web-of-rogue.html
+Link 2: https://www.darkreading.com/endpoint/romcom-spies-nato-summit-zelensky-arrival
+
+### Russia:39
+Common Name: RomCom
+Other Name 1: Storm-0978
+Other Name 2: DEV-0978
+Other Name 3: Void Rabisu
+Targets: The RomCom APT group is a threat actor that has been active since at least 2022. It was initially associated with the Cuba ransomware and was primarily focused on targeting individuals and organizations tied to the Ukrainian government. However, its activities have since expanded to have global political ambitions. The group has been known to distribute the RomCom backdoor malware through impersonating websites of well-known or fictional software, tricking users into downloading and launching malicious installers. They have also been observed using payload encryption and obfuscation, as well as introducing new and powerful commands to enhance their capabilities. RomCom has been linked to various campaigns against Ukrainian and pro-Ukraine targets in Eastern Europe and other parts of the world. The exact goals and motivations of the RomCom operators remain unclear, but they are considered a versatile and sophisticated threat. It is recommended to defend against RomCom and other APTs with security solutions that have behavior-monitoring capabilities, can detect malicious files and messages, and block malicious URLs. Additionally, inspecting emails for malicious attachments and URLs can help organizations and individuals avoid compromise.
+Comment: Overlap Cuba ransomware TA
+Link 1: https://blogs.blackberry.com/en/2022/10/unattributed-romcom-threat-actor-spoofing-popular-apps-now-hits-ukrainian-militaries
+Link 2: https://blogs.blackberry.com/en/2022/11/romcom-spoofing-solarwinds-keepass
+Link 3: https://blogs.blackberry.com/en/2023/06/romcom-resurfaces-targeting-ukraine
+Link 4: https://blogs.blackberry.com/en/2023/07/romcom-targets-ukraine-nato-membership-talks-at-nato-summit
+Link 5: https://blogs.blackberry.com/en/2023/07/decoding-romcom-behaviors-and-opportunities-for-detection
+Link 6: https://cert.gov.ua/article/2394117
+Link  7: https://www.trendmicro.com/en_se/research/23/e/void-rabisu-s-use-of-romcom-backdoor-shows-a-growing-shift-in-th.html
+Link 8: https://www.microsoft.com/en-us/security/blog/2023/07/11/storm-0978-attacks-reveal-financial-and-espionage-motives/
+Link 9: https://thehackernews.com/2023/05/romcom-rat-using-deceptive-web-of-rogue.html
+
+### Russia:40
+Common Name: DOPPEL SPIDER
+Other Name 1: Gold Heron
+Other Name 2: DoppelPaymer,doppel paymer
+Other Name 3: DoppelPaymer group
+Other Name 4: DoppelPaymer ransomware
+Other Name 5: DoppelPaymer gang
+Toolset / Malware: PowerShell Empire, Cobalt Strike, PsExec,Mimikatz,BitPaymer ransomware,DoppelDridex,DoppelPaymer
+Targets: healthcare, emergency services, education
+Link 1: https://www.trendmicro.com/en_dk/research/21/a/an-overview-of-the-doppelpaymer-ransomware.html
+Link 2: https://www.malwarebytes.com/blog/news/2023/03/doppelpaymer-ransomware-group-disrupted-by-fbi-and-european-police-agencies
+
+### Russia:41
+Common Name: Salty Spider
+Other Name 1: KuKu
+Other Name 2: SalLoad
+Other Name 3: Kookoo
+Other Name 4: Sality
+Other Name 5: Kukacka
+Other Name 6: SaliCode
+Targets: Salty Spider is a sophisticated advanced persistent threat (APT) group that is believed to be based in Russia. The group has been active since at least 2018 and is known for targeting organizations in various industries, including technology, healthcare, and government.
+Link 1: https://www.crowdstrike.com/blog/who-is-salty-spider/
+
+### Russia:42
+Common Name: Brain Spider
+Other Name 1: RedTeam
+Other Name 2: 5BIRD
+Other Name 3: exp3rt
+Other Name 4: brain
+Other Name 5: BOSS
+Other Name 6: reverse5net
+Other Name 7: bigrichy
+Other Name 8: Signature
+Other Name 9: bigboss
+Other Name 10: RAID
+
+### Russia:43
+Common Name: Skeleton Spider
+Other Name 1: FIN6
+Other Name 2: ITG08
+Other Name 3: Magecart Group 6
+Other Name 4: Gold Franklin
+Other Name 5: ATK88
+Other Name 6: Trinity
+Other Name 7: Camouflage Tempest, TAAL
+MITRE ATT&CK: G0037
+Modus Operandi: Criminal
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf
+Link 2: https://www.fireeye.com/blog/threat-research/2016/04/follow_the_money.html
+Link 3: https://www2.fireeye.com/rs/848-DID-242/images/rpt-fin6.pdf
+Link 4: https://webcache.googleusercontent.com/search?q=cache:wMkxJorBEKIJ:https://securityintelligence.com/x-force-iris-identifies-fin6-activity-on-pos-networks/+&cd=1&hl=en&ct=clnk&gl=uk&client=firefox-b
+Link 5: https://exchange.xforce.ibmcloud.com/collection/FIN6-Financial-Crime-Actor-f55930eb9f4438efe9101a618d6a8703
+Link 6: https://www.proofpoint.com/us/search/site?search_text=TA530&language=en
+Link  7: https://www.fireeye.com/blog/threat-research/2019/04/pick-six-intercepting-a-fin6-intrusion.html
+Link 8: https://securityintelligence.com/posts/more_eggs-anyone-threat-actor-itg08-strikes-again/
+Link 9: https://blog.trendmicro.com/trendlabs-security-intelligence/fin6-compromised-e-commerce-platform-via-magecart-to-inject-credit-card-skimmers-into-thousands-of-online-shops/
+
+### Russia:44
+Common Name: Winter Vivern
+Other Name 1: TA473
+Other Name 2: UAC-0114
+Comment: Alligned with security interests of Belarus and Russia’s governments
+Link 1: https://www.domaintools.com/resources/blog/winter-vivern-a-look-at-re-crafted-government-maldocs/
+Link 2: https://www.sentinelone.com/labs/winter-vivern-uncovering-a-wave-of-global-espionage/
+Link 3: https://www.welivesecurity.com/en/eset-research/winter-vivern-exploits-zero-day-vulnerability-roundcube-webmail-servers/

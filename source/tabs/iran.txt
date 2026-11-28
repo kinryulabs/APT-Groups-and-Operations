@@ -1,0 +1,566 @@
+
+### Iran:1
+col1: Iran
+HEADER (sheet row 2): Common Name | Other Name 1 | Other Name 2 | Other Name 3 | Other Name 4 | Other Name 5 | Other Name 6 | Other Name 7 | FireEye Name | Crowdstrike | Cisco Name | MITRE ATT&CK | Operation 1 | Operation 2 | Operation 3 | Toolset / Malware | Targets | Modus Operandi | Comment | Link 1 | Link 2 | Link 3 | Link 4 | Link 5 | Link 6 | Link 7 | Link 8 | Link 9 | Link 10 | Link 11 | Link 12 | Link 13 | Link 14 | Link 15 | Link 16 | Link 17 | Link 18 | Link 19 | Link 20 | Link 21 | Link 22 | Link 23 | Link 24 | Link 25 | Link 26 | Link 27 | Link 28 | Link 29 | Link 30 | Link 31
+
+### Iran:3
+Common Name: Cutting Kitten
+Other Name 1: TG-2889
+Other Name 2: Ghambar
+Other Name 4: CuttingKitten
+Other Name 5: alibaba
+Other Name 6: Cleaver
+Other Name 7: Tarh andishan
+FireEye Name: ITSecTeam
+Crowdstrike: Cutting Kitten
+MITRE ATT&CK: G0003
+Operation 1: Cleaver
+Toolset / Malware: TinyZBot, PupyRAT
+Targets: This threat actor targets governments and private sector entities for espionage and sabotage purposes. It is believed to be responsible for compromising U.S. Navy computers at the Navy Marine Corps Intranet in San Diego, the U.S. energy company Calpine Corporation, Saudi Aramco, Pemex, Qatar Airways, and Korean Air
+Comment: COBALT GYPSY overlap with OilRig
+Link 1: http://www.secureworks.com/cyber-threat-intelligence/threats/suspected-iran-based-hacker-group-creates-network-of-fake-linkedin-profiles/
+Link 2: https://cdn2.hubspot.net/hubfs/270968/assets/Cleaver/Cylance_Operation_Cleaver_Report.pdf
+Link 3: https://www.secureworks.com/research/the-curious-case-of-mia-ash
+
+### Iran:4
+Common Name: Shamoon
+Crowdstrike: Volatile Kitten
+MITRE ATT&CK: S0140
+Toolset / Malware: Shamoon / Disttrack
+Targets: This threat actor targets energy sector, oil and gas industry as well as transportation and telecommunication services.
+Modus Operandi: wiper
+Link 1: https://en.wikipedia.org/wiki/Shamoon
+Link 2: http://www.nytimes.com/2012/10/24/business/global/cyberattack-on-saudi-oil-firm-disquiets-us.html
+
+### Iran:5
+Common Name: Clever Kitten
+Crowdstrike: Clever Kitten
+Cisco Name: Group 41
+Toolset / Malware: Acunetix Web Vulnerability Scanner, PHP Webshell RC SHELL
+Link 1: http://www.crowdstrike.com/blog/whois-clever-kitten/
+
+### Iran:6
+Common Name: Madi
+Targets: This threat actor compromises engineering firms, government entities, and financial and academic institutions in the United States, Israel, Iran, and Pakistan
+Modus Operandi: Social engineering
+Link 1: https://securelist.com/blog/incidents/33693/the-madi-campaign-part-i-5/
+Link 2: https://securelist.com/blog/incidents/33701/the-madi-campaign-part-ii-53/
+
+### Iran:7
+Common Name: Cyber fighters of Izz Ad-Din Al Qassam
+Other Name 2: Fraternal Jackal
+Operation 1: Ababil / ApAbabil
+Targets: The websites of Bank of America, JPMorgan Chase, Wells Fargo, and other U.S. financial institutions suffered simultaneous outages due to a coordinated denial of service cyberattack in September 2012. Attackers flooded bank servers with junk traffic, preventing users from online banking. An Iranian group called Izz ad-Din al-Qassam Cyber Fighters initially claimed responsibility for the incident. At the time, the media reported that U.S. intelligence believed the denial of service was in response to U.S. imposed economic sanctions to counter Iran's nuclear program. Seven Iranian individuals linked to the Islamic Revolutionary Guard Corps were eventually indicted by the U.S. Department of Justice in 2016 for their involvement in the incident. Israel, French and U.Kingdom
+Modus Operandi: DoS
+Link 1: http://pastebin.com/u/QassamCyberFighters
+Link 2: http://ddanchev.blogspot.com.es/2012/09/dissecting-operation-ababil-osint.html
+Link 3: http://www.nytimes.com/2013/01/09/technology/online-banking-attacks-were-work-of-iran-us-officials-say.html
+Link 4: https://www.washingtonpost.com/world/national-security/iran-blamed-for-cyberattacks/2012/09/21/afbe2be4-0412-11e2-9b24-ff730c7f6312_story.html
+
+### Iran:8
+Common Name: Chafer
+Other Name 1: Cadelle
+Other Name 2: ITG07
+Other Name 3: Rana
+FireEye Name: APT39
+Crowdstrike: Remix Kitten
+MITRE ATT&CK: G0087
+Toolset / Malware: Remexi, PsExec, Mimikatz, Web Shells (aspx spy, b374k), nbtscan, plink, RemCom, VNC Bypass scanner, CoreSecurity tools, Impacket / Python exploits, NSSM, Remcom, HTTPTunnel, Cadelspy, PLink, SSH Tunnels to Windows Servers
+Targets: Airlines, Airports, Transportation, Logistics - worldwide
+Comment: Uses the same C2 infrastructure as OilRig
+Link 1: http://www.symantec.com/connect/blogs/iran-based-attackers-use-back-door-threats-spy-middle-eastern-targets
+Link 2: https://www.symantec.com/blogs/threat-intelligence/chafer-latest-attacks-reveal-heightened-ambitions
+Link 3: http://www.symantec.com/connect/blogs/iran-based-attackers-use-back-door-threats-spy-middle-eastern-targets
+Link 4: https://www.fireeye.com/blog/threat-research/2019/01/apt39-iranian-cyber-espionage-group-focused-on-personal-information.html
+Link 5: https://securelist.com/chafer-used-remexi-malware/89538/
+Link 6: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-november-helix-kitten/
+Link 7: https://unit42.paloaltonetworks.com/new-python-based-payload-mechaflounder-used-by-chafer/
+Link 8: https://securityintelligence.com/posts/observations-of-itg07-cyber-operations/
+Link 9: https://www.bitdefender.com/files/News/CaseStudies/study/332/Bitdefender-Whitepaper-Chafer-creat4491-en-EN-interactive.pdf
+Link 10: https://threatconnect.com/blog/research-roundup-apt39-adversaries/
+Link 11: https://www.fbi.gov/contact-us/field-offices/boston/news/press-releases/fbi-releases-cybersecurity-advisory-on-previously-undisclosed-iranian-malware-used-to-monitor-dissidents-and-travel-and-telecommunications-companies
+
+### Iran:9
+Common Name: Prince of Persia
+Other Name 1: APT-C-50
+Toolset / Malware: Infy
+Targets: This threat actor targets governments and businesses of multiple countries, including the United States, Israel, and Denmark.
+Link 1: https://iranthreats.github.io/
+Link 2: http://researchcenter.paloaltonetworks.com/2016/05/prince-of-persia-infy-malware-active-in-decade-of-targeted-attacks/
+Link 3: https://researchcenter.paloaltonetworks.com/2017/08/unit42-prince-persia-ride-lightning-infy-returns-foudre/
+Link 4: https://researchcenter.paloaltonetworks.com/2016/06/unit42-prince-of-persia-game-over/
+Link 5: https://blogs.360.cn/post/APT-C-50.html
+Link 6: https://blogs.360.cn/post/APT-C-50.html
+Link 7: https://download.bitdefender.com/resources/files/News/CaseStudies/study/393/Bitdefender-Whitepaper-Iranian-APT-Makes-a-Comeback-with-Thunder-and-Lightning-Backdoor-and-Espionage-Combo.pdf
+Link 8: https://research.checkpoint.com/2021/after-lightning-comes-thunder/
+
+### Iran:10
+Common Name: Sima
+Targets: focus on dissidents, woman rights activists, human rights organizations
+Link 1: https://iranthreats.github.io/
+
+### Iran:11
+Common Name: Oilrig
+Other Name 1: COBALT GYPSY
+Other Name 2: =HYPERLINK("https://www.forbes.com/sites/thomasbrewster/2017/02/15/oilrig-iran-hackers-cyberespionage-us-turkey-saudi-arabia/#56749aa2468a","Twisted Kitten")
+Other Name 3: Crambus
+Other Name 4: ITG13
+Other Name 5: Chrysene
+Other Name 6: Evasive Serpens
+Other Name 7: IRN2,ATK40,Hazel Sandstorm,Helminth,EUROPIUM,Clayslide
+FireEye Name: APT34,APT 34
+Crowdstrike: Helix Kitten,HelixKitten
+MITRE ATT&CK: G0049
+Toolset / Malware: Helminth, ISMDoor, Clayslide, QUADAGENT, OopsIE, ALMA Communicator, customized Mimikatz, Invoke-Obfuscation,POWBAT, POWRUNER (PS Backdoor), BONDUPDATER, malicious RTF files CVE-2017-0199 and CVE-2017-11882, ELVENDOOR, PLink, PsExec, SSH Tunnels to Windows Servers, Webshells (TwoFace, DarkSeaGreenShell, LittleFace), PowDesk,Menorah,SideTwist
+Comment: Uses the same C2 infrastructure as Chafer - which caused a major mixup of OilRig campaigns falsely attributed to Chafer. 
+
+Also note that Turla used OilRigs implants
+Link 1: https://www.fireeye.com/blog/threat-research/2016/05/targeted_attacksaga.html
+Link 2: http://researchcenter.paloaltonetworks.com/2016/10/unit42-oilrig-malware-campaign-updates-toolset-and-expands-targets/
+Link 3: http://researchcenter.paloaltonetworks.com/2016/05/the-oilrig-campaign-attacks-on-saudi-arabian-organizations-deliver-helminth-backdoor/
+Link 4: http://www.clearskysec.com/oilrig/
+Link 5: https://cert.gov.il/Updates/Alerts/SiteAssets/CERT-IL-ALERT-W-120.pdf
+Link 6: http://researchcenter.paloaltonetworks.com/2017/04/unit42-oilrig-actors-provide-glimpse-development-testing-efforts/
+Link 7: http://blog.morphisec.com/iranian-fileless-cyberattack-on-israel-word-vulnerability%20
+Link 8: https://www.forbes.com/sites/thomasbrewster/2017/02/15/oilrig-iran-hackers-cyberespionage-us-turkey-saudi-arabia/#56749aa2468a
+Link 9: https://researchcenter.paloaltonetworks.com/2017/07/unit42-twoface-webshell-persistent-access-point-lateral-movement/
+Link 10: https://researchcenter.paloaltonetworks.com/2017/07/unit42-oilrig-uses-ismdoor-variant-possibly-linked-greenbug-threat-group/
+Link 11: https://researchcenter.paloaltonetworks.com/2017/09/unit42-striking-oil-closer-look-adversary-infrastructure/
+Link 12: https://www.fireeye.com/blog/threat-research/2017/12/targeted-attack-in-middle-east-by-apt34.html
+Link 13: https://researchcenter.paloaltonetworks.com/2017/12/unit42-introducing-the-adversary-playbook-first-up-oilrig/
+Link 14: https://www.dragos.com/blog/20180517Chrysene.html
+Link 15: https://www.fireeye.com/content/dam/collateral/en/mtrends-2018.pdf
+Link 16: https://sec0wn.blogspot.com/2018/05/prb-backdoor-fully-loaded-powershell.html
+Link 17: https://www.ncsc.gov.uk/news/turla-group-exploits-iran-apt-to-expand-coverage-of-victims
+Link 18: https://securityintelligence.com/posts/new-destructive-wiper-zerocleare-targets-energy-sector-in-the-middle-east/
+Link 19: https://www.clearskysec.com/powdesk-apt34/
+Link 20: https://unit42.paloaltonetworks.com/oilrig-novel-c2-channel-steganography/
+Link 21: https://blog.talosintelligence.com/2018/11/dnspionage-campaign-targets-middle-east.html
+Link 22: https://blog.talosintelligence.com/2019/04/dnspionage-brings-out-karkoff.html
+Link 23: https://www.crowdstrike.com/blog/widespread-dns-hijacking-activity-targets-multiple-sectors/
+Link 24: https://blog-cert.opmd.fr/dnspionage-retour-factuel-sur-les-attaques-annoncees-dans-differents-medias/
+Link 25: https://www.trendmicro.com/en_us/research/23/b/new-apt34-malware-targets-the-middle-east.html
+Link 26: https://www.trendmicro.com/en_no/research/23/i/apt34-deploys-phishing-attack-with-new-malware.html
+Link 27: https://research.checkpoint.com/2023/from-albania-to-the-middle-east-the-scarred-manticore-is-listening/
+
+### Iran:12
+Common Name: CopyKittens
+Other Name 1: Slayer Kitten
+Other Name 2: DarkHydrus
+Other Name 3: LazyMeerkat
+MITRE ATT&CK: G0052
+Operation 1: Wilted Tulip
+Toolset / Malware: TDTESS backdoor, Vminst, NetSrv, Cobalt Strike, ZPP, Matryoshka v1 and Matryoshka v2
+Targets: Israel’s Ministry of Foreign Affairs and some well-known Israeli academic researchers specializing in Middle East Studies. Israel, Saudi Arabia, United States, Jordan, Germany
+Comment: DarkHydrus C2 Infra Overlap
+Link 1: https://s3-eu-west-1.amazonaws.com/minervaresearchpublic/CopyKittens/CopyKittens.pdf
+Link 2: https://blog.domaintools.com/2017/03/hunt-case-study-hunting-campaign-indicators-on-privacy-protected-attack-infrastructure/
+Link 3: http://www.clearskysec.com/copykitten-jpost/
+Link 4: http://www.clearskysec.com/tulip/
+Link 5: https://researchcenter.paloaltonetworks.com/2018/07/unit42-new-threat-actor-group-darkhydrus-targets-middle-east-government/
+
+### Iran:13
+Common Name: Charming Kitten
+Other Name 1: Parastoo
+Other Name 2: iKittens
+Other Name 3: NEWSCASTER
+Other Name 4: NewsBeef
+Other Name 5: Phosphorus / Mint Sandstorm
+Other Name 6: TA453
+Other Name 7: COBALT MIRAGE, Ballistic Bobcat
+FireEye Name: APT35
+Crowdstrike: Charming Kitten
+Cisco Name: Group 83
+MITRE ATT&CK: G0059
+Operation 1: Sponsoring Access
+Toolset / Malware: ALFA TEaM Shell, DROPSHOT, TURNEDUP, SHAPESHIFT, malicious HTA files, MacDownloader
+Targets: This threat actor uses watering hole attacks and fake profiles to lure targets from the U.S. government for espionage purposes.
+Modus Operandi: Fake Social Media Account
+Comment: IBM=ITG18, Overlap w/Yellow Garuda, UNC788
+Link 1: https://iranthreats.github.io/resources/macdownloader-macos-malware/
+Link 2: https://www.isightpartners.com/2014/05/newscaster-iranian-threat-inside-social-media/
+Link 3: https://github.com/gasgas4/APT_CyberCriminal_Campagin/tree/master/2014/2014.05.28.NewsCaster_An_Iranian_Threat_Within_Social_Networks
+Link 4: https://www.verfassungsschutz.de/download/broschuere-2016-10-bfv-cyber-brief-2016-04.pdf
+Link 5: https://securelist.com/blog/software/74503/freezer-paper-around-free-meat/
+Link 6: https://securelist.com/files/2017/03/Report_Shamoon_StoneDrill_final.pdf
+Link 7: https://cryptome.org/2012/11/parastoo-hacks-iaea.htm
+Link 8: https://www.forbes.com/sites/thomasbrewster/2017/07/27/iran-hackers-oilrig-use-fake-personas-on-facebook-linkedin-for-cyberespionage/
+Link 9: http://www.clearskysec.com/charmingkitten/
+Link 10: https://www.fireeye.com/content/dam/collateral/en/mtrends-2018.pdf
+Link 11: https://noticeofpleadings.com/phosphorus/files/Sealing.pdf?fbclid=IwAR1HMnynb0AaGyCI-8ejHjH-pNORfuHYOzQdsTrSpin2eRww6rRh-6VK2SI
+Link 12: https://securelist.com/twas-the-night-before/91599/
+Link 13: https://www.clearskysec.com/wp-content/uploads/2019/09/The-Kittens-Are-Back-in-Town-Charming-Kitten-2019.pdf
+Link 14: https://blogs.microsoft.com/on-the-issues/2019/10/04/recent-cyberattacks-require-us-all-to-be-vigilant/
+Link 15: https://www.clearskysec.com/the-kittens-are-back-in-town-2/
+Link 16: https://securityintelligence.com/posts/new-research-exposes-iranian-threat-group-operations/
+Link 17: https://www.clearskysec.com/the-kittens-are-back-in-town-3/ <https://www.clearskysec.com/the-kittens-are-back-in-town-2/>
+Link 18: https://www.cybereason.com/blog/powerless-trojan-iranian-apt-phosphorus-adds-new-powershell-backdoor-for-espionage
+Link 19: https://www.secureworks.com/blog/cobalt-mirage-conducts-ransomware-operations-in-us
+Link 20: https://www.deepinstinct.com/blog/iranian-threat-actor-continues-to-develop-mass-exploitation-tools
+Link 21: https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/old-cat-new-tricks.html
+Link 22: https://www.microsoft.com/security/blog/2022/09/07/profiling-dev-0270-phosphorus-ransomware-operations/
+Link 23: https://www.proofpoint.com/us/blog/threat-insight/ta453-uses-multi-persona-impersonation-capitalize-fomo
+Link 24: https://thedfirreport.com/2021/11/15/exchange-exploit-leads-to-domain-wide-ransomware/
+Link 25: https://www.hrw.org/news/2022/12/05/iran-state-backed-hacking-activists-journalists-politicians
+Link 26: https://www.secureworks.com/blog/drokbk-malware-uses-github-as-dead-drop-resolver
+Link 27: https://www.microsoft.com/en-us/security/blog/2023/04/18/nation-state-threat-actor-mint-sandstorm-refines-tradecraft-to-attack-high-value-targets/
+Link 28: https://www.bitdefender.com/blog/businessinsights/unpacking-bellaciao-a-closer-look-at-irans-latest-malware/
+Link 29: https://research.checkpoint.com/2023/educated-manticore-iran-aligned-threat-actor-targeting-israel-via-improved-arsenal-of-tools/
+Link 30: https://www.welivesecurity.com/en/eset-research/sponsor-batch-filed-whiskers-ballistic-bobcats-scan-strike-backdoor/
+Link 31: https://www.eset.com/int/about/newsroom/press-releases/research/eset-research-iran-aligned-ballistic-bobcat-targets-businesses-in-israel-with-a-new-backdoor/
+col51: https://www.microsoft.com/en-us/security/blog/2024/01/17/new-ttps-observed-in-mint-sandstorm-campaign-targeting-high-profile-individuals-at-universities-and-research-orgs/
+col52: https://www.volexity.com/blog/2024/02/13/charmingcypress-innovating-persistence/
+
+### Iran:14
+Common Name: Greenbug
+Toolset / Malware: ISMdoor
+Targets: Saudi Arabia
+Comment: Sub group of APT34 according to Mandiant
+Link 1: https://www.symantec.com/connect/blogs/greenbug-cyberespionage-group-targeting-middle-east-possible-links-shamoon
+Link 2: https://researchcenter.paloaltonetworks.com/2017/07/unit42-oilrig-uses-ismdoor-variant-possibly-linked-greenbug-threat-group/
+Link 3: https://www.arbornetworks.com/blog/asert/greenbugs-dns-isms/
+Link 4: https://www.nccgroup.trust/us/about-us/newsroom-and-events/blog/2017/february/ism-rat/
+Link 5: http://www.clearskysec.com/ismagent/
+Link 6: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/greenbug-espionage-telco-south-asia
+
+### Iran:15
+Common Name: Magic Hound
+Other Name 1: Timberworm
+Other Name 2: MAGNALLIUM
+Other Name 3: Elfin
+Other Name 4: Refined Kitten
+Other Name 5: Holmium
+FireEye Name: APT33
+MITRE ATT&CK: G0064
+Operation 1: Stonedrill/ Shamoon2.0
+Toolset / Malware: Shamoon, POWERTON, Ruler, PUPYRAT, POSHC2 (.NET backdoor), TURNEDUP, AutoIt backdoor, Gpppassword, LaZagne, Quasar RAT, Remcos, SniffPass, DarkComet, AutoIt FTP tool, .NET FTP tool, PowerShell downloader (registry.ps1), POSHC2 backdoor, different keyloggers
+Targets: A threat actor used malware known as Shamoon 2.0 to exfiltrate and delete data from computers in the Saudi transportation sector. Commercial entities, Middle East, US, South Korea, DND focussed entities, Airlines, Airline suppliers.
+Comment: possibly associated with Rocket Kitten and Cobalt Gypsy, Sandcat, use Recruitment themes
+Link 1: http://researchcenter.paloaltonetworks.com/2017/02/unit42-magic-hound-campaign-attacks-saudi-targets/
+Link 2: https://securityintelligence.com/the-full-shamoon-how-the-devastating-malware-was-inserted-into-networks/
+Link 3: https://www.symantec.com/connect/blogs/shamoon-multi-staged-destructive-attacks-limited-specific-targets
+Link 4: https://www.fireeye.com/current-threats/annual-threat-report/mtrends.html
+Link 5: https://researchcenter.paloaltonetworks.com/2016/11/unit42-shamoon-2-return-disttrack-wiper/
+Link 6: https://webcache.googleusercontent.com/search?q=cache:Dicnr9-eKKYJ:https://securelist.com/files/2017/03/Report_Shamoon_StoneDrill_final.pdf+&cd=6&hl=en&ct=clnk&gl=ie
+Link 7: https://gallery.logrhythm.com/threat-intelligence-reports/shamoon-2-malware-analysis-logrhythm-labs-threat-intelligence-report.pdf
+Link 8: https://blog.trendmicro.com/trendlabs-security-intelligence/more-than-a-dozen-obfuscated-apt33-botnets-used-for-extreme-narrow-targeting/
+Link 9: https://www.fireeye.com/blog/threat-research/2018/12/overruled-containing-a-potentially-destructive-adversary.html
+Link 10: https://www.symantec.com/blogs/threat-intelligence/elfin-apt33-espionage
+Link 11: https://www.securityweek.com/iranian-hackers-caused-losses-hundreds-millions-report
+Link 12: https://go.recordedfuture.com/hubfs/reports/cta-2019-0626.pdf
+Link 13: https://www.wired.com/story/iran-apt33-industrial-control-systems/
+Link 14: https://blog.trendmicro.com/trendlabs-security-intelligence/more-than-a-dozen-obfuscated-apt33-botnets-used-for-extreme-narrow-targeting/
+Link 15: https://thehackernews.com/2022/12/iranian-hackers-strike-diamond-industry.html
+Link 16: https://www.microsoft.com/en-us/security/blog/2023/09/14/peach-sandstorm-password-spray-campaigns-enable-intelligence-collection-at-high-value-targets/
+Link 17: https://x.com/MsftSecIntel/status/1737895710169628824?s=20
+
+### Iran:16
+Common Name: Rocket Kitten
+Other Name 1: Flying Kitten
+Other Name 2: TEMP.Beanie
+Other Name 3: Saffron Rose
+Other Name 4: Ajax Security Team
+Crowdstrike: Rocket Kitten
+Cisco Name: Group 26
+MITRE ATT&CK: G0059
+Operation 1: Woolen Goldfish
+Operation 2: Thamar Reservoir
+Toolset / Malware: GHOLE / Core Impact, CWoolger, FireMalv, .NETWoolger, MPK, Open source tools, Puppy RAT, MagicHound.Leash (IRC Bot), PowGoop (Downloader.Covic)
+Targets: Saudi Arabia, Israel, US, Iran, high ranking defense officials, embassies of various target countries, notable Iran researchers, human rights activists, media and journalists, academic institutions and various scholars, including scientists in the fields of physics and nuclear sciences. It seeks out material related to diplomacy, defense, security, journalism, and human rights for espionage purposes.
+Link 1: https://www.trendmicro.com/vinfo/us/security/news/cyber-attacks/operation-woolen-goldfish-when-kittens-go-phishing
+Link 2: https://www.trendmicro.com/cloud-content/us/pdfs/security-intelligence/white-papers/wp-the-spy-kittens-are-back.pdf
+Link 3: http://www.clearskysec.com/thamar-reservoir/
+Link 4: https://citizenlab.org/2015/08/iran_two_factor_phishing/
+Link 5: https://blog.checkpoint.com/wp-content/uploads/2015/11/rocket-kitten-report.pdf
+Link 6: http://www.crowdstrike.com/blog/cat-scratch-fever-crowdstrike-tracks-newly-reported-iranian-actor-flying-kitten/
+Link 7: https://www.nccgroup.trust/uk/about-us/newsroom-and-events/blogs/2014/july/a-new-flying-kitten/
+Link 8: https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/rpt-operation-saffron-rose.pdf
+
+### Iran:17
+Common Name: ?
+Operation 1: Mermaid
+Targets: This threat actor is based in the Middle East (possibly Iran) and targets English- and Persian-language organizations. It is alleged to be the same group behind a compromise of the Danish Ministry of Foreign Affairs.
+Link 1: https://ti.360.com/upload/report/file/mryxdgkb20160707en.pdf
+
+### Iran:18
+Common Name: ITSecTeam
+MITRE ATT&CK: G0059
+Targets: One of the threat actors responsible for the denial of service attacks against U.S in 2012/2013. Three individuals associated with the group believed to be have been working on behalf of Iran's Islamic Revolutionary Guard Corps were indicted by the Justice Department in 2016.
+Link 1: http://pastebin.com/mCHia4W5
+Link 2: http://www.nytimes.com/2013/01/09/technology/online-banking-attacks-were-work-of-iran-us-officials-say.html
+Link 3: https://www.washingtonpost.com/world/national-security/iran-blamed-for-cyberattacks/2012/09/21/afbe2be4-0412-11e2-9b24-ff730c7f6312_story.html
+
+### Iran:19
+Common Name: MuddyWater
+Other Name 1: TEMP.Zagros
+Other Name 2: Seedworm
+Other Name 3: Cobalt Ulster
+Other Name 4: SectorD02
+Other Name 5: MERCURY
+Other Name 6: Muddy Water,DarkBit
+Other Name 7: Mango Sandstorm,Boggy Serpens,ATK51
+Crowdstrike: Static Kitten,Yellow nix,POWERSTATS,NTSTATS
+MITRE ATT&CK: G0069
+Operation 1: BlackWater
+Operation 2: Operation Quicksand
+Toolset / Malware: POWERSTATS, PoweMuddy, LaZagne, Crackmapexec, ScreenConnect, MoriAgent, Pudpoul, Thanos Ransomware, PowGoop, Covicli,DarkBit,MuddyRot
+Targets: Israel,Academic Sector,individuals in Asia and the Middle East, government and defense entities in Central and Southwest Asia
+Comment: Struggle with Kaspersky, relates to UNC3313
+Link 1: https://researchcenter.paloaltonetworks.com/2017/11/unit42-muddying-the-water-targeted-attacks-in-the-middle-east/
+Link 2: https://sec0wn.blogspot.co.il/2018/03/a-quick-dip-into-muddywaters-recent.html
+Link 3: https://blog.trendmicro.com/trendlabs-security-intelligence/campaign-possibly-connected-muddywater-surfaces-middle-east-central-asia/
+Link 4: https://www.fireeye.com/blog/threat-research/2018/03/iranian-threat-group-updates-ttps-in-spear-phishing-campaign.html
+Link 5: https://www.symantec.com/blogs/threat-intelligence/seedworm-espionage-group
+Link 6: https://www.clearskysec.com/wp-content/uploads/2018/11/MuddyWater-Operations-in-Lebanon-and-Oman.pdf
+Link 7: https://sec0wn.blogspot.com/2018/02/burping-on-muddywater.html
+Link 8: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+Link 9: https://threatrecon.nshc.net/2019/03/07/sectord02-powershell-backdoor-analysis/
+Link 10: https://blog.talosintelligence.com/2019/05/recent-muddywater-associated-blackwater.html
+Link 11: https://blog.trendmicro.com/trendlabs-security-intelligence/muddywater-resurfaces-uses-multi-stage-backdoor-powerstats-v3-and-new-post-exploitation-tools/
+Link 12: https://documents.trendmicro.com/assets/white_papers/wp_new_muddywater_findings_uncovered.pdf
+Link 13: https://www.clearskysec.com/wp-content/uploads/2019/06/Clearsky-Iranian-APT-group-%E2%80%98MuddyWater%E2%80%99-Adds-Exploits-to-Their-Arsenal.pdf
+Link 14: https://securelist.com/muddywaters-arsenal/90659/
+Link 15: https://www.prevailion.com/summer-mirage-2/
+Link 16: https://www.secureworks.com/blog/business-as-usual-for-iranian-operations-despite-increased-tensions
+Link 17: https://www.bleepingcomputer.com/news/security/microsoft-iranian-hackers-actively-exploiting-windows-zerologon-flaw/
+Link 18: https://www.clearskysec.com/wp-content/uploads/2020/10/Operation-Quicksand.pdf
+Link 19: https://www.telsy.com/operation-space-race-reaching-the-stars-through-professional-social-networks/
+Link 20: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/seedworm-apt-iran-middle-east
+Link 21: https://www.anomali.com/blog/probable-iranian-cyber-actors-static-kitten-conducting-cyberespionage-campaign-targeting-uae-and-kuwait-government-agencies
+Link 22: https://www.clearskysec.com/operation-quicksand/
+Link 23: https://www.cybercom.mil/Media/News/Article/2897570/iranian-intel-cyber-suite-of-malware-uses-open-source-tools/
+Link 24: https://www.picussecurity.com/resource/blog/ttp-ioc-used-by-muddywater-apt-group-attacks
+Link 25: https://www.cisa.gov/uscert/ncas/alerts/aa22-055a
+Link 26: https://www.microsoft.com/security/blog/2022/08/25/mercury-leveraging-log4j-2-vulnerabilities-in-unpatched-systems-to-target-israeli-organizations/
+Link 27: https://www.group-ib.com/blog/muddywater-infrastructure/
+Link 28: https://www.microsoft.com/en-us/security/blog/2023/04/07/mercury-and-dev-1084-destructive-attack-on-hybrid-environment/
+Link 29: https://www.deepinstinct.com/blog/muddywater-en-able-spear-phishing-with-new-ttps
+Link 30: https://www.proofpoint.com/us/blog/threat-insight/security-brief-ta450-uses-embedded-links-pdf-attachments-latest-campaign
+Link 31: https://therecord.media/iran-muddywater-hackers-target-israel-new-malware
+
+### Iran:20
+Common Name: Silent Librarian
+Other Name 1: Mabna Institute
+Other Name 2: TA407
+Other Name 3: Cobalt Dickens
+Other Name 4: Yellow Nabu
+Other Name 5: SCHOLAR KITTEN
+MITRE ATT&CK: G0122
+Targets: 144 universities in the United States, 176 foreign universities in 21 countries, five federal and state government agencies in the United States, 36 private companies in the United States, 11 foreign private companies, and two international non-governmental organizations
+Link 1: https://www.fbi.gov/wanted/cyber/iranian-mabna-hackers
+Link 2: https://info.phishlabs.com/blog/silent-librarian-more-to-the-story-of-the-iranian-mabna-institute-indictment
+Link 3: https://twitter.com/ClearskySec/status/977899578346430464
+Link 4: https://www.secureworks.com/blog/back-to-school-cobalt-dickens-targets-universities
+Link 5: https://www.proofpoint.com/us/threat-insight/post/seems-phishy-back-school-lures-target-university-students-and-staff
+Link 6: https://www.secureworks.com/blog/cobalt-dickens-goes-back-to-school-again
+Link 7: https://www.bleepingcomputer.com/news/security/iranian-hackers-create-credible-phishing-to-steal-library-access/
+Link 8: https://www.secureworks.com/research/threat-profiles/cobalt-dickens
+Link 9: https://blog.malwarebytes.com/malwarebytes-news/2020/10/silent-librarian-apt-phishing-attack/
+Link 10: https://blog.malwarebytes.com/cybercrime/2020/10/fake-covid-19-survey-hides-ransomware-in-canadian-university-attack/
+
+### Iran:21
+Common Name: DarkHydrus
+MITRE ATT&CK: G0079
+Toolset / Malware: RogueRobin
+Link 1: https://researchcenter.paloaltonetworks.com/2018/07/unit42-new-threat-actor-group-darkhydrus-targets-middle-east-government/
+Link 2: https://docs.google.com/document/d/1oYX3uN6KxIX_StzTH0s0yFNNoHDnV8VgmVqU5WoeErc/edit#heading=h.ez428aw98bca
+
+### Iran:22
+Common Name: Domestic Kitten
+Crowdstrike: Domestic Kitten
+Link 1: https://research.checkpoint.com/domestic-kitten-an-iranian-surveillance-operation/
+Link 2: https://research.checkpoint.com/2021/domestic-kitten-an-inside-look-at-the-iranian-surveillance-operations/
+
+### Iran:23
+Common Name: Flash Kitten
+Other Name 1: Raspite
+Other Name 2: Leafminer
+Crowdstrike: Flash Kitten
+MITRE ATT&CK: G0077
+Toolset / Malware: Sorgu, guester / Trojan.Imecab
+Targets: MENA Region
+Comment: long-running SWC campaigns from December 2016 until public disclosure in July 2018
+Link 1: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+Link 2: https://www.symantec.com/blogs/threat-intelligence/leafminer-espionage-middle-east
+Link 3: https://www.dragos.com/blog/20180802Raspite.html
+
+### Iran:24
+Common Name: Gold lowell
+Other Name 1: Boss Spider
+Toolset / Malware: SamSam
+Comment: Criminal
+Link 1: https://www.secureworks.com/research/samsam-ransomware-campaigns
+Link 2: https://www.crowdstrike.com/blog/an-in-depth-analysis-of-samsam-ransomware-and-boss-spider/
+Link 3: https://www.justice.gov/opa/pr/two-iranian-men-indicted-deploying-ransomware-extort-hospitals-municipalities-and-public
+Link 4: https://garwarner.blogspot.com/2018/11/two-iranian-hackers-charged-with-6.html
+
+### Iran:25
+Common Name: Iridium
+Operation 1: Australian Parliament Hack
+Operation 2: Citrix Hack
+Toolset / Malware: China Chopper / Ckife Webshells, LazyCat, reGeorge
+Comment: NOTHING CONFIRMED YET, Resecurity page, original source, is 404
+Link 1: https://resecurity.com/blog/parliament_races/
+Link 2: https://www.scmagazine.com/home/security-news/apts-cyberespionage/iridium-cyberespionage-gang-behind-aussie-parliament-attacks/
+Link 3: https://www.zdnet.com/article/citrix-discloses-security-breach-of-internal-network/
+Link 4: https://www.forbes.com/sites/kateoflahertyuk/2019/03/15/who-is-resecurity-the-firm-that-named-the-iranian-group-allegedly-behind-the-citrix-hack/
+Link 5: https://www.wsj.com/articles/iran-blamed-for-cyberattack-on-australias-parliament-11550736796
+
+### Iran:26
+Common Name: DNSpionage
+Other Name 1: Oilrig
+Other Name 2: COBALT EDGEWATER
+
+### Iran:27
+Common Name: Tortoiseshell
+Other Name 1: FunRun RAT, Liderc
+Other Name 2: CURIUM,Tortoise Shell
+Other Name 3: DEV-0228
+UNC1549
+Other Name 4: Crimson Sandstorm
+Smoke Sandstorm
+Other Name 5: Cuboid Sandstorm
+Other Name 6: Yellow Liderc
+Other Name 7: TA456
+FireEye Name: APT35
+Crowdstrike: ImperialKitten, Imperial Kitten
+MITRE ATT&CK: G1012
+Toolset / Malware: Backdoor.Syskit,  Poison Frog, Infostealer/Sha.exe/Sha432.exe, Infostealer/stereoversioncontrol.exe, get-logon-history.ps1, FunRun RAT, Liderc,MINIBUS, MINIBIKE
+Targets: IT providers in Saudi Arabia, Aerospace & Defense (Israel, UAE)
+Comment: Inconclusive link to OilRig/APT34
+Link 1: https://www.symantec.com/blogs/threat-intelligence/tortoiseshell-apt-supply-chain
+Link 2: https://www.cyberscoop.com/saudi-arabia-hackers-it-providers-symantec/
+Link 3: https://blog.talosintelligence.com/2019/09/tortoiseshell-fake-veterans.html
+Link 4: https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/yellow-liderc-ships-its-scripts-delivers-imaploader-malware.html
+Link 5: https://www.crowdstrike.com/blog/imperial-kitten-deploys-novel-malware-families/
+Link 6: https://www.mandiant.com/resources/blog/suspected-iranian-unc1549-targets-israel-middle-east
+
+### Iran:28
+Common Name: ?
+Operation 1: Bapco Attack
+Toolset / Malware: Zerocleare, DUSTMAN
+Targets: Oil companies in the middle east
+Link 1: https://www.ibm.com/downloads/cas/OAJ4VZNJ?_ga=2.162718588.1703640646.1575470035-355468858.1568634484&cm_mc_uid=62832336079115590460108&cm_mc_sid_50200000=12616311575470030712
+Link 2: https://www.wired.com/story/iran-soleimani-cyberattack-hackers/
+
+### Iran:29
+Common Name: Fox Kitten
+Other Name 1: Parisite
+Other Name 2: Pioneer Kitten
+Other Name 3: Pay2key
+Other Name 4: UNC757
+Operation 1: Pay2Key
+Toolset / Malware: SSHNET, Juicy Potato, Port, STSRCHECK, LPManager, Invoke-SMBClient, Invoke-SMBEnum, Invoke-SMBExec, Invoke-TheHash, Invoke-WMIExec, SOCKET-Based Backdoor, Ngrok, Pay2Key ransomware, FRPC, Ngrok
+Targets: IT, Telecommunication, Oil and Gas, Aviation, Government, and Security sectors around the world.
+Comment: Overlaps with APT33, APT34 and Chafer
+Link 1: https://www.clearskysec.com/fox-kitten/
+https://www.clearskysec.com/pay2kitten/
+Link 2: https://dragos.com/blog/industry-news/the-state-of-threats-to-electric-entities-in-north-america/
+Link 3: https://www.crowdstrike.com/blog/who-is-pioneer-kitten/ <https://www.crowdstrike.com/blog/who-is-pioneer-kitten/?utm_content=sprout&utm_medium=soc&utm_source=twitter>
+Link 4: https://us-cert.cisa.gov/ncas/alerts/aa20-259a
+
+### Iran:30
+Common Name: Tracer KItten
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2020OverWatchNowheretoHide.pdf
+
+### Iran:31
+Common Name: Agrius
+Other Name 1: BlackShadow
+Other Name 2: Deadwood
+Other Name 3: SharpBoys
+Other Name 4: AMERICIUM
+Other Name 5: Pink Sandstorm
+Other Name 6: DEV-0227
+Other Name 7: Agoniznig Serpens
+Toolset / Malware: Deadwood, Detbosit, IPSecHelper, Apstole
+Targets: Finance, Hosting, Telecomminication, Israeli people, Academic Sector
+Modus Operandi: Influence Operations, Ransomware
+Link 1: https://assets.sentinelone.com/sentinellabs/evol-agrius
+Link 2: https://www.sentinelone.com/labs/new-version-of-apostle-ransomware-reemerges-in-targeted-attack-on-higher-education/
+Link 3: https://www.welivesecurity.com/2022/12/07/fantasy-new-agrius-wiper-supply-chain-attack/
+Link 4: https://research.checkpoint.com/2023/agrius-deploys-moneybird-in-targeted-attacks-against-israeli-organizations/
+Link 5: https://unit42.paloaltonetworks.com/agonizing-serpens-targets-israeli-tech-higher-ed-sectors/
+
+### Iran:32
+Common Name: MalKamak
+Operation 1: Operation GhostShell
+Toolset / Malware: ShellClient
+Link 1: https://www.cybereason.com/blog/operation-ghostshell-novel-rat-targets-global-aerospace-and-telecoms-firms
+
+### Iran:33
+Common Name: Nemesis Kitten
+Other Name 1: Charming Kitten
+Other Name 2: DireFate
+Crowdstrike: Nemesis Kitten
+Toolset / Malware: FRP, Plink, Bitlocker, Shredder (wiper)
+Targets: Oil and Gas, Manufacturing, Media, Telecommunications, Government
+Link 1: https://www.cisa.gov/uscert/ncas/alerts/aa21-321a
+Link 2: https://therecord.media/iranian-hackers-behind-cox-media-group-ransomware-attack/
+
+### Iran:34
+Common Name: UNC3313
+Toolset / Malware: GRAMDOOR, STARWHALE
+Comment: Relates to MuddyWater
+Link 1: https://www.mandiant.com/resources/telegram-malware-iranian-espionage
+
+### Iran:35
+Common Name: DEV-0343
+Targets: US & Israeli defense technology companies, Persian Gulf ports of entry, or global maritime transportation companies
+Link 1: https://www.microsoft.com/security/blog/2021/10/11/iran-linked-dev-0343-targeting-defense-gis-and-maritime-sectors/
+
+### Iran:36
+Common Name: APT42
+Targets: Western think tanks, researchers, journalists, current Western government officials, former Iranian government officials, and the Iranian diaspora abroad
+Modus Operandi: Credential harvesting and Android malware
+Comment: Subordinate to IRGC-IO, links/overlap to TA453, Yellow Garuda, ITG18, Phosphorus, Charming Kitten
+Link 1: https://www.mandiant.com/sites/default/files/2022-09/apt42-report-mandiant.pdf
+
+### Iran:37
+Common Name: HomeLand Justice
+Link 1: https://www.cisa.gov/uscert/ncas/alerts/aa22-264a
+
+### Iran:38
+Common Name: Magic KITTEN
+Other Name 1: Black Magic,Emennet Pasargad
+Other Name 2: Holy Souls,ViceLeaker
+Other Name 3: NEPTUNIUM,Cotton Sandstorm
+Other Name 4: Vice Leaker,kalin3t
+Other Name 5: Eeleyanet Gostar,EeleyanetGostar,Net Peygard Samavat
+Other Name 6: Hackers of Savior,Deus
+Other Name 7: Group 42, VOYEUR
+Crowdstrike: HAYWIRE KITTEN
+Targets: In January 2015, the German news outlet Der Spiegel released previously unpublished documents on cyber espionage conducted by American intelligence agencies.50 One of them revealed an NSA tactic labeled “fourth party collection,” which is the practice of breaking into the command and control infrastructure of foreign-state-sponsored hackers to look over their shoulders. The presentation describes a real-life example of acquiring intelligence and stealing victims from a group code-named VOYEUR by the NSA, otherwise known as Magic Kitten.
+
+Magic Kitten appears to be among the oldest and most elaborate threat actors originating in Iran. It is also distinct from other groups because of its apparent relationship with the Iranian Ministry of Intelligence rather than the IRGC. However, Magic Kitten’s activities mirror those of other groups, with the primary targets being Iranians inside Iran and Tehran’s regional rivals. The earliest observed samples of Magic Kitten’s custom malware agent dates to 2007, well before other known malware apparently originated, and the threat actor continues to be active.
+Link 1: https://www.cisa.gov/uscert/ncas/current-activity/2022/01/27/fbi-releases-pin-iranian-cyber-group-emennet-pasargad
+Link 2: https://securelist.com/fanning-the-flames-viceleaker-operation/90877/
+Link 3: https://irancybernews.org/magic-kitten-the-oldest-kitten/
+Link 4: https://www.microsoft.com/en-us/security/business/security-insider/threat-briefs/iran-response-for-charlie-hebdo-attacks/ <https://www.google.com/url?q=https://www.microsoft.com/en-us/security/business/security-insider/threat-briefs/iran-response-for-charlie-hebdo-attacks/&sa=D&source=editors&ust=1689053536695546&usg=AOvVaw1AHaL95aJPmUdYIlW2FJXX>
+Link 5: https://blogs.microsoft.com/on-the-issues/2024/10/23/as-the-u-s-election-nears-russia-iran-and-china-step-up-influence-efforts/
+
+### Iran:39
+Common Name: Predatory Sparrow
+Other Name 1: Gonjeshke Darande
+Other Name 2: گنجشک درنده
+Other Name 3: GonjeshkDarand
+Other Name 4: Gonjeshk Darand
+Other Name 5: Indra
+Link 1: https://malpedia.caad.fkie.fraunhofer.de/actor/predatory_sparrow
+
+### Iran:40
+Common Name: Bohrium
+Other Name 1: DEV-0056
+Other Name 2: Smoke Sandstorm
+Link 1: https://securityaffairs.com/132002/apt/microsoft-seized-bohrium-apt-domains.html
+
+### Iran:41
+Common Name: Vengeful Kitten
+Other Name 1: Moses Staff
+Other Name 2: Mosesstaff
+Other Name 3: Abraham's Ax
+Other Name 4: abrahams-ax
+Other Name 5: تبر ابراهیم
+Other Name 6: DEV-0500
+Other Name 7: Marigold Sandstorm
+MITRE ATT&CK: G1009
+Link 1: https://www.cybereason.com/blog/research/strifewater-rat-iranian-apt-moses-staff-adds-new-trojan-to-ransomware-operations

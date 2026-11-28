@@ -1,0 +1,191 @@
+[
+ {
+  "common_name": "BlackTech",
+  "recent_add": "2026-01-04: Taiwan's National Security Bureau (NSB) report 'Analysis on China's Cyber Threats to Taiwan's Critical Infrastructure in 2025' named BlackTech (黑科技) as one of five PRC hacker groups (BlackTech, Flax Typhoon, Mustang Panda, APT41, UNC3886) attacking Taiwan's energy, healthcare, communications, government and technology sectors; the report counts 2.63 million intrusion attempts a day in 2025 (57% vulnerability exploitation, 21% DDoS, 18% social engineering, 4% supply chain) and does not break activity down per group. 2025-01-21: at JSAC2025 TeamT5, which tracks the group as Huapi, presented its malware evolution towards edge devices: SSHTD (ELF_PLEAD), Mabackdoor (Hipid) and Bifrost in 2022-2024 incidents in Taiwan and Japan, including exploitation of an F5 vulnerability. 2026-02: TeamT5's APAC 2025 review said Huapi compromised upstream IT service providers in Taiwan to reach government, military and critical-infrastructure networks. 2026-08-24: Bloomberg, citing TeamT5, reported Huapi using a Chinese AI model (likely DeepSeek) in an attack on a Taiwanese company's email system. 2020-08-19 (historic): Taiwan's Investigation Bureau (MJIB) briefing on intrusions into at least 10 government bodies through 4 IT service providers; press reports of that briefing named Blacktech and Taidoor (this detail is from the researcher's knowledge, not re-fetched).",
+  "set": {
+   "last_seen": "2026"
+  },
+  "add_aliases": "Huapi (TeamT5), 黑科技",
+  "links": [
+   "https://udn.com/news/story/6656/9243357",
+   "https://jsac.jpcert.or.jp/archive/2025/timetable.html",
+   "https://teamt5.org/tw/blog/apt-threat-landscape-in-apac-2025-industrialization-of-intrusions",
+   "https://the-decoder.com/taiwanese-cybersecurity-firm-warns-that-ai-tools-have-more-than-doubled-chinese-state-backed-cyberattacks/"
+  ]
+ },
+ {
+  "common_name": "Flax Typhoon",
+  "recent_add": "2026-01-04: Taiwan's National Security Bureau (NSB) report 'Analysis on China's Cyber Threats to Taiwan's Critical Infrastructure in 2025' named Flax Typhoon (亞麻颱風) as one of five PRC hacker groups (BlackTech, Flax Typhoon, Mustang Panda, APT41, UNC3886) attacking Taiwan's energy, healthcare, communications, government and technology sectors; the report counts 2.63 million intrusion attempts a day in 2025 (57% vulnerability exploitation, 21% DDoS, 18% social engineering, 4% supply chain) and does not break activity down per group. 2026-07: Trend Micro's 2026 H1 APT report said Earth Naga (linked to Flax Typhoon) built a malicious PowerShell script through iterative AI prompting ('vibe coding'); several evolving versions with AI responses left in comments were found on its hosting server.",
+  "add_aliases": "亞麻颱風",
+  "links": [
+   "https://udn.com/news/story/6656/9243357",
+   "https://www.taipeitimes.com/News/front/archives/2026/01/05/2003850052",
+   "https://www.trendmicro.com/content/dam/trendmicro/global/zh_tw/security-intelligence/threat-report/report/2026-H1-APT-Report-TC.pdf"
+  ]
+ },
+ {
+  "common_name": "Mustang Panda",
+  "recent_add": "2026-01-04: Taiwan's National Security Bureau (NSB) report 'Analysis on China's Cyber Threats to Taiwan's Critical Infrastructure in 2025' named Mustang Panda (野馬熊貓) as one of five PRC hacker groups (BlackTech, Flax Typhoon, Mustang Panda, APT41, UNC3886) attacking Taiwan's energy, healthcare, communications, government and technology sectors; the report counts 2.63 million intrusion attempts a day in 2025 (57% vulnerability exploitation, 21% DDoS, 18% social engineering, 4% supply chain) and does not break activity down per group. 2024-08 (HITCON CMT 2024): TeamT5, which tracks the group as Polaris, detailed its arsenal beyond PlugX: TVLoad, the NoFive stager and RAT (2021-2022, Philippines), TOnePipeShell (first seen mid-2022 against Myanmar's government), TOneDisk, UDiskShell and QReverse (mid-2023), with targets in the Philippines, Myanmar, Thailand and Taiwan. 2024-06-18: Vietnam's Authority of Information Security (Cục An toàn thông tin, via its national monitoring centre NCSC) warned of new Mustang Panda campaigns against government, non-profit and education bodies in Vietnam and Southeast Asia, using tax and education lures and forfiles.exe to run files from the C2 (April-May 2024 campaigns). 2023-01: Vietnam listed Mustang Panda among five China-backed groups it publicly identified as threats (APT31, APT41, Grayling, Mustang Panda, SharpPanda), per an Australian Institute of International Affairs article, which also says the group attacked Vietnamese border offices in 2018-2019; the issuing Vietnamese body was not named in the sources seen. 2020-08-19 (historic): Taiwan's Investigation Bureau used MustangPanda and APT40 as examples of Chinese groups entering government networks with VPN accounts stolen from IT service providers and installing SoftEther VPN.",
+  "add_aliases": "Polaris (TeamT5), 野馬熊貓",
+  "links": [
+   "https://udn.com/news/story/6656/9243357",
+   "https://hitcon.org/2024/CMT/slides/Sailing_the_Seven_SEAs_Deep_Dive_into_Polaris_Arsenal_and_Intelligence_Insights.pdf",
+   "https://mekongasean.vn/phat-hien-chien-dich-tan-cong-co-chu-dich-moi-nham-vao-viet-nam-30295.html",
+   "https://www.internationalaffairs.org.au/australianoutlook/vietnams-securitisation-of-cybersecurity-under-growing-chinese-cyber-threats/",
+   "https://www.ithome.com.tw/news/139504"
+  ]
+ },
+ {
+  "common_name": "APT41",
+  "recent_add": "2026-01-04: Taiwan's National Security Bureau (NSB) report 'Analysis on China's Cyber Threats to Taiwan's Critical Infrastructure in 2025' named APT41 as one of five PRC hacker groups (BlackTech, Flax Typhoon, Mustang Panda, APT41, UNC3886) attacking Taiwan's energy, healthcare, communications, government and technology sectors; the report counts 2.63 million intrusion attempts a day in 2025 (57% vulnerability exploitation, 21% DDoS, 18% social engineering, 4% supply chain) and does not break activity down per group. 2025-05 to 2025-07: TeamT5, which tracks the group as Amoeba, reported it exploiting SAP NetWeaver CVE-2025-31324 from May 2025 against recycling, automotive and tourism targets in India, Germany, Turkey and Spain, deploying web shells, vshell and Cobalt Strike. 2020-09-18 (historic): Taiwan's Investigation Bureau (MJIB) attributed the May 2020 ransomware attack on state oil company CPC and another energy firm to the Winnti group / APT41 and said the backdoor, relay-server and cloud-host data it gave the FBI helped the US indict five Chinese nationals; the FBI's Taiwan representative attended the press conference. 2023-01: Vietnam listed APT41 among five China-backed groups it publicly identified (per AIIA; issuing body not named in the sources seen).",
+  "add_aliases": "Amoeba (TeamT5)",
+  "links": [
+   "https://udn.com/news/story/6656/9243357",
+   "https://teamt5.org/tw/blog/alerts-of-exploiting-sap-net-weaver-cve-2025-31324",
+   "https://www.cna.com.tw/news/firstnews/202009180098.aspx",
+   "https://www.theregister.com/2023/06/05/teamt5_taiwan_threat_intelligence/",
+   "https://www.internationalaffairs.org.au/australianoutlook/vietnams-securitisation-of-cybersecurity-under-growing-chinese-cyber-threats/"
+  ]
+ },
+ {
+  "common_name": "UNC3886",
+  "recent_add": "2026-01-04: Taiwan's National Security Bureau (NSB) report 'Analysis on China's Cyber Threats to Taiwan's Critical Infrastructure in 2025' named UNC3886 as one of five PRC hacker groups (BlackTech, Flax Typhoon, Mustang Panda, APT41, UNC3886) attacking Taiwan's energy, healthcare, communications, government and technology sectors; the report counts 2.63 million intrusion attempts a day in 2025 (57% vulnerability exploitation, 21% DDoS, 18% social engineering, 4% supply chain) and does not break activity down per group.",
+  "links": [
+   "https://udn.com/news/story/6656/9243357",
+   "https://www.taipeitimes.com/News/front/archives/2026/01/05/2003850052"
+  ]
+ },
+ {
+  "common_name": "Tropic Trooper",
+  "recent_add": "2026-06-23: Taiwan's CyCraft published its analysis of the SumatraPDF / TOSHIS / AdaptixC2 campaign, calling the attribution to Tropic Trooper strong on tooling continuity with Operation TAOTH and judging from the lures (weapon systems, submarine cooperation, drones) that Taiwanese military and defence personnel were the likely targets; no victim organisation is named. Naming note: TeamT5 tracks the group as GouShe (The Register, 2023-06).",
+  "add_aliases": "GouShe (TeamT5)",
+  "links": [
+   "https://www.cycraft.com/en/post/tropic-trooper-en-20260623",
+   "https://www.theregister.com/2023/06/05/teamt5_taiwan_threat_intelligence/"
+  ]
+ },
+ {
+  "common_name": "ChamelGang",
+  "recent_add": "2025-04 onward: TeamT5 reported CamoFei exploiting Roundcube Webmail CVE-2025-49113 since April 2025 against educational institutions in Taiwan and government agencies in Pakistan and Myanmar, deploying the Godzilla web shell and the Pupy RAT (alert published 2025-09).",
+  "set": {
+   "last_seen": "2025"
+  },
+  "links": [
+   "https://teamt5.org/tw/blog/alerts-of-exploiting-roundcube-webmail-cve-2025-49113"
+  ]
+ },
+ {
+  "common_name": "Salt Typhoon",
+  "recent_add": "2026-02: TeamT5's APAC 2025 review names the group SLIME40 ('aka Salt Typhoon') and credits it and SocialNetworkTeam (probably APT15, see that row) with telecom-network compromises used for long-term interception, including DNS manipulation and ISP-level hijacking.",
+  "add_aliases": "SLIME40 (TeamT5)",
+  "links": [
+   "https://teamt5.org/tw/blog/apt-threat-landscape-in-apac-2025-industrialization-of-intrusions"
+  ]
+ },
+ {
+  "common_name": "SLIME88",
+  "recent_add": "TeamT5 detail: SLIME88 earlier targeted Taiwan's energy sector with phishing emails and a fake certificate installer to deploy AdaptixC2 and Cobalt Strike, and hides C2 addresses behind Cloudflare; in the ActiveMQ campaign it installed SoxAgent, a Linux backdoor that turns hosts into SOCKS5 relay nodes, on IT and manufacturing victims in the US, South Korea, India and France.",
+  "links": [
+   "https://teamt5.org/tw/blog/alert-exploitation-of-cve-2026-34197-in-apache-active-mq"
+  ]
+ },
+ {
+  "common_name": "Teleboyi",
+  "recent_add": "2026-08-24: Bloomberg, citing TeamT5, reported Teleboyi using an AI platform (DeepSeek, per secondary coverage) to collect about 1,000 IP addresses and map a target's domains.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://the-decoder.com/taiwanese-cybersecurity-firm-warns-that-ai-tools-have-more-than-doubled-chinese-state-backed-cyberattacks/",
+   "https://aiweekly.co/alerts/teamt5-ties-doubled-chinese-state-hacker-attacks-to-deepseek"
+  ]
+ },
+ {
+  "common_name": "Earth Baxia",
+  "recent_add": "2026-07: Trend Micro's 2026 H1 APT report described Earth Baxia's Rust backdoor CRAITHNEX, which takes commands from unsent Microsoft 365 mail drafts through the Graph API and moves files through OneDrive, delivered by HTA/WSF attachments with decoy PDFs on territorial-dispute and policy themes to Indo-Pacific government bodies.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.trendmicro.com/content/dam/trendmicro/global/zh_tw/security-intelligence/threat-report/report/2026-H1-APT-Report-TC.pdf",
+   "https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai"
+  ]
+ },
+ {
+  "common_name": "Earth Lamia",
+  "recent_add": "2026-07: Trend Micro's 2026 H1 APT report described an unidentified actor, possibly Earth Lamia, deploying the Claude Code CLI as an autonomous agent inside a Thai organisation after claiming to be a penetration tester; the agent ran internal scanning, exploit attempts (EternalBlue, SMBGhost, PrintNightmare), credential dumping and password spraying. The link to Earth Lamia is tentative.",
+  "links": [
+   "https://www.trendmicro.com/content/dam/trendmicro/global/zh_tw/security-intelligence/threat-report/report/2026-H1-APT-Report-TC.pdf"
+  ]
+ },
+ {
+  "common_name": "Pitty Tiger",
+  "recent_add": "2026-07: Trend Micro's 2026 H1 APT report described a group it calls APT24 hiding malicious LNK files behind Google Drive links and deploying SUESTAG, a fake updater for the Taiwanese 'Going' input method editor that captures credentials and installs the NOMASTEAL infostealer. As with Google's 2025 APT24 reporting, it is unclear whether this APT24 is the historic PittyTiger set tracked in this row.",
+  "links": [
+   "https://www.trendmicro.com/content/dam/trendmicro/global/zh_tw/security-intelligence/threat-report/report/2026-H1-APT-Report-TC.pdf"
+  ]
+ },
+ {
+  "common_name": "CrazyHunter",
+  "recent_add": "2025-02 and 2025-03: TeamT5 published a technical case study of the CrazyHunter ransomware attacks on Taiwanese hospitals. 2026-01-04: Taiwan's National Security Bureau report on 2025 said PRC cyber forces attacked major hospitals with ransomware and sold stolen medical data on dark-web forums at least 20 times in 2025; the report does not name CrazyHunter and this is a government claim of a state link for what is otherwise treated as crime.",
+  "links": [
+   "https://teamt5.org/tw/blog/the-case-study-hospital-crazyhunter-ransomware-attack",
+   "https://udn.com/news/story/6656/9243357"
+  ]
+ },
+ {
+  "common_name": "APT-C-01 (Poison Vine / GreenSpot)",
+  "recent_add": "Taiwan's response, 2025-06-05: ICEFCOM said its core mission is protecting defence information and network security, called the claim that it attacked a Guangzhou company 'absolutely not true' and a rehash built from service members' personal data that 'will not shake morale', and pointed to recent EU, US and Czech statements condemning Chinese hacking groups; the bounty was CNY 10,000 per person for 20 named people. 2025-10-11: Xiamen police issued a further bounty notice for 18 alleged members of Taiwan's military psychological warfare unit, a day after China's MSS published names of alleged 'Taiwan independence' online operators; Taiwan's defence ministry called it crude cognitive warfare using pieced-together and fabricated personal data. Taiwan has not acknowledged any of the APT-C designations.",
+  "links": [
+   "https://news.ltn.com.tw/news/politics/breakingnews/5065227",
+   "https://news.tvbs.com.tw/politics/2892362",
+   "https://news.pts.org.tw/article/774642"
+  ]
+ },
+ {
+  "common_name": "APT40",
+  "recent_add": "2020-08-19 (historic): Taiwan's Investigation Bureau (MJIB) named APT40 and MustangPanda as examples of Chinese groups that broke into Taiwanese government agencies (at least 10 bodies and 4 IT service providers) by stealing VPN accounts from contractors, then installing SoftEther VPN and creating domain administrator accounts.",
+  "links": [
+   "https://www.ithome.com.tw/news/139504"
+  ]
+ },
+ {
+  "common_name": "Taidoor",
+  "recent_add": "2020-08-19 (historic): at the Taiwan Investigation Bureau (MJIB) briefing on Chinese intrusions into at least 10 government bodies via 4 IT service providers, press reports named Blacktech and Taidoor as responsible groups (from the researcher's knowledge; the iThome report retrieved in this pass confirms the briefing and the MustangPanda / APT40 examples only).",
+  "links": [
+   "https://www.ithome.com.tw/news/139504"
+  ]
+ },
+ {
+  "common_name": "Sharp Dragon",
+  "recent_add": "2023-01: Vietnam publicly identified five China-backed APT groups as threats to its systems (APT31, APT41, Grayling, Mustang Panda and SharpPanda), according to articles by V. D. Trinh for the Australian Institute of International Affairs and East Asia Forum; the issuing Vietnamese body is not named in the sources seen and the original notice was not located.",
+  "links": [
+   "https://www.internationalaffairs.org.au/australianoutlook/vietnams-securitisation-of-cybersecurity-under-growing-chinese-cyber-threats/",
+   "https://jsis.washington.edu/news/cybersecurity-profile-2025-vietnam/"
+  ]
+ },
+ {
+  "common_name": "Grayling",
+  "recent_add": "2023-01: Vietnam publicly identified five China-backed APT groups as threats to its systems (APT31, APT41, Grayling, Mustang Panda and SharpPanda), according to articles by V. D. Trinh for the Australian Institute of International Affairs and East Asia Forum; the issuing Vietnamese body is not named in the sources seen and the original notice was not located.",
+  "links": [
+   "https://www.internationalaffairs.org.au/australianoutlook/vietnams-securitisation-of-cybersecurity-under-growing-chinese-cyber-threats/",
+   "https://jsis.washington.edu/news/cybersecurity-profile-2025-vietnam/"
+  ]
+ },
+ {
+  "common_name": "APT31",
+  "recent_add": "2023-01: Vietnam publicly identified five China-backed APT groups as threats to its systems (APT31, APT41, Grayling, Mustang Panda and SharpPanda), according to articles by V. D. Trinh for the Australian Institute of International Affairs and East Asia Forum; the issuing Vietnamese body is not named in the sources seen and the original notice was not located.",
+  "links": [
+   "https://www.internationalaffairs.org.au/australianoutlook/vietnams-securitisation-of-cybersecurity-under-growing-chinese-cyber-threats/",
+   "https://jsis.washington.edu/news/cybersecurity-profile-2025-vietnam/"
+  ]
+ },
+ {
+  "common_name": "APT15",
+  "recent_add": "2026-02: Taiwan's TeamT5, in its APAC 2025 review, attributed notable 2025 compromises of national telecom networks used for long-term traffic interception (DNS manipulation, ISP-level hijacking) to 'China-nexus SocialNetworkTeam and SLIME40 (aka Salt Typhoon)'. SocialNetworkTeam matches the legacy iSight alias 'Social Network Team' carried by this row, but TeamT5 does not spell out the equivalence to APT15 / Ke3chang on that page, so treat the mapping as probable rather than confirmed.",
+  "add_aliases": "SocialNetworkTeam (TeamT5; mapping to this row inferred from the shared legacy name)",
+  "links": [
+   "https://teamt5.org/tw/blog/apt-threat-landscape-in-apac-2025-industrialization-of-intrusions"
+  ]
+ }
+]

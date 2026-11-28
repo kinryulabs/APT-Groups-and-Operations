@@ -1,0 +1,138 @@
+[
+ {
+  "common_name": "Ghostwriter",
+  "set": {
+   "crowdstrike": "UMBRAL BISON"
+  },
+  "add_aliases": "White Lynx, RepeatingUmbra (CrowdStrike legacy cluster name)",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/umbral-bison/"
+  ]
+ },
+ {
+  "common_name": "Cyber Partisans",
+  "set": {
+   "crowdstrike": "PARTISAN JACKAL"
+  },
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/partisan-jackal/"
+  ]
+ },
+ {
+  "common_name": "Head Mare",
+  "add_aliases": "PhantomCore, Fairy Trickster, UNG0901",
+  "recent_add": "2026-04: Positive Technologies (reported 2026-04-27) attributed exploitation of a three-bug chain in TrueConf video-conferencing servers in Russia, ongoing since September 2025, to PhantomCore, which press reporting equates with Head Mare.",
+  "links": [
+   "https://thehackernews.com/2026/04/phantomcore-exploits-trueconf.html",
+   "https://therecord.media/ukraine-bo-team-head-mare-hacktivists-team-up-kaspersky"
+  ]
+ },
+ {
+  "common_name": "YoroTrooper",
+  "add_aliases": "UAT-6275 (Cisco Talos), TAG-193 (Recorded Future)",
+  "recent_add": "2026: Recorded Future described TAG-193 (Silent Lynx) campaigns from early 2025 to May 2026 against government and energy entities in Russia, Tajikistan, Belarus, Armenia and Uzbekistan, assessing the group as likely operating from Kazakhstan. 2026-10: press reporting on Cisco Talos research (UAT-6275) described targeting of a Russian refinery and government bodies.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.recordedfuture.com/fr/blog/tag193-regional-espionage-operations",
+   "https://www.virusbulletin.com/uploads/pdf/conference/vb2025/papers/Silent-Lynx-uncovering-a-cyber-espionage-campaign-in-Central-Asia.pdf"
+  ]
+ },
+ {
+  "common_name": "El Machete",
+  "set": {
+   "crowdstrike": "GALACTIC OCELOT"
+  },
+  "recent_add": "2026: CrowdStrike's public adversary profile names GALACTIC OCELOT (El Machete, APT-C-43) as a targeted-intrusion adversary with a nexus to the Colombian government, active since at least 2010 and still iterating its Python malware Ragua (Machete). Country should be reconsidered from Unattributed to Colombia (single-vendor attribution).",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/galactic-ocelot/"
+  ]
+ },
+ {
+  "common_name": "Blind Eagle",
+  "set": {
+   "crowdstrike": "BLIND SPIDER"
+  },
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/blind-spider/"
+  ]
+ },
+ {
+  "common_name": "TA558",
+  "set": {
+   "crowdstrike": "ODYSSEY SPIDER"
+  },
+  "recent_add": "2026: CrowdStrike's profile describes ODYSSEY SPIDER (TA558) as a Brazil-based eCrime adversary targeting hospitality and travel in Latin America and south-western Europe, and a customer of ROBOT SPIDER's crypter service.",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/odyssey-spider/"
+  ]
+ },
+ {
+  "common_name": "TA2541",
+  "set": {
+   "crowdstrike": "AVIATOR SPIDER"
+  },
+  "add_aliases": "Operation Layover",
+  "recent_add": "2025-05: CrowdStrike's 2025 Latin America report noted Nigeria-based AVIATOR SPIDER targeting Latin American entities for the first time.",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/aviator-spider/",
+   "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-releases-2025-latam-threat-report/"
+  ]
+ },
+ {
+  "common_name": "Syrian Electronic Army",
+  "add_aliases": "DEADEYE HAWK (CrowdStrike current name; profile also lists APT-C-27 and APT-C-37 as community identifiers)",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/deadeye-hawk/"
+  ]
+ },
+ {
+  "common_name": "Black Cube",
+  "set": {
+   "microsoft": "Blue Tsunami"
+  },
+  "links": [
+   "https://www.microsoft.com/en-us/security/blog/2023/11/09/microsoft-shares-threat-intelligence-at-cyberwarcon-2023/",
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "Candiru",
+  "recent_add": "2026-10-15: Citizen Lab's 'AdFection' research (with Confiant) reported that Candiru, now operating as Integrity Labs, and a second spyware maker, Bindecy, used the Israeli ad firm Discover-Tech's platform to deliver zero-click spyware through online ads; at least 45 Windows computers at Al Jazeera were infected in 2024-2025. Google and IAB Europe removed Discover-Tech from vendor registries.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://techcrunch.com/2026/10/15/citizen-lab-says-governments-are-abusing-online-ads-to-hack-people-with-zero-click-spyware/",
+   "https://securityaffairs.com/201015/hacking/adfection-beyond-the-click"
+  ]
+ },
+ {
+  "common_name": "Void Manticore (Handala)",
+  "add_aliases": "BiBiGun (ESET name for the BiBi wiper operators; mapping via the Karma persona, not stated by ESET)",
+  "links": [
+   "https://www.securityjoes.com/post/bibi-linux-a-new-wiper-dropped-by-pro-hamas-hacktivist-group"
+  ]
+ },
+ {
+  "common_name": "Malteiro",
+  "set": {
+   "crowdstrike": "SAMBA SPIDER"
+  },
+  "add_aliases": "Manipulated Caiman (Perception Point name for the Mispadu operators, per Cofense)",
+  "recent_add": "2025-05: listed as SAMBA SPIDER, a Brazil-based individual operating Mispadu, among named adversaries in CrowdStrike's 2025 Latin America report.",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/samba-spider/",
+   "https://cofense.com/blog/mispadu-phishing-malware-baseline"
+  ]
+ },
+ {
+  "common_name": "Storm-0539",
+  "add_aliases": "Atlas Lion",
+  "recent_add": "2025-04: Expel described Atlas Lion enrolling attacker-controlled virtual machines into a victim's domain.",
+  "links": [
+   "https://expel.com/blog/observing-atlas-lion-part-one/"
+  ]
+ }
+]

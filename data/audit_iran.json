@@ -1,0 +1,236 @@
+[
+ {
+  "common_name": "Void Manticore (Handala)",
+  "field": "microsoft",
+  "old_text": "",
+  "new_text": "Red Sandstorm",
+  "reason": "Microsoft's current name for this actor is Red Sandstorm; Storm-0842 is the former temporary designation (Microsoft mapping: Red Sandstorm = Storm-0842, BANISHED KITTEN, Void Manticore). MITRE G1055 also lists Red Sandstorm.",
+  "certainty": "certain",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "Void Manticore (Handala)",
+  "field": "other_names",
+  "old_text": "DEV-0842 (Microsoft legacy)",
+  "new_text": "DEV-0842 / Storm-0842 (Microsoft legacy)",
+  "reason": "Storm-0842 moves out of the microsoft column, which now holds the current name Red Sandstorm.",
+  "certainty": "certain",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "Void Manticore (Handala)",
+  "field": "recent",
+  "old_text": "Stryker confirmed a global attack in which its Intune deployment was abused to wipe a reported 200,000+ devices; Handala claimed it.",
+  "new_text": "Stryker confirmed a global cyberattack disrupting its Microsoft environment; Handala claimed it, and secondary reports say Intune was abused to wipe 200,000+ devices.",
+  "reason": "Stryker's own notice (the cited link) confirms an attack on its Microsoft environment but does not mention Intune, device wiping, a device count, Handala or Iran; those details are claims from other reporting, not Stryker's confirmation.",
+  "certainty": "certain",
+  "source_url": "https://www.stryker.com/us/en/about/news/2026/a-message-to-our-customers-03-2026.html"
+ },
+ {
+  "common_name": "APT33",
+  "field": "other_names",
+  "old_text": ", Pulsar Kitten (reported 2026, unverified alias)",
+  "new_text": "",
+  "reason": "Microsoft's actor mapping lists PULSAR KITTEN under Smoke Sandstorm (UNC1549), not Peach Sandstorm / APT33; Malpedia's APT33 alias list does not include it either.",
+  "certainty": "likely",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "UNC1549 (Nimbus Manticore)",
+  "field": "crowdstrike",
+  "old_text": "",
+  "new_text": "Pulsar Kitten",
+  "reason": "Microsoft's mapping gives the CrowdStrike name PULSAR KITTEN for Smoke Sandstorm / UNC1549 (moved here from the APT33 row).",
+  "certainty": "likely",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "UNC1549 (Nimbus Manticore)",
+  "field": "recent",
+  "old_text": "new infrastructure in the UK, Belgium, Saudi Arabia and UAE",
+  "new_text": "new infrastructure (servers hosted in the UAE, Saudi Arabia, the UK and other countries)",
+  "reason": "Group-IB's August 2026 post lists server locations in the UAE, Saudi Arabia, Poland, the UK, Belarus, Canada and others; Belgium is not among them, and Group-IB says these are hosting locations, not victims.",
+  "certainty": "certain",
+  "source_url": "https://www.group-ib.com/blog/tortoiseshell-apt-toolset-infrastructure/"
+ },
+ {
+  "common_name": "Lyceum (HEXANE)",
+  "field": "microsoft",
+  "old_text": "",
+  "new_text": "Storm-0133",
+  "reason": "Microsoft's actor mapping lists Storm-0133 = HEXANE, Lyceum, Siamesekitten, Spirlin, so this is the Microsoft name and belongs in the microsoft column rather than as an unconfirmed 'reported mapping'.",
+  "certainty": "certain",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "Lyceum (HEXANE)",
+  "field": "other_names",
+  "old_text": ", Storm-0133 (Microsoft, reported mapping)",
+  "new_text": "",
+  "reason": "Moved to the microsoft column (confirmed in Microsoft's mapping).",
+  "certainty": "certain",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "ITSecTeam",
+  "field": "operations",
+  "old_text": "(2013, by a Mersad-linked defendant)",
+  "new_text": "(2013, by ITSec Team employee Hamid Firoozi)",
+  "reason": "The 2016 DoJ indictment lists Hamid Firoozi, the defendant charged with the Bowman Avenue Dam SCADA intrusion, among the three ITSec Team employees (Fathi, Firoozi, Shokohi); the Mersad defendants were Ahmadzadegan, Ghaffarinia, Keissar and Saedi. DoJ page could not be fetched this session (404/403), so this rests on the well-known indictment text.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Shamoon (Cutting Sword of Justice)",
+  "field": "mitre_id",
+  "old_text": "",
+  "new_text": "",
+  "reason": "mitre_id holds a MITRE ATT&CK group ID; S0140 is a software ID (Shamoon malware). There is no group ID for this row; the software ID is already stated in the summary.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Shamoon (Cutting Sword of Justice)",
+  "field": "status",
+  "old_text": "",
+  "new_text": "Historic",
+  "reason": "last_seen is 2018, eight years ago; the spec defines Historic as nothing for 5+ years and Dormant as nothing since about 2021-2023.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "ZeroCleare / Dustman operators (Bapco attack)",
+  "field": "status",
+  "old_text": "",
+  "new_text": "Dormant",
+  "reason": "last_seen is 2022 (ZeroCleare reuse against Albania), which is within the spec's Dormant window, not Historic (nothing for 5+ years).",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Sefid Flood",
+  "field": "status",
+  "old_text": "",
+  "new_text": "Active",
+  "reason": "last_seen is 2024 and the spec defines Active as public reporting in 2024-2026; Dormant contradicts the row's own 2024 dating.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Nemesis Kitten (COBALT MIRAGE)",
+  "field": "last_seen",
+  "old_text": "",
+  "new_text": "2022",
+  "reason": "The only 2024 item is the 'Lord Nemesis' persona, which the row itself says is only suspected to be linked (by name). With last_seen 2024 the row contradicts its Dormant status; either last_seen should be 2022 (last attributed activity) or status Active. Owner to decide.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "Cavern Manticore",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution (Check Point only), and Check Point's own wording is hedged ('possible Iranian nexus', no confidence level). The brief's rule makes single-vendor attribution Low.",
+  "certainty": "likely",
+  "source_url": "https://research.checkpoint.com/2026/cavern-manticore-exposing-iran-linked-modular-c2-framework/"
+ },
+ {
+  "common_name": "RedKitten",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor reporting (HarfangLab only), which could not tie it to any known actor; per the confidence rule single-vendor attribution is Low.",
+  "certainty": "likely",
+  "source_url": "https://harfanglab.io/insidethelab/redkitten-ai-accelerated-campaign-targeting-iranian-protests/"
+ },
+ {
+  "common_name": "UNC3890",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Only Mandiant has attributed this cluster (the row itself calls the links circumstantial); single-vendor attribution is Low under the confidence rule.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "DEV-0343 (Gray Sandstorm)",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The row itself calls it a Microsoft-only cluster; single-vendor attribution is Low under the confidence rule.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "DarkBlinders",
+  "field": "summary",
+  "old_text": "Espionage cluster named by Group-IB and tracked back",
+  "new_text": "Espionage cluster profiled by Group-IB and tracked back",
+  "reason": "Group-IB's profile does not say Group-IB coined the name; Dream ties it to the Blinder Tunnel campaign first documented by Unit 42, with earlier waves also covered by Elastic. Seven victims and September 2024 are confirmed on the Group-IB page.",
+  "certainty": "unsure",
+  "source_url": "https://www.group-ib.com/masked-actors/darkblinders/"
+ },
+ {
+  "common_name": "CyberAv3ngers",
+  "field": "recent",
+  "old_text": "2026-11-09: France's Foreign Ministry attributed the 2026-10-11/12 compromise of Danfoss refrigeration controllers",
+  "new_text": "2026-11-09 (unsourced in this row): France's Foreign Ministry reportedly attributed the 2026-10-11/12 compromise of Danfoss refrigeration controllers",
+  "reason": "A government attribution of this size (700 sites, 15 fires) carries no supporting link in the row; none of the cited URLs covers November 2026. Could not verify; owner should find the French MFA statement or drop the sentence.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "CyberAv3ngers",
+  "field": "recent",
+  "old_text": "since at least March 2026; Unit 42 tracks the activity as CL-STA-1128.",
+  "new_text": "since at least March 2026 (the advisory says 'Iranian-affiliated APT actors' and does not name CyberAv3ngers for this campaign); Unit 42 reportedly tracks it as CL-STA-1128.",
+  "reason": "AA26-097A attributes the 2026 PLC campaign only to 'Iranian-affiliated APT actors', citing CyberAv3ngers for the similar 2023 campaign, and does not mention Unit 42 or CL-STA-1128. The unit42 column CL-STA-1128 therefore rests on an unverified mapping of a 2026 cluster to this persona.",
+  "certainty": "unsure",
+  "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a"
+ },
+ {
+  "common_name": "Shahid Hemmat",
+  "field": "summary",
+  "old_text": "IRGC-CEC unit exposed on 23 April 2024,",
+  "new_text": "IRGC-CEC unit exposed on 23 April 2024 (uncited: the row's only link does not cover this),",
+  "reason": "The row's only link (xpert4cyber, Sept 2026) does not mention the 23 April 2024 Treasury sanctions, the DoJ indictment or the four named defendants that the summary is built on; the 2024 claims are uncited. Owner should add the Treasury/DoJ 2024 releases.",
+  "certainty": "unsure",
+  "source_url": "https://www.xpert4cyber.com/2026/09/us-offers-10-million-reward-iranian-irgc-cyber-chief.html"
+ },
+ {
+  "common_name": "ZeroCleare / Dustman operators (Bapco attack)",
+  "field": "microsoft",
+  "old_text": "",
+  "new_text": "",
+  "reason": "Microsoft's mapping lists Pumpkin Sandstorm only as DEV-0146 with no link to ZeroCleare, Dustman or the Bapco attack, and the cited IBM report attributes ZeroCleare to ITG13 plus xHunt/Hive0081. No source found equating Pumpkin Sandstorm with these operators.",
+  "certainty": "unsure",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "Agrius",
+  "field": "secureworks",
+  "old_text": "",
+  "new_text": "",
+  "reason": "COBALT SHADOW is not listed for Agrius by MITRE G1030, Malpedia (AMERICIUM, Agonizing Serpens, Black Shadow, DEV-0022, SPECTRAL KITTEN, UNC2428) or Microsoft's mapping; could not confirm Secureworks uses it.",
+  "certainty": "unsure",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/agrius"
+ },
+ {
+  "common_name": "Domestic Kitten",
+  "field": "crowdstrike",
+  "old_text": "",
+  "new_text": "",
+  "reason": "Domestic Kitten is Check Point's name (the row's own sources); no source found showing CrowdStrike uses it.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "Silent Librarian (Mabna Institute)",
+  "field": "crowdstrike",
+  "old_text": "",
+  "new_text": "",
+  "reason": "'Scholar Kitten' does not appear in MITRE G0122 or Malpedia's alias list (COBALT DICKENS, Mabna Institute, TA407, TA4900, Yellow Nabu); could not confirm it is a CrowdStrike name.",
+  "certainty": "unsure",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/silent_librarian"
+ }
+]

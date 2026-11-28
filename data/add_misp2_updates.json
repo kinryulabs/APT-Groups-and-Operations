@@ -1,0 +1,55 @@
+[
+ {
+  "common_name": "Confucius",
+  "add_aliases": "Confucious (misspelling used in the MISP galaxy)"
+ },
+ {
+  "common_name": "APT42",
+  "add_aliases": "TAG-56 (Recorded Future temporary designator, 2022; overlap with APT42 reported by secondary sources)",
+  "links": [
+   "https://www.recordedfuture.com/suspected-iran-nexus-tag-56-uses-uae-forum-lure-for-credential-theft-against-us-think-tank"
+  ]
+ },
+ {
+  "common_name": "Kimsuky",
+  "add_aliases": "Larva-24005 (AhnLab; Kimsuky sub-group)",
+  "links": [
+   "https://asec.ahnlab.com/en/86535/"
+  ]
+ },
+ {
+  "common_name": "Konni",
+  "add_aliases": "puNK-003 (S2W cluster using Lilith RAT / CURKON; reported similarities to Konni, not confirmed identical)",
+  "links": [
+   "https://s2w.inc/en/resource/detail/581"
+  ]
+ },
+ {
+  "common_name": "UAC-0099",
+  "add_aliases": "SHADOW-EARTH-065 (Trend Micro temporary name)",
+  "set": {
+   "trendmicro": "Earth Sirrush",
+   "last_seen": "2026"
+  },
+  "recent_add": "2026-10-05: Trend Micro (TrendAI) published a four-year retrospective naming the intrusion set Earth Sirrush (formerly SHADOW-EARTH-065) and stating it overlaps with UAC-0099; it covers the 2026 CINDERBLOT / BadPaw steganography campaign impersonating the State Border Guard Service, the ASHVEIN infostealer/RAT and the July 2026 LUNCHPOKE / BURNYBEAR / MATCHBOIL.V2 chain.",
+  "links": [
+   "https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/earth-sirrush-russia-aligned-intrusion-set-4-years-evolving-espionage-tooling"
+  ]
+ },
+ {
+  "common_name": "BugDrop",
+  "add_aliases": "Operation BugDrop",
+  "links": [
+   "https://www.cfr.org/interactive/cyber-operations/operation-bugdrop"
+  ]
+ },
+ {
+  "common_name": "APT29",
+  "add_aliases": "GTG-20006 (Anthropic; attribution described as consistent with public reporting linking the actor to Midnight Blizzard)",
+  "recent_add": "2026-09-10: Anthropic's September 2026 threat intelligence report described GTG-20006, a Russian state-nexus espionage operator (one operator using the handle JackPoterz) that used Claude across its attack chain against more than 20 government, defence and diplomatic organisations concentrated in Ukraine and Europe, including hotel Wi-Fi compromises, WhatsApp account takeovers of former Ukrainian officials, device-code phishing ('Embassy Kit') and a breach of a North African government technology authority exposing over 300,000 identity records; Anthropic says its attribution is consistent with public reporting linking the actor to Midnight Blizzard.",
+  "links": [
+   "https://anthropic.com/threat-intelligence-report-september-2026",
+   "https://thehackernews.com/2026/09/russian-state-sponsored-hackers-use.html"
+  ]
+ }
+]

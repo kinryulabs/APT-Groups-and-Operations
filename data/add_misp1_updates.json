@@ -1,0 +1,29 @@
+[
+ {
+  "common_name": "Taidoor",
+  "add_aliases": "Budminer (Symantec)",
+  "links": [
+   "https://www.symantec.com/connect/blogs/taiwan-targeted-new-cyberespionage-back-door-trojan"
+  ]
+ },
+ {
+  "common_name": "Flax Typhoon",
+  "add_aliases": "Earth Naga (Trend Micro)",
+  "recent_add": "2025-10: Trend Micro (as Earth Naga) reported Earth Estries (Salt Typhoon) acting as an access broker for it, handing over access in a 2024-11 APAC retail intrusion and a 2025-03 Southeast Asian government intrusion ('Premier Pass-as-a-Service').",
+  "links": [
+   "https://www.trendmicro.com/en_us/research/25/j/premier-pass-as-a-service.html"
+  ]
+ },
+ {
+  "common_name": "Sandman",
+  "add_aliases": "Sandman APT"
+ },
+ {
+  "common_name": "Tick",
+  "add_aliases": "TempTick, TEMP.Tick (FireEye)",
+  "links": [
+   "https://www.cfr.org/interactive/cyber-operations/temptick",
+   "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/"
+  ]
+ }
+]

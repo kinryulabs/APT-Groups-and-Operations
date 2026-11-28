@@ -1,0 +1,83 @@
+
+### NATO:1
+col1: NATO
+HEADER (sheet row 2): Common Name | Other Name 1 | Other Name 2 | Other Name 3 | Other Name 4 | Other Name 5 | Symantec | Kaspersky | Operation 1 | Operation 2 | Operation 3 | Operation 4 | Toolset / Malware | Targets | Modus Operandi | Comment | Link 1 | Link 2 | Link 3 | Link 4 | Link 5 | Link 6 | Link 7 | Link 8 | Link 9 | Link 10 | Link 11 | Link 12 | Link 13
+
+### NATO:3
+Common Name: GOSSIPGIRL
+Operation 1: Olympic Games / Stuxnet
+Toolset / Malware: Flame, Stuxnet, Miniflame, Duqu, Gauss
+Comment: Collaborative umbrella of varioius threat actors
+Link 1: https://medium.com/chronicle-blog/who-is-gossipgirl-3b4170f846c0
+
+### NATO:4
+Common Name: Equation Group
+Other Name 1: Tilded Team
+Other Name 2: EQGRP
+Other Name 3: Housefly
+Other Name 4: Remsec
+Operation 1: Socialist
+Operation 2: Olympic Games / Stuxnet
+Operation 3: Project Sauron / Strider
+Operation 4: Triangulation
+Toolset / Malware: Regin, EquationLaser, EquationDrug, DoubleFantasy, TripleFantasy, Fanny, Grayfish, RemSec, Gauss, Apple iOS 0days
+Comment: NSA, GCHQ, CSIS, ASIS, GCSB, FiveEyes, FVEY
+Link 1: http://securelist.com/blog/research/67741/regin-nation-state-ownage-of-gsm-networks/
+Link 2: https://securelist.com/blog/research/68750/equation-the-death-star-of-malware-galaxy/
+Link 3: http://www.symantec.com/connect/blogs/strider-cyberespionage-group-turns-eye-sauron-targets
+Link 4: https://securelist.com/analysis/publications/75533/faq-the-projectsauron-apt/
+Link 5: https://www.bleepingcomputer.com/news/security/longhorn-cyber-espionage-group-is-actually-the-cia/
+Link 6: https://web.archive.org/web/20160304022846/http://www.kaspersky.com/about/news/virus/2012/Kaspersky_Lab_and_ITU_Discover_Gauss_A_New_Complex_Cyber_Threat_Designed_to_Monitor_Online_Banking_Accounts
+Link 7: https://twitter.com/RedDrip7/status/1178511323954434048
+Link 8: https://securelist.com/darkuniverse-the-mysterious-apt-framework-27/94897/
+Link 9: https://securelist.com/operation-triangulation/109842/
+
+### NATO:5
+Common Name: Lamberts
+Other Name 1: APT-C-39
+Other Name 2: Rattlesnake
+Symantec: Longhorn
+Kaspersky: Lamberts
+Targets: PRC
+Comment: CIA
+Link 1: http://blogs.360.cn/post/APT-C-39_CIA_EN.html
+Link 2: https://securityaffairs.co/wordpress/57916/apt/longhorn-group-cia.html
+Link 3: https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=7ca2e331-2209-46a8-9e60-4cb83f9602de&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments
+Link 4: http://securelist.com/blog/research/77990/unraveling-the-lamberts-toolkit/
+
+### NATO:6
+Common Name: Snowglobe
+Kaspersky: Animal Farm
+Toolset / Malware: Babar, Bunny, Dino, Casper, Tafacalou, NBot, Chocopop
+Comment: Probably French origins
+Link 1: https://securelist.com/blog/research/69114/animals-in-the-apt-farm/
+Link 2: https://motherboard.vice.com/read/meet-babar-a-new-malware-almost-certainly-created-by-france
+Link 3: http://www.cyphort.com/evilbunny-malware-instrumented-lua/
+Link 4: http://www.cyphort.com/babar-suspected-nation-state-spyware-spotlight/
+Link 5: https://blog.gdatasoftware.com/blog/article/babar-espionage-software-finally-found-and-put-under-the-microscope.html
+
+### NATO:7
+Common Name: Slingshot
+Operation 1: Mikrotik Router Compromise
+Toolset / Malware: Slingshot, Cahnadr, GollumApp, SsCB, ffproxy, NeedleWatch, Sfc2, Minisling, Spork downloader
+Targets: Kenya, Yemen, Libya, Afghanistan, Iraq, Tanzania, Jordan, Mauritius, Somalia, Democratic Republic of the Congo, Turkey, Sudan and United Arab Emirates
+Comment: US Joint Special Operations Command
+Link 1: https://securelist.com/apt-slingshot/84312/
+Link 2: https://www.cyberscoop.com/kaspersky-slingshot-isis-operation-socom-five-eyes/
+
+### NATO:8
+Common Name: ?
+Operation 1: Project Tajmahal
+Toolset / Malware: full-blown spying framework consists of two packages named ‘Tokyo’ and ‘Yokohama
+Targets: single victim – a diplomatic entity from a country in Central Asia
+Link 1: https://securelist.com/project-tajmahal/90240/
+
+### NATO:9
+Common Name: Sea Turtle
+Operation 1: Sea Turtle
+Toolset / Malware: DNS hijacking, CVE-2009-1151, CVE-2014-6271, CVE-2017-3881, CVE-2017-6736, CVE-2017-12617, CVE-2018-0296, CVE-2018-7600, Drupalgeddon
+Targets: industries: Ministries of foreign affairs, Military organizations, Intelligence agencies, Prominent energy organizations in US, Libya, Egypt, Lebanon, UAE, Albania, Cyprus, Turkey, Iraq, Jordan, Syria, Armenia, Sweden
+Comment: Turkish threat group
+Link 1: https://blog.talosintelligence.com/2019/04/seaturtle.html
+Link 2: https://blog.talosintelligence.com/2019/07/sea-turtle-keeps-on-swimming.html
+Link 3: https://www.reuters.com/article/us-cyber-attack-hijack-exclusive/exclusive-hackers-acting-in-turkeys-interests-believed-to-be-behind-recent-cyberattacks-sources-idUSKBN1ZQ10X

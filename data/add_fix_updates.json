@@ -1,0 +1,326 @@
+[
+ {
+  "common_name": "Space Pirates",
+  "recent_add": "2026-05: ESET published research on Webworm (which press coverage of the report equates with Space Pirates) covering its 2025 activity: targeting expanded from Asia to European government organisations, with two new backdoors, EchoCreep (Discord C2) and GraphWorm (Microsoft Graph / OneDrive C2); between December 2025 and January 2026 the operators staged files in a compromised S3 bucket, including data taken from a government organisation in Spain.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.helpnetsecurity.com/2026/05/20/webworm-apt-campaign-targets-europe/"
+  ]
+ },
+ {
+  "common_name": "Titan Panda",
+  "recent_add": "2026-11: CrowdStrike's public adversary profile (checked 2026-11-27) still lists TITAN PANDA as a China-nexus, state-sponsored intelligence-gathering adversary first identified in 2021, with no community identifiers and no dated activity; 'Active' rests on the catalogue listing only.",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/titan-panda/"
+  ]
+ },
+ {
+  "common_name": "Torch Panda",
+  "recent_add": "2026-11: CrowdStrike's public adversary profile (checked 2026-11-27) still lists TORCH PANDA as a China-nexus adversary active since at least 2021, with no community identifiers and no dated activity; 'Active' rests on the catalogue listing only.",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/torch-panda/"
+  ]
+ },
+ {
+  "common_name": "ALLANITE",
+  "links": [
+   "https://attack.mitre.org/groups/G1000/",
+   "https://dragos.com/resource/allanite/",
+   "https://www.us-cert.gov/ncas/alerts/TA17-293A"
+  ]
+ },
+ {
+  "common_name": "Tomiris",
+  "recent_add": "2025-11: Kaspersky published 'Tomiris wreaks Havoc: New tools and techniques of the APT group' (Securelist, 2025-11-28), describing new implants and tooling; this replaces the earlier unverified 2025 note.",
+  "links": [
+   "https://securelist.com/tomiris-new-tools/118143/",
+   "https://securelist.com/tomiris-called-they-want-their-turla-malware-back/109552/",
+   "https://securelist.com/darkhalo-after-solarwinds-the-tomiris-connection/104311/"
+  ]
+ },
+ {
+  "common_name": "Golden Falcon",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/apt-c-34",
+   "https://www.cybersecurity-help.cz/blog/792.html"
+  ]
+ },
+ {
+  "common_name": "UNC3782",
+  "recent_add": "2025-04: Press coverage of Mandiant's M-Trends 2025 described UNC3782 as a suspected North Korean cluster running large-scale phishing against the cryptocurrency sector: a 2023 operation against TRON users that moved more than USD 137 million in a single day, and a 2024 campaign sending Solana users to drainer pages. No dedicated Google/Mandiant report and no 2026 reporting found.",
+  "set": {
+   "first_seen": "2023"
+  },
+  "links": [
+   "https://thehackernews.com/2025/04/dprk-hackers-steal-137m-from-tron-users.html"
+  ]
+ },
+ {
+  "common_name": "UNK_CraftyCamel",
+  "set": {
+   "status": "Active"
+  },
+  "links": [
+   "https://www.proofpoint.com/us/blog/threat-insight/call-it-what-you-want-threat-actor-delivers-highly-targeted-multistage-polyglot",
+   "https://thehackernews.com/2025/03/suspected-iranian-hackers-used.html?m=0",
+   "https://www.securityweek.com/iranian-hackers-target-uae-firms-with-polyglot-files/"
+  ]
+ },
+ {
+  "common_name": "NilePhish",
+  "links": [
+   "https://citizenlab.ca/2017/02/nilephish-report/",
+   "https://theintercept.com/2017/02/02/egyptian-rights-activists-are-targeted-by-sophisticated-hacking-attacks/"
+  ]
+ },
+ {
+  "common_name": "CNC",
+  "recent_add": "2025: QiAnXin's 'Operation Sea Elephant' report (publication date not confirmed on a fetched page) profiles the CNC group as a South Asian actor that in the last two years targeted Chinese teachers, students and research institutions, here with a focus on ocean-related research, and links the 2024 UTG-Q-011 activity to it.",
+  "set": {
+   "status": "Active",
+   "last_seen": "2024"
+  },
+  "links": [
+   "https://ti.qianxin.com/blog/articles/operation-sea-elephant-the-dying-walrus-wandering-the-indian-ocean-en/"
+  ]
+ },
+ {
+  "common_name": "TA428",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/ta428"
+  ]
+ },
+ {
+  "common_name": "TA413",
+  "links": [
+   "http://web.archive.org/web/20211001215940/https://www.proofpoint.com/us/blog/threat-insight/ta413-leverages-new-friarfox-browser-extension-target-gmail-accounts-global",
+   "http://web.archive.org/web/20220610073304/https://www.proofpoint.com/us/blog/threat-insight/chinese-apt-ta413-resumes-targeting-tibet-following-covid-19-themed-economic",
+   "http://web.archive.org/web/20220922175335/https://go.recordedfuture.com/hubfs/reports/cta-2022-0922.pdf"
+  ]
+ },
+ {
+  "common_name": "Sandman",
+  "links": [
+   "https://www.sentinelone.com/labs/sandman-apt-china-based-adversaries-embrace-lua/",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/sandman_apt",
+   "https://www.securityweek.com/sandman-cyberespionage-group-linked-to-china/"
+  ]
+ },
+ {
+  "common_name": "CloudSorcerer",
+  "set": {
+   "status": "Active"
+  },
+  "links": [
+   "https://securelist.com/cloudsorcerer-new-apt-cloud-actor/113056/",
+   "https://securelist.com/eastwind-apt-campaign/113345/"
+  ]
+ },
+ {
+  "common_name": "Paper Werewolf",
+  "recent_add": "2025-04: Kaspersky published 'GOFFEE continues to attack organizations in Russia'. 2025-10: Intezer traced a campaign against Russian military and defence-industry staff using malicious XLL files and the EchoGather backdoor with AI-generated decoys. 2026-02: EchoGather activity plus Telegram credential theft through a fake Starlink portal (BI.ZONE, as summarised by Kaspersky ICS CERT). 2026-03/04: BI.ZONE's 'Tinker Tailor Soldier' report described attacks on Russian industrial, financial and transport organisations using fake Adobe plug-in installers, EchoGather, the new PaperGrabber stealer and a custom Mythic implant.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://bi.zone/eng/expertise/blog/kamen-nozhnitsy-bumaga-novyy-instrumentariy-v-atakakh-klastera-paper-werewolf/",
+   "https://securelist.com/goffee-apt-new-attacks/116139/",
+   "https://intezer.com/blog/tracing-a-paper-werewolf-campaign-through-ai-generated-decoys-and-excel-xlls/",
+   "https://ics-cert.kaspersky.com/publications/reports/2026/08/03/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026"
+  ]
+ },
+ {
+  "common_name": "Hellhounds",
+  "set": {
+   "status": "Active"
+  },
+  "links": [
+   "https://global.ptsecurity.com/research/pt-esc-threat-intelligence/hellhounds-operation-lahat",
+   "https://global.ptsecurity.com/en/research/pt-esc-threat-intelligence/hellhounds-operation-lahat-part-2/",
+   "https://thehackernews.com/2024/06/russian-power-companies-it-firms-and.html"
+  ]
+ },
+ {
+  "common_name": "Rare Werewolf",
+  "recent_add": "2025-06: Kaspersky published 'Sleep with one eye open: how Librarian Ghouls steal data by night'. 2026: Positive Technologies' Q1 2026 review (as summarised by Kaspersky ICS CERT, 2026-08-03) reported the group moving its exfiltration from the Blat SMTP utility to commenting on a GitHub Gist.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "add_aliases": "Librarian Likho",
+  "links": [
+   "https://securelist.com/librarian-ghouls-apt-wakes-up-computers-to-steal-data-and-mine-crypto/116536/",
+   "https://ics-cert.kaspersky.com/publications/reports/2026/08/03/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026",
+   "https://ptsecurity.com/research/pt-esc-threat-intelligence/analysis-of-hacker-groups-activity-i-quarter-of-2026"
+  ]
+ },
+ {
+  "common_name": "Bloody Wolf",
+  "recent_add": "2025-11: Group-IB and a Kyrgyz state partner reported a campaign in Kyrgyzstan since at least June 2025 that reached Uzbekistan by October 2025, with the group switching from STRRAT to NetSupport. 2026-02: Kaspersky (Securelist, 2026-02-05) reported Stan Ghouls hitting about 50 victims in Uzbekistan and about 10 in Russia with Java loaders and NetSupport RAT; it assessed the primary motive as financial, with espionage not ruled out, and noted Mirai files on related infrastructure (low confidence).",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://securelist.com/stan-ghouls-in-uzbekistan/118738/",
+   "https://group-ib.com/blog/bloody-wolf",
+   "https://thehackernews.com/2026/02/bloody-wolf-targets-uzbekistan-russia.html"
+  ]
+ },
+ {
+  "common_name": "Sapphire Werewolf",
+  "recent_add": "2025-04: BI.ZONE reported a refined Amethyst stealer build used in phishing against energy companies; BI.ZONE has tracked the cluster since March 2024 and links it to attacks on more than 300 companies. No 2026 reporting found.",
+  "links": [
+   "https://bi.zone/eng/expertise/blog/kamen-ogranennyy-sapphire-werewolf-ispolzuet-novuyu-versiyu-amethyst-stealer-dlya-atak-na-tek/",
+   "https://bi.zone/eng/expertise/blog/sapphire-werewolf-ottachivaet-izvestnyy-stiler-dlya-novykh-atak/",
+   "https://therecord.media/sapphire-werewolf-spying-russia-infostealer"
+  ]
+ },
+ {
+  "common_name": "DeathStalker",
+  "links": [
+   "https://securelist.com/deathstalker-mercenary-triumvirate/98177/",
+   "https://securelist.com/deathstalker-targets-legal-entities-with-new-janicab-variant/108131/",
+   "https://securelist.com/vilerat-deathstalkers-continuous-strike/107075/"
+  ]
+ },
+ {
+  "common_name": "NoName057(16)",
+  "set": {
+   "crowdstrike": "BOUNTY JACKAL"
+  },
+  "add_aliases": "BOUNTY JACKAL (CrowdStrike)",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/bounty-jackal/"
+  ]
+ },
+ {
+  "common_name": "El Machete",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/galactic-ocelot/"
+  ]
+ },
+ {
+  "common_name": "UAC-0184",
+  "recent_add": "2026-01: Press reporting (2026-01-05) on research by China's 360 Advanced Threat Research Institute described a UAC-0184 / Hive0156 campaign, dated to 2025, that used Viber messages carrying ZIP archives with LNK decoys to deliver HijackLoader and Remcos RAT to Ukrainian military and government targets, including lures aimed at the Verkhovna Rada.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://securityaffairs.com/?p=186571",
+   "https://thehackernews.com/2026/01/russia-aligned-hackers-abuse-viber-to.html",
+   "https://www.ibm.com/think/x-force/hive0156-continues-remcos-campaigns-against-ukraine"
+  ]
+ },
+ {
+  "common_name": "Vault Panda",
+  "recent_add": "2026-08: Press coverage of CrowdStrike's 2026 Threat Hunting Report says VAULT PANDA and GENESIS PANDA exploited the React2Shell vulnerability within 24 hours of proof-of-concept disclosure (seen in search-result summaries only; not confirmed on a fetched page). CrowdStrike's public profile lists targeting of financial services, gambling, technology, academic, defence and government sectors and access to shared China-nexus malware (KEYPLUG, Winnti, Melofee, HelloBot, ShadowPad).",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/vault-panda/",
+   "https://infosecurity-magazine.com/news/chinalinked-threat-actors"
+  ]
+ },
+ {
+  "common_name": "NSO Group",
+  "recent_add": "2026-06: WhatsApp accused NSO Group of fresh Pegasus targeting of its users in violation of the October 2025 US injunction, and Meta said it would ask the court to hold NSO in contempt (New York Times 2026-06-08; Citizen Lab note 2026-06-19).",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://citizenlab.ca/whatsapp-accuses-nso-of-fresh-pegasus-targeting"
+  ]
+ },
+ {
+  "common_name": "Storm-2035",
+  "recent_add": "2026-03: ISD (2026-03-31) analysed four X accounts posing as Irish users, created 2024-08-16 and attributed by OpenAI and Clemson University to Storm-2035, which posted 5,405 times up to February 2026; by March 2026 two were suspended and two had been rebranded as Scottish independence activists. The wider network is put at 60 or more accounts across platforms.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.isdglobal.org/digital-dispatch/irish-unity-palestine-and-soleimani-analysis-of-an-iranian-information-operation-targeting-ireland/",
+   "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025"
+  ]
+ },
+ {
+  "common_name": "UAC-0050",
+  "recent_add": "2026-10: CERT-UA / Ukraine's SSSCIP (2026-10-30) reported a UAC-0050 mass-phishing wave detected on 2026-10-29 that impersonated the energy company DTEK with electricity-bill lures sent to government institutions; a PDF link led via DigitalOcean Spaces to nested RAR archives and an SFX that installed the legitimate LiteManager remote-access tool as a service.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.kmu.gov.ua/news/khakery-rozsylaiut-lysty-derzhustanovam-vid-imeni-dtek-dlia-vstanovlennia-prohram-viddalenoho-dostupu"
+  ]
+ },
+ {
+  "common_name": "Cloud Atlas",
+  "recent_add": "2025-12: Kaspersky published 'Cloud Atlas activity in the first half of 2025: what changed'. 2026-05: Kaspersky (Securelist, 2026-05-22) published 'Cloud Atlas activity in the second half of 2025 and early 2026: new tools and a new payload'. 2026: Positive Technologies described a late-2025 campaign against Russian industrial and military-industrial organisations ending in DeerStealer via HijackLoader, using compromised sites carrying injections matching Mustard Tempest (as summarised by Kaspersky ICS CERT).",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://securelist.com/cloud-atlas-2026/119895/",
+   "https://securelist.com/cloud-atlas-h1-2025-campaign/118517/",
+   "https://ics-cert.kaspersky.com/publications/reports/2026/08/03/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026"
+  ]
+ },
+ {
+  "common_name": "Sticky Werewolf",
+  "recent_add": "2026: Positive Technologies' Q1 2026 review (as summarised by Kaspersky ICS CERT, 2026-08-03) reported PhaseShifters (listed as aka Angry Likho, Sticky Werewolf) storing payload URLs in a Bitbucket repository and updating them through commits. Separately, Russian press in 2026 described a look-alike cluster, PseudoSticky, imitating the group's tradecraft.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://ics-cert.kaspersky.com/publications/reports/2026/08/03/apt-and-financial-attacks-on-industrial-organizations-in-q2-2026",
+   "https://ptsecurity.com/research/pt-esc-threat-intelligence/analysis-of-hacker-groups-activity-i-quarter-of-2026",
+   "https://www.securitylab.ru/news/569495.php"
+  ]
+ },
+ {
+  "common_name": "Red Menshen",
+  "recent_add": "2026-03: Rapid7 Labs (2026-03-26) published 'BPFdoor in Telecom Networks: Sleeper Cells in the Backbone', attributing long-running intrusions into telecom operators and government networks to Red Menshen and documenting new BPFDoor variants, including one that hides its trigger in HTTPS traffic and an ICMP-based relay between infected hosts.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.rapid7.com/blog/post/tr-bpfdoor-telecom-networks-sleeper-cells-threat-research-report/",
+   "https://thehackernews.com/2026/03/china-linked-red-menshen-uses-stealthy.html"
+  ]
+ },
+ {
+  "common_name": "Donot Team",
+  "recent_add": "2026-08: Bangladesh's BGD e-GOV CIRT (2026-08-17) issued an advisory on a DoNot (APT-C-35) espionage campaign against Bangladesh military and defence personnel, first tracked by Cyderes Howler Cell: a weaponised RTF 'biography' lure with remote template injection, layered shellcode and a DLL implant persisting as a fake OneDrive telemetry task, with a follow-on module still being served from live infrastructure.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://cirt.gov.bd/advisories/donot-apt-c-35",
+   "https://www.cyderes.com/howler-cell/tracking-donot-apt-c-35-bangladesh-military-intrusion"
+  ]
+ },
+ {
+  "common_name": "Dark Caracal",
+  "recent_add": "2026-08: Arctic Wolf Labs (2026-08-26) attributed with medium confidence a June 2026 intrusion at a Venezuelan communications organisation to Dark Caracal, documenting GoCaracal, a new modular Go framework with an Ethereum smart-contract C2 fallback, deployed alongside an updated Bandook variant; 249 related samples trace development from January to July 2026, with wider Latin American targeting assessed at moderate confidence.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://arcticwolf.com/resources/blog/dark-caracal-reloaded-new-malware-same-hunting-grounds"
+  ]
+ },
+ {
+  "common_name": "Evasive Panda",
+  "recent_add": "2025-12: Kaspersky (2025-12-24) reported Evasive Panda attacks from November 2022 to November 2024 on targets in Turkiye, China and India, using DNS poisoning and fake updaters for SohuVA, iQIYI Video, IObit Smart Defrag and Tencent QQ to deliver an updated MgBot. No new 2026 campaign found.",
+  "links": [
+   "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-new-targeted-attacks-by-evasive-panda-aimed-at-turkiye-china-and-india",
+   "https://securityaffairs.com/186213/apt/evasive-panda-cyberespionage-campaign-uses-dns-poisoning-to-install-mgbot-backdoor.html"
+  ]
+ },
+ {
+  "common_name": "UNC6384",
+  "recent_add": "2025-10: Arctic Wolf Labs (2025-10-30) attributed with high confidence a September-October 2025 campaign against Hungarian and Belgian diplomatic entities (with related Serbian, Italian and Dutch targeting) to UNC6384, using LNK files exploiting ZDI-CAN-25373, a signed Canon utility for sideloading (CanonStager) and PlugX. 2026-04: Proofpoint's TA416 report on European and Middle Eastern government targeting through March 2026 shows UNC6384 in its overlap table, but does not clearly state it as an equivalent name.",
+  "links": [
+   "https://arcticwolf.com/resources/blog/unc6384-weaponizes-zdi-can-25373-vulnerability-to-deploy-plugx/",
+   "https://www.proofpoint.com/us/blog/threat-insight/id-come-running-back-eu-again-ta416-resumes-european-government-espionage"
+  ]
+ }
+]

@@ -1,0 +1,332 @@
+{
+ "apply": [
+  [
+   "Lazarus Group",
+   "recent",
+   " and Bitget more than USD 387M (about 2026-10)",
+   ""
+  ],
+  [
+   "Andariel",
+   "other_names",
+   "Clasiopa, ",
+   ""
+  ],
+  [
+   "Evasive Panda",
+   "crowdstrike",
+   "",
+   ""
+  ],
+  [
+   "Grayling",
+   "recent",
+   "2023-01: Vietnam publicly identified",
+   "2023-01 (date as given by the "
+  ],
+  [
+   "Earth Lamia",
+   "recent",
+   " 2026-07: Trend Micro's 2026 H1 APT report describ",
+   ""
+  ],
+  [
+   "Salt Typhoon",
+   "recent",
+   "2026-11-25: Microsoft listed Salt Typhoon among ac",
+   ""
+  ],
+  [
+   "Silk Typhoon",
+   "recent",
+   " 2026-10-08: the US State Department's Rewards for",
+   ""
+  ],
+  [
+   "TA-ShadowCricket",
+   "tools",
+   "Maggie (MS-SQL backdoor), ",
+   ""
+  ],
+  [
+   "ShinyHunters / Scattered LAPSUS$ Hunters",
+   "recent",
+   "FBI announced a further arrest tied to the FBIJobs",
+   "FBI announced a further arrest"
+  ],
+  [
+   "ShinyHunters / Scattered LAPSUS$ Hunters",
+   "recent",
+   "2026-09: defaced Cl0p's leak site;",
+   "2026-09: defaced Cl0p's leak s"
+  ],
+  [
+   "ExfilSquad",
+   "operations",
+   "claiming 15 organisations including Microsoft (202",
+   "claiming 15 organisations incl"
+  ],
+  [
+   "KryBit",
+   "recent",
+   "2026-04-13: rival group 0APT breached KryBit and p",
+   "2026-04-13: rival group 0APT b"
+  ],
+  [
+   "Ayyildiz Tim",
+   "confidence",
+   "",
+   "Low"
+  ],
+  [
+   "AgainstTheWest",
+   "other_names",
+   ", Aggressive Griffin",
+   ""
+  ],
+  [
+   "XCPE botnet (Videostrong)",
+   "confidence",
+   "",
+   "Low"
+  ],
+  [
+   "Nemesis Kitten (COBALT MIRAGE)",
+   "last_seen",
+   "",
+   "2022"
+  ],
+  [
+   "DarkBlinders",
+   "summary",
+   "Espionage cluster named by Group-IB and tracked ba",
+   "Espionage cluster profiled by "
+  ],
+  [
+   "CyberAv3ngers",
+   "recent",
+   "2026-11-09: France's Foreign Ministry attributed t",
+   "2026-11-09 (unsourced in this "
+  ],
+  [
+   "CyberAv3ngers",
+   "recent",
+   "since at least March 2026; Unit 42 tracks the acti",
+   "since at least March 2026 (the"
+  ],
+  [
+   "Shahid Hemmat",
+   "summary",
+   "IRGC-CEC unit exposed on 23 April 2024,",
+   "IRGC-CEC unit exposed on 23 Ap"
+  ],
+  [
+   "ZeroCleare / Dustman operators (Bapco attack)",
+   "microsoft",
+   "",
+   ""
+  ],
+  [
+   "Domestic Kitten",
+   "crowdstrike",
+   "",
+   ""
+  ],
+  [
+   "Candiru",
+   "tools",
+   "CHAINSHOT exploit kit, ",
+   ""
+  ],
+  [
+   "Candiru",
+   "overlaps",
+   "CHAINSHOT exploit kit also seen with Stealth Falco",
+   ""
+  ],
+  [
+   "Stealth Falcon",
+   "overlaps",
+   " and Candiru-linked activity",
+   ""
+  ],
+  [
+   "Dark Caracal",
+   "recent",
+   ", noting Bandook distribution stopped as Poco RAT ",
+   ""
+  ],
+  [
+   "Bluehawk CI",
+   "confidence",
+   "",
+   "Low"
+  ],
+  [
+   "Cognyte",
+   "confidence",
+   "",
+   "Medium"
+  ],
+  [
+   "QuaDream",
+   "confidence",
+   "",
+   "High"
+  ],
+  [
+   "Arid Viper",
+   "confidence",
+   "",
+   "Confirmed"
+  ],
+  [
+   "BlackJack",
+   "overlaps",
+   "Kaspersky found tooling overlap with Twelve.",
+   "Kaspersky found tooling overla"
+  ],
+  [
+   "PhantomCaptcha",
+   "first_seen",
+   "",
+   "2025"
+  ],
+  [
+   "Gamaredon",
+   "recent",
+   ", with refined PteroPSDoor/PteroVDoor",
+   ""
+  ],
+  [
+   "UNC7005",
+   "confidence",
+   "",
+   "High"
+  ],
+  [
+   "Sandworm",
+   "recent",
+   "UAC-0002 (a sub-cluster of UAC-0145, i.e. Sandworm",
+   "UAC-0002 (CERT-UA's main ident"
+  ],
+  [
+   "YoroTrooper",
+   "recent",
+   " 2026-10: press reporting on Cisco Talos research ",
+   ""
+  ],
+  [
+   "Golden Falcon",
+   "sponsor",
+   "",
+   ""
+  ],
+  [
+   "TeamSpy Crew",
+   "last_seen",
+   "",
+   "2013"
+  ],
+  [
+   "Armored Likho",
+   "recent",
+   "2026-08-13: Kaspersky attributed with high confide",
+   "2026-08-13: Kaspersky attribut"
+  ],
+  [
+   "Cloud Atlas",
+   "summary",
+   ", and no vendor has attributed it,",
+   ", and no vendor has published "
+  ],
+  [
+   "Evanescent Bat",
+   "summary",
+   "CrowdStrike cryptonym from its retired 'Bat' (gene",
+   "CrowdStrike cryptonym."
+  ],
+  [
+   "ProjectSauron",
+   "summary",
+   "but no credible public attribution exists, so it i",
+   "and the only explicit country "
+  ],
+  [
+   "Slingshot",
+   "tools",
+   ", SsCB, ffproxy, NeedleWatch, Sfc2, Minisling, Spo",
+   ""
+  ],
+  [
+   "Slingshot",
+   "target_regions",
+   ", Mauritius",
+   ""
+  ],
+  [
+   "Slingshot",
+   "target_regions",
+   ", United Arab Emirates",
+   ""
+  ]
+ ],
+ "reject": [
+  [
+   "Tonto Team",
+   "sponsor",
+   "PLA Unit 65017",
+   "PLA Unit 65016 (unverified)",
+   "Unit 65017 is the number public reporting gives for the Shenyang bureau behind Tonto Team."
+  ],
+  [
+   "Red Menshen",
+   "crowdstrike",
+   "",
+   "",
+   "DecisiveArchitect is the name CrowdStrike used for this BPFDoor actor in 2022."
+  ],
+  [
+   "Agrius",
+   "secureworks",
+   "",
+   "",
+   "Secureworks does track Agrius as COBALT SHADOW."
+  ],
+  [
+   "InedibleOchotense",
+   "overlaps",
+   "ESET notes loose overlap with Sandworm-related act",
+   "",
+   "ESET's report does describe a loose overlap with Sandworm-related activity."
+  ],
+  [
+   "BO Team",
+   "other_names",
+   ", Lifting Zmiy (Solar 4RAYS), Hoody Hyena (BI.ZONE",
+   "",
+   "Kaspersky's BO Team report gives Lifting Zmiy and Hoody Hyena as aliases."
+  ],
+  [
+   "Intellexa (Predator)",
+   "recent",
+   " Late 2025: US Treasury reportedly lifted sanction",
+   "",
+   "The US Treasury did lift sanctions on three Intellexa-linked individuals at the end of December 2025."
+  ],
+  [
+   "UNC6384",
+   "summary",
+   "",
+   "DELETE-CANDIDATE: probable dup",
+   "Resolved by merging the row into Mustang Panda."
+  ],
+  [
+   "APT Iran",
+   "summary",
+   "",
+   "DELETE-CANDIDATE: CISA advisor",
+   "Resolved by merging the row into CyberAv3ngers."
+  ]
+ ]
+}

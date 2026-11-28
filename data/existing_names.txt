@@ -1,0 +1,942 @@
+0day Technologies [Russia; State-sponsored contractor] :: 0Dt, ODT (0day) LLC, Oday LLC, Zeroday Technologies LLC
+110th Research Center (Technical Reconnaissance Bureau) [North Korea; State] :: 110호 연구소, Lab 110, 기술정찰국, Technical Reconnaissance Bureau, Pyongyang University of Automation (지휘자동화대학, training institution designated alongside)
+3AM (ThreeAM) [Russia / CIS; eCrime] :: Procedural Scorpius, ThreeAM, THREEAMTIME, 3 AM
+8220 Gang [China; eCrime] :: Returned Libra, Water Sigbin, 8220 Mining Group, 8220
+8Base / Phobos [Russia; eCrime] :: Squalid Scorpius (8Base), Weary Scorpius (Phobos), Phobos, Eking, Eight, Elbie, Devos, Faust, Backmydata (Phobos variants), 8Base
+Ability Inc [Israel; Private-sector offensive actor] :: Ability, Ability Computer and Software Industries, Ability Security Systems, ULIN (Unlimited Interception System)
+AcidBox [Unattributed; Unknown] :: AcidBox, MagicScroll
+Actor240524 [Unattributed; Unknown] :: 
+admin@338 [China; State-aligned] :: Temper Panda, admin@338, Team338, 338 Team (iSight)
+AeroBlade [Unattributed; Unknown] :: 
+AgainstTheWest [Unattributed; Hacktivist] :: BlueHornet, ATW, APT49
+Agrius [Iran; State] :: Pink Sandstorm, Spectral Kitten, Agonizing Serpens, COBALT SHADOW, Agrius, Marshtreader, AMERICIUM (Microsoft legacy), DEV-0227, BlackShadow, SharpBoys, Malek Team (persona, per Israeli authorities), בלאק שאדו, DEV-0022, Jahatpardaz (front company named by Persian diaspora reporting)
+AITencShell APT [Unattributed; Unknown] :: 
+Akira [Russia / CIS; eCrime] :: Storm-1567, PUNK SPIDER, Howling Scorpius, GOLD SAHARA, Megazord (Rust variant), Akira_v2
+ALLANITE [Russia; State] :: Palmetto Fusion (US DHS)
+ALPHV / BlackCat [Russia / CIS; eCrime] :: Velvet Tempest (affiliate, ex DEV-0504), ALPHA SPIDER, Ambitious Scorpius, GOLD BLAZER, Noberus (malware name), BlackCat, ALPHV-ng, Sphynx (2.0 variant)
+Altahrea Team [Iraq; Hacktivist] :: 
+ALTDOS / DESORDEN [Singapore; eCrime] :: ALTDOS, DESORDEN, GHOSTR, 0mid16B, mystic251 (CryptBB handle)
+Amadey / StealC operators [Russia / CIS; eCrime] :: 
+Amaranth-Dragon [China; State-aligned] :: 
+Anchor Panda [China; State] :: Anchor Panda, APT14, QAZTeam, ALUMINUM
+Andariel [North Korea; State] :: Onyx Sleet, Silent Chollima, APT45, GRASS NEPTUNE, Jumpy Pisces, NICKEL HYATT, TA430, Andariel, Andariel, Stonefly, PLUTONIUM, DarkSeoul, Black Chollima, Storm-0530, DEV-0530, H0lyGh0st, SectorA04 (NSHC), puNK-012 (S2W, provisional), Red Light (KrCERT, per lazarus.day), 안다리엘, Foolish Slug (Cloudflare), Hive0079 (IBM)
+ANDROMEDA SPIDER [Russia / CIS; eCrime] :: ANDROMEDA SPIDER
+Animal Farm [France; State] :: Animal Farm, Snowglobe (CSE codename), ATK8
+Anomaly Six [United States; Private-sector offensive actor] :: A6, Anomaly 6
+AnonGhost [Unattributed; Hacktivist] :: Ghost Jackal, AnonGhost Team, Mauritania HaCker Team (founder's earlier group)
+AnonSecKh [Cambodia; Hacktivist] :: BL4CK CYB3R
+Anonymous [Unattributed; Hacktivist] :: Anon, Anonymous collective
+Anonymous Sudan [Sudan; Hacktivist] :: Storm-1359
+Antlion [China; State-aligned] :: Antlion
+Anubis (ransomware) [Unattributed; eCrime] :: 
+Aoqin Dragon [China; State-aligned] :: 
+Appin (Hangover Group) [India; Private-sector offensive actor] :: VICEROY TIGER (2013 usage; label later carried over to Donot Team), Operation Hangover, Hangover Group, Appin Security Group, Appin Technology
+AppMilad [Iran; Unknown] :: 
+APT-C-01 (Poison Vine / GreenSpot) [Taiwan; State] :: Poison Vine, Poison Cloud Vine, GreenSpot, Anonymous 64 (persona that Chinese authorities attribute to ICEFCOM), APT-C-64 (360 designation for the Anonymous 64 persona, 匿名者64), 毒云藤, APT-Q-20 (Qi An Xin)
+APT-C-12 (Sapphire Mushroom) [Unattributed; Unknown] :: APT-C-12 (Qihoo 360), Sapphire Mushroom, Blue Mushroom, NuclearCrisis, 蓝宝菇 (Chinese name)
+APT-C-27 [Syria; State-aligned] :: Golden Rat, Goldmouse, ATK80, 黄金鼠 (Chinese name)
+APT-C-37 [Syria; State-aligned] :: Pat Bear, Patted Bear, Racquet Bear, Papa Bear, Slap Bear, ATK85
+APT-C-44 [Unattributed; Unknown] :: Fox Group, North African Fox
+APT-C-57 [United States; State] :: 沃尔宁 (360 name; pinyin 'Wo'erning')
+APT-C-59 [Unattributed; Unknown] :: 芜琼洞 (360 name; pinyin 'Wuqiongdong')
+APT-C-60 [South Korea; State-aligned] :: Zigzag Hail, APT-C-60, Pseudo Hunter, APT-Q-12 (overlap reported by Chinese vendors), Larva-25001 (AhnLab, SpyGlace distributor), 伪猎者 (360 / Qi An Xin name)
+APT-C-61 [Unattributed; Unknown] :: 腾云蛇 (360 name, 'Tengyun Snake' / 'Cloud-riding Snake')
+APT-C-62 [Taiwan; State] :: 三色堇 (360 name; literally 'pansy')
+APT-C-63 [Unattributed; Unknown] :: 沙鹰 (360 name, 'Sand Eagle')
+APT-C-65 [Taiwan; State] :: 金叶萝 (360 name)
+APT-C-67 [Taiwan; State] :: 乌苏拉 (360 name; transliteration 'Wusula')
+APT-C-68 [Unattributed; Unknown] :: 寄生虫 (360 name, 'Parasite')
+APT-C-70 [Unattributed; Unknown] :: 独角犀 (360 name, 'One-horned Rhino')
+APT-C-76 [Unattributed; Unknown] :: 银环蛇 (360 name, 'Krait' / 'Silver-ringed Snake')
+APT-C-78 [United States; State] :: 
+APT-Q-11 (ShadowTiger) [South Korea; State-aligned] :: ShadowTiger, 虎木槿 (QiAnXin name), APT-Q-11 (QiAnXin)
+APT-Q-14 (ClickOnce) [South Korea; State-aligned] :: ClickOnce, 旺刺 (QiAnXin name), APT-Q-14 (QiAnXin); APT-C-47 (360)
+APT-Q-15 [South Korea; State-aligned] :: APT-Q-XX (provisional label in Qi An Xin's 2022 report)
+APT-Q-41 [Unattributed; Unknown] :: 摩耶象 (Qi An Xin name, 'Maya Elephant')
+APT1 [China; State] :: Comment Panda, APT1, TG-8223, Comment Crew, Group 3, Comment Group, Byzantine Candor, BrownFox (iSight), Shanghai Group, GIF89a, ShadyRAT, Siesta (2014 campaign; FireEye: APT1 or a group using its tools)
+APT10 [China; State-sponsored contractor] :: Purple Typhoon, Stone Panda, APT10, menuPass, BRONZE RIVERSIDE, TA429, Cicada, Earth Tengshe (A41APT sub-cluster); Earth Kasha (MirrorFace sub-cluster), menuPass Team, Red Apollo (PwC), CVNX, POTASSIUM, HOGFISH (Accenture), Cloud Hopper, Snake Wine (Cylance), A41APT (Kaspersky campaign name)
+APT12 [China; State] :: Hexagon Typhoon, Numbered Panda, APT12, BRONZE GLOBE, IXESHE, Group 22, DynCalc, DNSCalc, Calc Team (iSight), BeeBus, Crimson Iron, HYDROGEN, Red Anubis, HORDE
+APT15 [China; State] :: Nylon Typhoon, Vixen Panda, APT15, RIVER CASTLE, Playful Taurus, BRONZE PALACE, Ke3chang (Playful Dragon), Ke3chang, Flea, Mirage, Mirage Team, GREF, NICKEL, Royal APT, RedRiver, Red Hera, Lurid, Social Network Team (iSight), Metushy, Buck09, Bumble Bee
+APT16 [China; State] :: APT16
+APT17 [China; State-sponsored contractor] :: Heart Typhoon, Aurora Panda, APT17, BRONZE KEYSTONE, Hidden Lynx, Group 8, Deputy Dog, Tailgater Team (iSight), HELIUM, ATG3, Red Typhoon, KAOS, TG-8153, SportsFans, Burning Umbrella (401TRG umbrella term)
+APT18 [China; State] :: Satin Typhoon, Dynamite Panda, APT18, TG-0416, Wekby, SCANDIUM, COMBINE, SILVERVIPER, Red Wraith
+APT19 [China; State-sponsored contractor] :: APT19, Codoso, C0d0so0, Codoso Team (iSight), Sunshop Group (FireEye)
+APT2 [China; State] :: Putter Panda, APT2, TG-6952, Group 36, MSUpdater, SearchFire
+APT20 [China; State-aligned] :: Violin Panda, APT20, RIDGE CASTLE, th3bug
+APT21 [China; State] :: Hammer Panda, APT21, NetTraveler, Zhenbao, TEMP.Zhenbao, TravNet, Red Star APT
+APT22 [China; State] :: Wet Panda, APT22, BRONZE OLIVE, Barista
+APT27 [China; State-sponsored contractor] :: Linen Typhoon, Emissary Panda, APT27, SHORE CASTLE, Iron Taurus, BRONZE UNION (TG-3390), LuckyMouse, LuckyMouse, Budworm, Earth Smilodon (Iron Tiger), Group 35, Threat Group-3390, Iron Tiger, TEMP.Hippo, ZipToken, IODINE, Red Phoenix, GreedyTaotie, Wekby2, BOWSER
+APT28 [Russia; State] :: Forest Blizzard, Fancy Bear, APT28, LAKE RELIC, Fighting Ursa, IRON TWILIGHT, TA422, Sofacy, Sednit, Swallowtail, Pawn Storm, BlueDelta, Group 74, STRONTIUM (Microsoft legacy), Tsar Team, SIG40, TG-4127, SNAKEMACKEREL, ITG05, Blue Athena, FROZENLAKE, ATK5, Grizzly Steppe (US government umbrella term shared with APT29), GruesomeLarch (Volexity), UAC-0001, UAC-0028, Storm-2754 (Microsoft router/DNS-hijack subgroup, 2026), Zebrocy (sub-cluster / malware family), APT-C-20 (360), APT-Q-76 (Qi An Xin)
+APT29 [Russia; State] :: Midnight Blizzard, Cozy Bear, APT29 (GTIG: ICE RELIC since 2026), ICE RELIC, Cloaked Ursa, IRON HEMLOCK, TA421, CozyDuke, The Dukes, Fritillary, Earth Koshchei, BlueBravo, Group 100, NOBELIUM and YTTRIUM (Microsoft legacy), UNC2452, Dark Halo (Volexity), StellarParticle (CrowdStrike campaign name), SilverFish (PRODAFT), IRON RITUAL, Cozer, CozyCar, EuroAPT, Office Monkeys / TEMP.Monkeys, Minidionis, SeaDuke, Hammertoss, NobleBaron, UAC-0029, ITG11, Blue Kitsune, UNC3524 (suspected overlap), Cranefly (Symantec; overlap with UNC3524, link to APT29 not established), GTG-20006 (Anthropic; attribution described as consistent with public reporting linking the actor to Midnight Blizzard), UAC-0215 (CERT-UA, Oct 2024 rogue RDP file campaign), APT-C-25 (360), APT-Q-77 (Qi An Xin, per its 2026 mid-year report)
+APT3 [China; State-sponsored contractor] :: Brocade Typhoon, Gothic Panda, APT3, TG-0110, Buckeye, Group 6, UPS, UPS Team (iSight), Pirpi, BORON, Boyusec, OLDCARP, Red Sylvan, CYBRAN
+APT31 [China; State-sponsored contractor] :: Violet Typhoon, Judgment Panda, APT31, TIDE CASTLE, BRONZE VINEWOOD, TA412, ZIRCONIUM, Hurricane Panda, TEMP.Avengers (iSight), Red Keres, Chameleon, WebFans, JungleBamboo (Volexity)
+APT32 (OceanLotus) [Vietnam; State-aligned] :: Canvas Cyclone, Ocean Buffalo, APT32, TIN WOODLAWN, OceanLotus, OceanLotus, BISMUTH, SeaLotus, APT-C-00, Cobalt Kitty, POND LOACH, ATK17, SectorF01, CyberOne Group (company named by Facebook in 2020; also CyberOne Security, CyberOne Technologies, Hanh Tinh Company Limited, Planet, Diacauso), 海莲花 (Chinese name), APT-Q-31 (Qi An Xin)
+APT33 [Iran; State] :: Peach Sandstorm, Refined Kitten, APT33, BLEAK ION, Curious Serpens, COBALT TRINITY, TA451, Elfin, HOLMIUM (Microsoft legacy), MAGNALLIUM (Dragos), Timberworm, ATK35
+APT37 (ScarCruft) [North Korea; State] :: Ricochet Chollima, APT37, PLAIN NEPTUNE, NICKEL FOXCROFT, ScarCruft, ScarCruft, Earth Manticore, Group 123, Reaper, TEMP.Reaper, InkySquid, Red Eyes, Venus 121, TA-RedAnt, APT-C-28, 금성121 (ESTsecurity, Geumseong121), 레드아이즈, SectorA02 (NSHC), ChinopuNK (S2W subgroup), DogpuNK (S2W), puNK-006 (S2W), Squid Werewolf (BI.ZONE), ITG10 (IBM), UCID902 (Interlab), Black Shoggoth (PwC), Moldy Pisces (Unit 42, 2021), APT-Q-3 (Qi An Xin)
+APT38 (BlueNoroff) [North Korea; State] :: Sapphire Sleet, Stardust Chollima, APT38, Alluring Pisces, NICKEL GLADSTONE, TA444, BlueNoroff, TAG-71, COPERNICIUM, BeagleBoyz, CageyChameleon, Black Alicanto, ATK117, SectorA06 (NSHC), Red Carpet (KrCERT, per lazarus.day), Putrid Slug (Cloudflare), 블루노로프
+APT4 [China; State] :: Salmon Typhoon, Maverick Panda, APT4, Sykipot (malware family name), Wisp Team (iSight), SODIUM, Sykipot group, Getkys, Wkysol, Samurai Panda
+APT40 [China; State-sponsored contractor] :: Gingham Typhoon, Kryptonite Panda, APT40, ISLAND CASTLE, Jumper Taurus, BRONZE MOHAWK, TA423, Leviathan, TEMP.Periscope, TEMP.Jumper, GADOLINIUM, MUDCARP, Red Ladon, Ladon, Electric Panda, IslandDreams, Pickleworm, Feverdream, JJDoor, Hainan Xiandun
+APT41 [China; State-sponsored contractor] :: Brass Typhoon, Wicked Panda, APT41 (HOODOO), SPIRE CASTLE, Starchy Taurus, BRONZE ATLAS, TA415, Winnti, Winnti Group (SparklingGoblin as a related subgroup), Blackfly, Grayfly, Earth Baku (subclusters Earth Longzhi, Earth Freybug), RedGolf, Winnti Group, Winnti Umbrella, BARIUM, Double Dragon, Wicked Spider (legacy CrowdStrike eCrime name), Red Kelpie, TG-2633, Amoeba (TeamT5), APT-Q-29 (Qi An Xin number for Winnti)
+APT42 [Iran; State] :: Mint Sandstorm, Charming Kitten, APT42, CALANQUE ION, TA453, Damselfly, GreenCharlie, UNC788, Yellow Garuda (PwC), ITG18 (IBM), Educated Manticore (Check Point), CharmingCypress (Volexity), CALANQUE (Google TAG), 'Robert' (leak persona), TAG-56 (Recorded Future temporary designator, 2022; overlap with APT42 reported by secondary sources)
+APT5 [China; State-aligned] :: Mulberry Typhoon, Keyhole Panda, APT5 (UNC2630), BASALT CASTLE, BRONZE FLEETWOOD, MANGANESE, TABCTENG, TEMP.Bottle, Poisoned Flight
+APT6 [China; State] :: APT6, 1.php Group
+Aquatic Panda [China; State-sponsored contractor] :: Charcoal Typhoon, Aquatic Panda, BRONZE UNIVERSITY, FishMonger, Earth Lusca, RedHotel (TAG-22), CHROMIUM, ControlX, i-Soon, Operation FishMedley (ESET campaign name), Charcoal Typhoon; Houndstooth Typhoon (i-Soon itself), HASSIUM (Microsoft legacy), DRAGNET PANDA, deepclif
+AREA SpA [Italy; Private-sector offensive actor] :: AREA Intelligence Mindset
+Arid Viper [Palestine; State-aligned] :: Pinstripe Lightning, Renegade Jackal, DESERTVARNISH (UNC718), Desert Falcons, Arid Viper, Mantis, Arid Viper, TAG-63, Arid Viper, APT-C-23, Two-tailed Scorpion (360; some trackers dispute this alias), Grey Karkadann, Gaza Cybergang Group 2, Big Bang APT, 双尾蝎 (Chinese name), APT-Q-63 (Qi An Xin)
+Armored Likho [Unattributed; Unknown] :: Armored Likho, Eagle Werewolf (BI.ZONE; linked by Kaspersky on circumstantial evidence)
+Aslan Neferler Tim [Turkey; Hacktivist] :: Lion Soldiers Team, Phantom Turk, ANT
+Atesh [Ukraine; Hacktivist] :: 
+AtlasCross [Unattributed; Unknown] :: 
+AudiA6 (laundering service) [Unattributed; eCrime] :: 
+AuditTeam [Unattributed; eCrime] :: AuditTeam
+AVIVORE [China; State-aligned] :: 
+Axiom [China; State-sponsored contractor] :: Group 72, Winnti Umbrella, Dogfish (iDefense), Operation SMN actor
+Ayyildiz Tim [Turkey; Hacktivist] :: Thunderbolt Jackal, Ayyıldız Tim, Crescent and Star
+AzzaSec [Italy; Hacktivist] :: 
+Backdoor (3ackd0or) [Iran; Hacktivist] :: گروه بکدر, 3ackd0or, Backdoor Group
+BackdoorDiplomacy [China; State-aligned] :: Playful Taurus (Unit 42 equates it with APT15), CloudComputating, BackdoorDiplomacy, BackDip, Quarian group
+BadRory [Unattributed; Unknown] :: BadRory
+Bahamut [India; Private-sector offensive actor] :: Urpage
+BAMBOO SPIDER [Unattributed; eCrime] :: BAMBOO SPIDER
+Bearlyfy [Ukraine; Hacktivist] :: Labubu
+BellTroX (Dark Basin) [India; Private-sector offensive actor] :: Dark Basin (Citizen Lab), BellTroX D|G|TAL Security, Mercenary.Amanda (Norton LifeLock), BellTroX InfoTech Services Private Ltd.
+Berry Sandstorm [Iran; State-aligned] :: Berry Sandstorm, Storm-0852
+BIA (NoviSpy operators) [Serbia; State] :: 
+BianLian [Russia; eCrime] :: Bitter Scorpius
+Big Panda [China; Unknown] :: Big Panda
+Bignosa [Kenya; eCrime] :: 
+Bitter [India; State-aligned] :: HAZY TIGER, TA397, Bitter, T-APT-17 (Tencent), APT-C-08 (360), APT-Q-37 (QiAnXin), Manlinghua (Manling Flower), Orange Yali (PwC), 蔓灵花 (Chinese name)
+Bjorka [Indonesia; Hacktivist] :: 
+Bl00dy [Unattributed; eCrime] :: Bloody Gang, Bl00dy Ransomware Gang
+Black Basta [Russia; eCrime] :: WANDERING SPIDER, UNC4393, Dark Scorpius, GOLD REBELLION, Cardinal, Tramp / GG (leader personas)
+Black Cube [Israel; Private-sector offensive actor] :: Blue Tsunami
+Black Kingdom [Yemen; eCrime] :: GAmmAWare, DemonWare (related code)
+Black Reward [Iran; Hacktivist] :: بلک ریوارد
+BLACKATOM [Palestine; State-aligned] :: 
+BlackByte [Russia / CIS; eCrime] :: Powerful Scorpius, Hecamede
+Blackfield [Unattributed; eCrime] :: 
+BlackGear [China; State-aligned] :: Comnie (malware name), BlackGear, Topgear
+BlackJack [Ukraine; State-aligned] :: 
+BlackOasis [Unattributed; Unknown] :: NEODYMIUM, BlackOasis
+BlackTech [China; State-aligned] :: Canary Typhoon, Circuit Panda, TEMP.Overboard, CAVERN CASTLE (TEMP.Overboard), Palmerworm, Earth Hundun, Radio Panda, HUAPI, PLEAD (malware name also used for the group), 黑科技
+Blackwood [China; State-aligned] :: Blackwood
+BladedFeline [Iran; State] :: BladedFeline
+Blind Eagle [Colombia; eCrime] :: BLIND SPIDER, BlindEagle, TAG-144, APT-C-36 (360), AguilaCiega, APT-Q-98 (Qi An Xin), 盲眼鹰 (Chinese name)
+Bloody Wolf [Unattributed; Unknown] :: Stan Ghouls (Kaspersky)
+Blue Mockingbird [Unattributed; eCrime] :: 
+Blue Ocean Technologies [Israel; Private-sector offensive actor] :: Blue Ocean
+Blue Termite [China; State-aligned] :: Blue Termite, CloudyOmega, Emdivi
+Bluehawk CI [Israel; Private-sector offensive actor] :: 
+BlueProxy [Unattributed; Private-sector offensive actor] :: 
+BO Team [Ukraine; State-aligned] :: BO Team, Black Owl, Lifting Zmiy (Solar 4RAYS), Hoody Hyena (BI.ZONE)
+Boldend [United States; Private-sector offensive actor] :: Boldend Inc.
+BOSON SPIDER [Unattributed; eCrime] :: BOSON SPIDER
+BRAIN SPIDER [Unattributed; eCrime] :: BRAIN SPIDER, RedTeam, 5BIRD, exp3rt, brain, BOSS, reverse5net, bigrichy, Signature, bigboss, RAID
+BrazenBamboo [China; State-sponsored contractor] :: 
+BRONZE SPRING [China; State-sponsored contractor] :: UNC302, BRONZE SPRING, 'APT with no name' (Intrusion Truth)
+Bronze Starlight [China; State-aligned] :: Cinnamon Tempest, BRONZE STARLIGHT, DEV-0401, Emperor Dragonfly (Sygnia), SLIME34
+BugDrop [Unattributed; Unknown] :: 
+Buhtrap [Russia; eCrime] :: Buhtrap, Ratopak
+BYOD (ransomware) [Unattributed; eCrime] :: Byod
+Cactus [Unattributed; eCrime] :: Protesting Scorpius
+Calypso [China; State-aligned] :: BRONZE MEDLEY, Calypso APT
+Candiru [Israel; Private-sector offensive actor] :: Caramel Tsunami, SOURGUM (Microsoft legacy), Saito Tech Ltd, DF Associates, Grindavik Solutions, Taveta, Nerfwall, Integrity Labs Ltd (suspected successor entity)
+Caracal Kitten [Iran; State-aligned] :: APT-Q-58 (QiAnXin), 沙猁猫 (Qi An Xin name)
+Carbanak (Anunak) [Russia / Ukraine; eCrime] :: CARBON SPIDER (shared with FIN7), Carbanak, Odinaff-related (see operations), Anunak (Group-IB / Fox-IT), Carbanak Group
+Carberp gang [Russia / Ukraine; eCrime] :: Carberb
+Carderbee [China; Unknown] :: Carderbee
+CardinalLizard [China; Unknown] :: CardinalLizard
+Careto [Spain; State] :: Careto / The Mask, The Mask, Mask, Ugly Face
+Cavern Manticore [Iran; State] :: 
+Cellebrite [Israel; Private-sector offensive actor] :: Cellebrite DI, Digital Clues (acquired company, per xorl), UFED
+CeranaKeeper [China; State-aligned] :: CeranaKeeper
+Chafer (APT39) [Iran; State-sponsored contractor] :: Burgundy Sandstorm, Remix Kitten, APT39, CINDER ION, COBALT HICKMAN, Chafer, ITG07 (IBM), Cadelle (related Symantec cluster), Rana, Radio Serpens (reported), Amnban Sharif Advanced Technologies (alleged contractor, per leak reporting)
+ChainedShark [Unattributed; Unknown] :: Actor240820 (NSFOCUS)
+ChamelGang [China; State-aligned] :: CamoFei (TeamT5)
+Charming Kitten (APT35) [Iran; State] :: Mint Sandstorm, Charming Kitten, APT35, RICH ION, Agent Serpens, COBALT ILLUSION, TA453, NewsBeef, Ballistic Bobcat, Damselfly, Group 83, Magic Hound (MITRE name), PHOSPHORUS (Microsoft legacy), Newscaster, ITG18 (IBM), Educated Manticore (Check Point), Yellow Garuda (PwC), CharmingCypress (Volexity), Parastoo, iKittens, TunnelVision, Department 40 (اداره ۴۰, IRGC-IO Unit 1500, per leak reporting), Fresh Feline, بچه گربه جذاب, APT-C-51 (360), APT-Q-55 (Qi An Xin)
+Chaya_004 [China; Unknown] :: 
+CHERNOVITE [Unattributed; State] :: Chernovite (Dragos); developer of PIPEDREAM, which Mandiant calls INCONTROLLER
+Chimera [China; State-aligned] :: BRONZE VAPOR, Operation Skeleton Key (CyCraft), Red Charon (PwC)
+ChinaZ [China; eCrime] :: ChinaZ DDoS gang
+CiphBit [Unattributed; eCrime] :: 
+Circle Typhoon [China; State-aligned] :: Circle Typhoon, DEV-0322
+Circles [Israel; Private-sector offensive actor] :: Circles Technologies, Circles Bulgaria, Circles Cloud
+Citrine Sleet (AppleJeus) [North Korea; State] :: Citrine Sleet, Golden Chollima, UNC4736, Gleaming Pisces, Lazarus (AppleJeus), AppleJeus, Storm-0139, Storm-1222, DEV-0139, UNC1720
+CL-STA-1009 [Unattributed; Unknown] :: CL-STA-1009
+CL-STA-1020 [Unattributed; Unknown] :: CL-STA-1020
+CL-STA-1087 [China; State-aligned] :: CL-STA-1087
+CL-STA-1238 [China; State-aligned] :: CL-STA-1238
+CL-UNK-1068 [China; Unknown] :: CL-UNK-1068
+Cl0p (FIN11 / Lace Tempest) [Russia / Ukraine; eCrime] :: Lace Tempest, GRACEFUL SPIDER, FIN11, RAZOR COMET (FIN11), Chubby Scorpius, GOLD TAHOE, Snakefly, Clop, CL0P, DEV-0950 (legacy Microsoft), TA505 (parent cluster)
+Clay Typhoon [China; State-aligned] :: Clay Typhoon, Storm-2416
+Cleaver (Cutting Kitten) [Iran; State-sponsored contractor] :: Cutting Kitten, Threat Group 2889 (TG-2889), Operation Cleaver, Tarh Andishan, Ghambar, alibaba
+Clever Kitten [Iran; State-aligned] :: Clever Kitten, Group 41
+Cloud Atlas [Unattributed; Unknown] :: Clean Ursa, Cloud Atlas, Inception Framework, Inception, Red October (predecessor campaign), Cloud Werewolf (BI.ZONE), Blue Odin (PwC), ATK116, APT-Q-81 (Qi An Xin)
+CloudSorcerer [China; Unknown] :: CloudSorcerer
+CNC [India; Unknown] :: APT-C-48 (360), UTG-Q-011 (Qi An Xin; treated as a CNC subset), GroupA21, 幼象 (given as a CNC alias in Qi An Xin's 2026 report)
+Cobalt Group (COBALT SPIDER) [Russia / Ukraine; eCrime] :: COBALT SPIDER, GOLD KINGSWOOD, Cobalt Gang, Magecart Group 4 (linked by Malwarebytes/HYAS)
+Cobwebs Technologies [Israel; Private-sector offensive actor] :: 
+Codefinger [Unattributed; eCrime] :: 
+Cognyte [Israel; Private-sector offensive actor] :: Cognyte Software, WebintPro (earlier brand), Verint Systems (former parent; Cognyte is its spun-off intelligence business)
+Coinbase Cartel [Unattributed; eCrime] :: Storm-2981
+COLDRIVER [Russia; State] :: Star Blizzard, Gossamer Bear, COLDRIVER (UNC4057), COLD RELIC, IRON FRONTIER, TA446, BlueCharlie, SEABORGIUM (Microsoft legacy), Callisto Group (F-Secure), Calisto (Sekoia), TAG-53, Blue Callisto (PwC), Reuse Team, Dancing Salome
+Conference Crew [China; Unknown] :: Conference Crew, CONFERENCE CASTLE
+Confucius [India; State-aligned] :: Confucius APT, Confucious (misspelling used in the MISP galaxy), 魔罗桫 (Qi An Xin name), APT-Q-40 (Qi An Xin)
+Contagious Interview [North Korea; State] :: Famous Chollima, UNC5342, Contagious Interview (CL-STA-0240), NICKEL ALLEY, DeceptiveDevelopment, Void Dokkaebi, PurpleBravo, TAG-121, Tenacious Pungsan, DEV#POPPER, Gwisin Gang, ClickFake Interview, WaterPlum, ウォータープラム (WaterPlum is NTT Security Japan's name, adopted by the NPA)
+CopperDragon [China; State-aligned] :: 
+CopyKittens [Iran; State-aligned] :: Slayer Kitten
+Coral Sleet [North Korea; State] :: Coral Sleet, Storm-1877
+CoralRaider [Vietnam; eCrime] :: CoralRaider
+Core Werewolf [Ukraine; Unknown] :: Awaken Likho, PseudoGamaredon, GamaCopy (Knownsec; assessed overlap)
+COSEINC [Singapore; Private-sector offensive actor] :: Computer Security Initiative Consultancy PTE. LTD.
+Cosmic Leopard (GravityRAT) [Pakistan; State-aligned] :: SpaceCobra, Cosmic Leopard, GravityRAT operators
+CostaRicto [Unattributed; Private-sector offensive actor] :: 
+CrazyHunter [China; eCrime] :: 
+Crescent Typhoon [China; State-aligned] :: Crescent Typhoon, CESIUM (Microsoft legacy)
+Crimson Palace (STAC1248 / STAC1870 / STAC1305) [China; State] :: STAC1248 (Cluster Alpha), STAC1870 (Cluster Bravo), STAC1305 (Cluster Charlie), Operation Crimson Palace
+Crowdfense [United Arab Emirates; Private-sector offensive actor] :: Crowdfense Limited
+Curious Gorge [China; State] :: UNC3742
+Curly COMrades [Russia; State-aligned] :: 
+Cyber Anarchy Squad [Ukraine; Hacktivist] :: C.A.S
+Cyber Army of Russia Reborn [Russia; Hacktivist persona (state-linked)] :: CARR, People's Cyber Army of Russia (Народная CyberАрмия), Z-Pentest (alias per US DoJ)
+Cyber Berkut [Russia; Hacktivist persona (state-linked)] :: КиберБеркут
+Cyber Corps [Ukraine; State-aligned] :: 
+Cyber Fattah [Iran; Hacktivist] :: Cyber Fattah Team
+Cyber Islamic Resistance (Electronic Operations Room) [Iran; Hacktivist] :: Electronic Operations Room of the Islamic Resistance Axis; member brands reported include 313 Team (Islamic Cyber Resistance in Iraq), RipperSec, Cyb3rDrag0nzz, Sylhet Gang-SG, Dark Storm Team, DieNet, المقاومة السيبرانية الإسلامية
+Cyber Partisans [Belarus; Hacktivist] :: PARTISAN JACKAL, Belarusian Cyber-Partisans, cpartisans, кіберпартызаны, Partisan Zmiy (Solar 4RAYS), Cyberpartisans-BY
+Cyber Toufan [Iran; Hacktivist persona (state-linked)] :: Cyber Toufan Al-Aqsa
+CyberAv3ngers [Iran; Hacktivist persona (state-linked)] :: Storm-0784, Hydro Kitten, UNC5691, CL-STA-1128, Cyber Avengers, Shahid Kaveh Group, Bauxite (Dragos), Soldiers of Solomon, Mr. Soul, APT Iran (per CISA alias list), Cyber Isnaad Front
+Cyberbit [Israel; Private-sector offensive actor] :: Cyberbit Solutions, PC Surveillance System (PSS), PC 360 (later product name), Elbit Systems (parent at the time)
+CyberRoot Risk Advisory [India; Private-sector offensive actor] :: CyberRoot
+CyberVolk [Unattributed; Hacktivist] :: GLORIAMIST, CyberVolk Group
+DanaBot operators (SCULLY SPIDER) [Russia; eCrime] :: SCULLY SPIDER
+Danti [China; Unknown] :: Danti
+Dark Caracal [Lebanon; State-sponsored contractor] :: 
+Dark Pink [Unattributed; Unknown] :: Saaiwc Group (Anheng)
+Dark Power [Unattributed; eCrime] :: 
+Dark Storm Team [Unattributed; Hacktivist] :: Dark Storm
+DarkBlinders [Iran; State-aligned] :: 
+DarkHotel [South Korea; State] :: Zigzag Hail, Shadow Crane, DarkHotel, DUBNIUM, APT-C-06, T-APT-02, SIG25, Luder, Karba, Tapaoux, Nemim, Fallout Team, Egobot, TieOnJoe, Purple Pygmy, PALADIN, TEMPLAR
+DarkHydrus [Iran; State-aligned] :: DarkHydrus, LazyMeerkat
+Darkrace [Unattributed; eCrime] :: DoNex (assessed 2024 rebrand)
+DarkUniverse [Unattributed; Unknown] :: DarkUniverse
+DarkVishnya [Unattributed; eCrime] :: DarkVishnya
+Dataflow Security [Italy; Private-sector offensive actor] :: DFSEC, Dataflow Security s.r.l., Dataflow Forensics (US sister company), DF Security Israel, Random Research (Israeli subsidiary), Dataflow Security Spain SL
+Daxin (unnamed actor) [China; Unknown] :: Backdoor.Daxin, Backdoor.Stupig (malware names; the operator is unnamed)
+DeadLock [Unattributed; eCrime] :: 
+DeathStalker [Unattributed; Private-sector offensive actor] :: DeathStalker, Deceptikons
+Deep Panda [China; State-sponsored contractor] :: Checkered Typhoon, Deep Panda, WebMasters, Black Vine, Group 13, Shell Crew (RSA), Sh3llCr3w, KungFu Kittens (FireEye), PinkPanther, CHLORINE, ATG50, TG-3551, Red Gargoyle
+DENOmination Group [Unattributed; Unknown] :: 
+DEV-0147 [China; State-aligned] :: DEV-0147
+DEV-0343 (Gray Sandstorm) [Iran; State-aligned] :: Gray Sandstorm, DEV-0343 (Microsoft legacy)
+DEXTOROUS SPIDER [Unattributed; eCrime] :: DEXTOROUS SPIDER
+DigiTask [Germany; Private-sector offensive actor] :: DigiTask GmbH, Bundestrojaner, Staatstrojaner, R2D2 (antivirus name), 0zapftis, Quellen-TKUe trojan
+DNSpionage [Iran; State-aligned] :: COBALT EDGEWATER, DNSpionage
+Domestic Kitten [Iran; State-aligned] :: APT-C-50 (360)
+Donot Team [India; State-aligned] :: VICEROY TIGER, Origami Elephant, Donot Team, APT-C-35 (360), SectorE02 (NSHC), Orange Kala (PwC), DoNot APT, Mint Tempest (reported in press; not in Microsoft's public mapping), 肚脑虫 (Chinese name), APT-Q-38 (Qi An Xin)
+Doppelganger [Russia; State-sponsored contractor] :: Ruza Flood, Storm-1099 (Microsoft legacy), Social Design Agency, Structura, RRN (Reliable Recent News), ANO Strategic Communications Caspian 2030 (SDA vehicle)
+DoppelPaymer (DOPPEL SPIDER) [Russia; eCrime] :: DOPPEL SPIDER, GOLD HERON, DoppelPaymer gang, Doppel Paymer, Grief / Pay or Grief (2021 rebrand)
+DragonForce [Unattributed; eCrime] :: Storm-2380, GOLD FLAME, DragonForce Ransomware Cartel, Hackledorb
+DragonForce Malaysia [Malaysia; Hacktivist] :: DFM
+DragonOK [China; State] :: DragonOK (FireEye), DragonOK
+DragonSpark [China; Unknown] :: 
+Dreamlab Technologies [Switzerland; Private-sector offensive actor] :: Dreamlab Technologies AG
+DriftingCloud [China; State-aligned] :: 
+DSIRF (KNOTWEED) [Austria; Private-sector offensive actor] :: Denim Tsunami, KNOTWEED (legacy Microsoft name), DSIRF, Subzero
+Ducktail [Vietnam; eCrime] :: DUCKTAIL; related but distinct cluster: DUCKPORT (WithSecure)
+DUNGEON SPIDER [Unattributed; eCrime] :: DUNGEON SPIDER
+Duqu Group [Israel; State] :: Duqu, Duqu 2.0, SIG35
+Earth Ammit [China; State-aligned] :: Earth Ammit, TIDRONE (campaign and earlier actor name)
+Earth Baxia [China; State-aligned] :: Earth Baxia
+Earth Berberoka [China; Unknown] :: Earth Berberoka, GamblingPuppet, DiceyF (Kaspersky, likely related), BerBeroka (Qi An Xin spelling)
+Earth Krahang [China; State-sponsored contractor] :: Earth Krahang
+Earth Kurma [China; State-aligned] :: Earth Kurma
+Earth Lamia [China; State-aligned] :: GENESIS PANDA, UNC5454, CL-STA-0048 (partial overlap per Trend Micro), Earth Lamia, REF0657 (Elastic), STAC6451 (Sophos, partial overlap)
+Earth Longzhi [China; State-sponsored contractor] :: Earth Longzhi, SnakeCharmer
+Earth Minotaur [China; State-aligned] :: Earth Minotaur
+Earth Wendigo [China; State-aligned] :: Earth Wendigo
+Earth Yako [China; Unknown] :: Earth Yako, Enelink
+Edalat-e Ali [Iran; Hacktivist] :: عدالت علی, Edaalate Ali, Ali's Justice, Justice of Ali
+El Machete [Colombia; Unknown] :: GALACTIC OCELOT, Machete, Machete, APT-C-43 (360), Ragua
+Elderwood [China; State-sponsored contractor] :: Sneaky Panda, Elderwood, Elderwood Gang, Beijing Group, Hydraq, SIG22 (NSA Territorial Dispute signature)
+Electric Powder [Palestine; Unknown] :: 
+Eloquent Panda [China; Unknown] :: Eloquent Panda
+Embargo [Unattributed; eCrime] :: 
+Ember Bear [Russia; State] :: Cadet Blizzard, Ember Bear, UNC2589, Ruinous Ursa, TA471, Nodaria, DEV-0586 (Microsoft legacy), UAC-0056, Lorec53, Lorec Bear, Bleeding Bear, Saint Bear, FROZENVISTA, Nascent Ursa
+Emennet Pasargad (Cotton Sandstorm) [Iran; State-sponsored contractor] :: Cotton Sandstorm, Haywire Kitten, Marnanbridge, NEPTUNIUM (Microsoft legacy), DEV-0198, Aria Sepehr Ayandehsazan (ASA), Eeleyanet Gostar, Net Peygard Samavat, Emennet Pasargad; personas: Holy Souls, Hackers of Savior, Deus, Al-Toufan / Altoufan Team, Anzu Team, Cyber Court, For-Humanity, Zeus is Talking, Cyber Flood, Black Magic, kalin3t
+EmpireMonkey [Unattributed; eCrime] :: CobaltGoblin / EmpireMonkey
+EncryptHub [Ukraine; eCrime] :: Water Gamayun, LARVA-208 (PRODAFT)
+Energetic Bear [Russia; State] :: Ghost Blizzard, Berserk Bear, TEMP.Isotope, IRON LIBERTY, Crouching Yeti, Dragonfly, Group 24 (sub-cluster: Static Tundra), BROMINE (Microsoft legacy), Dragonfly 2.0, DYMALLOY (Dragos), Koala Team, Anger Bear, Havex, PEACEPIPE, Fertger, Blue Kraken, ITG15, ATK6
+Equation Group [United States; State] :: Equation, Housefly, EQGRP, APT-C-40 (360), NSA TAO (as named in Chinese CVERC / MSS statements)
+eSurv [Italy; Private-sector offensive actor] :: Connexxa (related company)
+Evanescent Bat [Unattributed; Unknown] :: Evanescent Bat
+Evasive Panda [China; State] :: BRONZE HIGHLAND, Evasive Panda, Evasive Panda, Daggerfly, StormBamboo (Volexity), StormCloud (Volexity, legacy)
+Everest [Russia / CIS; eCrime] :: 
+Evil Corp (INDRIK SPIDER) [Russia; eCrime] :: Manatee Tempest, INDRIK SPIDER, UNC2165, GOLD DRAKE, DEV-0243 (legacy Microsoft), Dridex gang, Bugat gang, GOLD WINTER (Hades activity)
+Evilnum [Unattributed; eCrime] :: TA4563, Evilnum, Decepticons
+EvilPost [China; State-aligned] :: EvilPost
+ExCobalt [Unattributed; Unknown] :: 
+ExfilSquad [Unattributed; eCrime] :: Storm-3189
+Exilware [Brazil; eCrime] :: 
+Exodus Intelligence [United States; Private-sector offensive actor] :: Moses (Kaspersky's name for the exploit developer)
+EXOTIC LILY [Unattributed; eCrime] :: DEV-0413 (Microsoft legacy, per Malpedia / MISP)
+Fallaga Team [Tunisia; Hacktivist] :: REBEL JACKAL, Fallaga Team Tunisia
+Famous Chollima (DPRK IT workers) [North Korea; State] :: Jasper Sleet, Famous Chollima, UNC5267, Wagemole, NICKEL TAPESTRY, WageMole, PurpleDelta, Storm-0287, DPRK IT workers, DPRK RevGen, 북한 IT 인력
+FamousSparrow [China; State-aligned] :: FamousSparrow
+Fatimion Cyber Team (FAD Team) [Iran; Hacktivist] :: Fatimiyoun Cyber Team, Fatimion, FAD Team
+Ferocious Kitten [Iran; State-aligned] :: Ferocious Kitten
+FilthyFeline [Iran; State] :: FilthyFeline
+FIN10 [Unattributed; eCrime] :: FIN10
+FIN12 [Russia / CIS; eCrime] :: Pistachio Tempest, FIN12, DEV-0237 (legacy Microsoft)
+FIN13 [Unattributed; eCrime] :: SQUAB SPIDER, FIN13, Elephant Beetle, TG2003 (Sygnia)
+FIN4 [Unattributed; eCrime] :: WOLF SPIDER, FIN4
+FIN5 [Unattributed; eCrime] :: FIN5
+FIN6 (SKELETON SPIDER) [Russia / CIS; eCrime] :: Camouflage Tempest, SKELETON SPIDER, FIN6, SQUID COMET, GOLD FRANKLIN, ITG08, Magecart Group 6, ATK88, TAAL (legacy Microsoft), Storm-0538, Trinity
+FIN7 [Russia / Ukraine; eCrime] :: Sangria Tempest, CARBON SPIDER, FIN7, WILD COMET, GOLD NIAGARA, FIN7, Coreid, GrayAlpha (overlapping cluster), ELBRUS (legacy Microsoft), ITG14, Navigator Group, Calcium, Carbanak Group (loosely; see Carbanak entry)
+FIN8 [Unattributed; eCrime] :: Storm-0288, FIN8, PUNCH COMET, Syssphinx
+FinFisher [Germany; Private-sector offensive actor] :: FinSpy, FinFisher, Gamma Group, Gamma International, Wingbird (Microsoft malware name), Lench IT Solutions (UK entity, per xorl), Vilicius Holding GmbH (parent), Elaman GmbH (German distributor of FinSpy)
+Fink Telecom Services [Switzerland; Private-sector offensive actor] :: Andreas Fink, FTS
+Flax Typhoon [China; State-sponsored contractor] :: Flax Typhoon, ETHEREAL PANDA, RedJuliett, Earth Naga (Trend Micro), 亞麻颱風
+Flowershop [Israel; Unknown] :: Flowershop, SunFlower, MoonFlower, Cheshire Cat, SIG17 / SIG18
+Flying Kitten (Ajax Security Team) [Iran; State-aligned] :: Flying Kitten, Ajax Security Team, Saffron Rose, AjaxTM, Sayad
+FlyingYeti [Russia; State-aligned] :: Storm-1837, FlyingYeti / Flying Yeti (Cloudflare Cloudforce One), UAC-0149 (CERT-UA)
+Fog [Unattributed; eCrime] :: Fluttering Scorpius
+Four Element Sword (operation, unnamed actor) [China; Unknown] :: 
+Fox Tempest [Unattributed; eCrime] :: Fox Tempest, SamCodeSign (Telegram sales channel), signspace[.]cloud
+Foxy Panda [China; Unknown] :: Foxy Panda
+FullofDeep [Russia / Belarus / Ukraine; eCrime] :: 
+FUNNULL (Triad Nexus) [Philippines; eCrime] :: Funnull Technology Inc., FUNNULL CDN, Triad Nexus (Silent Push name for the infrastructure cluster), ACB Group (parent, per Silent Push)
+FunnyDream [China; State-aligned] :: BRONZE EDGEWOOD, Red Hariasa (PwC), FunnyDream APT
+GALLIUM [China; State-aligned] :: Granite Typhoon, Phantom Panda, DARK CASTLE (UNC2814; link to GALLIUM unconfirmed), Alloy Taurus, Soft Cell (Cybereason), Othorene, Red Dev 4, UNSC 2814 (the Belgian government's 2022 label)
+Gallmaker [Unattributed; Unknown] :: Gallmaker
+Gamaredon [Russia; State] :: Aqua Blizzard, Primitive Bear, UNC530, Trident Ursa, IRON TILDEN, Gamaredon, Gamaredon, Shuckworm, Earth Dahu, BlueAlpha, Gamaredon, ACTINIUM (Microsoft legacy), Armageddon, UAC-0010, Hive0051 (IBM), Winterflounder, DEV-0157, SectorC08 (NSHC), APT-C-53 (360), APT-Q-82 (Qi An Xin)
+GCMAN [Unattributed; eCrime] :: GCMAN
+Gelsemium [China; State-aligned] :: Gelsemium
+GhostNet [China; State-aligned] :: Snooping Dragon
+GhostRedirector [China; Unknown] :: GhostRedirector
+GhostSec [Unattributed; Hacktivist] :: Ghost Security
+Ghostwriter [Belarus; State] :: Storm-0257, UMBRAL BISON, UNC1151, MOONSCAPE, TA445, FrostyNeighbor, DEV-0257 (Microsoft legacy), UAC-0057, PUSHCHA (Google TAG), Blue Dev 4 (PwC), White Lynx, RepeatingUmbra (CrowdStrike legacy cluster name)
+Gibberish Panda [China; Unknown] :: Gibberish Panda
+Glacial Panda [China; State-aligned] :: GLACIAL PANDA
+GNG [Unattributed; Hacktivist] :: 
+Goblin Panda [China; State] :: Goblin Panda, TEMP.Conimes (FireEye), Cycldek, Earth Zhulong (related), Conimes, Conimes Team, 1937CN, China1937CN Team
+GOLD GALLEON [Nigeria; eCrime] :: GOLD GALLEON
+Gold Lowell (SamSam) [Iran; eCrime] :: Boss Spider, GOLD LOWELL, SamSam, Samas
+GOLD MELODY (PROPHET SPIDER / UNC961) [Unattributed; eCrime] :: PROPHET SPIDER, UNC961, GOLD MELODY
+GOLD SKYLINE [Nigeria; eCrime] :: GOLD SKYLINE, Wire-Wire Group 1 (WWG1)
+Golden Chickens (VENOM SPIDER) [Unattributed; eCrime] :: VENOM SPIDER, badbullzvenom, badbullz (forum personas), GC MaaS
+Golden Falcon [Kazakhstan; State] :: APT-C-34 (Qihoo 360)
+GoldenJackal [Unattributed; Unknown] :: GoldenJackal, GoldenJackal
+GoldFactory [China; eCrime] :: 
+Gootloader operators [Unattributed; eCrime] :: Storm-0494, UNC2565, Gootkit loader, Hive0127
+GopherWhisper [China; State-aligned] :: GopherWhisper
+Gorbag [Russia; State-aligned] :: Gorbag
+Gorgon Group [Pakistan; eCrime] :: Gorgon Group, Subaat, Aggah (campaign / cluster name; link to Gorgon disputed)
+GOSSIPGIRL [United States; State] :: Stuxnet / Duqu / Flame / Gauss (tracked separately), GOSSIPGIRL Supra Threat Actor, Tilded Team (Stuxnet/Duqu platform developers), Stuxshop
+Grandoreiro [Brazil; eCrime] :: Grandoreiro (Tetrade), Grandoreiro
+Grayling [China; Unknown] :: Grayling
+Greedy Sponge [Unattributed; eCrime] :: 
+Greenbug [Iran; State] :: Greenbug
+GREYVIBE [Russia; State-aligned] :: 
+Grimfengxi [China; State-aligned] :: 
+Groundbait [Ukraine; Unknown] :: Operation Groundbait
+Group5 [Iran; Unknown] :: 
+GTG-1002 [China; State-aligned] :: Storm-2634
+GTG-14020 [China; State-aligned] :: 
+GTG-17003 [China; Unknown] :: 
+GTG-30004 [Iran; Unknown] :: 
+GTG-50027 [Mali; State-sponsored contractor] :: 
+Guacamaya [Unattributed; Hacktivist] :: Guacamaya Leaks
+GuardZoo operators [Yemen; State-aligned] :: 
+Guildma (Astaroth) operators [Brazil; eCrime] :: Guildma, Water Makara, Astaroth operators
+Gunra [Unattributed; eCrime] :: Golden Community (branding alias)
+Head Mare [Ukraine; Hacktivist] :: Head Mare, Rainbow Hyena (BI.ZONE), Fairy Trickster, UNG0901
+Hellhounds [Unattributed; Unknown] :: 
+Hellsing [China; State-aligned] :: Hellsing
+HiddenArt [Russia; State-aligned] :: 
+Higaisa [South Korea; Unknown] :: 
+Hitcore Corp [Russia; Unknown] :: Hitcore
+Hive [Russia / CIS; eCrime] :: 
+Holy League [Unattributed; Hacktivist] :: Holy League Collective
+Hooshyaran-e Vatan [Iran; Hacktivist] :: هوشیاران وطن, Hooshyaran1, Observants of the Fatherland
+HOUND SPIDER [Unattributed; eCrime] :: HOUND SPIDER
+Hydrochasma [China; Unknown] :: Hydrochasma
+IAmTheKing [Unattributed; Unknown] :: IAmTheKing, PowerPool
+IceFog [China; State] :: Dagger Panda, TEMP.Trident (FireEye), Icefog, Fucobha
+IcePeony [China; State-aligned] :: 
+Ikaruz Red Team [Philippines; Hacktivist] :: IRT
+Impersonating Panda [China; Unknown] :: Impersonating Panda
+INC Ransom [Unattributed; eCrime] :: Tarnished Scorpius, GOLD IONIC, INC ransomware, Inc Group
+Indian Cyber Force [India; Hacktivist] :: ICF
+IndigoZebra [China; State-aligned] :: IndigoZebra
+INDOHAXSEC [Indonesia; Hacktivist] :: INDOHAXSEC Team, AnonBlackFlag (earlier iteration)
+InedibleOchotense [Russia; State-aligned] :: InedibleOchotense
+Innefu Labs [India; Private-sector offensive actor] :: Innefu Labs Pvt. Ltd
+INOCNATION (operation, unnamed actor) [China; Unknown] :: 
+Insanet [Israel; Private-sector offensive actor] :: 
+Insolent Werewolf [Unattributed; Unknown] :: Insolent Hyena (BI.ZONE name until 2026-10)
+IntelBroker [United Kingdom; eCrime] :: Kyle Northern (alias named by DoJ), CyberNiggers (associated crew)
+Intellexa (Predator) [Greece; Private-sector offensive actor] :: Cytrox, Intellexa Alliance, Predator, Alien, Aladdin (ad-based vector), Aliada Group Inc. (BVI entity directed by Tal Dilian, OFAC-designated 2024-09-16), Thalestris Limited, Balinese Ltd and Peterbald Ltd (renamed Israeli Cytrox entities), Cytrox EMEA Ltd, Cytrox Software Ltd, Passitora Ltd (formerly WS WiSpear Systems), Senpai Technologies Ltd, Krikel (Greek reseller whose owner was convicted in 2026)
+Interionet [Israel; Private-sector offensive actor] :: Interionet Systems Ltd.
+Interlock [Unattributed; eCrime] :: Storm-2195, Hive0163 (IBM X-Force)
+InvisiMole [Russia; State-aligned] :: Storm-0593, InvisiMole, UAC-0035
+IPS Intelligence [Italy; Private-sector offensive actor] :: 
+Iridium (Australian Parliament hack) [Unattributed; Unknown] :: IRIDIUM (Resecurity's label; unrelated to Microsoft's legacy IRIDIUM / Sandworm)
+IRONGATE [Unattributed; Unknown] :: IRONGATE (malware family)
+IronHusky [China; State-aligned] :: IronHusky
+IT Army of Ukraine [Ukraine; State-aligned] :: 
+ITSecTeam [Iran; State-sponsored contractor] :: ITSec Team; co-indicted company: Mersad Company
+Izz ad-Din al-Qassam Cyber Fighters [Iran; Hacktivist persona (state-linked)] :: Fraternal Jackal, Qassam Cyber Fighters (QCF)
+Jabaroot [Algeria; Hacktivist] :: Jabaroot DZ
+Jackpot Panda [China; State-aligned] :: JACKPOT PANDA
+JadeProx [China; State-aligned] :: 
+JADEPUFFER [Unattributed; eCrime] :: Storm-3168
+Jewelbug [China; State-aligned] :: TGR-STA-0049, Jewelbug, Earth Alux, REF7707 (Elastic), Ink Dragon (Check Point, per Check Point), CL-STA-0049 (Unit 42, earlier cluster label), UAT-11587 (Talos; shared Antino backdoor, equivalence not stated by Talos)
+k0t [Unattributed; eCrime] :: CryptoFeel (possible alias), Scrooge / ScroogeMcDuck (likely collaborator)
+Kairos [Unattributed; eCrime] :: Kairos V2
+Karakurt [Russia; eCrime] :: Mushy Scorpius, GOLD TOMAHAWK, Karakurt Lair, Karakurt Team, TommyLeaks, SchoolBoys (related brands per US DoJ)
+Kasablanka [Morocco; eCrime] :: Kasablanka
+Keksec [Unattributed; eCrime] :: Kek Security, FreakOut, Necro
+KelvinSecurity [Venezuela; Hacktivist] :: Curious Jackal, KelvinSecTeam, Kelvin Security Team
+Keymous+ [Unattributed; Hacktivist] :: Keymous Plus
+Killnet [Russia; Hacktivist] :: KillMilk (founder persona), Legion, Legion Spetsnaz RF, Cyber Spetsnaz, Cyber Special Forces RF, Blackside, Black Skills, Deanon Club (later owner); squads: Phoenix, Rayd, Vera, FasoninnGung, Mirai, Jacky, Sakurajima, Kratos, AKUR, DDOSGUNG, Impulse
+KillSec [Unattributed; eCrime] :: Kill Security, KillSec3
+Kimsuky [North Korea; State] :: Emerald Sleet, Velvet Chollima, APT43, Sparkling Pisces, NICKEL KIMBALL, TA427, Kimsuky, Kimsuky, Springtail, Earth Kumiho, TAG-115, THALLIUM, Black Banshee, ARCHIPELAGO, SharpTongue, CloudDragon, KTA082, PatheticSlug, RGB-D5, Greendinosa, TA408, Kimsuki, DarkPlum (NTT Security), 김수키, SectorA05 (NSHC), Larva-25004 (AhnLab, Kimsuky-related), Larva-25010 (AhnLab name for the APT Down operator; attribution disputed), puNK-004 (S2W, DocSwap Android operators; Kimsuky link tentative), SeedpuNK (S2W, AppleSeed subgroup), Phisherman (KrCERT, per lazarus.day), Red Kim (KrCERT, per lazarus.day), APT-C-55 (360), APT-Q-2 (QiAnXin), ITG16 (IBM), Larva-24005 (AhnLab; Kimsuky sub-group)
+KongTuke [Unattributed; eCrime] :: TAG-124, LandUpdate808, 404 TDS (overlap reported)
+Konni [North Korea; State] :: Opal Sleet, UNC4531, NICKEL JUNIPER, TA406, Konni, Konni, Vedalia, Earth Imp, OSMIUM, Planedown, Konni Group, 코니, SectorA07 (NSHC), puNK-001 (S2W, Konni-related), Crooked Pisces (Unit 42, 2021), Hermit (Tencent), puNK-003 (S2W cluster using Lilith RAT / CURKON; reported similarities to Konni, not confirmed identical)
+KryBit [Unattributed; eCrime] :: 
+Kvant Scientific Research Institute [Russia; State-sponsored contractor] :: Kvant, Quantum Research Institute, NII Kvant, Quantum (as named in SyTech leak coverage)
+L3Harris Trenchant [United States; Private-sector offensive actor] :: Trenchant, Azimuth Security (Australia, acquired by L3 in 2018), Linchpin Labs (acquired by L3)
+La Piovra [Unattributed; eCrime] :: 
+Lab Dookhtegan [Unattributed; Unknown] :: لب دوختگان
+Lamberts [United States; State] :: Lamberts, Longhorn, APT-C-39 (360), The Lamberts
+Lancefly [China; State-aligned] :: Lancefly
+LAPSUS$ [United Kingdom / Brazil; eCrime] :: Strawberry Tempest, Slippy Spider, UNC3661, DEV-0537 (legacy Microsoft)
+Larva-26005 [North Korea; State] :: Xctdoor / CRAT cluster
+Lazarus Group [North Korea; State] :: Diamond Sleet, Labyrinth Chollima, TEMP.Hermit, HERMIT NEPTUNE (TEMP.Hermit), Selective Pisces, NICKEL ACADEMY, TA404, Lazarus, Lazarus, Appleworm, Group 77, ZINC, Hidden Cobra, Guardians of Peace, Whois Hacking Team, NewRomanic Cyber Army Team, Dark Seoul, Hastati Group, Bureau 121, Unit 121, APT-C-26, COVELLITE, ATK3, Black Artemis, SectorA01, LolZarus, UNC2970, UNC4034, UNC577, TA-GiantAnt (AhnLab current name), Red Dot (AhnLab legacy), 라자루스, Greedyman (KrCERT, per lazarus.day), RGB-D3 (IssueMakersLab), APT-Q-1 (QiAnXin), ITG03 (IBM), Void Imugi (Trend Micro)
+LazyScripter [Unattributed; Unknown] :: 
+Leafminer [Iran; State-aligned] :: Flash Kitten, Leafminer, RASPITE (Dragos)
+LEAKY CASTLE [China; State-sponsored contractor] :: LEAKY CASTLE, LEAKY CASTLE
+Leopard Typhoon [China; State-sponsored contractor] :: Leopard Typhoon, LEAD, Winnti Umbrella, TG-2633, TG-3279, Mana, KAOS, Red Diablo
+Libyan Scorpions [Libya; Unknown] :: 
+LightBasin (UNC1945) [Unattributed; Unknown] :: LightBasin, UNC1945 (related: UNC2891)
+Lilac Typhoon [China; State-aligned] :: Lilac Typhoon, DEV-0234 (Microsoft legacy)
+LilacSquid [Unattributed; Unknown] :: LilacSquid (UAT-4820)
+Liminal Panda [China; State-aligned] :: Pepper Typhoon, LIMINAL PANDA, CL-STA-0969, LightBasin (part of the activity CrowdStrike published under that name in 2021 was later re-attributed to Liminal Panda)
+Lizard Squad [Unattributed; Hacktivist] :: Gekko Jackal, Lizard Patrol
+LockBit [Russia; eCrime] :: BITWISE SPIDER, Flighty Scorpius, GOLD MYSTIC, Syrphid, Water Selkie, ABCD ransomware, LockBit 2.0, LockBit 3.0 (LockBit Black), LockBit Green, LockBit 4.0, LockBit 5.0 (ChuongDong), LockBitSupp (administrator persona)
+London Blue [Nigeria; eCrime] :: 
+LongNosedGoblin [China; State-aligned] :: LongNosedGoblin
+Lotus Blossom [China; State] :: Raspberry Typhoon, Lotus Panda, Lotus Blossom, Spring Dragon, Billbug (formerly Thrip), DRAGONFISH (iDefense/Accenture), RADIUM, ST Group, Esile, Elise, BitterBug, ATK78
+LuBian mining pool bitcoin theft (2020; CVERC claim, unnamed actor) [United States; Unknown] :: 
+Lucky Cat [China; State-aligned] :: Luckycat, Luckycat, Shadow Network (related 2009-2010 campaign documented by the Information Warfare Monitor), SabPub (macOS malware)
+LuminousMoth [China; State-aligned] :: LuminousMoth
+Lumma Stealer operators [Russia; eCrime] :: Storm-2477, Water Kurita, LummaC2, Shamel (developer persona)
+Luna Tempest [United States / United Kingdom; eCrime] :: Luna Tempest, Storm-0744 (Microsoft legacy)
+LUNAR SPIDER [Russia / CIS; eCrime] :: LUNAR SPIDER, GOLD SWATHMORE, IcedID / BokBot operators, Latrodectus operators
+LuoYu [China; State-aligned] :: LuoYu
+Lyceum (HEXANE) [Iran; State] :: Storm-0133, COBALT LYCEUM, Lyceum, Lyceum, HEXANE (Dragos), Siamesekitten (ClearSky), Spirlin
+Lynx / Sinobi [Unattributed; eCrime] :: Lynx ransomware, Sinobi (assessed 2025 successor/rebrand)
+Madi [Iran; State-aligned] :: Madi, Mahdi
+Magic Kitten [Iran; State] :: Magic Kitten, Group 42, VOYEUR (NSA codename per Snowden documents)
+MAGNETIC SPIDER [Russia; eCrime] :: MAGNETIC SPIDER
+MalKamak [Iran; State-aligned] :: 
+Mallox (TargetCompany) [Unattributed; eCrime] :: TargetCompany, Fargo, Tohnichi
+Malteiro [Brazil; eCrime] :: SAMBA SPIDER, Mispadu / URSA operators, Manipulated Caiman (Perception Point name for the Mispadu operators, per Cofense)
+Mana Team [China; Unknown] :: 
+Media Land (bulletproof hosting) [Russia; eCrime] :: Media Land, ML.Cloud
+Medusa [Russia / CIS; eCrime] :: FROZEN SPIDER, Transforming Scorpius, Spearwing, Medusa Blog, MedusaLocker is unrelated
+Mekotio [Brazil; eCrime] :: Melcoz (Tetrade; equated with Mekotio in Kaspersky's reporting on the 2021 arrests), Mekotio
+Memento Labs (formerly Hacking Team) [Italy; Private-sector offensive actor] :: Dante / Hacking Team (toolset used by the ForumTroll APT), Hacking Team, HT S.r.l.
+MerlinX (Equus Technologies) [Israel; Private-sector offensive actor] :: Equus Technologies, Merlinx, Lipizzan
+Metador [Unattributed; Unknown] :: Mysterious Metador, Mystery Metador
+MIMIC SPIDER [Unattributed; eCrime] :: MIMIC SPIDER
+MirrorFace [China; State] :: APT10 (LODEINFO activity), MirrorFace, Earth Kasha, ミラーフェイス
+Moafee [China; State-aligned] :: Moafee (FireEye)
+ModifiedElephant [India; State-aligned] :: 
+Mofang [China; State] :: BRONZE WALKER, Superman (ThreatConnect)
+Molerats [Palestine; State-aligned] :: Extreme Jackal, BLACKSTEM, ALUMINUM SARATOGA, TA402, Gaza Cybergang (Group 1), Molerats, Gaza Cybergang, Gaza Hackers Team, Gaza Hacker Team, Moonlight, Frankenstein, 月光鼠 (Qi An Xin name)
+Mollitiam Industries [Spain; Private-sector offensive actor] :: 
+Monti [Unattributed; eCrime] :: Storm-1194, MONTI ransomware
+MONTY SPIDER [Unattributed; eCrime] :: MONTY SPIDER
+Moonstone Sleet [North Korea; State] :: Moonstone Sleet, Storm-1789
+MORH4x [Morocco; Hacktivist] :: 
+Moses Staff [Iran; Hacktivist persona (state-linked)] :: Marigold Sandstorm, Vengeful Kitten, COBALT SAPLING, DEV-0500 (Microsoft legacy), Abraham's Ax (sister persona)
+MoustachedBouncer [Belarus; State-aligned] :: Storm-1125, MoustachedBouncer
+MuddyWater [Iran; State] :: Mango Sandstorm, Static Kitten, TEMP.Zagros, MUDDY ION, Boggy Serpens, COBALT ULSTER, TA450, Seedworm, Earth Vetala, MERCURY (Microsoft legacy), UNC3313 (Mandiant), SectorD02 (NSHC), Yellow Nix (PwC), ATK51, T-APT-14, MuddyKrill, APT-Q-54 (Qi An Xin)
+MUMMY SPIDER (Emotet) [Ukraine / Russia; eCrime] :: MUMMY SPIDER, GOLD CRESTWOOD, TA542, Mealybug, Emotet gang, Geodo, Heodo
+Mustang Panda [China; State-sponsored contractor] :: Twill Typhoon, Mustang Panda, TEMP.Hex (UNC6384 associated), BASIN CASTLE (TEMP.Hex), Stately Taurus, BRONZE PRESIDENT, TA416, HoneyMyte, Mustang Panda, Fireant, Earth Preta, RedDelta, Camaro Dragon (Check Point), Hive0154 (IBM), Red Lich, TANTALUM, PKPLUG, Bronze Fillmore, DEV-0117, ClumsyToad, LuminousMoth (listed as an alias by Microsoft and MITRE; Kaspersky tracks it separately), SmugX (Check Point campaign), Polaris (TeamT5), 野馬熊貓
+Mysterious Elephant [India; State-aligned] :: Mysterious Elephant, APT-K-47 (Knownsec 404)
+Mysterious Team Bangladesh [Bangladesh; Hacktivist] :: MT, MTB
+Mysterious Werewolf [Unattributed; Unknown] :: 
+Mythic Likho [Unattributed; Unknown] :: Mythic Likho, Arcane Werewolf (BI.ZONE)
+N0n [Unattributed; eCrime] :: n0n ransomware
+N4ughtySecTU [Brazil; eCrime] :: 
+Naikon [China; State] :: Override Panda, Naikon Team, NAIKON CASTLE, BRONZE GENEVA, Naikon, Firefly, PLA Unit 78020, Camerashy
+NB65 [Unattributed; Hacktivist] :: Network Battalion 65
+Negg Group [Italy; Private-sector offensive actor] :: 
+Nemesis Kitten (COBALT MIRAGE) [Iran; State-sponsored contractor] :: Storm-0270 (Mint Sandstorm subgroup), Nemesis Kitten, UNC2448, COBALT MIRAGE, DEV-0270 (Microsoft legacy), TunnelVision (SentinelOne), DireFate, Lord Nemesis (persona, suspected)
+Neo_Net [Mexico; eCrime] :: 
+NewsPenguin [Unattributed; Unknown] :: 
+Nexa Technologies (Amesys) [France; Private-sector offensive actor] :: Amesys, Nexa Technologies, RB 42 (later name), Advanced Middle East Systems (AMES, UAE affiliate), Nexa Technologies CZ
+NGC5081 [Unattributed; Unknown] :: 
+Night Dragon [China; Unknown] :: 
+NightEagle [United States; State] :: APT-Q-95 (Qi An Xin)
+Nightshade Panda [China; State] :: Nightshade Panda, APT9, Group 27, FlowerLady, FlowerShow (Context)
+NightSpire [Unattributed; eCrime] :: 
+NilePhish [Egypt; State-aligned] :: Eye on the Nile (Check Point campaign name)
+Nitro [China; State-aligned] :: Nitro (Covert Grove)
+NodeStealer operators [Vietnam; eCrime] :: NodeStealer (malware name used for the cluster)
+NoEscape [Russia / CIS; eCrime] :: Stumped Scorpius, N0_Esc4pe, Avaddon (predecessor)
+Nomadic Octopus [Russia; Unknown] :: DustSquad, Nomadic Octopus
+NoName057(16) [Russia; Hacktivist persona (state-linked)] :: BOUNTY JACKAL, 05716nnm, Nnm05716, NoName057, DDoSia Project
+NSO Group [Israel; Private-sector offensive actor] :: Night Tsunami, DEV-0336 (Microsoft legacy), Q Cyber Technologies, Pegasus (product)
+NTC Vulkan [Russia; State-sponsored contractor] :: Vulkan, Vulkan Files (leak name)
+Obsidian Sandstorm [Iran; State-aligned] :: Obsidian Sandstorm
+Obstinate Mogwai [Unattributed; Unknown] :: 
+OilAlpha [Yemen; State-aligned] :: OilAlpha
+OilRig (APT34) [Iran; State] :: Hazel Sandstorm, Helix Kitten, APT34, SOLAR ION, Evasive Serpens, COBALT GYPSY, TA452, OilRig, Crambus, Earth Simnavaz, EUROPIUM (Microsoft legacy), Twisted Kitten, ITG13 (IBM), Chrysene (Dragos), IRN2, ATK40, Helminth, Clayslide, APT-C-49 (360), APT-Q-57 (Qi An Xin 2026 mid-year report; a 2021 Qi An Xin article used APT-Q-53)
+OnionDog [South Korea; Unknown] :: APT-C-03
+OPERA1ER [Cote d'Ivoire; eCrime] :: Bluebottle, DESKTOP-GROUP, NXSMS, Common Raven
+Operation Dragon Weave (unnamed actor) [China; Unknown] :: Operation Dragon Weave (Seqrite), 龍織行動
+Operation DRBControl (unnamed actor) [China; Unknown] :: Operation DRBControl
+Operation ForumTroll [Unattributed; Unknown] :: ForumTroll, Team46 (Positive Technologies), TaxOff (Positive Technologies)
+Operation Ghoul [Unattributed; eCrime] :: Operation Ghoul, Ghoul
+Operation GriefLure (unnamed actor) [Unattributed; Unknown] :: Operation GriefLure (Seqrite)
+Operation HollowQuill [Unattributed; Unknown] :: HollowQuill
+Operation Honeybee (unnamed actor) [North Korea; Unknown] :: 
+Operation Parliament [Palestine; State-aligned] :: Operation Parliament (later described as Gaza Cybergang Group 3)
+Operation Poisoned Helmand (unnamed actor) [China; Unknown] :: 
+Operation Red Signature (unnamed actor) [China; Unknown] :: Operation Red Signature
+Operation Silent Watch (OxtaRAT operators) [Azerbaijan; Unknown] :: 
+Operation Triangulation [United States; Unknown] :: Operation Triangulation
+Operation Zero [Russia; Private-sector offensive actor] :: OpZero, Matrix LLC (legal entity), Special Technology Services LLC FZ (UAE affiliate), Sergey Zelenyuk (owner)
+Orangeworm [Unattributed; Unknown] :: Orangeworm
+OurMine [Saudi Arabia; Hacktivist] :: 
+Outrider Tiger [India; State-aligned] :: OUTRIDER TIGER, Fishing Elephant, SloppyLemming (Cloudflare Cloudforce One)
+OVERLORD SPIDER [United Kingdom / Unattributed; eCrime] :: OVERLORD SPIDER, The Dark Overlord, TDO
+Pacha Group [China; eCrime] :: 
+Pale Panda [China; Unknown] :: Pale Panda
+Paper Werewolf [Unattributed; Unknown] :: GOFFEE
+Paragon Solutions [Israel; Private-sector offensive actor] :: Paragon, Graphite (product)
+PassCV [China; State-sponsored contractor] :: TG-3279, Winnti Umbrella, China Cracking Group
+Patched Lightning [Palestine; State-aligned] :: Patched Lightning, Storm-0113
+Patchwork [India; State-aligned] :: QUILTED TIGER, ZINC EMERSON, Dropping Elephant, Chinastrats, Monsoon, Hangover Group (MITRE associated name), APT-C-09 (360), APT-Q-36 (QiAnXin), Maha Grass / Mahacao, Capricorn Organisation, Orange Athos (PwC), ATK11 (Thales), Thirsty Gemini, Sarit, Neon, 摩诃草 (Chinese name)
+Pearl Sleet [North Korea; State] :: Pearl Sleet, LAWRENCIUM, DEV-0215
+Phantom Atlas [Morocco; Hacktivist] :: Phantom Morocco
+Phantom Taurus [China; State-aligned] :: Phantom Taurus, CL-STA-0043, TGR-STA-0043
+PhantomCaptcha [Russia; State-aligned] :: PhantomCaptcha
+Phlox Tempest [Israel; eCrime] :: Phlox Tempest, DEV-0796 (Microsoft legacy), ChromeLoader operators
+PicSix [Israel; Private-sector offensive actor] :: P6 Intercept, Sovereign Systems (Singapore front, per its CEO), 'PicSix Hungary' (name on the contract)
+Pioneer Kitten (Fox Kitten) [Iran; State-sponsored contractor] :: Lemon Sandstorm, Pioneer Kitten, UNC757, COBALT FOXGLOVE, Fox Kitten (ClearSky), Parisite (Dragos), RUBIDIUM (Microsoft legacy), Br0k3r, xplfinder, Pay2Key, Pay2Key.I2P
+Pitty Tiger [China; Unknown] :: Pitty Panda, APT24 (FireEye's historical mapping)
+PIZZO SPIDER [Unattributed; eCrime] :: PIZZO SPIDER
+PLATINUM [Singapore; State] :: Fallow Squall, Platinum, TwoForOne, PARASITE, RUBYVINE, GINGERSNAP
+Play [Russia / CIS; eCrime] :: Fiddling Scorpius, Balloonfly, PlayCrypt
+PLUMP SPIDER [Brazil; eCrime] :: PLUMP SPIDER, CL-CRI-1163, SHADOW-AETHER-064, BREEZE COMET
+PlushDaemon [China; State-aligned] :: PlushDaemon
+Poison Carp [China; State-aligned] :: Earth Empusa, Evil Eye (Volexity), EvilBamboo (Volexity)
+Poisonous Panda [China; Unknown] :: Poisonous Panda
+POLONIUM [Lebanon; State-aligned] :: Plaid Rain, POLONIUM
+Poseidon Group [Brazil; eCrime] :: Poseidon
+Positive Technologies [Russia; State-sponsored contractor] :: PT, PT Security, Pozitiv Teknolodzhiz AO, Positive Hack Days (its conference)
+Predator Panda [China; Unknown] :: Predator Panda
+Predatory Sparrow (Gonjeshke Darande) [Israel; Hacktivist persona (state-linked)] :: Gonjeshke Darande, Gonjeshk Darand, Indra (earlier related persona per Check Point), گنجشک درنده
+Prilex [Brazil; eCrime] :: Prilex
+Prince of Persia (Infy) [Iran; State-aligned] :: Prince of Persia, Infy, Foudre, Operation Mermaid (360), APT-C-07 (360), 美人鱼 (Chinese name, 'Mermaid')
+Prinz Eugen [Unattributed; eCrime] :: 
+PRISONBREAK [Israel; State-aligned] :: 
+Project Raven [United Arab Emirates; State-sponsored contractor] :: Daffodil Gust, DarkMatter, Development Research Exploitation and Analysis Department (DREAD)
+Project TajMahal [Unattributed; Unknown] :: TajMahal
+ProjectSauron [Unattributed; State] :: ProjectSauron, Strider, Sauron, APT-C-16 (360), 索伦之眼 (Chinese name)
+Protect Electronic Systems [United Arab Emirates; Private-sector offensive actor] :: Protect
+PseudoSticky [Unattributed; Unknown] :: 
+PurpleHaze [China; State-aligned] :: 
+PXA Stealer operators (Lone None) [Vietnam; eCrime] :: Lone None (Cofense actor name; also the operator's Telegram account name per Talos), Lone None Stealer (Cofense name for PXA Stealer), Vietnamese Stealer (HPT)
+Qakbot operators (MALLARD SPIDER) [Russia; eCrime] :: MALLARD SPIDER, GOLD LAGOON, TA570 (principal distributor), Qbot, Pinkslipbot
+Qilin (Agenda) [Russia / CIS; eCrime] :: Spikey Scorpius, GOLD FEATHER, Water Galura, Agenda, Qilin Team, Qilin Gang
+QTFY [China; State-sponsored contractor] :: QT, QTCYBER, the quartermaster (Lumen Black Lotus Labs)
+QuaDream [Israel; Private-sector offensive actor] :: Carmine Tsunami, DEV-0196 (Microsoft legacy), REIGN (product), InReach (sales front)
+Radiant Research Labs [Israel; Private-sector offensive actor] :: Radiant
+Rampant Kitten [Iran; State-aligned] :: 
+RANCOR [China; State-aligned] :: RANCOR, Rancor Group
+Ransomed.vc [Unattributed; eCrime] :: Ransomed, RansomForums
+RansomHouse [Unattributed; eCrime] :: 
+RansomHub [Russia / CIS; eCrime] :: Spoiled Scorpius, Greenbottle, Water Bakunawa, Cyclops, Knight (code lineage)
+Rare Werewolf [Unattributed; Unknown] :: Librarian Ghouls, Rezet, Rare Wolf, Librarian Likho
+Ravin Academy [Iran; State-sponsored contractor] :: آکادمی راوین, Raavin Academy
+Rayzone Group [Israel; Private-sector offensive actor] :: Rayzone, TA9 (analytics subsidiary / platform)
+RCS Lab [Italy; Private-sector offensive actor] :: Hermit (spyware), Tykelab, Cy4Gate group, RCS S.p.A., RCS ETM Sicurezza S.p.A., Aurora Group (former parent, acquired by Cy4Gate in 2022)
+RE#TURGENCE [Turkey; eCrime] :: 
+Red Akodon [Colombia; eCrime] :: 
+Red Dev 17 [China; State-aligned] :: 
+Red Heron [China; Unknown] :: 
+Red Menshen [China; State-aligned] :: DecisiveArchitect, Earth Bluecrow, Red Dev 18 (PwC)
+Red Stinger [Unattributed; Unknown] :: Bad Magic, CommonMagic and CloudWizard operators
+RedAlpha [China; State-sponsored contractor] :: RedAlpha, DeepCliff, Red Dev 3
+RedCurl [Russia / CIS; eCrime] :: GOLD BLADE, Earth Kapre, Red Wolf (BI.ZONE)
+RedEcho [China; State-aligned] :: RedEcho
+RedFoxtrot [China; State] :: Nomad Panda, TEMP.Trident, RedFoxtrot, Moshen Dragon (SentinelOne, partial overlap)
+RedKitten [Iran; State-aligned] :: 
+RedLine / META Stealer operators [Russia; eCrime] :: 
+RedNovember [China; State-aligned] :: Storm-2077, RedNovember (formerly TAG-100)
+REF2924 [China; State-aligned] :: 
+REF5961 [China; State-aligned] :: 
+Regin [United Kingdom; State] :: Regin, Regin, Prax, WarriorPride (names in leaked documents), QWERTY (plugin)
+REvil (Sodinokibi) / GandCrab [Russia; eCrime] :: PINCHY SPIDER, GOLD SOUTHFIELD (REvil), GOLD GARDEN (GandCrab), Water Mare, Sodinokibi, Sodin, GandCrab, UNKN / Unknown (spokesperson persona)
+Rhadamanthys operators [Unattributed; eCrime] :: 
+Rhysida [Russia / CIS; eCrime] :: Squeaking Scorpius, GOLD VICTOR (operators, shared with Vice Society)
+RipperSec [Malaysia; Hacktivist] :: 
+Roaming Mantis [China; eCrime] :: Roaming Mantis, Shaoye, MoqHao group
+Roaming Tiger [China; State-aligned] :: Roaming Tiger
+ROBOT SPIDER [Brazil; eCrime] :: ROBOT SPIDER, Fsociety, CryptersAndTools
+Rocke [China; eCrime] :: Aged Libra (earlier Iron Group / Rocke), Rocke, Iron Group, Iron Cybercrime Group
+Rocket Kitten [Iran; State-aligned] :: Rocket Kitten, TEMP.Beanie, Group 26, Operation Woolen-Goldfish, Thamar Reservoir, Timberworm (reported)
+RomCom [Russia; State-aligned] :: Storm-0978 (Storm-0671), UNC2596, Tropical Scorpius, Void Rabisu, UAT-5647, DEV-0978 (Microsoft legacy), UAC-0180, Nebulous Mantis (PRODAFT), CIGAR, UNC4895
+Royal / BlackSuit / Chaos [Russia / Ukraine; eCrime] :: Ignoble Scorpius, Zeon (early 2022 name), Royal, BlackSuit, Dapper Scorpius (earlier Unit 42 name for BlackSuit), Chaos (2025 successor brand), Conti Team One (lineage)
+RTM [Russia; eCrime] :: RTM, Read The Manual
+Ruby Sleet [North Korea; State] :: Ruby Sleet, CERIUM
+RUBYCARP [Romania; eCrime] :: 
+Rybar [Russia; State-sponsored contractor] :: Volga Flood, Storm-1841 (Microsoft legacy), Rybar LLC
+Sabre Panda [China; Unknown] :: Sabre Panda
+SafePay [Unattributed; eCrime] :: 
+Salt Typhoon [China; State-sponsored contractor] :: Salt Typhoon, Operator Panda, UNC2286, UNC5807, GhostEmperor, Earth Estries, RedMike, UAT-9244 (linked by Talos via TernDoor), SLIME40 (TeamT5)
+SALTY SPIDER [Russia; eCrime] :: SALTY SPIDER, Sality operators, KuKu, SalLoad, Kookoo, Kukacka, SaliCode (malware family aliases)
+SandCat [Uzbekistan; State] :: SandCat
+Sandman [China; Unknown] :: Storm-0866 (linked), Red Dev 40 (PwC, linked), Sandman APT
+Sandworm [Russia; State] :: Seashell Blizzard, Voodoo Bear, APT44, SANDWORM RELIC, Razing Ursa, IRON VIKING, BlackEnergy APT (BE2 APT), Hades, Sandworm (TeleBots, GreyEnergy), IRIDIUM (Microsoft legacy), Sandworm Team, TEMP.Noble, TeleBots, Quedagh, BlackEnergy Group, GreyEnergy Group, ELECTRUM and KAMACITE (Dragos ICS-effects and access teams), FROZENBARENTS, Blue Echidna, ATK14, UAC-0002, UAC-0082, UAC-0113, UAC-0125, UAC-0133, UAC-0145, UAC-0212, APT-C-13 (360), APT-Q-79 (Qi An Xin)
+Sapphire Werewolf [Unattributed; Unknown] :: 
+Scarab [China; State-aligned] :: Scarab, UAC-0026 (CERT-UA)
+Scarlet Mimic [China; State-aligned] :: Scarlet Mimic
+SCARLETEEL [Unattributed; eCrime] :: 
+Scarred Manticore (UNC1860) [Iran; State] :: Storm-0861, UNC1860, ShroudedSnooper, Scarred Manticore (Check Point), DEV-0861 (Microsoft legacy)
+Scattered Canary [Nigeria; eCrime] :: 
+Scattered Spider [United States / United Kingdom; eCrime] :: Octo Tempest, Scattered Spider, UNC3944, Muddled Libra, SHADOW-AETHER-015, Roasted 0ktapus, 0ktapus (Group-IB), Scatter Swine (Okta), Star Fraud, Storm-0875 (legacy Microsoft)
+Sea Turtle [Turkey; State] :: Marbled Dust, Cosmic Wolf, UNC1326, Sea Turtle, SILICON (Microsoft legacy), Teal Kurma (PwC)
+Sector16 [Russia; Hacktivist] :: 
+Sefid Flood [Iran; State-aligned] :: Sefid Flood
+Server Killers [Russia; Hacktivist] :: 
+SHADOW-EARTH-053 [China; State-aligned] :: SHADOW-EARTH-053
+SHADOW-EARTH-067 [China; State-aligned] :: SHADOW-EARTH-067
+SHADOW-EARTH-068 [China; State-aligned] :: SHADOW-EARTH-068
+SHADOW-WATER-063 [Brazil; eCrime] :: SHADOW-WATER-063
+ShaggyPanther [China; State-aligned] :: ShaggyPanther
+Shahid Hemmat [Iran; State-sponsored contractor] :: Mehrsam Andisheh Saz Nik (MASN, formerly Mahak Rayan Afraz), Dadeh Afzar Arman (DAA)
+Shamoon (Cutting Sword of Justice) [Iran; State-aligned] :: Volatile Kitten (as listed in the original sheet), Disttrack, Cutting Sword of Justice (2012 persona), TERBIUM (Microsoft legacy name for the 2016 Shamoon 2 actors)
+SHARK SPIDER [Unattributed; eCrime] :: SHARK SPIDER
+Sharp Dragon [China; State-aligned] :: Sharp Panda
+Shedding Zmiy [Ukraine; Unknown] :: 
+Shifty Jackal [Unattributed; Hacktivist] :: Shifty Jackal
+ShinyHunters / Scattered LAPSUS$ Hunters [Multinational; eCrime] :: UNC6040 (vishing/Salesforce data theft), UNC6240 (extortion), UNC6661 and UNC6671 (2026 SSO vishing clusters), Bling Libra, ShinyHunters, ShinyCorp, SLSH, SLH, Scattered LAPSUS$ Hunters, Trinity of Chaos, Storm-2581, Storm-3127, Storm-3202, CL-CRI-1192 (Helix), CL-CRI-1264 (Vortex)
+SideCopy [Pakistan; State-aligned] :: Viridian Vortex (tracked together with Transparent Tribe), UNC2269, Mocking Draco, TAG-140, SideCopy, White Dev 55 (PwC)
+SideWinder [India; State-aligned] :: RAZOR TIGER, SideWinder, Rattlesnake, T-APT-04 (Tencent), APT-C-24 (360), APT-C-17 (per Malpedia), Hardcore Nationalist, RagaSerpent (ITSEC Asia), 响尾蛇 (Chinese name), APT-Q-39 (Qi An Xin)
+SiegedSec [Unattributed; Hacktivist] :: Sieged Security
+Silence [Russia; eCrime] :: WHISPER SPIDER, Silence, Silence Group
+Silent Crow [Ukraine; Hacktivist] :: 
+Silent Librarian (Mabna Institute) [Iran; State-sponsored contractor] :: Scholar Kitten, COBALT DICKENS, TA407, Mabna Institute, Yellow Nabu (PwC)
+Silent Ransom Group (Luna Moth) [Unattributed; eCrime] :: Storm-0252, CHATTY SPIDER, UNC3753, SRG, Luna Moth, Silent Ransom
+SilentAir [China; Unknown] :: 
+Silk Typhoon [China; State-sponsored contractor] :: Silk Typhoon, Murky Panda, UNC2639, UNC2640, UNC2643 (ProxyLogon-era clusters), Ant, HAFNIUM, Operation Exchange Marauder (Volexity)
+SilkParasite [China; Unknown] :: 
+Silver Fox [China; eCrime] :: Void Arachne, SwimSnake, Valley Thief (The Great Thief of Valley), UTG-Q-1000
+SilverTerrier [Nigeria; eCrime] :: SilverTerrier, TMT (Group-IB)
+Sima [Iran; State-aligned] :: 
+SINGING SPIDER [Unattributed; eCrime] :: SINGING SPIDER
+SIO (Spyrtacus) [Italy; Private-sector offensive actor] :: Spyrtacus, ASIGINT, SpiCall / Artemide (earlier sample names)
+SiribClone [Unattributed; Unknown] :: 
+SixLittleMonkeys [China; State-aligned] :: SixLittleMonkeys (Microcin), Mikroceen, Microcin
+SLIM SPIDER [Brazil; eCrime] :: SLIM SPIDER
+SLIME22 [China; State-aligned] :: 
+SLIME27 [Unattributed; Unknown] :: 
+SLIME60 [China; State-aligned] :: 
+SLIME86 [China; State-aligned] :: 
+SLIME88 [China; State-aligned] :: GOBLIN14 (ORB network)
+Slingshot [United States; State] :: Slingshot
+SlippyNunchucks [China; State-aligned] :: SlippyNunchucks
+Smishing Triad [China; eCrime] :: Lighthouse (phishing kit / PhaaS), Wang Duo Yu (kit developer persona)
+SN_BLACKMETA [Unattributed; Hacktivist] :: BLACKMETA, DarkMeta
+Snatch [Russia; eCrime] :: Team Truniger, Snatch Team, Snatch group
+Sneaky2FA / Kratos PhaaS [Unattributed; eCrime] :: Kratos, Sneaky2FA
+SneakyChef [China; Unknown] :: Storm-1982, SneakyChef
+SocGholish operators (TA569 / Mustard Tempest) [Russia; eCrime] :: Mustard Tempest, UNC1543, GOLD PRELUDE, TA569, DEV-0206 (legacy Microsoft), FakeUpdates, GhoLoader
+Solntsepek [Russia; Hacktivist persona (state-linked)] :: Солнцепёк
+SongXY [China; Unknown] :: 
+Sowbug [Unattributed; Unknown] :: Sowbug
+Space Pirates [China; State-aligned] :: Webworm, Erudite Mogwai (Solar 4RAYS)
+Spamouflage [China; State] :: Taizi Flood, DRAGONBRIDGE, Storm-1376, Spamouflage Dragon
+SparklingGoblin [China; State-sponsored contractor] :: SparklingGoblin, Grayfly (SideWalk overlap), Earth Baku
+Spicy Panda [China; Unknown] :: Spicy Panda
+SPIRAL [China; Unknown] :: BRONZE SPIRAL
+Spirals [Unattributed; eCrime] :: Spirals
+SPIVY [China; Unknown] :: SPIVY (malware name)
+Starry Addax [Unattributed; Unknown] :: Starry Addax
+STATIC SPIDER [Unattributed; eCrime] :: STATIC SPIDER
+Static Tundra [Russia; State] :: Static Tundra
+Stealth Falcon [United Arab Emirates; State] :: Daffodil Gust, FruityArmor, Stealth Falcon, Project Raven (possible overlap)
+Stealth Mango and Tangelo [Pakistan; State] :: Stealth Mango, Stealth Mango & Tangelo
+Stealth Soldier [Unattributed; Unknown] :: 
+STIBNITE [Unattributed; Unknown] :: PoetRAT actor
+Sticky Werewolf [Ukraine; Unknown] :: Angry Likho, MimiStick (F6), PhaseShifters (Positive Technologies; overlap)
+StingyBasilisk [Unattributed; Unknown] :: 
+Storm-0062 [China; State-sponsored contractor] :: Storm-0062, Shadow Typhoon, DarkShadow, Oro0lxy
+Storm-0249 [Unattributed; eCrime] :: Storm-0249
+Storm-0501 [Unattributed; eCrime] :: Storm-0501
+Storm-0539 [Morocco; eCrime] :: Storm-0539, Atlas Lion, Jingle Thief (Unit 42 campaign), CL-CRI-1032 (Unit 42; moderate-confidence overlap)
+Storm-0558 [China; State-aligned] :: Antique Typhoon (formerly Storm-0558)
+Storm-0867 [Egypt; eCrime] :: Storm-0867, DEV-0867 (Microsoft legacy)
+Storm-0940 [China; State-aligned] :: Storm-0940
+Storm-1084 (DarkBit) [Iran; Hacktivist persona (state-linked)] :: Storm-1084, DEV-1084 (Microsoft legacy), DarkBit (persona)
+Storm-1113 [Unattributed; eCrime] :: Storm-1113, APOTHECARY SPIDER
+Storm-1133 [Palestine; State-aligned] :: Storm-1133
+Storm-1152 [Vietnam; eCrime] :: Storm-1152, Hotmailbox.me, 1stCAPTCHA, AnyCAPTCHA, NoneCAPTCHA (services operated)
+Storm-1175 [China; eCrime] :: Storm-1175
+Storm-1249 [China; State-aligned] :: Storm-1249
+Storm-1516 [Russia; State-sponsored contractor] :: Storm-1516, Neva Flood, CopyCop (Recorded Future; overlapping network)
+Storm-1674 [Unattributed; eCrime] :: Storm-1674
+Storm-1679 [Russia; State-aligned] :: Storm-1679, Oka Flood, Operation Overload (CheckFirst), Matryoshka
+Storm-1811 [Unattributed; eCrime] :: Storm-1811, CURLY SPIDER
+Storm-2035 [Iran; State-aligned] :: Storm-2035
+Storm-2227 [United Arab Emirates; eCrime] :: Storm-2227
+Storm-2372 [Russia; State] :: Storm-2372
+Storm-2460 [Unattributed; eCrime] :: Storm-2460
+Storm-2570 [Unattributed; eCrime] :: Storm-2570
+Storm-2603 [China; eCrime] :: Storm-2603, CL-CRI-1040, GOLD SALEM, Longlegs, Warlock Group
+Storm-2657 [United States; eCrime] :: Storm-2657, Payroll Pirates
+Storm-2990 [China; eCrime] :: Storm-2990, CoGUI developers, Haozi, Iron Man System
+Storm-3119 [China; eCrime] :: Storm-3119, YAM Store
+Storm-3358 [Cambodia; eCrime] :: Storm-3358
+StrongPity [Turkey; Unknown] :: Magenta Dust, StrongPity, StrongPity, PROMETHIUM, APT-C-41 (360)
+Suckfly [China; Unknown] :: Suckfly
+Sunglow Blizzard [Russia; State] :: Sunglow Blizzard, DEV-0665 (Microsoft legacy)
+SVCMONDR [China; Unknown] :: SVCMONDR
+Swan Vector [Unattributed; Unknown] :: 
+Syrian Electronic Army [Syria; State-aligned] :: Deadeye Hawk, SEA, Syria Malware Team (related), Deadeye Jackal (CrowdStrike legacy name)
+SyTech [Russia; State-sponsored contractor] :: 
+TA-ShadowCricket [China; Unknown] :: Operation Shadow Force, Shadow Force, Larva-24013 (AhnLab, earlier designation)
+TA2101 (Maze / TWISTED SPIDER) [Russia / CIS; eCrime] :: Storm-0216 (maps to TWISTED SPIDER / UNC2198), TWISTED SPIDER, UNC2198 (related), TA2101, Maze Team, Egregor (successor brand)
+TA2536 [Nigeria; eCrime] :: TA2536
+TA2541 [Nigeria; eCrime] :: AVIATOR SPIDER, TA2541, Operation Layover
+TA2725 [Brazil; eCrime] :: TA2725
+TA410 [China; State-aligned] :: TA410, TA410 (FlowingFrog, LookingFrog, JollyFrog teams), Witchetty (LookingFrog sub-group), TALONITE (Dragos)
+TA413 [China; State-aligned] :: TA413
+TA428 [China; State-aligned] :: BRONZE DUDLEY, TA428, Colourful Panda, Temp.Hex (partial)
+TA459 [China; State] :: TA459
+TA482 [Turkey; State-aligned] :: TA482
+TA505 [Russia / CIS; eCrime] :: Spandex Tempest, GRACEFUL SPIDER, GOLD TAHOE, TA505, CHIMBORAZO (legacy Microsoft), SectorJ04 (NSHC), ATK103, Hive0065, Dudear (campaign name)
+TA516 [Unattributed; eCrime] :: TA516, SmokingDro
+TA543 [Unattributed; eCrime] :: TA543, Sagrid, Sagrid (from the community sheet)
+TA544 [Unattributed; eCrime] :: Storm-0302, NARWHAL SPIDER, GOLD ESSEX, TA544
+TA545 [Unattributed; eCrime] :: TA545, AirCanada
+TA551 [Russia / CIS; eCrime] :: UNC2420, Monster Libra, GOLD CABIN, TA551, Shathak, Shatak, ATK236, Hive0106
+TA555 [Unattributed; eCrime] :: TA555
+TA558 [Latin America (regional); eCrime] :: ODYSSEY SPIDER, TA558, RevengeHotels (overlap)
+TA564 [Unattributed; eCrime] :: TA564, Captain Cha
+TA571 [Unattributed; eCrime] :: TA571
+TA577 [Unattributed; eCrime] :: TA577, Water Curupira (Pikabot campaigns), Hive0118, TR (Qakbot affiliate ID)
+TA578 [Unattributed; eCrime] :: TA578
+TAG-112 [China; State-aligned] :: TAG-112
+TAG-28 [China; State-aligned] :: TAG-28
+Taidoor [China; State-aligned] :: Earth Aughisky, Taidoor group, Budminer (Symantec)
+Tapandegan [Iran; Hacktivist] :: تپندگان
+TaskMasters [China; State-aligned] :: BlueTraveller
+Team Insane PK [Pakistan; Hacktivist] :: Team Insane Pakistan, Insane PK
+Team Jorge [Israel; Private-sector offensive actor] :: Jorge, Advanced Impact Media Solutions (AIMS; listed by xorl as a company, it is Team Jorge's platform)
+TeamPCP [Australia; eCrime] :: Storm-2999, ALTERED SPIDER, UNC6780, SHADOW-WATER-058, PCPCat, ShellForce, DeadCatx3
+TeamSpy Crew [Russia; Unknown] :: TeamSpy Crew, SIG39
+TeamTNT [Germany; eCrime] :: Adept Libra
+Teleboyi [China; Unknown] :: 
+Telemancon [Unattributed; Unknown] :: 
+TEMP.Veles [Russia; State-sponsored contractor] :: TEMP.Veles, XENOTIME (Dragos), TRITON actor, ATK91
+TEMP_Heretic [China; Unknown] :: 
+Tempting Cedar [Lebanon; Unknown] :: 
+Test Panda [China; Unknown] :: Test Panda
+TetrisPhantom [Unattributed; Unknown] :: TetrisPhantom
+TGR-STA-1030 [China; State-aligned] :: UNC6619, TGR-STA-1030, Shadow Campaigns
+The Com [United States / United Kingdom; eCrime] :: The Community, Hacker Com, IRL Com, Extortion Com, Com networks
+The Gentlemen [Russia / CIS; eCrime] :: Storm-2697, GOLD SHERWOOD, Gentlemen ransomware, hastalamuerte (founder persona)
+The White Company [Unattributed; Unknown] :: White Company
+theMx0nday [Brazil; Hacktivist] :: mx0nday, Monday Group
+TheWizards [China; State-aligned] :: TheWizards
+Threat Group-1314 [Unattributed; Unknown] :: Threat Group-1314 (TG-1314)
+TianWu [China; State-aligned] :: 
+Tick [China; State] :: Swirl Typhoon, Stalker Panda, TICK CASTLE, BRONZE BUTLER, Tick, Tick, REDBALDKNIGHT, TELLURIUM, TempTick
+Titan Panda [China; State-aligned] :: TITAN PANDA
+Titan Rain (operation) [China; State] :: 
+ToddyCat [China; State-aligned] :: Storm-0247, ToddyCat
+Toka [Israel; Private-sector offensive actor] :: Toka Cyber, Toka Group
+Tomato Tempest [Unattributed; eCrime] :: Tomato Tempest, SPURR (Microsoft legacy), Vatet
+Tomiris [Kazakhstan; Unknown] :: Storm-0473, Tomiris
+Tonto Team [China; State] :: Copper Typhoon, Karma Panda, Tonto Team (FireEye), LONE CASTLE, BRONZE HUNTLEY, CactusPete, Earth Akhlut, Lone Ranger, Sharp-R, HeartBeat, Bisonal (malware name)
+Torch Panda [China; State-aligned] :: TORCH PANDA
+Tortoiseshell (Imperial Kitten) [Iran; State-sponsored contractor] :: Crimson Sandstorm, Imperial Kitten, COBALT FIRESIDE, TA456, Tortoiseshell, CURIUM (Microsoft legacy), Yellow Liderc (PwC), Cuboid Sandstorm / DEV-0228
+Toxic Panda [China; Unknown] :: Toxic Panda
+ToyMaker [Unattributed; eCrime] :: ToyMaker
+Tracer Kitten [Iran; State-aligned] :: Tracer Kitten
+TraderTraitor [North Korea; State] :: Jade Sleet, Pressure Chollima, UNC4899, Slow Pisces, Storm-0954, PUKCHONG
+Transparent Tribe [Pakistan; State-aligned] :: Viridian Vortex, MYTHIC LEOPARD, APT36, Opaque Draco, COPPER FIELDSTONE, Transparent Tribe, Transparent Tribe, Earth Karkaddan, Transparent Tribe, Storm-0156 (Microsoft legacy), TEMP.Lapis, ProjectM, C-Major, Green Havildar (PwC), APT-C-56 (360), Fast-Cargo, 透明部落 (Chinese name)
+Tropic Trooper [China; State-aligned] :: Pirate Panda, BRONZE HOBART, Tropic Trooper, Earth Centaur, APT23, GouShe (TeamT5)
+trovicor [Germany; Private-sector offensive actor] :: Trovicor GmbH, Trovicor FZ (UAE entity), trovicor Intelligence, Nokia Siemens Networks Intelligence Solutions (predecessor unit)
+TrueChaos [China; Unknown] :: Operation TrueChaos (Check Point)
+TrueL IT [Spain; Private-sector offensive actor] :: 
+TStark [China; Unknown] :: 
+Tumbleweed Typhoon [China; State-aligned] :: Tumbleweed Typhoon, THORIUM (Microsoft legacy), Karst
+Tunisian Cyber Army [Tunisia; Hacktivist] :: Corsair Jackal, TCA
+TunnelSnake (unnamed actor) [China; Unknown] :: Operation TunnelSnake
+Turbine Panda [China; State] :: Taffeta Typhoon, Turbine Panda, APT26, BRONZE EXPRESS, Hippo Team (iSight), JerseyMikes, TECHNETIUM, TG-0055, Red Kobold, BEARCLAW
+TurkHackTeam [Turkey; Hacktivist] :: THT, self-styled 'Turkish Cyber Army'
+Turla [Russia; State] :: Secret Blizzard, Venomous Bear, Turla Team (SUMMIT, UNC4210), TURLA RELIC, Pensive Ursa, IRON HUNTER, Turla, Turla, Waterbug, Group 88, KRYPTON (Microsoft legacy), Snake, Uroburos, WhiteBear, Skipper Turla, SIG23, MAKERSMARK, ITG12, Blue Python, ATK13, Pfinet, Pacifier APT, Popeye, TAG_0530, UAC-0003, UAC-0024, UAC-0194, Турла, APT-C-29 (360), APT-Q-78 (Qi An Xin)
+Twelve [Ukraine; Hacktivist] :: Twelve
+Twisted Panda [China; State-aligned] :: 
+TwoNet [Russia; Hacktivist] :: 
+Tyui Worm [Unattributed; Unknown] :: 
+UAC-0050 [Russia; State-aligned] :: DaVinci Group, Fire Cells Group (psyop persona)
+UAC-0063 [Russia; State-aligned] :: TAG-110
+UAC-0094 [Unattributed; Unknown] :: 
+UAC-0099 [Russia; State-aligned] :: Earth Sirrush, SHADOW-EARTH-065 (Trend Micro temporary name)
+UAC-0184 [Russia; State-aligned] :: Hive0156 (IBM)
+UAC-0200 [Unattributed; Unknown] :: 
+UAC-0218 [Unattributed; Unknown] :: 
+UAC-0219 [Russia; State-aligned] :: 
+UAC-0226 [Russia; State-aligned] :: 
+UAC-0227 [Russia; Unknown] :: 
+UAC-0239 [Unattributed; Unknown] :: 
+UAC-0241 [Unattributed; Unknown] :: 
+UAC-0244 [Unattributed; Unknown] :: UAC-0247 (merged into UAC-0244 by CERT-UA on 2026-04-20)
+UAC-0245 [Unattributed; Unknown] :: 
+UAC-0255 (Cyber Serp) [Unattributed; Unknown] :: UAC-0255, Cyber Serp
+UAT-10147 [China; eCrime] :: UAT-10147
+UAT-11473 [Unattributed; Unknown] :: UAT-11473
+UAT-11795 [Russia; eCrime] :: UAT-11795
+UAT-4356 (ArcaneDoor) [China; Unknown] :: Storm-1849, Crystal Typhoon, UAT-4356, ArcaneDoor (campaign name)
+UAT-5394 [North Korea; State] :: UAT-5394
+UAT-5918 [China; State-aligned] :: UAT-5918
+UAT-6382 [China; Unknown] :: UAT-6382
+UAT-7237 [China; State-aligned] :: CL-STA-1062, UAT-7237
+UAT-7810 [China; State-aligned] :: UAT-7810, LapDogs (ORB network / campaign name, SecurityScorecard)
+UAT-8099 [China; eCrime] :: UAT-8099
+UAT-8302 [China; State-aligned] :: UAT-8302
+UAT-8837 [China; State-aligned] :: UAT-8837
+UAT-9244 [China; State-aligned] :: UAT-9244
+UAT-9686 [China; State-aligned] :: UAT-9686
+UAT-9921 [China; Unknown] :: UAT-9921, VoidLink operator
+Ukrainian Cyber Alliance [Ukraine; Hacktivist] :: UCA, Український кіберальянс, FalconsFlame, Trinity, RUH8 (member teams)
+UNC1069 (CryptoCore) [North Korea; State] :: Sapphire Sleet, UNC1069, MIDNIGHT NEPTUNE, CryptoCore, Dangerous Password, CryptoMimic, LeeryTurtle
+UNC1088 [China; Unknown] :: UNC1088, RAVINE CASTLE
+UNC1549 (Nimbus Manticore) [Iran; State] :: Smoke Sandstorm, Pulsar Kitten, UNC1549, Screening Serpens, COBALT SMOKEY, TA455, Mirage Kitten, BOHRIUM (Microsoft legacy), DEV-0056, Nimbus Manticore (Check Point), Subtle Snail (PRODAFT), Iranian Dream Job (ClearSky), Yellow Dev 13 (PwC), Tortoiseshell (as used by Group-IB in 2026)
+UNC215 [China; State-aligned] :: Linen Typhoon, UNC215
+UNC2717 [China; State-aligned] :: UNC2717
+UNC3569 [China; State-sponsored contractor] :: LOCKSMITH PANDA, UNC3569, UNC5266 (Mandiant; partial overlap, moderate confidence)
+UNC3782 [North Korea; State] :: UNC3782
+UNC3886 [China; State] :: UNC3886, Fire Ant (Sygnia; strong overlap)
+UNC3890 [Iran; State-aligned] :: UNC3890
+UNC4191 [China; State-aligned] :: UNC4191
+UNC4221 [Russia; State-aligned] :: UNC4221, UAC-0185
+UNC4540 [China; State-aligned] :: UNC4540
+UNC4841 [China; State-aligned] :: UNC4841, SLIME57 (TeamT5)
+UNC4990 [Italy; eCrime] :: UNC4990
+UNC5174 [China; State-sponsored contractor] :: UNC5174, Uteus (persona), Houken (ANSSI intrusion set, assessed linked), Snowy Mogwai (Solar 4RAYS), UTG-Q-015 (Qi An Xin)
+UNC5221 [China; State-aligned] :: ARMORY CASTLE (formerly UNC5221; UNC5337 merged in), ARMORY CASTLE, UTA0178 (Volexity), Red Dev 61 (PwC), UNC5337, VerdantBamboo (Volexity)
+UNC5325 [China; State-aligned] :: UNC5325
+UNC5330 [China; State-aligned] :: UNC5330
+UNC5537 [Canada / United States; eCrime] :: UNC5537, Judische, Waifu (personas of Connor Moucka)
+UNC5792 [Russia; State-aligned] :: Frontier Blizzard, UNC5792, UAC-0195 (partial overlap)
+UNC5812 [Russia; State-aligned] :: UNC5812, Civil Defense (persona)
+UNC5976 [Russia; State] :: UNC5976
+UNC6032 [Vietnam; eCrime] :: UNC6032
+UNC6201 [China; State-aligned] :: UNC6201
+UNC6229 [Vietnam; eCrime] :: UNC6229
+UNC6293 [Russia; State] :: UNC6293
+UNC6353 [Russia; State-aligned] :: UNC6353
+UNC6485 [Unattributed; Unknown] :: UNC6485
+UNC6508 [China; State-aligned] :: UNC6508
+UNC6748 [Unattributed; Unknown] :: UNC6748
+UNC7005 [Russia; State] :: Storm-2945, UNC7005
+UNC7017 [Unattributed; Unknown] :: UNC7017
+Unfading Sea Haze [China; State-aligned] :: CL-STA-1049 (Unit 42 cluster, linked by tool overlap)
+UNG0002 [Unattributed; Unknown] :: Unknown Group 0002 (Seqrite)
+Unicorn [Unattributed; Unknown] :: 
+Union Panda [China; Unknown] :: Union Panda
+UNION SPIDER [Unattributed; eCrime] :: UNION SPIDER
+Unit 8200 [Israel; State] :: ISNU (Israeli SIGINT National Unit)
+United Cyber Caliphate [Syria; Hacktivist] :: Cyber Caliphate Army (CCA), CyberCaliphate, Islamic State Hacking Division (ISHD), Caliphate Cyber Army, Sons Caliphate Army, Ghost Caliphate Section
+UNK_AcademicFlare [Russia; State-aligned] :: UNK_AcademicFlare
+UNK_CraftyCamel [Iran; State-aligned] :: UNK_CraftyCamel
+UNK_LateNight [China; State-aligned] :: UNK_LateNight
+UNK_MassTraction [China; Unknown] :: UNK_MassTraction
+UNK_QuietRacket [China; State-aligned] :: UNK_QuietRacket
+UNK_RemoteRogue [Russia; State-aligned] :: UNK_RemoteRogue
+UNK_SmudgedSerpent [Iran; State-aligned] :: UNK_SmudgedSerpent
+Unnamed APT (PT ESC, State Duma election lures 2026) [Unattributed; Unknown] :: 
+Unsafe [Unattributed; eCrime] :: Unsafe group, UnSafe leaks
+UnsolicitedBooker [China; State-aligned] :: UnsolicitedBooker
+Uprising till Overthrow [Iran; Hacktivist] :: قیام تا سرنگونی, Ghiam ta Sarnegouni, Qiyam ta Sarnegouni, GhyamSarnegouni, Uprising until Overthrow
+US intelligence intrusions into Chinese technology and defence firms (CNCERT cases, unnamed actor) [United States; State] :: 
+USDoD [Brazil; eCrime] :: Equation Corp, NetSec (earlier handles)
+UserSec [Russia; Hacktivist] :: 
+UTA0137 [Pakistan; State-aligned] :: 
+UTA0218 [Unattributed; Unknown] :: SLIME61 (TeamT5)
+UTA0352 [Russia; State-aligned] :: 
+UTA0355 [Russia; State-aligned] :: 
+UTA0388 [China; State-aligned] :: UNK_DropPitch
+UTA0533 [Unattributed; Unknown] :: 
+UTA0560 [China; State-aligned] :: 
+UTA0576 [Unattributed; Unknown] :: 
+UTG-Q-008 [Unattributed; Unknown] :: 
+UTG-Q-020 [Unattributed; Unknown] :: 
+UTG-Q-021 [Unattributed; Unknown] :: 
+UTG-Q-022 [Unattributed; Unknown] :: 
+VajraEleph [Unattributed; Unknown] :: 金刚象 (Qi An Xin name), APT-Q-43 (Qi An Xin)
+Vanilla Tempest (Vice Society) [Russia / CIS; eCrime] :: Vanilla Tempest, VICE SPIDER, GOLD VICTOR, DEV-0832 (legacy Microsoft), Vice Society
+VantaCore [Ukraine; eCrime] :: Thor (assessed earlier brand)
+Vapor Panda [China; Unknown] :: VAPOR PANDA
+Variston [Spain; Private-sector offensive actor] :: Variston IT, Heliconia (framework)
+VASTech [South Africa; Private-sector offensive actor] :: VASTech SA Pty Ltd, VASTech AG (Switzerland), VAS Technologies (UAE), Zebra
+Vault Panda [China; State-aligned] :: VAULT PANDA, UNC6588
+Vault Viper [Philippines; eCrime] :: BBIN, Baoying Group / Bao Ying (company Infoblox ties it to)
+Velvet Ant [China; State-aligned] :: 
+Vermin [Russia; State-aligned] :: VERMIN RELIC, UAC-0020, APT-C-46 (360, 'Luhansk')
+Versatile Werewolf [Unattributed; Unknown] :: HeartlessSoul (F6)
+Vicious Panda [China; State-aligned] :: 
+Void Balaur [Russia; Private-sector offensive actor] :: Void Balaur, Rockethack
+Void Blizzard [Russia; State] :: Void Blizzard, Laundry Bear (AIVD/MIVD), UAC-0190
+Void Manticore (Handala) [Iran; Hacktivist persona (state-linked)] :: Red Sandstorm, Banished Kitten, COBALT MYSTIQUE, Druidfly, DEV-0842 / Storm-0842 (Microsoft legacy), Dune; personas: Homeland Justice, Karma / Karmabelow80, Handala Hack / Handala Hack Team, חנדלה, Banished Kitten front company Parsian Afzar Rayan Borna (per Iran International / Nariman Gharib), BiBiGun (ESET name for the BiBi wiper operators; mapping via the Karma persona, not stated by ESET)
+Volant Manticore [Iran; State] :: 
+Volatile Cedar [Lebanon; State-aligned] :: Amethyst Rain, DeftTorero, Lebanese Cedar
+Volt Typhoon [China; State] :: Volt Typhoon, Vanguard Panda, UNC3236, Insidious Taurus, BRONZE SILHOUETTE, VOLTZITE (Dragos), DEV-0391, DazedToad
+Vortex Werewolf [Unattributed; Unknown] :: SkyCloak (F6; also the name used in earlier Cyble and Seqrite reporting, per BI.ZONE)
+Warp Panda [China; State-aligned] :: WARP PANDA
+WASSONITE [North Korea; State] :: Dragos activity group name
+Water Saci [Brazil; eCrime] :: Water Saci
+Weaver Ant [China; State-aligned] :: 
+WeRedEvils [Israel; Hacktivist] :: RedEvils, WeRedEvilsOG
+Wheat Tempest [Unattributed; eCrime] :: Wheat Tempest, GOLD (Microsoft legacy), Gatak, Stegoloader operators
+White Tur [Unattributed; Unknown] :: 
+Whitefly [China; State-aligned] :: Whitefly
+Wild Neutron [Unattributed; eCrime] :: Wild Neutron, Butterfly (formerly Morpho), Morpho, Jripbot, Sphinx Moth (Kudelski)
+Windigo [Russia; eCrime] :: Windigo, Ebury operators, Operation Windigo
+WindShift [Unattributed; Unknown] :: 
+Wine Tempest [Unattributed; eCrime] :: Wine Tempest, PARINACOTA (Microsoft legacy), Wadhrama
+Winter Vivern [Russia; State-aligned] :: TA473, Winter Vivern, TAG-70, UAC-0114
+WIP19 [China; State-aligned] :: 
+WIP26 [Unattributed; Unknown] :: 
+WIRTE [Palestine; State-aligned] :: Ashen Lepus, WIRTE, Group WIRTE, WIRTE Group
+Wisteria Tsunami [India; Private-sector offensive actor] :: Wisteria Tsunami, DEV-0605, MintedSoil
+WIZARD SPIDER (TrickBot / Ryuk / Conti) [Russia; eCrime] :: Periwinkle Tempest, WIZARD SPIDER (GRIM SPIDER merged into it), UNC1878 (Ryuk activity), TEMP.MixMaster, GOLD BLACKBURN (TrickBot), GOLD ULRICK (Ryuk/Conti), GRIM SPIDER, ITG23, DEV-0193 (legacy Microsoft), Storm-0230 (Conti Team 1), TrickBot Group, Conti, Trickbot LLC
+WOLD SPIDER [Unattributed; eCrime] :: WOLD SPIDER
+World Leaks (ex Hunters International) [Unattributed; eCrime] :: Shifty Scorpius, Hunters International, Hunters
+Worok [China; State-aligned] :: Worok
+XakNet Team [Russia; Hacktivist persona (state-linked)] :: XakNet
+XCPE botnet (Videostrong) [Unattributed; eCrime] :: x.cpe, Videostrong Technology Co., com.oemservice
+XDSpy [Unattributed; Unknown] :: XDSpy, XDSpy, Silent Werewolf (BI.ZONE; equivalence inferred from the shared XDigo malware)
+XE Group [Vietnam; eCrime] :: 
+Yanbian Gang [China; eCrime] :: Yanbian
+Yanluowang [Russia; eCrime] :: Yanluowang ransomware
+Yemen Cyber Army [Yemen; Hacktivist persona (state-linked)] :: 
+YoroTrooper [Kazakhstan; Unknown] :: SturgeonPhisher, YoroTrooper, Cavalry Werewolf (BI.ZONE), Silent Lynx (Seqrite), Comrade Saiga (Positive Technologies), ShadowSilk (Group-IB), Salted Earth, Sturgeon Fisher, UAT-6275 (Cisco Talos), TAG-193 (Recorded Future)
+Yulong Flood [China; State-aligned] :: Yulong Flood, Storm-1852 (Microsoft legacy)
+Z-Pentest [Russia; Hacktivist persona (state-linked)] :: Z-Pentest Alliance
+Zarya [Russia; Hacktivist] :: Заря
+ZeroCleare / Dustman operators (Bapco attack) [Iran; State] :: ZeroCleare, Dustman, xHunt / Hive0081 (co-operator per IBM)
+Zerodium [United States; Private-sector offensive actor] :: Vupen, VUPEN Security (French predecessor; wound down 2015), Chaouki Bekrar (founder)
+ZOMBIE SPIDER [Russia; eCrime] :: ZOMBIE SPIDER, Peter Yuryevich Levashov, Peter Severa, Kelihos operator
+ZooPark [Unattributed; Unknown] :: ZooPark, APT-C-38 (360), Saber Lion

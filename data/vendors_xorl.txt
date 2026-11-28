@@ -1,0 +1,182 @@
+Ability|Israel||
+ACE Labs|Israel|Active|
+Accuvant|USA|Merged (with Optiv)|
+AFB Systems|UAE|Active|
+Advanced Impact Media Solutions|Israel|Active|AIMS
+Alpheratz CIA|Ecuador|Active|
+Altrnativ|France|Active|
+Aliada Group Inc.|Israel|Active|
+Amesys|France|Ceased (succeeded by Nexa Tech)|
+Andreas Fink|Switzerland|Active|
+Anomaly Six|USA|Active|A6
+Appin Security Group|India|Ceased (2023)|
+Arcanum Global|UK|Active|
+AREA Intelligence Mindset|Italy|Active|
+Argeniss|Argentina|Acquired by IOActive|
+Azienda Informatica Italiana|Italy|Active|
+Azimuth Security|Australia|Acquired by L3|
+Balinese Ltd.|Israel|Active|succeeded Cytrox EMEA Ltd.
+Beacon Red|UAE|Active|
+BellTroX InfoTech Services|India|Active|
+Birmingham Cyber Arms|UK|Ceased|
+bitCorp|Italy|Active|
+Black Cube|Israel|Active|
+Blue Ocean|Israel|Active|
+Bluehawk CI Group|Israel|Active|
+Boldend|USA|Active|
+Cambridge Consultants|UK|Active|
+Candiru|Israel|Ceased (succeeded by DF Associates Ltd.)|
+Cellebrite|Israel|Active|
+Circles|Israel|Merged (with NSO Group)|
+ClearTrail|India|Active|
+ClevCode|Cyprus|Active|
+Cobwebs Technologies|USA|Active|
+COSEINC|Singapore|Active|
+Cognyte|Israel|Active|succeeded Verint
+CoreTech Security|UK|Active|
+Crowdfense|UAE|Active|
+CY4GATE|Italy|Active|
+Cyber Intelligence, S.L.|Spain|Active|
+Cyberbit|Israel|Active|
+CyberOne Group|Vietnam|Ceased|
+CyberPoint|USA|Active|
+CyberRoot Risk Advisory|India|Active|
+Cycura|Canada|Active|
+Cytrox EMEA Ltd.|Israel|Ceased (succeeded by Balinese Ltd.)|
+Cytrox Holdings Zrt|Hungary|Active|
+Cytrox Software Ltd.|Israel|Ceased (succeeded by Peterbald Ltd.)|
+DarkMatter Group|UAE|Active|
+Dataflow Security|Italy|Active|
+DEFENTEK|Panama|Active|
+Defense Prime|Spain|Ceased (succeeded by Palm Beach Networks)|
+Deveryware|France|Active|
+DF Associates Ltd.|Israel|Ceased (succeeded by Grindavik)|
+Dialogic|USA|Active|
+Digital Clues|Switzerland|Acquired by Cellebrite|
+Digital14|UAE|Active|
+DigiTask|Germany|Unknown|
+DSIRF GmbH|Austria|Active|
+Dreamlab Technologies AG|Switzerland|Active|
+DUASYNT|Australia|Active|
+Effective Cyber Research & Solutions|Kenya|Active|
+Eitanium|Cyprus|Active|
+Elaman|Germany|Active|
+ELT Group|Italy|Active|
+ELTA Systems Ltd.|Israel|Active|
+Emen Net Pasargad|Iran|Active|
+Endgame Systems|USA|Active|
+Epsilon|Spain|Active|
+Equus Technologies|Israel|Ceased|
+Ercom|France|Acquired by Thales|
+Exodus Intelligence|USA|Active|
+ExploitHub|USA|Active|
+FinFisher GmbH|Germany|Ceased (succeeded by Vilicius Holding)|
+Foundry Zero|UK|Active|
+Fox-IT|Netherlands|Acquired by NCC|
+Gamma Group|Germany|Active|
+GLEG|USA|Active|
+Glimmerglass Networks|USA|Active|
+Go Root|Germany|Ceased|
+GRIMM|USA|Active|
+Grindavik Solutions|Israel|Ceased (succeeded by Taveta Ltd.)|
+Grugq|Thailand|Ceased|
+Hacking Team|Italy|Ceased (succeeded by Memento Labs)|
+HSS Development Group|USA|Active|
+iDefense|USA|Ceased|
+I-Soon|China|Active|
+Ikon Arge Teknoloji|Turkey|Active|
+Incredity Intel|Germany|Active|
+Innefu Labs Pvt. Ltd|India|Active|
+InformInvestGroup CJSC|Russia|Active|
+Inpedio|Netherlands|Active|
+Interrupt Labs|UK|Active|
+IPS Intelligence|Italy|Active|
+INFRA (Intelligence Framework)|USA|Active|
+InReach Technologies|Cyprus|Active|
+Intellexa|Israel|Active|
+Interionet|Israel|Active|
+JENOVICE Cyber Labs|Israel|Active|
+Jimmy Sabien|USA|Unknown|
+Krikel|Greece|Active|
+Kudu Dynamics LLC|USA|Active|
+Kyrus Tech|USA|Active|
+Lambercy Ltd.|Cyprus|Active|
+L3 Harris Trenchant|USA|Active|Trenchant
+Lench IT Solutions (FinFisher)|UK|Active|FinFisher
+Linchpin Labs|Canada|Acquired by L3|
+ManTech International|USA|Active|
+Memento Labs|Italy|Active|successor to Hacking Team
+Merlinx|Israel|Active|
+Mollitiam Industries|Spain|Active|
+negg|Italy|Active|
+Netragard, Inc|USA|Active|
+NetSage|USA|Active|
+Nexa Technologies|France|Active|succeeded Amesys
+NICE|Israel|Active|
+NSO Group|Israel|Active|absorbed Circles
+NTC Vulkan|Russia|Active|
+NVWA Project|China|Active|formerly Seabug
+ODT (Oday) LLC|Russia|Unknown|
+Operation Zero (OpZero)|Russia|Active|OpZero
+Optiv|USA|Active|absorbed Accuvant
+OryxLabs|UAE|Active|
+Palm Beach Networks|Spain|Active|formerly Defense Prime
+Paragon|USA|Active|
+Passitora Ltd.|Cyprus|Active|succeeded WiSpear
+Patternz|Israel|Active|
+Pavo Group|Turkey|Active|
+PenLink|USA|Active|
+Peterbald Ltd.|Israel|Active|succeeded Cytrox Software Ltd.
+Prixie Ltd.|Cyprus|Active|
+Protect Electronic Systems|UAE|Active|
+Pwnzen Infotech|China|Active|
+PICSIX|Israel|Active|
+PixiePoint|Singapore|Active (Exodus partner)|
+Positive Technologies (PT)|Russia|Active|PT Security
+Q Cyber Technologies|Luxembourg|Active|
+QuaDream|Israel|Ceased (in 2023)|
+Quantum Research Institute|Russia|Unknown|
+Q-Recon|Israel|Ceased|
+Radiant Research Labs|Israel|Active|
+Rayzone Group|Israel|Active|
+RCS S.p.A.|Italy|Active|
+ReVuln|Malta|Active|
+Riscure BV|Netherlands|Active|
+Roke Manor Research|UK|Active|
+Root9b|USA|Ceased (acquired by Deloitte)|
+Saito Tech Ltd.|Israel|Active|succeeded Taveta Ltd.
+Seabug|China|Unknown (started NVWA)|
+Secfense|India|Active|
+Senpai Technologies Ltd|Israel||
+SIO SpA|Italy|Active|
+SiberAsist|Turkey|Active|
+STEALIEN Inc.|South Korea|Active|
+Suneris|France|Acquired by Thales|
+Synacktiv|France|Active|
+Syndis|Iceland|Active|
+SyTech|Russia||
+Taveta Ltd.|Israel|Ceased (succeeded by Saito Tech Ltd.)|
+Technikon Forschungs|Austria|Active|
+Texplained|France|Active|
+Thales Group|France|Active|
+Toka|Israel|Active|
+trovicor Intelligence|UAE|Active|
+TRUEL IT|Italy|Active|
+Two Six Technologies|USA|Active|
+TYKElab Srl|Italy|Active|
+Variston IT|Spain|Active|
+VASTech SA Pty Ltd.|South Africa|Active|
+VBI (vulnbroker.com)|USA|Unknown|
+Verint|Israel|Ceased (succeeded by Cognyte)|
+Vigilant Labs|Australia|Active|
+Vilicius Holding GmbH|Germany|Active|parent of FinFisher
+Vitaliy "tovis" Toropov|Russia|Unknown|
+Vulns Security|UAE|Active|
+Vupen|France|Ceased (succeeded by Zerodium)|
+Wintego|Israel|Active|
+WiSpear|Cyprus|Ceased (succeeded by Passitora Ltd.)|
+xen1thLabs|UAE|Merged with Digital14|
+Zero Security Research Lab|USA|Active|
+Zerodium|USA|Active|
+Zeronomicom|Italy|Active|
+ZeroDay Technology|USA|Active|

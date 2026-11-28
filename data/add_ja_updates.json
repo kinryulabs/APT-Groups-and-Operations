@@ -1,0 +1,199 @@
+[
+ {
+  "common_name": "Contagious Interview",
+  "recent_add": "2026-09-18 (JST; the workbook's earlier 2026-09-19 entry is the same document): Japan's National Police Agency (NPA) and National Cybersecurity Office (NCO), with the FBI, DC3, Australia's ASD/ACSC and Germany's BND and BfV, publicly attributed 'WaterPlum' (related name: Contagious Interview) to North Korea. The NPA and FBI assess that WaterPlum and some DPRK IT workers operate under the 313 General Bureau of the Munitions Industry Department of the Workers' Party of Korea Central Committee, and that some WaterPlum members also hold IT jobs at Japanese and US firms; attacker IP addresses matched those used by IT workers for a Japanese laptop farm and for a May 2025 job application to the exchange bitFlyer. The document credits NTT Security Japan and bitFlyer. This is a formal government attribution, so the row's confidence could be raised to Confirmed. 2026-11-17: NTT Security Japan reported WaterPlum abusing Git clean filters (a fake 'restore lost commits' hiring challenge, seen from about 2026-09) to run OtterCandy v1.5.12, which can add NetSupport Manager.",
+  "add_aliases": "ウォータープラム (WaterPlum is NTT Security Japan's name, adopted by the NPA)",
+  "links": [
+   "https://www.npa.go.jp/bureau/cyber/koho/caution/caution20260918.html",
+   "https://www.npa.go.jp/bureau/cyber/pdf/20260918_j.pdf",
+   "https://jp.security.ntt/insights_resources/tech_blog/waterplum_git_clean/",
+   "https://jp.security.ntt/insights_resources/tech_blog/waterplum/",
+   "https://jp.security.ntt/insights_resources/tech_blog/waterplum-ottercookie/"
+  ]
+ },
+ {
+  "common_name": "Famous Chollima (DPRK IT workers)",
+  "recent_add": "2026-07-31: Japan's NPA, NCO, foreign, finance and economy ministries published a multinational advisory on DPRK IT workers with the US, South Korea and other partners (earlier Japanese advisories 2024-03-26 and 2025-08-27). 2026-09-18: in the joint WaterPlum attribution the NPA said it had identified, investigated and dismantled the first 'laptop farm' found in Japan, run by a domestic enabler; IT workers used enablers' identity documents and bank accounts on crowdsourcing platforms and sent the equivalent of several hundred million yen abroad. It also described a May 2025 application by a suspected DPRK IT worker for an engineering job at the exchange bitFlyer (not hired), and assessed with the FBI that part of the IT-worker activity is directed by the 313 General Bureau of the Munitions Industry Department.",
+  "links": [
+   "https://www.npa.go.jp/bureau/security/northkorea_IT/NK_IT_202607.html",
+   "https://www.npa.go.jp/bureau/cyber/pdf/20260918_j.pdf"
+  ]
+ },
+ {
+  "common_name": "Kimsuky",
+  "recent_add": "2025-01 (JSAC2025): NTT Security Holdings, which tracks Kimsuky/APT43 as DarkPlum with four sub-groups (the Japan-focused one being 'Baby Shark'), described 2024 operations: RandomQuery downloader via double-extension decoys (2024-03), malicious MSC files sent to researchers over Facebook Messenger and email (2024-04), and Japanese-language phishing sites possibly distributing KimaLogger (2024-05); Japanese academic institutions and security think tanks were among the targets. 2026-07: Trend Micro Japan's review of 2025 said Earth Kumiho used shellcode imitating Earth Manticore (APT37), assessed as imitation rather than collaboration.",
+  "add_aliases": "DarkPlum (NTT Security)",
+  "links": [
+   "https://blogs.jpcert.or.jp/ja/2025/02/jsac2025day1.html",
+   "https://www.trendmicro.com/ja_jp/jp-security/26/g/trendnews-20260710-01.html"
+  ]
+ },
+ {
+  "common_name": "APT37 (ScarCruft)",
+  "recent_add": "2025-07: Macnica's FY2024 report on espionage against Japan described APT37 using RokRAT with exfiltration to legitimate cloud storage. 2026-07: Trend Micro Japan (which tracks APT37 as Earth Manticore) listed Japan among its targets and reported Earth Kumiho (Kimsuky) imitating its shellcode.",
+  "set": {
+   "trendmicro": "Earth Manticore"
+  },
+  "links": [
+   "https://www.trendmicro.com/ja_jp/jp-security/26/g/trendnews-20260710-01.html",
+   "https://www.macnica.co.jp/business/security/security-reports/147750/"
+  ]
+ },
+ {
+  "common_name": "Konni",
+  "recent_add": "2026-01 (JSAC2026): LAC reported Konni's new AutoIt-based GSRAT, seen from 2025-02 and replacing its custom Lilith RAT; in 2025-05 spear-phishing posing as an affiliated company targeted organisations related to a Japanese financial institution (ZIP with LNK, VBS/BAT scripts, AutoIt, startup-folder and scheduled-task persistence).",
+  "links": [
+   "https://blogs.jpcert.or.jp/ja/2026/02/jsac2026day1.html",
+   "https://jsac.jpcert.or.jp/archive/2026/pdf/JSAC2026_1_9_takuma_matsumoto-yoshihiro_ishikawa_en.pdf"
+  ]
+ },
+ {
+  "common_name": "TianWu",
+  "recent_add": "2026-01 (JSAC2026): Internet Initiative Japan (IIJ) presented continued development of Tianwu's Pangolin8RAT (plugin-based, loaded by CoreX Loader via regsvr32, C2 through Nutstore WebDAV and Host-header substitution) and a customised Cobalt Strike Beacon; IIJ describes Tianwu as a China-linked APT active since 2022 with activity possibly resuming around 2024-10 and a sample uploaded to VirusTotal in 2025-09. Targets were not stated in the public summary.",
+  "set": {
+   "status": "Active",
+   "last_seen": "2025"
+  },
+  "links": [
+   "https://blogs.jpcert.or.jp/ja/2026/02/jsac2026day1.html",
+   "https://jsac.jpcert.or.jp/archive/2026/pdf/JSAC2026_1_6_naoki_takayama_en.pdf"
+  ]
+ },
+ {
+  "common_name": "Tropic Trooper",
+  "recent_add": "2026-01 (JSAC2026): ITOCHU Cyber & Intelligence attributed to Tropic Trooper an attack that began with a legitimate application's update: victims' home routers had their caching DNS server changed to a rogue address, so only the update domain resolved to a fake update server that delivered a fake configuration file and then malware; multiple cases, reproduced only on particular home networks. The application, victims and dates were not disclosed in the public summary.",
+  "links": [
+   "https://blogs.jpcert.or.jp/ja/2026/02/jsac2026day1.html",
+   "https://jsac.jpcert.or.jp/archive/2026/pdf/JSAC2026_1_1_yamamoto_en.pdf",
+   "https://jsac.jpcert.or.jp/archive/2026/pdf/JSAC2026_1_1_yamamoto_jp.pdf"
+  ]
+ },
+ {
+  "common_name": "MirrorFace",
+  "recent_add": "2025-01 (JSAC2025): ITOCHU Cyber & Intelligence detailed the group's Windows Sandbox abuse (the technique in the NPA alert's annex) and ESET presented Operation AkaiRyu. 2025-07: Macnica's FY2024 report recorded MirrorFace spear-phishing delivering ANEL in Japan in 2025-03. 2026-07: Trend Micro Japan's review of January 2025 to March 2026 said Earth Kasha continued espionage against Japan and Taiwan with ANEL, now encrypting the malware's version number, and fileless post-intrusion activity. No dated 2026 incident was found in Japanese sources.",
+  "add_aliases": "ミラーフェイス, アース カシャ",
+  "links": [
+   "https://www.npa.go.jp/bureau/cyber/koho/caution/caution20250108.html",
+   "https://www.trendmicro.com/ja_jp/jp-security/26/g/trendnews-20260710-01.html",
+   "https://blogs.jpcert.or.jp/ja/2025/03/jsac2025day2.html",
+   "https://www.macnica.co.jp/business/security/security-reports/147750/",
+   "https://blog.itochuci.co.jp/entry/2025/03/12/140000"
+  ]
+ },
+ {
+  "common_name": "BlackTech",
+  "recent_add": "2025-01 (JSAC2025): TeamT5 (which tracks the group as Huapi) reported its recent campaigns concentrating on edge devices such as routers and security appliances, also used as C2 relays, with the SSHTD backdoor (Windows and Linux, since 2019), Mabackdoor and Bifrost and short-lived domains; targets are government, technology and telecom organisations in East Asia including Japan and Taiwan.",
+  "set": {
+   "last_seen": "2025"
+  },
+  "add_aliases": "PLEAD (malware name also used for the group)",
+  "links": [
+   "https://blogs.jpcert.or.jp/ja/2025/02/jsac2025day1.html"
+  ]
+ },
+ {
+  "common_name": "APT41",
+  "recent_add": "2025-02-13: LAC published RevivalStone, a Winnti Group campaign it confirmed in 2024-03 against Japanese manufacturing, materials and energy companies: SQL injection into an ERP system on a public web server, China Chopper/Behinder web shells, then a new Winnti v5.0 (Winnti Loader/PRIVATELOG, Winnti RAT/DEPLOYLOG, WINNKIT rootkit, UNAPIMON) and a pivot through a shared operations vendor's account into an infrastructure provider and its customers. 2025-01 (JSAC2025): Trend Micro described Earth Freybug campaigns (first via a misconfigured IBM Lotus Domino server, then 2024-06 via Exchange) against chemical, manufacturing and transport organisations in Taiwan and Japan with DEATHLOTUS, CUNNINGPIGEON, WINDJAMMER, SHADOWGAZE and NETSHATTER.",
+  "links": [
+   "https://www.lac.co.jp/lacwatch/report/20250213_004283.html",
+   "https://blogs.jpcert.or.jp/ja/2025/02/jsac2025day1.html"
+  ]
+ },
+ {
+  "common_name": "Tonto Team",
+  "recent_add": "2025-05-14: LAC reported new variants of the EAGERBEE (Thumtais) downloader, which it had seen used against Japanese organisations in 2024-06, and assessed Tonto Team as the most likely operator of that activity on the basis of Japan/Russia targeting and use of the OAED Loader (which Tick also uses; payloads NKN-goRAT, ShadowPad, ABK downloader). LAC notes EAGERBEE is shared by several China-based groups (REF5961 also uses it), so the attribution is tentative; 2024 activity extended to Russia and the Middle East.",
+  "set": {
+   "status": "Active",
+   "last_seen": "2025"
+  },
+  "links": [
+   "https://www.lac.co.jp/lacwatch/report/20250514_004379.html"
+  ]
+ },
+ {
+  "common_name": "Space Pirates",
+  "recent_add": "2025-12-08: LAC reported an April 2025 campaign against Japanese shipping and transport companies and their subsidiaries that entered through Ivanti Connect Secure (CVE-2024-21887, CVE-2024-21893) and deployed MetaRAT, a new PlugX variant named by LAC, together with Talisman PlugX. LAC attributes it to a China-based group, with medium confidence Space Pirates or Calypso (2024 MetaRAT infrastructure overlapped Space Pirates'), possibly RedFoxtrot; no single group is confirmed.",
+  "links": [
+   "https://www.lac.co.jp/lacwatch/report/20251208_004569.html"
+  ]
+ },
+ {
+  "common_name": "Silver Fox",
+  "recent_add": "2026-01 (JSAC2026): ITOCHU Cyber & Intelligence tracked iterative Silver Fox malspam against Japanese organisations in 2025-09 to 2025-10 delivering ValleyRAT and VShell. 2026-06-04: LAC reported spear-phishing of Japanese organisations from 2026-04 (HR-themed lures, Google Cloud Storage links) dropping the Microsoft-signed PoisonX kernel driver and the modular 10FXRAT, and assessed Silver Fox involvement with low-to-medium confidence. 2026-10-20: LAC's follow-up described monthly 10FXRAT changes, a move to abused signed drivers, new IMG/VHD delivery and spread to India and elsewhere in Asia, noting C2 overlap with activity tracked as Silver Fox and TA4922 without confirming a single actor. LAC does not call the activity state-directed.",
+  "links": [
+   "https://www.lac.co.jp/lacwatch/report/20260604_004759.html",
+   "https://www.lac.co.jp/lacwatch/report/20261020_004997.html",
+   "https://blogs.jpcert.or.jp/en/2026/02/jsac2026day2.html"
+  ]
+ },
+ {
+  "common_name": "UNC5221",
+  "recent_add": "2025-07-18: JPCERT/CC reported that intrusions into Japanese organisations through Ivanti Connect Secure (CVE-2025-0282, CVE-2025-22457) ran from 2024-12 to at least 2025-07, with SPAWNCHIMERA and DslogdRAT on the appliances and MDifyLoader, Cobalt Strike 4.5, vshell and Fscan inside networks; JPCERT/CC names no actor. 2026-01 (JSAC2026): TeamT5 reported SPAWN-family intrusions on at least 170 Ivanti devices in 25 regions, concentrated in Japan, Taiwan, South Korea and the US. Neither source names UNC5221; the link is the SPAWN malware family that Google ties to this actor.",
+  "links": [
+   "https://blogs.jpcert.or.jp/ja/2025/07/ivanti_cs.html",
+   "https://blogs.jpcert.or.jp/ja/2025/02/spawnchimera.html",
+   "https://blogs.jpcert.or.jp/ja/2025/04/dslogdrat.html",
+   "https://blogs.jpcert.or.jp/en/2026/02/jsac2026day1.html"
+  ]
+ },
+ {
+  "common_name": "UNC5174",
+  "recent_add": "2026-02-13: JPCERT/CC described a Japanese web server hit by several actors within days of the React2Shell disclosure (2025-12-05 to 12-07): coin miners, the HISONIC backdoor (which other researchers tie to UNC6603), a SNOWLIGHT downloader (tied by other researchers to UNC5174) installed with a CrossC2 beacon, Global Socket, and a defacement. JPCERT/CC makes no attribution of its own. 2026-01 (JSAC2026): PwC Hong Kong gave a lightning talk on Houken's TTPs (mostly TLP:RED).",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://blogs.jpcert.or.jp/ja/2026/02/react2shell.html",
+   "https://blogs.jpcert.or.jp/en/2026/03/jsac2026-ws-lt-pd.html"
+  ]
+ },
+ {
+  "common_name": "Earth Krahang",
+  "recent_add": "2026-01 (JSAC2026): Trend Micro presented two campaigns it connects to the former i-Soon ecosystem: PONDSNAKE (from about 2024-10; government, insurance and securities firms; attributed to Earth Krahang with medium-to-high confidence) and WILYCODE (from about 2025-05; government, education and hospitals; low-confidence link to Earth Lusca), using SnakeC2, NEOBEACON, VShell, Cobalt Strike, SoftEther and exploitation of React2Shell (CVE-2025-55182).",
+  "links": [
+   "https://blogs.jpcert.or.jp/en/2026/02/jsac2026day1.html"
+  ]
+ },
+ {
+  "common_name": "Unfading Sea Haze",
+  "recent_add": "2026-01 (JSAC2026): Palo Alto Networks described one incident involving several clusters, including CL-STA-1049, which it links to Unfading Sea Haze on strong tool overlap, alongside CL-STA-1048 (possible low-confidence link to Earth Estries) and Stately Taurus; malware named included EggStreme Loader, Gorem RAT, Masol RAT, RawCookie and FluffyGh0st. Dates and victims were not given in the public summary.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "add_aliases": "CL-STA-1049 (Unit 42 cluster, linked by tool overlap)",
+  "links": [
+   "https://blogs.jpcert.or.jp/en/2026/02/jsac2026day1.html"
+  ]
+ },
+ {
+  "common_name": "Teleboyi",
+  "recent_add": "2025-07-15: Macnica's FY2024 report on espionage against Japan (written with TeamT5 in earlier editions) listed the TELEBOYi group using PlugX against Japanese organisations, first observed in Japan the previous fiscal year. The report page does not state a country.",
+  "add_aliases": "TELEBOYi (Macnica spelling)",
+  "links": [
+   "https://www.macnica.co.jp/business/security/security-reports/147750/"
+  ]
+ },
+ {
+  "common_name": "Mustang Panda",
+  "recent_add": "2025-07-15: Macnica's FY2024 report on espionage against Japan recorded Mustang Panda PlugX activity in Japan, including the USB-spreading variant.",
+  "links": [
+   "https://www.macnica.co.jp/business/security/security-reports/147750/"
+  ]
+ },
+ {
+  "common_name": "Flax Typhoon",
+  "recent_add": "2026-10-09 (JST): Japan's National Cybersecurity Office and NPA announced they had co-signed the US-drafted advisory on Integrity Technology Group (永信至誠科技集団), one of seven countries listed (US, UK, Australia, Canada, Spain, New Zealand, Japan); the Japanese release notes IOCs dating back to 2016-01.",
+  "links": [
+   "https://www.npa.go.jp/bureau/cyber/pdf/20261009.pdf",
+   "https://www.npa.go.jp/bureau/cyber/koho/caution/caution202610_itg.html"
+  ]
+ },
+ {
+  "common_name": "Lazarus Group",
+  "recent_add": "2025-01-20: JPCERT/CC published an analysis of Lazarus sub-group naming, sorting public names into whole-of-activity terms (Hidden Cobra, TraderTraitor), campaign names (Operation Dream Job, AppleJeus, Dangerous Password, CryptoCore, SnatchCrypto, Contagious Interview) and sub-groups (TEMP.Hermit/Diamond Sleet, APT38/BlueNoroff/Sapphire Sleet/CryptoMimic, Jade Sleet/UNC4899, Citrine Sleet/Gleaming Pisces, Andariel, Moonstone Sleet), and arguing that sub-group-level attribution matters for targeted warnings and counter-operations.",
+  "links": [
+   "https://blogs.jpcert.or.jp/ja/2025/01/grouping-lazarus-subgroups.html",
+   "https://blogs.jpcert.or.jp/ja/2025/01/initial_attack_vector.html"
+  ]
+ }
+]

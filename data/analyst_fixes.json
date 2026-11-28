@@ -1,0 +1,1311 @@
+[
+[
+"rep",
+"APT-C-01 (Poison Vine / GreenSpot)",
+"summary",
+"Confidence is 'Confirmed' in this sheet's sense: a government",
+"Graded Confirmed because a government"
+],
+[
+"rep",
+"APT-C-62",
+"summary",
+"Confidence is 'Confirmed' in this sheet's sense: a government",
+"Graded Confirmed because a government"
+],
+[
+"rep",
+"APT-C-65",
+"summary",
+"Confidence is 'Confirmed' in this sheet's sense: a government",
+"Graded Confirmed because a government"
+],
+[
+"rep",
+"APT-C-67",
+"summary",
+"Confidence is 'Confirmed' in this sheet's sense: a government",
+"Graded Confirmed because a government"
+],
+[
+"rep",
+"US intelligence intrusions into Chinese technology and defence firms (CNCERT cases, unnamed actor)",
+"summary",
+"Confidence is 'Confirmed' in this sheet's sense because a government",
+"Graded Confirmed because a government"
+],
+[
+"rep",
+"APT15",
+"recent",
+"carried by this row, but",
+"which is an APT15 alias, but"
+],
+[
+"rep",
+"Pitty Tiger",
+"recent",
+"is the historic PittyTiger set tracked in this row.",
+"is the historic PittyTiger set."
+],
+[
+"rep",
+"GALLIUM",
+"other_names",
+"; the original sheet also lists UNC2814 (typed 'UNSC 2814')",
+", UNSC 2814 (the Belgian government's 2022 label)"
+],
+[
+"rep",
+"Roaming Tiger",
+"tools",
+"; original sheet also lists TEMPFUN and FIRSTBLOOD",
+""
+],
+[
+"note_text",
+"Roaming Tiger",
+"The original sheet also lists the tools TEMPFUN and FIRSTBLOOD."
+],
+[
+"rep",
+"StrongPity",
+"tools",
+"; original sheet also lists Imminent RAT, Quasar RAT, APKs",
+""
+],
+[
+"note_text",
+"StrongPity",
+"The original sheet also lists Imminent RAT, Quasar RAT and APKs as tools."
+],
+[
+"rep",
+"ZooPark",
+"tools",
+", Windows malware noted in the original sheet",
+""
+],
+[
+"rep",
+"Lazarus Group",
+"overlaps",
+"Separately tracked sub-clusters in this sheet:",
+"Sub-clusters with their own rows:"
+],
+[
+"rep",
+"Grandoreiro",
+"recent",
+" Activity in 2025-2026 was not re-verified.",
+""
+],
+[
+"rep",
+"Operation Parliament",
+"overlaps",
+"; this is from memory of that report, not a page fetched",
+" (recalled from that report; unverified)"
+],
+[
+"rep",
+"Zerodium",
+"overlaps",
+", so they share this row",
+""
+],
+[
+"drop",
+"Cyber Army of Russia Reborn",
+"summary",
+"requested in the brief"
+],
+[
+"alias",
+"Cyber Army of Russia Reborn",
+"People's Cyber Army"
+],
+[
+"drop",
+"APT-C-01 (Poison Vine / GreenSpot)",
+"recent",
+"Dates are from memory"
+],
+[
+"drop",
+"APT-C-01 (Poison Vine / GreenSpot)",
+"recent",
+"2025: Chinese authorities publicly name"
+],
+[
+"drop",
+"APT-C-01 (Poison Vine / GreenSpot)",
+"summary",
+"Taiwan rejects the attribution."
+],
+[
+"rep",
+"Contagious Interview",
+"recent",
+"(JST; the workbook's earlier 2026-09-18 entry is the same document)",
+"(the same advisory)"
+],
+[
+"drop",
+"Contagious Interview",
+"recent",
+"could be raised to Confirmed"
+],
+[
+"set",
+"Operation Triangulation",
+"summary",
+"iOS espionage campaign discovered by Kaspersky on its own employees' phones and published in June 2023. Russia's FSB (June 2023) and, per the Latest cell, China's CNCERT (October 2025) formally attributed it to the US NSA; neither published technical evidence, and Kaspersky, which found it, does not attribute it."
+],
+[
+"sent",
+"Predatory Sparrow (Gonjeshke Darande)",
+"summary",
+"original Iran tab",
+"It is not an Iranian actor: Israeli media and US officials quoted in the press link it to Israel, which has never confirmed this."
+],
+[
+"note_text",
+"Predatory Sparrow (Gonjeshke Darande)",
+"It sat on the original Iran tab."
+],
+[
+"rep",
+"Predatory Sparrow (Gonjeshke Darande)",
+"recent",
+"2026: this research found no verified new operation claimed by the group",
+"2026: no new operation claimed by the group has been reported"
+],
+[
+"rep",
+"Predatory Sparrow (Gonjeshke Darande)",
+"recent",
+"Iranian official position (symmetric-confidence rule):",
+"Iranian official position:"
+],
+[
+"rep",
+"Predatory Sparrow (Gonjeshke Darande)",
+"recent",
+"no claim by this group was found, so last_seen stays 2025.",
+"the group made no claim."
+],
+[
+"rep",
+"ProjectSauron",
+"summary",
+", so it is recorded as Unattributed pending the owner's decision and split out of the Equation Group row.",
+"."
+],
+[
+"note_text",
+"ProjectSauron",
+"Split out of the original Equation Group row."
+],
+[
+"sent",
+"TwoNet",
+"summary",
+"prior knowledge",
+"Sourcing is thin; treat details as unverified."
+],
+[
+"sent",
+"Zarya",
+"summary",
+"prior knowledge",
+"Sourcing is thin; treat details as unverified."
+],
+[
+"sent",
+"UserSec",
+"summary",
+"prior knowledge",
+"Sourcing is thin; treat details as unverified."
+],
+[
+"sent",
+"Server Killers",
+"summary",
+"prior knowledge",
+"Sourcing is thin; treat details as unverified."
+],
+[
+"sent",
+"Ukrainian Cyber Alliance",
+"summary",
+"prior knowledge",
+"Sourcing for recent activity is thin; treat details as unverified."
+],
+[
+"sent",
+"BlackJack",
+"summary",
+"prior knowledge",
+"Sourcing is thin; treat details as unverified."
+],
+[
+"sent",
+"Cyber Anarchy Squad",
+"summary",
+"prior knowledge",
+"Sourcing is thin; treat details as unverified."
+],
+[
+"rep",
+"UAC-0099",
+"recent",
+" (from prior knowledge)",
+""
+],
+[
+"sent",
+"Indian Cyber Force",
+"summary",
+"earlier public reporting",
+"Sourcing is thin; treat details as unverified."
+],
+[
+"sent",
+"Team Insane PK",
+"summary",
+"earlier public reporting",
+"Sourcing is thin; treat details as unverified."
+],
+[
+"sent",
+"AzzaSec",
+"summary",
+"secondary reporting",
+"Origin rests on secondary reporting only."
+],
+[
+"sent",
+"Aslan Neferler Tim",
+"summary",
+"general reporting",
+"Sourcing is thin; treat details as unverified."
+],
+[
+"sent",
+"CyberRoot Risk Advisory",
+"summary",
+"earlier public reporting",
+"Beyond its naming as an Appin spin-off, sourcing is thin; treat details as unverified."
+],
+[
+"set",
+"Arid Viper",
+"confidence",
+"High"
+],
+[
+"sent",
+"Black Cube",
+"summary",
+"Included because",
+"Meta (2021) attributed fake-persona and phishing activity to it, and two of its employees were arrested and prosecuted in Romania in 2016 over the surveillance and hacking of anti-corruption prosecutor Laura Codruta Kovesi; it is not a classic malware-using group."
+],
+[
+"add",
+"Charming Kitten (APT35)",
+"summary",
+"US Treasury's September 2022 designation of IRGC-affiliated actors says their activity overlaps with what vendors call APT35, Charming Kitten, Phosphorus and Nemesis Kitten."
+],
+[
+"add",
+"Citrine Sleet (AppleJeus)",
+"summary",
+"FBI, CISA and Treasury attributed AppleJeus to the North Korean government in joint advisory AA21-048A (February 2021)."
+],
+[
+"set",
+"Storm-0539",
+"confidence",
+"Low"
+],
+[
+"rep",
+"Storm-0539",
+"summary",
+"Cybercrime group operating out of Morocco, active",
+"Cybercrime group that Microsoft places in Morocco, active"
+],
+[
+"add",
+"Candiru",
+"summary",
+"Added to the US Commerce Department Entity List in November 2021."
+],
+[
+"rep",
+"Equation Group",
+"summary",
+"Post-2022 entries under this name are adversary-government claims from China (CVERC, 360, Qi An Xin/Pangu, MSS) and have not been independently verified.",
+"China's CVERC (September 2022 report on Northwestern Polytechnical University) and later the MSS formally attributed intrusions to NSA TAO; 360, Qi An Xin and Pangu are vendor claims. None has been independently verified."
+],
+[
+"add",
+"Lazarus Group",
+"summary",
+"US Treasury sanctioned Lazarus Group as RGB-controlled in September 2019, and the DoJ charged RGB programmer Park Jin Hyok in 2018 over Sony and WannaCry."
+],
+[
+"add",
+"Silk Typhoon",
+"summary",
+"The US indictment of Xu Zewei and Zhang Yu (unsealed July 2025) says the HAFNIUM intrusions were directed by the Shanghai State Security Bureau."
+],
+[
+"rep",
+"Silk Typhoon",
+"sponsor",
+"(via contractors incl. Shanghai Powerock Network and Shanghai Heiying)",
+"(via contractors incl. Shanghai Powerock Network, per the 2025 US indictment)"
+],
+[
+"add",
+"Storm-0558",
+"summary",
+"The CSRB report (April 2024) describes the actor as affiliated with the PRC."
+],
+[
+"set",
+"Storm-0558",
+"sponsor",
+"PRC-affiliated, per the US Cyber Safety Review Board (2024); unit not identified"
+],
+[
+"add",
+"Salt Typhoon",
+"summary",
+"US Treasury sanctioned Sichuan Juxinhe in January 2025 and joint advisory AA25-239A (August 2025) named three PRC companies."
+],
+[
+"set",
+"Spamouflage",
+"confidence",
+"Confirmed"
+],
+[
+"drop",
+"Spamouflage",
+"summary",
+"Included for naming cross-reference"
+],
+[
+"set",
+"UNC3886",
+"confidence",
+"Confirmed"
+],
+[
+"add",
+"UNC3886",
+"summary",
+"Taiwan's National Security Bureau (January 2026) named it among five PRC groups attacking Taiwan."
+],
+[
+"set",
+"UNC3886",
+"sponsor",
+"PRC (per Taiwan's National Security Bureau, 2026); unit not identified"
+],
+[
+"set",
+"Agrius",
+"confidence",
+"Confirmed"
+],
+[
+"add",
+"Agrius",
+"summary",
+"The head of Israel's National Cyber Directorate said publicly in 2024 that the group (Black Shadow) works for Iran's Intelligence Ministry."
+],
+[
+"set",
+"DoppelPaymer (DOPPEL SPIDER)",
+"confidence",
+"Confirmed"
+],
+[
+"set",
+"ZOMBIE SPIDER",
+"confidence",
+"Confirmed"
+],
+[
+"set",
+"CrazyHunter",
+"confidence",
+"Confirmed"
+],
+[
+"set",
+"USDoD",
+"confidence",
+"Confirmed"
+],
+[
+"set",
+"Carberp gang",
+"confidence",
+"Confirmed"
+],
+[
+"set",
+"Fallaga Team",
+"confidence",
+"Confirmed"
+],
+[
+"set",
+"Windigo",
+"confidence",
+"Confirmed"
+],
+[
+"rep",
+"Cobalt Group (COBALT SPIDER)",
+"summary",
+"Activity faded after arrests in 2018-2019.",
+"Activity faded after arrests in 2018-2019, including the alleged leader's arrest in Spain in March 2018 (Europol)."
+],
+[
+"set",
+"Sector16",
+"confidence",
+"Confirmed"
+],
+[
+"set",
+"Sector16",
+"sponsor",
+"Possible indirect Russian government support, per joint advisory AA25-343A"
+],
+[
+"set",
+"Vermin",
+"confidence",
+"Confirmed"
+],
+[
+"set",
+"GALLIUM",
+"confidence",
+"Confirmed"
+],
+[
+"add",
+"GALLIUM",
+"summary",
+"Belgium's government named it (as UNSC 2814 / GALLIUM / SOFTCELL) in July 2022 as a Chinese actor behind an intrusion at its interior ministry."
+],
+[
+"set",
+"GALLIUM",
+"sponsor",
+"PRC (per the Belgian government, 2022); unit not identified"
+],
+[
+"rep",
+"GALLIUM",
+"recent",
+"Unverified: in early 2026 Google reported disrupting a UNC2814 campaign against telecoms and governments; the community sheet mapped UNC2814 to GALLIUM, but Google is not known to make that link.",
+"Early 2026: Google reported disrupting a UNC2814 campaign against telecoms and governments. Belgium's 2022 statement treats UNSC 2814 and GALLIUM as one actor; Google is not known to say so."
+],
+[
+"drop",
+"APT31",
+"recent",
+"No 2026 attribution or sanctions found."
+],
+[
+"item",
+"Grayling",
+"2023-01[^:]*: Vietnam"
+],
+[
+"item",
+"Sharp Dragon",
+"2023-01[^:]*: Vietnam"
+],
+[
+"item",
+"APT31",
+"2023-01[^:]*: Vietnam"
+],
+[
+"item",
+"APT41",
+"2023-01[^:]*: Vietnam"
+],
+[
+"item",
+"Mustang Panda",
+"2023-01[^:]*: Vietnam"
+],
+[
+"set",
+"theMx0nday",
+"summary",
+"Small pro-Russia hacktivist group that attacked Ukrainian sites in 2022, reportedly Brazil-based (a single unsourced claim). No later reporting."
+],
+[
+"set",
+"APT4",
+"sponsor",
+"Not publicly identified"
+],
+[
+"note_text",
+"APT4",
+"The original sheet gave the sponsor as PLA Navy, unsourced."
+],
+[
+"set",
+"APT21",
+"sponsor",
+"Not publicly identified"
+],
+[
+"note_text",
+"APT21",
+"The original sheet gave the sponsor as a PLA unit in Lanzhou, unsourced."
+],
+[
+"set",
+"Duqu Group",
+"sponsor",
+"Israeli intelligence (suspected, per press reporting)"
+],
+[
+"note_text",
+"Duqu Group",
+"The original sheet named Unit 8200, unsourced."
+],
+[
+"sent",
+"Tonto Team",
+"summary",
+"Merges the original",
+"MITRE, Kaspersky and Microsoft treat Karma Panda as the same actor."
+],
+[
+"note_text",
+"Tonto Team",
+"Merges the original Tonto Team and Karma Panda rows."
+],
+[
+"note",
+"RomCom",
+"summary",
+"original long"
+],
+[
+"rep",
+"Patchwork",
+"summary",
+"Original origin text 'offshore APT organization from South Asia' is replaced by India, which is the consensus of Kaspersky, Arctic Wolf, Chinese vendors and others; no",
+"Attributed to India by Kaspersky, Arctic Wolf, Chinese vendors and others; no"
+],
+[
+"note",
+"SVCMONDR",
+"summary",
+"tabs of the original"
+],
+[
+"rep",
+"SPIVY",
+"summary",
+"Listed in both the China and Unknown tabs of the original; the targeting",
+"The targeting"
+],
+[
+"note",
+"Tunisian Cyber Army",
+"summary",
+"The original listed it twice"
+],
+[
+"sent",
+"APT-C-27",
+"summary",
+"The original listed it both",
+"It is Syrian, and unrelated to APT27 despite the similar number."
+],
+[
+"note_text",
+"APT-C-27",
+"The original listed it on both the Middle East tab and the China tab, apparently through confusion with APT27."
+],
+[
+"rep",
+"OnionDog",
+"summary",
+" (the original sheet already marks it 'False Positive. APT Training by SK Government')",
+""
+],
+[
+"rep",
+"KelvinSecurity",
+"summary",
+"Re-countried from 'Others/Activist' to Venezuela: ",
+""
+],
+[
+"rep",
+"OPERA1ER",
+"summary",
+"Misfiled under China: a French-speaking",
+"French-speaking"
+],
+[
+"drop",
+"OPERA1ER",
+"summary",
+"Belongs in an eCrime tab."
+],
+[
+"rep",
+"Yanluowang",
+"summary",
+"Misfiled under China: ",
+""
+],
+[
+"rep",
+"DarkUniverse",
+"summary",
+"Misfiled under China: ",
+""
+],
+[
+"note_text",
+"OPERA1ER",
+"The original sheet filed it under China."
+],
+[
+"note_text",
+"Yanluowang",
+"The original sheet filed it under China."
+],
+[
+"note_text",
+"DarkUniverse",
+"The original sheet filed it under China."
+],
+[
+"rep",
+"Yanbian Gang",
+"summary",
+"; belongs in an eCrime tab",
+""
+],
+[
+"rep",
+"8220 Gang",
+"summary",
+"; belongs in an eCrime tab with country China",
+""
+],
+[
+"drop",
+"White Tur",
+"summary",
+"regional tab"
+],
+[
+"rep",
+"Stealth Soldier",
+"summary",
+"Left unattributed; a North Africa/Middle East tab could also host it.",
+"No country attribution has been published."
+],
+[
+"rep",
+"UAT-11473",
+"summary",
+", so the China tab owner should watch it",
+"."
+],
+[
+"rep",
+"Anonymous",
+"summary",
+"borderless hacktivism in this tab",
+"borderless hacktivism"
+],
+[
+"rep",
+"AnonGhost",
+"summary",
+", so it is treated as borderless rather than filed under the Middle East tab",
+""
+],
+[
+"note",
+"Magic Kitten",
+"summary",
+"Split out of the original"
+],
+[
+"sent",
+"Regin",
+"summary",
+"Split out of the original",
+"The best-documented operation is GCHQ's, hence the United Kingdom; it is more accurately a shared Five Eyes capability."
+],
+[
+"note_text",
+"Regin",
+"Split out of the original Equation Group row."
+],
+[
+"sent",
+"Night Dragon",
+"summary",
+"The original listed it",
+"MITRE's current group list no longer carries it as a group, and it was not a CrowdStrike name."
+],
+[
+"note_text",
+"Night Dragon",
+"The original listed it as MITRE G0014 and under CrowdStrike."
+],
+[
+"rep",
+"United Cyber Caliphate",
+"summary",
+"; the original gave the origin as 'Syria/Irak (Islamic State)'",
+""
+],
+[
+"rep",
+"Iridium (Australian Parliament hack)",
+"summary",
+"Filed as Unattributed: the original Iran attribution was",
+"Unattributed: the only Iran attribution was"
+],
+[
+"rep",
+"BAMBOO SPIDER",
+"summary",
+", as recorded in the original sheet",
+""
+],
+[
+"rep",
+"WOLD SPIDER",
+"summary",
+" (spelled 'Wold' in the original)",
+""
+],
+[
+"rep",
+"TA543",
+"summary",
+"; the original lists the alias Sagrid",
+""
+],
+[
+"alias",
+"TA543",
+"Sagrid (from the community sheet)"
+],
+[
+"set",
+"TA516",
+"summary",
+"Proofpoint actor number reportedly associated with Remcos RAT distribution; no public detail."
+],
+[
+"rep",
+"APT-C-65",
+"summary",
+"first_seen reflects the earliest activity the report claims (2022), not an independently established date.",
+"The earliest activity the report claims is 2022."
+],
+[
+"rep",
+"APT-C-78",
+"summary",
+"but that mapping is this sheet's inference, not a sourced statement",
+"but no source makes that mapping"
+],
+[
+"sent",
+"Unit 8200",
+"summary",
+"This row is",
+"An organisation with reported operations, not a vendor-tracked intrusion set."
+],
+[
+"rep",
+"Cyber Islamic Resistance (Electronic Operations Room)",
+"summary",
+", so this row records an ecosystem rather than one actor",
+"; it is an ecosystem rather than one actor"
+],
+[
+"rep",
+"UNC1088",
+"summary",
+", so this row records the name mapping only",
+""
+],
+[
+"sent",
+"AITencShell APT",
+"summary",
+"this row records",
+"No description, aliases or origin have been published."
+],
+[
+"rep",
+"APT-C-63",
+"summary",
+", so this row is deliberately thin and Unattributed",
+""
+],
+[
+"rep",
+"US intelligence intrusions into Chinese technology and defence firms (CNCERT cases, unnamed actor)",
+"summary",
+"this row holds the official Chinese attributions",
+"these are the official Chinese attributions"
+],
+[
+"drop",
+"The Com",
+"summary",
+"It is listed so that"
+],
+[
+"rep",
+"Cellebrite",
+"summary",
+"Included because Amnesty documented",
+"Amnesty documented"
+],
+[
+"rep",
+"Kvant Scientific Research Institute",
+"summary",
+" xorl lists it as 'Quantum Research Institute'.",
+""
+],
+[
+"alias",
+"Kvant Scientific Research Institute",
+"Quantum Research Institute"
+],
+[
+"rep",
+"Kvant Scientific Research Institute",
+"summary",
+"; kept here because it appears on the vendor inventory",
+""
+],
+[
+"rep",
+"L3Harris Trenchant",
+"summary",
+" xorl lists Azimuth (Australia) and Linchpin Labs (Canada) separately.",
+""
+],
+[
+"set",
+"L3Harris Trenchant",
+"notes",
+"Azimuth Security (Australia) and Linchpin Labs (Canada), listed separately by xorl, are merged into this row."
+],
+[
+"rep",
+"trovicor",
+"summary",
+"; xorl lists its current base as the UAE",
+"; its current base is reported as the UAE"
+],
+[
+"rep",
+"TGR-STA-1030",
+"summary",
+"it is listed under China tentatively on those indicators and may need moving",
+"the China placement is tentative and rests on those indicators"
+],
+[
+"sent",
+"TrueChaos",
+"summary",
+"placeholder",
+"No vendor has yet assigned the cluster to a tracked group."
+],
+[
+"sent",
+"Unnamed APT (PT ESC, State Duma election lures 2026)",
+"summary",
+"Placeholder name",
+"Positive Technologies has not named it."
+],
+[
+"rep",
+"Anonymous Sudan",
+"summary",
+", so the country is set to Sudan",
+"; the operators are Sudanese"
+],
+[
+"rep",
+"Cloud Atlas",
+"summary",
+", so the country is set to Unattributed",
+""
+],
+[
+"rep",
+"UTA0218",
+"summary",
+", so the country is left unattributed",
+""
+],
+[
+"rep",
+"SLIME27",
+"summary",
+", so the country is left unattributed (most",
+" (most"
+],
+[
+"rep",
+"APT-C-68",
+"summary",
+"No country attribution is made, so it is recorded as Unattributed.",
+"360 makes no country attribution."
+],
+[
+"rep",
+"APT-C-61",
+"summary",
+", so it is recorded as Unattributed",
+""
+],
+[
+"rep",
+"BlackOasis",
+"summary",
+", so it stays unattributed (Microsoft's legacy name is kept in the Microsoft column as no weather name is known)",
+""
+],
+[
+"rep",
+"Earth Yako",
+"summary",
+"; listed here with low confidence",
+""
+],
+[
+"rep",
+"CL-STA-1087",
+"summary",
+"; details here come from the Malpedia summary of the Unit 42 report",
+", described here from a secondary summary of the Unit 42 report"
+],
+[
+"rep",
+"UNC5792",
+"summary",
+" No primary Google link is attached to this row.",
+""
+],
+[
+"rep",
+"Shahid Hemmat",
+"summary",
+" (uncited: the row's only link does not cover this)",
+""
+],
+[
+"rep",
+"Storm-0867",
+"summary",
+" and was not re-verified against the Microsoft post",
+""
+],
+[
+"drop",
+"Evanescent Bat",
+"summary",
+"Kept as a name-only row."
+],
+[
+"rep",
+"Mysterious Werewolf",
+"summary",
+" in the sources reached",
+""
+],
+[
+"sent",
+"Wisteria Tsunami",
+"summary",
+"left blank",
+"No further public detail."
+],
+[
+"rep",
+"Jewelbug",
+"recent",
+"2026 (Symantec; Malpedia dates the post 2026-05-12, the page itself shows 2026-08-13):",
+"2026 (Symantec):"
+],
+[
+"rep",
+"Vault Panda",
+"recent",
+" (seen in search-result summaries only; not confirmed on a fetched page)",
+" (secondary reporting only)"
+],
+[
+"rep",
+"CNC",
+"recent",
+" (publication date not confirmed on a fetched page)",
+""
+],
+[
+"rep",
+"Lamberts",
+"recent",
+"; they are the basis for moving last_seen to 2024",
+""
+],
+[
+"rep",
+"CyberAv3ngers",
+"recent",
+"2026-11-09 (unsourced in this row):",
+"2026-11-09 (no source link; unverified):"
+],
+[
+"rep",
+"Charming Kitten (APT35)",
+"recent",
+"(reported, not independently verified here)",
+"(authenticity not independently verified)"
+],
+[
+"rep",
+"Lazarus Group",
+"recent",
+" (own row)",
+""
+],
+[
+"rep",
+"Jewelbug",
+"other_names",
+" - equivalence from Check Point's own reporting, not re-verified online in this pass",
+", per Check Point"
+],
+[
+"set",
+"SixLittleMonkeys",
+"summary",
+"Kaspersky's name for the operators of its Microcin trojan, which ESET and Avast call Mikroceen."
+],
+[
+"set",
+"Winter Vivern",
+"summary",
+"Espionage group whose targeting SentinelLabs and others assess as aligned with Belarusian and Russian government interests; no sponsor has been publicly established."
+],
+[
+"add",
+"ALLANITE",
+"summary",
+"Dragos says its activity resembles Palmetto Fusion, which the US government attributed to Russia, but does not itself name a country."
+],
+[
+"set",
+"Naikon",
+"summary",
+"PLA-linked espionage group focused on governments and militaries around the South China Sea; ThreatConnect and Defense Group Inc. tied it to PLA Unit 78020 in 2015."
+],
+[
+"add",
+"Naikon",
+"overlaps",
+"Microsoft's Raspberry Typhoon entry lists APT30 alongside Lotus Blossom, which shows how inconsistently vendors draw this boundary."
+],
+[
+"rep",
+"PLATINUM",
+"summary",
+"name no country, so confidence is Medium.",
+"name no country."
+],
+[
+"post",
+"Goblin Panda",
+"overlaps",
+"IceFog / Dagger Panda and APT40 (possible). Hellsing is a separate actor. The RoyalRoad weaponizer leaked, so some later activity was wrongly attributed to this group."
+],
+[
+"post",
+"Operation Honeybee (unnamed actor)",
+"overlaps",
+"No firm actor attribution was published. Researchers have noted Syscon/Konni-family similarities, and a Kimsuky (APT43) link has been suggested; treat both as unconfirmed."
+],
+[
+"post",
+"APT27",
+"overlaps",
+"Circle Typhoon / DEV-0322 (Microsoft's table lists Emissary Panda and APT27 under both Linen Typhoon and Circle Typhoon); Earth Berberoka / GamblingPuppet; TA428; Silk Typhoon (the 2025 DoJ release lists Silk Typhoon and UNC5221 among APT27 names, which vendors track separately)."
+],
+[
+"post",
+"Elderwood",
+"overlaps",
+"APT17 / Hidden Lynx; APT22 (possible)."
+],
+[
+"post",
+"Nightshade Panda",
+"overlaps",
+"Group 27 (Talos/Arbor) and Nightshade Panda / APT9 are treated as one actor here, following the ThaiCERT/ETDA threat-actor card. That equivalence rests on a single aggregator."
+],
+[
+"post",
+"Tonto Team",
+"overlaps",
+"TA428 (shared tooling and co-targeting in Russia); TAG-74 (Recorded Future, closely associated South Korea-focused activity)."
+],
+[
+"post",
+"Rocket Kitten",
+"overlaps",
+"Flying Kitten / Ajax Security Team is a separate actor; MITRE files both under G0130 (Ajax Security Team). Later activity is generally absorbed into Charming Kitten reporting."
+],
+[
+"post",
+"Bitter",
+"overlaps",
+"Tool sharing with Mysterious Elephant (APT-K-47) and Confucius. Lookout (2026) found Android code overlap between BitterDawn and Bahamut malware and ties between Bitter and a hack-for-hire operation, possibly involving ex-Appin / BellTroX staff (RebSec named as a possibility, unconfirmed)."
+],
+[
+"post",
+"WindShift",
+"overlaps",
+"MITRE lists Bahamut as an associated group of Windshift (G0112) and BlackBerry treats the two as the same actor. See the Bahamut row."
+],
+[
+"post",
+"APT10",
+"overlaps",
+"MirrorFace / Earth Kasha (assessed by ESET as an APT10 sub-group; Japanese NPA links it to APT10); Earth Tengshe / A41APT; Blue Termite (possible, per Kaspersky); Test Panda; TA410 (loose)."
+],
+[
+"post",
+"APT15",
+"overlaps",
+"BackdoorDiplomacy (Unit 42 treats it as the same actor; ESET tracks it separately); Winnti umbrella (historic tooling overlap)."
+],
+[
+"post",
+"Kimsuky",
+"overlaps",
+"MITRE and the US government fold APT43 into Kimsuky. Konni (Opal Sleet / TA406) and Ruby Sleet (CERIUM) are tracked as separate clusters. Microsoft lists APT43 under Opal Sleet (its Konni entry) and Kimsuky under Emerald Sleet."
+],
+[
+"post",
+"APT37 (ScarCruft)",
+"overlaps",
+"Distinct from Kimsuky (THALLIUM, BabyShark and KimJongRAT are Kimsuky's). Some vendors (for example Zscaler) list Ruby Sleet and Velvet Chollima as APT37 aliases; Microsoft and CrowdStrike do not."
+],
+[
+"post",
+"APT33",
+"overlaps",
+"Magic Hound is MITRE's name for Charming Kitten / APT35, not this actor. Shamoon 2 links are assessed, not proven. Password-spray tradecraft overlaps DEV-0343 / Gray Sandstorm."
+],
+[
+"post",
+"CyberAv3ngers",
+"overlaps",
+"CISA and MITRE list the 'Soldiers of Solomon' persona (2023 claims against Israeli flour mills) as an alias. Sister IRGC-CEC units: Shahid Hemmat, Emennet Pasargad / Shahid Shushtari."
+],
+[
+"post",
+"MuddyWater",
+"overlaps",
+"UNC3313 (Mandiant; GRAMDOOR / STARWHALE) is the same actor. Storm-1084 / DarkBit is a partner cluster (separate row). Check Point's Volant Manticore (2026) is assessed as a spin-off of former MuddyWater operators. Overlaps with Lyceum noted by Unit 42."
+],
+[
+"post",
+"UNC1549 (Nimbus Manticore)",
+"overlaps",
+"Related to but distinct from Tortoiseshell / Imperial Kitten / Crimson Sandstorm (separate row). Naming is inconsistent: Group-IB still calls this cluster Tortoiseshell."
+],
+[
+"post",
+"Tortoiseshell (Imperial Kitten)",
+"overlaps",
+"Sibling of UNC1549 / Smoke Sandstorm (separate row). Inconclusive historic infrastructure links to OilRig."
+],
+[
+"post",
+"MUMMY SPIDER (Emotet)",
+"overlaps",
+"WIZARD SPIDER (TrickBot/Conti: customer and later patron). Reported overlap with GRIM and INDRIK SPIDER reflects customer relationships rather than shared membership."
+],
+[
+"post",
+"ProjectSauron",
+"overlaps",
+"Tooling concepts borrowed from Flame, Duqu, Equation and Regin, according to Kaspersky."
+],
+[
+"post",
+"The White Company",
+"overlaps",
+"BlackBerry (which absorbed Cylance) tied Operation Shaheen to Bahamut in its 2020 report."
+],
+[
+"post",
+"APT5",
+"overlaps",
+"Keyhole Panda (same actor); UNC2630."
+],
+[
+"post",
+"RedFoxtrot",
+"overlaps",
+"Nomad Panda (same actor)."
+],
+[
+"post",
+"BlackTech",
+"overlaps",
+"Radio Panda and Circuit Panda (listed as BlackTech aliases in the 2023 advisory)."
+],
+[
+"post",
+"Careto",
+"ttps",
+"Spear phishing to exploit sites in the first campaign; in the 2019-2024 intrusions, persistence through a malicious MDaemon webmail extension and abuse of a legitimate anti-exploit driver (hmpalert) to load implants."
+],
+[
+"post",
+"Volt Typhoon",
+"overlaps",
+"SYLVANITE (Dragos; initial-access cluster that hands access to Voltzite). Redfly (Symantec) and SparrowDoor are not this actor."
+]
+]

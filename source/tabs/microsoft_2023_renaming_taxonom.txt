@@ -1,0 +1,351 @@
+
+### Microsoft 2023 renaming taxonom:3
+col2: Previous name
+col3: New name
+col4: Origin/Threat
+col5: Other names
+col7: Previous name
+col8: New name
+col9: Origin/Threat
+col10: Other names
+
+### Microsoft 2023 renaming taxonom:4
+col2: ACTINIUM
+col3: Aqua Blizzard
+col4: Russia
+col5: UNC530, Primitive Bear, Gamaredon
+col7: DEV-0146
+col8: Pumpkin Sandstorm
+col9: Iran
+col10: ZeroCleare
+
+### Microsoft 2023 renaming taxonom:5
+col2: AMERICIUM
+col3: Pink Sandstorm
+col4: Iran
+col5: Agrius, Deadwood, BlackShadow, SharpBoys
+col7: DEV-0193
+col8: Periwinkle Tempest
+col9: Financially motivated
+col10: Wizard Spider, UNC2053.
+
+### Microsoft 2023 renaming taxonom:6
+col2: BARIUM
+col3: Brass Typhoon
+col4: China
+col5: APT41
+col7: DEV-0196
+col8: Carmine Tsunami
+col9: Private sector offensive actor
+col10: QuaDream
+
+### Microsoft 2023 renaming taxonom:7
+col2: BISMUTH
+col3: Canvas Cyclone
+col4: Vietnam
+col5: APT32, OceanLotus
+col7: DEV-0198 (NEPTUNIUM)
+col8: Cotton Sandstorm
+col9: Iran
+col10: Vice Leaker
+
+### Microsoft 2023 renaming taxonom:8
+col2: BOHRIUM
+col3: Smoke Sandstorm
+col4: Iran
+col7: DEV-0206
+col8: Mustard Tempest
+col9: Financially motivated
+col10: Purple Vallhund
+
+### Microsoft 2023 renaming taxonom:9
+col2: BROMINE
+col3: Ghost Blizzard
+col4: Russia
+col5: Energetic Bear, Crouching Yeti
+col7: DEV-0215 (LAWRENCIUM)
+col8: Pearl Sleet
+col9: North Korea
+
+### Microsoft 2023 renaming taxonom:10
+col2: CERIUM
+col3: Ruby Sleet
+col4: North Korea
+col7: DEV-0227 (AMERICIUM)
+col8: Pink Sandstorm
+col9: Iran
+col10: Agrius, Deadwood, BlackShadow, SharpBoys
+
+### Microsoft 2023 renaming taxonom:11
+col2: CHIMBORAZO
+col3: Spandex Tempest
+col4: Financially motivated
+col5: TA505
+col7: DEV-0228
+col8: Cuboid Sandstorm
+col9: Iran
+
+### Microsoft 2023 renaming taxonom:12
+col2: CHROMIUM
+col3: Charcoal Typhoon
+col4: China
+col5: ControlX
+col7: DEV-0234
+col8: Lilac Typhoon
+col9: China
+
+### Microsoft 2023 renaming taxonom:13
+col2: COPERNICIUM
+col3: Sapphire Sleet
+col4: North Korea
+col5: Genie Spider, BlueNoroff
+col7: DEV-0237
+col8: Pistachio Tempest
+col9: Financially motivated
+col10: FIN12
+
+### Microsoft 2023 renaming taxonom:14
+col2: CURIUM
+col3: Crimson Sandstorm
+col4: Iran
+col5: TA456, Tortoise Shell
+col7: DEV-0243
+col8: Manatee Tempest
+col9: Financially motivated
+col10: EvilCorp, UNC2165, Indrik Spider
+
+### Microsoft 2023 renaming taxonom:15
+col2: DUBNIUM
+col3: Zigzag Hail
+col4: South Korea
+col5: Dark Hotel, Tapaoux
+col7: DEV-0257
+col8: Storm-0257
+col9: Group in development
+col10: UNC1151
+
+### Microsoft 2023 renaming taxonom:16
+col2: ELBRUS
+col3: Sangria Tempest
+col4: Financially motivated
+col5: Carbon Spider, FIN7
+col7: DEV-0322
+col8: Circle Typhoon
+col9: China
+
+### Microsoft 2023 renaming taxonom:17
+col2: EUROPIUM
+col3: Hazel Sandstorm
+col4: Iran
+col5: Cobalt Gypsy, APT34, OilRig
+col7: DEV-0336
+col8: Night Tsunami
+col9: Private sector offensive actor
+col10: NSO Group
+
+### Microsoft 2023 renaming taxonom:18
+col2: GADOLINIUM
+col3: Gingham Typhoon
+col4: China
+col5: APT40, Leviathan, TEMP.Periscope, Kryptonite Panda
+col7: DEV-0343
+col8: Gray Sandstorm
+col9: Iran
+
+### Microsoft 2023 renaming taxonom:19
+col2: GALLIUM
+col3: Granite Typhoon
+col4: China
+col7: DEV-0401
+col8: Cinnamon Tempest
+col9: Financially motivated
+col10: Emperor Dragonfly, Bronze Starlight
+
+### Microsoft 2023 renaming taxonom:20
+col2: HAFNIUM
+col3: Silk Typhoon
+col4: China
+col7: DEV-0500
+col8: Marigold Sandstorm
+col9: Iran
+col10: Moses Staff
+
+### Microsoft 2023 renaming taxonom:21
+col2: HOLMIUM
+col3: Peach Sandstorm
+col4: Iran
+col5: APT33, Refined Kitten
+col7: DEV-0504
+col8: Velvet Tempest
+col9: Financially motivated
+
+### Microsoft 2023 renaming taxonom:22
+col2: IRIDIUM
+col3: Seashell Blizzard
+col4: Russia
+col5: Sandworm
+col7: DEV-0530
+col8: Storm-0530
+col9: North Korea
+col10: H0lyGh0st
+
+### Microsoft 2023 renaming taxonom:23
+col2: KNOTWEED
+col3: Denim Tsunami
+col4: Private sector offensive actor
+col5: DSIRF
+col7: DEV-0537
+col8: Strawberry Tempest
+col9: Financially motivated
+col10: LAPSUS$
+
+### Microsoft 2023 renaming taxonom:24
+col2: KRYPTON
+col3: Secret Blizzard
+col4: Russia
+col5: Venomous Bear, Turla, Snake
+col7: DEV-0586
+col8: Cadet Blizzard
+col9: Russia
+
+### Microsoft 2023 renaming taxonom:25
+col2: LAWRENCIUM
+col3: Pearl Sleet
+col4: North Korea
+col7: DEV-0605
+col8: Wisteria Tsunami
+col9: Private sector offensive actor
+col10: CyberRoot
+
+### Microsoft 2023 renaming taxonom:26
+col2: MANGANESE
+col3: Mulberry Typhoon
+col4: China
+col5: APT5, Keyhole Panda, TABCTENG
+col7: DEV-0665
+col8: Sunglow Blizzard
+col9: Russia
+
+### Microsoft 2023 renaming taxonom:27
+col2: MERCURY
+col3: Mango Sandstorm
+col4: Iran
+col5: MuddyWater, SeedWorm, Static Kitten, TEMP.Zagros
+col7: DEV-0796
+col8: Phlox Tempest
+col9: Financially motivated
+col10: ClickPirate, Chrome Loader, Choziosi loader
+
+### Microsoft 2023 renaming taxonom:28
+col2: NEPTUNIUM
+col3: Cotton Sandstorm
+col4: Iran
+col5: Vice Leaker
+col7: DEV-0832
+col8: Vanilla Tempest
+col9: Financially motivated
+
+### Microsoft 2023 renaming taxonom:29
+col2: NICKEL
+col3: Nylon Typhoon
+col4: China
+col5: ke3chang, APT15, Vixen Panda
+col7: DEV-0950
+col8: Lace Tempest
+col9: Financially motivated
+col10: FIN11, TA505
+
+### Microsoft 2023 renaming taxonom:30
+col2: NOBELIUM
+col3: Midnight Blizzard
+col4: Russia
+col5: APT29, Cozy Bear
+
+### Microsoft 2023 renaming taxonom:31
+col2: OSMIUM
+col3: Opal Sleet
+col4: North Korea
+col5: Konni
+
+### Microsoft 2023 renaming taxonom:32
+col2: PARINACOTA
+col3: Wine Tempest
+col4: Financially motivated
+col5: Wadhrama
+
+### Microsoft 2023 renaming taxonom:33
+col2: PHOSPHORUS
+col3: Mint Sandstorm
+col4: Iran
+col5: APT35, Charming Kitten
+
+### Microsoft 2023 renaming taxonom:34
+col2: POLONIUM
+col3: Plaid Rain
+col4: Lebanon
+
+### Microsoft 2023 renaming taxonom:35
+col2: RADIUM
+col3: Raspberry Typhoon
+col4: China
+col5: APT30, LotusBlossom
+
+### Microsoft 2023 renaming taxonom:36
+col2: RUBIDIUM
+col3: Lemon Sandstorm
+col4: Iran
+col5: Fox Kitten, UNC757, PioneerKitten.
+
+### Microsoft 2023 renaming taxonom:37
+col2: SEABORGIUM
+col3: Star Blizzard
+col4: Russia
+col5: Callisto, Reuse Team
+
+### Microsoft 2023 renaming taxonom:38
+col2: SILICON
+col3: Marbled Dust
+col4: Turkey
+col5: Sea Turtle
+
+### Microsoft 2023 renaming taxonom:39
+col2: SOURGUM
+col3: Caramel Tsunami
+col4: Private sector offensive actor
+col5: Candiru
+
+### Microsoft 2023 renaming taxonom:40
+col2: SPURR
+col3: Tomato Tempest
+col4: Financially motivated
+col5: Vatet
+
+### Microsoft 2023 renaming taxonom:41
+col2: STRONTIUM
+col3: Forest Blizzard
+col4: Russia
+col5: APT28, Fancy Bear
+
+### Microsoft 2023 renaming taxonom:42
+col2: TAAL
+col3: Camouflage Tempest
+col4: Financially motivated
+col5: FIN6, Skeleton Spider
+
+### Microsoft 2023 renaming taxonom:43
+col2: THALLIUM
+col3: Emerald Sleet
+col4: North Korea
+col5: Kimsuky, Velvet Chollima
+
+### Microsoft 2023 renaming taxonom:44
+col2: ZINC
+col3: Diamond Sleet
+col4: North Korea
+col5: Labyrinth Chollima, Lazarus
+
+### Microsoft 2023 renaming taxonom:45
+col2: ZIRCONIUM
+col3: Violet Typhoon
+col4: China
+col5: APT31

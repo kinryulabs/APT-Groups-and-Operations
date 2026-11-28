@@ -1,0 +1,1480 @@
+
+### China:1
+col1: China
+HEADER (sheet row 2): Common Name | CrowdStrike | IRL | Kaspersky | Secureworks | Mandiant | FireEye | Symantec | iSight | Cisco (Sourcefire/VRT > Talos) | Palo Alto Unit 42 | Other Names | MITRE ATT&CK | Operation 1 | Operation 2 | Operation 3 | Operation 4 | Toolset / Malware | Targets | Modus Operandi | Overlaps to | Comment | Link 1 | Link 2 | Link 3 | Link 4 | Link 5 | Link 6 | Link 7 | Link 8 | Link 9 | Link 10 | Link 11 | Link 12 | Link 13 | Link 14 | Link 15 | Link 16 | Link 17 | Link 18 | Link 19 | Link 20 | Link 21 | Link 22 | Link 23 | Link 24 | Link 25
+
+### China:3
+Common Name: Comment Crew
+CrowdStrike: Comment Panda
+IRL: PLA Unit 61398
+Secureworks: TG-8223
+Mandiant: APT1
+iSight: BrownFox
+Cisco (Sourcefire/VRT > Talos): Group 3
+Other Names: GIF89a, ShadyRAT, Shanghai Group, Byzantine Candor
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0006/","G0006")
+Operation 1: Shady RAT
+Operation 2: GhostNet
+Toolset / Malware: WEBC2, BISCUIT and many others
+Targets: U.S. cybersecurity firm Mandiant, later purchased by FireEye, released a report in February 2013 that exposed one of China's cyber espionage units, Unit 61398. The group, which FireEye called APT1, is a unit within China's People's Liberation Army (PLA) that has been linked to a wide range of cyber operations targeting U.S. private sector entities for espionage purposes. The comprehensive report detailed evidence connecting APT1 and the PLA, offered insight into APT1's operational malware and methodologies, and provided timelines of the espionage it conducted.
+Link 1: http://www.mcafee.com/us/resources/white-papers/wp-operation-shady-rat.pdf
+Link 2: http://www.nytimes.com/2013/02/19/technology/chinas-army-is-seen-as-tied-to-hacking-against-us.html?emc=na&_r=2&
+Link 3: https://www.secureworks.com/research/analysis-of-dhs-nccic-indicators
+Link 4: https://www.scribd.com/doc/13731776/Tracking-GhostNet-Investigating-a-Cyber-Espionage-Network
+Link 5: http://www.nartv.org/mirror/ghostnet.pdf
+
+### China:4
+Common Name: APT2
+CrowdStrike: Putter Panda
+IRL: PLA Unit 61486
+Secureworks: TG-6952
+Mandiant: APT2
+Cisco (Sourcefire/VRT > Talos): Group 36
+Other Names: SearchFire
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0024/","G0024")
+Toolset / Malware: Their activities are commonly known to be exploiting CVE-2012-0158 (MSOffice vulnerability in MSCOMCTL.OCX) in SpearPhising operations. Related malware: Moose, Warp, MSUpdater
+Targets: This threat actor targets firms in the technology (communications, space, aerospace), research, defense, and government sectors in the United States for espionage purposes. The tools and infrastructure it uses overlap with PLA Unit 61398.
+Link 1: http://cdn0.vox-cdn.com/assets/4589853/crowdstrike-intelligence-report-putter-panda.original.pdf
+Link 2: http://icitech.org/icit-brief-chinas-espionage-dynasty-economic-death-by-a-thousand-cuts/
+
+### China:5
+Common Name: UPS
+CrowdStrike: Gothic Panda
+Secureworks: TG-0110
+Mandiant: APT3
+Symantec: Buckeye
+iSight: UPS Team
+Cisco (Sourcefire/VRT > Talos): Group 6
+Other Names: Boyusec – the Guangzhou Boyu Information Technology Company, Ltd
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0022/","G0022")
+Operation 1: Clandestine Fox
+Operation 2: Double Tap
+Operation 3: Clandestine Wolf
+Toolset / Malware: Shotput, Pirpi, PlugX/Sogu, Kaba, Cookie Cutter, many 0days: IE, Firefox, and Flash, SportLoader, Shadow Brokers exploits, DoublePulsar, Bemstour, Filensfer
+Targets: This threat actor targets and compromises entities in the defense, construction, technology, and transportation sectors. Up until 2015, it was primarily focused on U.S. and UK entities, but it shifted to Hong Kongâ€“based targets afterward. Aerospace and Defence; Construction and Engineering; Energy; High Tech; Nonprofit; Telecommunications; Transportation
+Link 1: https://www.fireeye.com/blog/threat-research/2015/06/operation-clandestine-wolf-adobe-flash-zero-day.html
+Link 2: http://www.secureworks.com/resources/blog/research/threat-group-0110-targets-manufacturing-and-financial-organizations-via-phishing/
+Link 3: http://www.symantec.com/connect/blogs/buckeye-cyberespionage-group-shifts-gaze-us-hong-kong
+Link 4: https://intrusiontruth.wordpress.com/2017/05/09/apt3-is-boyusec-a-chinese-intelligence-contractor/
+Link 5: https://www.fireeye.com/current-threats/apt-groups.html
+Link 6: https://www.recordedfuture.com/chinese-mss-behind-apt3/
+Link 7: http://freebeacon.com/national-security/u-s-indicts-three-chinese-hackers-linked-security-firm/amp/
+Link 8: https://www.washingtonpost.com/world/national-security/china-hacked-a-navy-contractor-and-secured-a-trove-of-highly-sensitive-data-on-submarine-warfare/2018/06/08/6cc396fa-68e6-11e8-bea7-c8eb28bc52b1_story.html?noredirect=on&utm_term=.209df584e031
+Link 9: https://intrusiontruth.wordpress.com/2018/05/22/the-destruction-of-apt3/
+Link 10: https://www.symantec.com/blogs/threat-intelligence/buckeye-windows-zero-day-exploit
+
+### China:6
+Common Name: IXESHE
+CrowdStrike: Numbered Panda
+Secureworks: TG-2754 (tentative)
+Mandiant: APT12
+FireEye: BeeBus
+iSight: Calc Team
+Cisco (Sourcefire/VRT > Talos): Group 22
+Other Names: DynCalc, Crimson Iron, DNSCalc
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0005/","G0005")
+Operation 1: NYT Oct 2012
+Toolset / Malware: Etumbot, Riptide, Hightide, ThreeByte, Waterspout, Mswab, Gh0st, ShowNews, 3001
+Targets: This threat actor targets organizations in Japan, Taiwan, and elsewhere in East Asiaâ€”including electronics manufacturers and telecommunications companiesâ€”for espionage purposes.
+Link 1: http://www.crowdstrike.com/blog/whois-numbered-panda/
+Link 2: http://www.computerworld.com/s/article/9241577/The_Chinese_hacker_group_that_hit_the_N.Y._Times_is_back_with_updated_tools?taxonomyId=17
+Link 3: http://blog.crowdstrike.com/whois-numbered-panda/
+Link 4: http://www.secureworks.com/cyber-threat-intelligence/threats/analysis-of-dhs-nccic-indicators/
+Link 5: http://blog.trendmicro.com/taking-a-bite-out-of-ixeshe/
+Link 6: http://www.arbornetworks.com/asert/2014/06/illuminating-the-etumbot-apt-backdoor/
+Link 7: https://cysinfo.com/sx-2nd-meetup-reversing-and-decrypting-the-communications-of-apt-malware/
+Link 8: http://blog.macnica.net/blog/2017/08/post-fb81.html
+
+### China:7
+Common Name: APT16
+Mandiant: APT16
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0023/","G0023")
+Toolset / Malware: ELMER backdoor, Gh0st, HTRAN, UNICAT,Poison Ivy, Pandora
+Targets: This threat actor targets and compromises Japanese and Taiwanese entities in the finance, tech, media, and government sectors.
+Modus Operandi: Spear phishing email delivering a malicious Microsoft Word document exploiting EPS dict copy use-after-free vulnerability, and the local Windows privilege escalation vulnerability CVE-2015-1701. The successful exploitation of both vulnerabilities led to the delivery of either a downloader (IRONHALO), or a backdoor (ELMER). Also known to be using compromised VPN credentials to maintain network persistency.
+Link 1: https://www.fireeye.com/blog/threat-research/2015/12/the_eps_awakens.html
+Link 2: https://www.fireeye.com/blog/threat-research/2015/12/the-eps-awakens-part-two.html
+Link 3: https://securelist.com/analysis/publications/74828/cve-2015-2545-overview-of-current-threats/
+Link 4: https://cybergeeks.tech/a-detailed-analysis-of-elmer-backdoor-used-by-apt16/
+
+### China:8
+Common Name: Hidden Lynx
+CrowdStrike: Aurora Panda
+Mandiant: APT17
+FireEye: Deputy Dog
+Symantec: Hidden Lynx
+iSight: Tailgater Team
+Cisco (Sourcefire/VRT > Talos): Group 8
+Other Names: Burning Umbrella
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0025/","G0025")
+Operation 1: Ephemeral Hydra
+Toolset / Malware: BLACKCOFFEE, WEBCnC, Joy RAT, PlugX, Trojan.Naid, Backdoor.Moudoor, Backdoor.Vasport, Backdoor.Boda, Trojan.Hydraq, ZxShell, Sakula, China Chopper, DestroyRAT
+Targets: Government, defense & aerospace, industrial engineering, NGOs
+Link 1: http://www.fireeye.com/blog/technical/cyber-exploits/2013/09/operation-deputydog-zero-day-cve-2013-3893-attack-against-japanese-targets.html
+Link 2: http://www.fireeye.com/blog/technical/cyber-exploits/2013/11/operation-ephemeral-hydra-ie-zero-day-linked-to-deputydog-uses-diskless-method.html
+Link 3: http://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/hidden_lynx.pdf
+Link 4: http://www.darkreading.com/attacks-and-breaches/chinese--hidden-lynx--hackers-launch-widespread-apt-attacks/d/d-id/1111589?page_number=2
+Link 5: https://www.rsaconference.com/writable/presentations/file_upload/crwd-t11-hide_and_seek-how_threat_actors_respond_in_the_face_of_public_exposure.pdf
+Link 6: http://www.crowdstrike.com/blog/french-connection-french-aerospace-focused-cve-2014-0322-attack-shares-similarities-2012/
+Link 7: https://401trg.com/burning-umbrella/
+Link 8: https://www.infosecurity-magazine.com/news/chinese-espionage-group-widescale/
+Link 9: https://intrusiontruth.wordpress.com/2019/07/24/apt17-is-run-by-the-jinan-bureau-of-the-chinese-ministry-of-state-security/
+Link 10: https://www.bloomberg.com/features/2021-supermicro/
+
+### China:9
+Common Name: Wekby
+CrowdStrike: Dynamite Panda
+Secureworks: TG-0416
+Mandiant: APT18
+Other Names: TA428
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0026/","G0026")
+Operation 1: Maudi
+Toolset / Malware: HTTPBrowser, TokenControl, HcdLoader, PisLoader, TManger
+Targets: Aerospace and Defence; Construction and Engineering; Education; Health and Biotechnology; High Tech; Telecommunications; Transportation
+Link 1: https://threatpost.com/apt-gang-branches-out-to-medical-espionage-in-community-health-breach/107828
+Link 2: http://www.slideshare.net/CrowdStrike/crowd-casts-monthly-you-have-an-adversary-problem
+Link 3: https://www.threatstream.com/blog/evasive-maneuvers-the-wekby-group-attempts-to-evade-analysis-via-custom-rop
+Link 4: https://www.volexity.com/blog/2015/07/08/158-2/
+Link 5: http://researchcenter.paloaltonetworks.com/2016/05/unit42-new-wekby-attacks-use-dns-requests-as-command-and-control-mechanism/
+Link 6: https://paper.seebug.org/papers/APT/APT_CyberCriminal_Campagin/2012/NormanShark-MaudiOperation.pdf
+Link 7: https://www.proofpoint.com/us/threat-insight/post/chinese-apt-operation-lagtime-it-targets-government-information-technology
+Link 8: https://insight-jp.nttsecurity.com/post/102gi9b/pandas-new-arsenal-part-1-tmanger
+Link 9: https://st.drweb.com/static/new-www/news/2021/april/drweb_research_attacks_on_russian_research_institutes_en.pdf
+Link 10: https://labs.sentinelone.com/thundercats-hack-the-fsb-your-taxes-didnt-pay-for-this-op/
+Link 11: https://www.recordedfuture.com/china-linked-ta428-threat-group/
+Link 12: https://blog.group-ib.com/task
+Link 13: https://sebdraven.medium.com/ta428-behind-operation-lagtime-the-following-of-icefog-30fc1f853b80
+Link 14: https://www.ptsecurity.com/ww-en/analytics/pt-esc-threat-intelligence/space-pirates-tools-and-connections/
+Link 15: https://ics-cert.kaspersky.com/media/Kaspersky-ICS-CERT-Targeted-attack-on-industrial-enterprises-and-public-institutions-En.pdf
+
+### China:10
+Common Name: Axiom
+Mandiant: APT17
+iSight: Tailgater Team
+Cisco (Sourcefire/VRT > Talos): Group 72
+Other Names: Dogfish (iDefense), Deputy Dog (iDefense), Winnti Umbrella
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0001/","G0001")
+Operation 1: SMN
+Toolset / Malware: Winnti, Gh0st RAT, PoisonIvy, HydraQ, Hikit, ZxShell, Deputy Dog, Derusbi, PlugX, HTRAN, HDRoot, Fscan, Timestomper
+Overlaps to: Shell Crew, Hidden Lynx, Axiom
+Comment: Use "Skeleton Key" on DCs
+Link 1: http://securelist.com/blog/research/57585/winnti-faq-more-than-just-a-game/
+Link 2: http://www.novetta.com/files/5614/1329/6232/novetta_cybersecurity_exec_summary-3.pdf
+Link 3: http://www.novetta.com/2015/04/operation-smn-winnti-update/
+Link 4: https://securelist.com/analysis/publications/72275/i-am-hdroot-part-1/
+Link 5: https://401trg.com/burning-umbrella/
+Link 6: https://blog.trendmicro.com/trendlabs-security-intelligence/supply-chain-attack-operation-red-signature-targets-south-korean-organizations/
+
+### China:11
+Common Name: Winnti Group
+CrowdStrike: Wicked Panda
+Secureworks: BRONZE ATLAS
+Mandiant: APT41
+Other Names: Winnti Umbrella, BARIUM, LEAD, RedEcho, Vanadinite, TAG-22
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0044/","G0044")
+Toolset / Malware: Winnti, AceHash, PlugX, Webshells, ZxShell, ShadowPad, LightSpy
+Targets: ThyssenKrupp, Gameforge, Valve, Teamviewer,Siemens, Sumitomo, BASF, Covestro, Shin-Etsu, Bayer, Roche
+Overlaps to: Deep Panda, Wicked Spider
+Link 1: http://blog.trendmicro.com/trendlabs-security-intelligence/winnti-abuses-github/
+Link 2: https://www.protectwise.com/blog/winnti-evolution-going-open-source.html
+Link 3: https://www.nccgroup.trust/uk/about-us/newsroom-and-events/blogs/2015/january/windows-firewall-hook-enumeration/
+Link 4: https://www.nccgroup.trust/globalassets/our-research/uk/technical-advisories/2015/derusbi-server-technical-note-1-1-tlp-white.pdf
+Link 5: https://lab52.io/blog/winnti-group-geostrategic-analysis-and-ttp/
+Link 6: https://401trg.com/burning-umbrella/
+Link 7: https://web.br.de/interaktiv/winnti/index.html
+Link 8: https://go.recordedfuture.com/hubfs/reports/cta-2021-0228.pdf
+Link 9: https://www.dragos.com/blog/industry-news/new-ics-threat-activity-group-vanadinite/
+Link 10: https://www.recordedfuture.com/chinese-group-tag-22-targets-nepal-philippines-taiwan/
+Link 11: https://documents.trendmicro.com/assets/white_papers/wp-earth-baku-an-apt-group-targeting-indo-pacific-countries.pdf
+Link 12: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/grayfly-china-sidewalk-malware
+Link 13: https://www.welivesecurity.com/2021/08/24/sidewalk-may-be-as-dangerous-as-crosswalk/
+Link 14: https://www.welivesecurity.com/2022/09/14/you-never-walk-alone-sidewalk-backdoor-linux-variant/
+Link 15: https://www.hhs.gov/sites/default/files/apt41-recent-activity.pdf
+Link 16: https://www.trendmicro.com/en_us/research/22/k/hack-the-real-box-apt41-new-subgroup-earth-longzhi.html
+Link 17: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/blackfly-espionage-materials
+Link 18: https://www.trendmicro.com/en_us/research/24/d/earth-freybug.html
+
+### China:12
+Common Name: Shell Crew
+CrowdStrike: Deep Panda
+Kaspersky: WebMasters
+Mandiant: APT19
+FireEye: KungFu Kittens
+Cisco (Sourcefire/VRT > Talos): Group 13
+Other Names: Sh3llCr3w, PinkPanther, Winnti Group
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0009/","G0009")
+Operation 1: Anthem
+Operation 2: OPM
+Operation 3: Anthem Hack
+Toolset / Malware: Sakula/Sakurel, Derusbi, Scanbox Framework, many Webshells including China Chopper, WCE
+Overlaps to: Axiom, Winnti
+Link 1: http://cybercampaigns.net/wp-content/uploads/2013/06/Deep-Panda.pdf
+Link 2: https://www.isightpartners.com/2015/07/threatscape-media-highlights-update-week-of-july-29th/
+Link 3: https://www.fireeye.com/blog/threat-research/2017/06/phished-at-the-request-of-counsel.html
+
+### China:13
+Common Name: Naikon
+CrowdStrike: Lotus Panda
+IRL: PLA Unit 78020
+Kaspersky: Naikon
+Mandiant: APT30
+Symantec: Thrip, Billbug, Firefly
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0019/","G0019")
+Operation 1: MsnMM
+Operation 2: Naikon
+Operation 3: Camera Shy
+Toolset / Malware: RARSTONE, BACKSPACe, NETEAGLE, XSControl
+Targets: satellite communications operator, Telecoms, and Defense Companies, Hong Kong
+Link 1: https://securelist.com/analysis/publications/69953/the-naikon-apt/
+Link 2: http://blog.trendmicro.com/trendlabs-security-intelligence/rarstone-found-in-targeted-attacks/
+Link 3: https://www.threatconnect.com/camerashy/
+Link 4: http://www.crowdstrike.com/blog/rhetoric-foreshadows-cyber-activity-in-the-south-china-sea/
+Link 5: https://www.symantec.com/blogs/threat-intelligence/thrip-hits-satellite-telecoms-defense-targets
+Link 6: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+Link 7: https://www.symantec.com/blogs/threat-intelligence/thrip-apt-south-east-asia
+Link 8: https://research.checkpoint.com/2020/naikon-apt-cyber-espionage-reloaded/
+Link 9: https://cluster25.io/2022/04/29/lotus-panda-awake-last-strike/
+Link 10: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/espionage-asia-governments-cert-authority
+Link 11: https://www2.fireeye.com/rs/fireye/images/rpt-apt30.pdf
+Link 12: https://symantec-enterprise-blogs.security.com/threat-intelligence/telecoms-espionage-asia
+
+### China:14
+Common Name: Lotus Blossom
+Kaspersky: Spring Dragon
+Palo Alto Unit 42: Lotus Blossom
+Other Names: ST Group, Esile,BitterBug
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0030/","G0030")
+Operation 1: Operation Lotus Blossom
+Toolset / Malware: Elise Backdoor, Lstudio, CVE-2017-11882
+Link 1: https://securelist.com/blog/research/70726/the-spring-dragon-apt/
+Link 2: http://researchcenter.paloaltonetworks.com/2015/06/operation-lotus-blossom/
+Link 3: https://securelist.com/blog/research/70726/the-spring-dragon-apt/
+Link 4: http://www.trendmicro.com.my/vinfo/my/security/news/cyber-attacks/esile-targeted-attack-campaign-hits-apac-governments
+Link 5: http://researchcenter.paloaltonetworks.com/2015/12/attack-on-french-diplomat-linked-to-operation-lotus-blossom/
+Link 6: https://community.rsa.com/community/products/netwitness/blog/2018/01/30/apt32-continues-asean-targeting
+Link 7: https://www.accenture.com/t20180127T003755Z__w__/us-en/_acnmedia/PDF-46/Accenture-Security-Dragonfish-Threat-Analysis.pdf
+Link 8: https://securelist.com/ios-exploit-chain-deploys-lightspy-malware/96407/
+Link 9: https://documents.trendmicro.com/assets/Tech-Brief-Operation-Poisoned-News-Hong-Kong-Users-Targeted-with-Mobile-Malware-via-Local-News-Links.pdf
+
+### China:15
+Common Name: APT6
+Mandiant: APT6
+Other Names: 1.php Group
+Toolset / Malware: Poison Ivy,
+Targets: US Government Organizations
+Comment: Overlaps with Operation Night Dragon
+Link 1: https://motherboard.vice.com/read/fbi-flash-alert-hacking-group-has-had-access-to-us-govt-files-for-years
+Link 2: https://www.zscaler.com/pdf/technicalbriefs/tb_advanced_persistent_threats.pdf
+Link 3: https://www.zscaler.com/blogs/research/1php-group-intrusion-set-paper
+Link 4: https://paper.seebug.org/papers/APT/APT_CyberCriminal_Campagin/2011/tb_advanced_persistent_threats.pdf
+
+### China:16
+Common Name: APT26
+CrowdStrike: Turbine Panda
+Mandiant: APT26
+iSight: Hippo Team
+Other Names: JerseyMikes
+Toolset / Malware: Cobalt, QuickPulse, credential stealers 
+such as WCE, GSECDUMP, COATHOOK, HTRAN, SOGU, TWOCHAINS, QUICKBALL
+Targets: Affected Industry: Aerospace and Defense, business and Professional Services/Legal/Accounting, High Tech Software and hardware services
+Modus Operandi: Supply-chain attacks such as strategic web compromise (SWC) where the actor compromise 3rd-party service provider hosting the victim websites
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/15GlobalThreatReport.pdf?mkt_tok=3RkMMJWWfF9wsRojuKrPZKXonjHpfsX/7e8tWrHr08Yy0EZ5VunJEUWy2ocITtQ/cOedCQkZHblFnV4AS626XrENqKML
+Link 2: https://www.crowdstrike.com/resources/wp-content/brochures/reports/huge-fan-of-your-work-intelligence-report.pdf
+Link 3: https://digit.fyi/lengthy-cyber-espionage-operation-helped-china-develop-c919-airliner/
+
+### China:17
+Common Name: Mirage
+CrowdStrike: Vixen Panda
+IRL: Ke3Chang
+Kaspersky: Playful Dragon
+Secureworks: GREF
+Mandiant: APT15
+iSight: Social Network Team
+Other Names: Mirage Team, Lurid, Social Network Team, Royal APT, Metushy, Winnti Umbrella, NICKEL, Playful Taurus, BackdoorDiplomacy
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0004/","G0004")
+Operation 1: Umbrella Revolution
+Toolset / Malware: Mirage, (Nvidia program side-loading) PlugX, XSLCmd, TidePool, BS2005, RoyalCli, iWebRat, Russian-language decoy document, ENFAL, ENDCMD, QUICKHEAL, SOGU, CYFREE, MIRAGE, NOISEMAKER, QUICKHEAL, SWALLOWFLY, Turian Backdoor
+Targets: PH, VN, TW, US, UK, IT, PL, UN, SG, NATO - Gov, Political party
+Overlaps to: Winnti
+Comment: Some vendors track this group in up to 3 separate groups
+Link 1: http://arstechnica.com/security/2015/04/elite-cyber-crime-group-strikes-back-after-attack-by-rival-apt-gang/
+Link 2: https://www.fireeye.com/blog/threat-research/2014/09/forced-to-adapt-xslcmd-backdoor-now-on-os-x.html
+Link 3: https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/wp-operation-ke3chang.pdf
+Link 4: http://researchcenter.paloaltonetworks.com/2016/05/operation-ke3chang-resurfaces-with-new-tidepool-malware/
+Link 5: https://www.nccgroup.trust/uk/about-us/newsroom-and-events/blogs/2018/march/apt15-is-alive-and-strong-an-analysis-of-royalcli-and-royaldns/
+Link 6: https://github.com/nccgroup/Royal_APT
+Link 7: https://www.intezer.com/miragefox-apt15-resurfaces-with-new-tools-based-on-old-ones/
+Link 8: https://401trg.com/burning-umbrella/
+Link 9: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+Link 10: https://www.welivesecurity.com/2019/07/18/okrum-ke3chang-targets-diplomatic-missions/
+Link 11: https://www.verfassungsschutz.de/embed/broschuere-2020-06-bfv-cyber-brief-2020-01.pdf
+Link 12: https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWMFIi#page=51
+Link 13: https://www.lookout.com/documents/threat-reports/us/lookout-moonshine-badbazaar.pdf
+Link 14: https://unit42.paloaltonetworks.com/playful-taurus/
+Link 15: https://www-zurnal24-si.translate.goog/slovenija/znano-kdo-stoji-za-napadom-na-ministrstvo-za-zunanje-zadeve-404450?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp
+
+### China:18
+Common Name: APT21
+CrowdStrike: Hammer Panda
+IRL: Lanzhou PLA Unit
+Kaspersky: NetTraveler
+Mandiant: APT21
+Other Names: Zhenbao, Temp.Zhenbao,TravNet
+Toolset / Malware: NetTraveler
+Targets: This threat actor targets computer networks associated with Tibetan and Uyghur activists for espionage purposes.
+Link 1: https://securelist.com/blog/research/35936/nettraveler-is-running-red-star-apt-attacks-compromise-high-profile-victims/
+Link 2: https://securelist.com/blog/incidents/57455/nettraveler-is-back-the-red-star-apt-returns-with-new-tricks/
+Link 3: https://cybergeeks.tech/dissecting-apt21-samples-using-a-step-by-step-approach/
+Link 4: http://www.darkreading.com/endpoint/chinese-cyberspies-pivot-to-russia-in-wake-of-obama-xi-pact/d/d-id/1324242
+Link 5: https://www.isightpartners.com/2014/11/threatscape-media-highlights-update-week-november-10/
+Link 6: http://www.securityweek.com/plugx-rat-used-gather-intel-afghan-russian-military-report
+
+### China:19
+Common Name: Ice Fog
+CrowdStrike: Dagger Panda
+Kaspersky: IceFog
+FireEye: ICEFOG
+Other Names: Fucobha, Temp.Trident
+Toolset / Malware: Dagger Three (C2 software), Fucobha Backdoor, IceFog, RoyalRoad RTF Weaponizer
+Targets: This threat actor targets government institutions, military contractors, maritime and shipbuilding groups, telecommunications operators, and others, primarily in US, Taiwan, Japan and South Korea.
+Overlaps to: Links to Onion Dog
+Link 1: https://securelist.com/blog/research/57331/the-icefog-apt-a-tale-of-cloak-and-three-daggers/
+Link 2: https://securelist.com/blog/incidents/58209/the-icefog-apt-hits-us-targets-with-java-backdoor/
+Link 3: http://kasperskycontenthub.com/wp-content/uploads/sites/43/vlpdfs/icefog.pdf
+Link 4: http://www.darkreading.com/attacks-and-breaches/java-icefog-malware-variant-infects-us-businesses/d/d-id/1113451
+Link 5: https://www.anomali.com/blog/analyzing-digital-quartermasters-in-asia-do-chinese-and-indian-apts-have-a-shared-supply-chain
+Link 6: https://speakerdeck.com/ashley920/into-the-fog-the-return-of-icefog-apt
+Link 7: https://sebdraven.medium.com/ta428-behind-operation-lagtime-the-following-of-icefog-30fc1f853b80
+
+### China:20
+Common Name: Beijing Group
+CrowdStrike: Sneaky Panda
+Other Names: Hydraq, SIG22, Elderwood, Elderwood Gang
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0066/","G0066")
+Operation 1: Aurora
+Toolset / Malware: Hydraq, Elderwood Project
+Targets: This threat actor targets private sector companies in the defense, shipping, aeronautics, arms, and energy sectors, as well as nonprofits and financial firms.
+Comment: Possibly assisted in Operation Aurora, the RSA incident, and the Joint Strike Fighter Program compromise
+Link 1: https://en.wikipedia.org/wiki/Operation_Aurora#Attackers_involved
+Link 2: http://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/the-elderwood-project.pdf
+Link 3: http://www.csmonitor.com/USA/2012/0914/Stealing-US-business-secrets-Experts-ID-two-huge-cyber-gangs-in-China
+Link 4: https://blog.crysys.hu/2018/03/territorial-dispute-nsas-perspective-on-apt-landscape/
+
+### China:21
+Common Name: APT22
+CrowdStrike: Wet Panda
+Secureworks: BRONZE OLIVE
+Other Names: Barista
+Toolset / Malware: China Chopper, PISCES, SOGU, FLATNOTE, ANGRYBELL, BASELESS, SEAWOLF, LOGJAM
+Comment: Possible overlap with Beijing Group
+Link 1: http://www.slideshare.net/CTruncer/ever-present-persistence-established-footholds-seen-in-the-wild
+
+### China:22
+Common Name: Suckfly
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0039/","G0039")
+Toolset / Malware: Nidiran, Korplug, PlugX
+Targets: Indian organisations and Republic of Korea
+Link 1: http://www.symantec.com/connect/blogs/suckfly-revealing-secret-life-your-code-signing-certificates
+
+### China:23
+Common Name: APT4
+CrowdStrike: Samurai Panda
+IRL: PLA Navy
+Mandiant: APT4
+FireEye: APT4
+Symantec: Sykipot
+iSight: Wisp Team
+Comment: “PdPD” (50 64 50 44) marker for encrypted binaries
+Link 1: http://www.crowdstrike.com/blog/whois-samurai-panda/
+
+### China:24
+Common Name: Pitty Tiger
+CrowdStrike: Pitty Panda
+FireEye: Pitty Tiger
+MITRE ATT&CK: G0011 <https://attack.mitre.org/groups/G0011/>
+Toolset / Malware: PittyTiger, Paladin RAT
+Comment: "Pitty Tiger" was originally the name of a malware payload by the malware tracker blog. Airbus and FireEye identified the actor as Chinese.  CrowdStrike uses "tiger" when naming adversaries alligned with India.  Crowdstrike associates the actor with the name "Pitty Panda" conforming to their naming convention for Chinese actors.
+Link 1: http://blog.airbuscybersecurity.com/post/2014/07/The-Eye-of-the-Tiger2
+Link 2: https://www.fireeye.com/blog/threat-research/2014/07/spy-of-the-tiger.html
+Link 3: http://blog.malwaretracker.com/2013/06/tomato-garden-campaign-possible.html
+
+### China:25
+Common Name: Scarlet Mimic
+Palo Alto Unit 42: Scarlet Mimic
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0029/","G0029")
+Toolset / Malware: FakeM, Psylo, MobileOrder
+Targets: Uyghur and Tibetan activists as well as those who are interested in their causes
+Link 1: http://researchcenter.paloaltonetworks.com/2016/01/scarlet-mimic-years-long-espionage-targets-minority-activists/
+
+### China:26
+Common Name: C0d0so
+CrowdStrike: Codoso
+Mandiant: APT19
+FireEye: Sunshop Group
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0073/","G0073")
+Operation 1: Bassos Campaign
+Toolset / Malware: Bergard Trojan, Derusbi, TXER
+Targets: Forbes,  Defense, Finance, Energy, Government, Political Dissidents, Global Think Tanks
+Modus Operandi: Watering Hole
+Link 1: https://www.proofpoint.com/us/exploring-bergard-old-malware-new-tricks
+Link 2: http://www.isightpartners.com/2015/02/codoso/#sthash.VJMDVPQB.dpuf
+Link 3: http://researchcenter.paloaltonetworks.com/2016/01/new-attacks-linked-to-c0d0s0-group/
+Link 4: https://www.proofpoint.com/us/threat-insight/post/exploring-bergard-old-malware-new-tricks
+Link 5: https://cybergeeks.tech/analyzing-apt19-malware-using-a-step-by-step-method/
+
+### China:27
+Common Name: SVCMONDR
+Toolset / Malware: CVE-2015-2545
+Targets: Taiwan, Thailand
+Overlaps to: Tamper Panda
+Comment: “PdPD” (50 64 50 44) marker for encrypted binaries
+Link 1: https://securelist.com/analysis/publications/74828/cve-2015-2545-overview-of-current-threats/
+
+### China:28
+Common Name: Wisp Team
+Mandiant: APT4
+iSight: Wisp Team
+Targets: Defense Industrial Base, US Government
+Comment: iSight has mentioned tracking a China-nexus group they dub "Wisp Team" - have not resolved this w/ other naming conventions
+Link 1: https://www.isightpartners.com/2014/04/weeks-threatscape-media-highlights-update-2/
+Link 2: https://www.isightpartners.com/2014/09/weeks-threatscape-media-highlights-update-22/
+Link 3: https://www.isightpartners.com/2015/01/threatscape-media-highlights-update-week-january-12/
+
+### China:29
+Common Name: Mana Team
+iSight: Mana Team
+Targets: Australia
+Comment: iSight has mentioned tracking a China-nexus activity they dub "Mana Team", targeting Australian interests - have not resolved this w/ other naming conventions
+Link 1: https://www.isightpartners.com/2016/02/threatscape-media-highlights-update-week-of-february-17th/
+
+### China:30
+Common Name: SPIVY
+Targets: Hong Kong dissidents
+Link 1: http://researchcenter.paloaltonetworks.com/2016/04/unit42-new-poison-ivy-rat-variant-targets-hong-kong-pro-democracy-activists/
+
+### China:31
+Common Name: Mofang
+Secureworks: BRONZE WALKER
+Other Names: Whitefly
+MITRE ATT&CK: G0103 
+(Kasperksy) 
+G0107 
+(Symantec)
+ <https://attack.mitre.org/groups/G0103/>
+Operation 2: SingHealth
+Toolset / Malware: ShimRAT, ShimRATReporter
+Targets: Government, military, Critical Infrastructure,Automotive Industry*,Weapon Industry*, This threat actor compromises government and critical infrastructure entities, primarily in Myanmar, for espionage purposes. Myanmar, Canada, United States, Germany, India, South Korea, Singapore
+Overlaps to: Superman
+Link 1: https://blog.fox-it.com/2016/06/15/mofang-a-politically-motivated-information-stealing-adversary/
+Link 2: https://www.threatconnect.com/china-superman-apt/
+Link 3: https://securelist.com/big-threats-using-code-similarity-part-1/97239/
+Link 4: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/whitefly-espionage-singapore
+
+### China:32
+Common Name: DragonOK
+FireEye: DragonOK
+Palo Alto Unit 42: DragonOK
+Other Names: Dragon Castling
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0017/","G0017")
+Toolset / Malware: CVE-2015-1641, Sysget, IsSpace, Rambo Backdoor
+Targets: Japan, SE Asia casino & gaming
+Overlaps to: =HYPERLINK("https://researchcenter.paloaltonetworks.com/2018/06/unit42-rancor-targeted-attacks-south-east-asia-using-plaintee-ddkong-malware-families/","KHRAT links to Rancor")
+Link 1: http://researchcenter.paloaltonetworks.com/2015/04/unit-42-identifies-new-dragonok-backdoor-malware-deployed-against-japanese-targets/
+Link 2: http://researchcenter.paloaltonetworks.com/2017/01/unit42-dragonok-updates-toolset-targets-multiple-geographic-regions/
+Link 3: https://blogs.forcepoint.com/security-labs/trojanized-adobe-installer-used-install-dragonok%E2%80%99s-new-custom-backdoor
+Link 4: http://www.morphick.com/resources/news/deep-dive-dragonok-rambo-backdoor
+Link 5: https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/wp-operation-quantum-entanglement.pdf
+Link 6: https://decoded.avast.io/luigicamastra/operation-dragon-castling-apt-group-targeting-betting-companies/
+Link 7: https://www.sentinelone.com/labs/aoqin-dragon-newly-discovered-chinese-linked-apt-has-been-quietly-spying-on-organizations-for-10-years/
+
+### China:33
+Common Name: Group 27
+Cisco (Sourcefire/VRT > Talos): Group 27
+Toolset / Malware: Trochilus RAT, PlugX, EvilGrab, 3102 variant of 9002 RAT
+Overlaps to: Seven Pointed Dagger, Trochilus RAT
+Link 1: https://www.arbornetworks.com/blog/asert/wp-content/uploads/2016/01/ASERT-Threat-Intelligence-Brief-2015-08-Uncovering-the-Seven-Pointed-Dagger.pdf
+Link 2: https://unit42.paloaltonetworks.com/unit42-trochilus-rat-new-moonwind-rat-used-attack-thai-utility-organizations/
+
+### China:34
+Common Name: Tonto Team
+Kaspersky: CactusPete
+FireEye: Tonto Team
+MITRE ATT&CK: G0131
+Operation 1: Seven Pointed Dagger
+Toolset / Malware: RoyalRoad RTF Weaponizer
+Link 1: https://www.wsj.com/articles/chinas-secret-weapon-in-south-korea-missile-fight-hackers-1492766403?emailToken=JRrydPtyYnqTg9EyZsw31FwuZ7JNEOKCXF7LaW/HM1DLsjnUp6e6wLgph560pnmiTAN/5ssf7moyADPQj2p2Gc+YkL1yi0zhIiUM9M6aj1HTYQ==
+Link 2: https://www.fireeye.com/content/dam/fireeye-www/summit/cds-2019/presentations/cds19-executive-s08-achievement-unlocked.pdf
+Link 3: https://securelist.com/cactuspete-apt-groups-updated-bisonal-backdoor/97962/
+Link 4: https://www.cybereason.com/blog/portdoor-new-chinese-apt-backdoor-attack-targets-russian-defense-sector
+Link 5: https://cert.gov.ua/article/375404
+Link 6: https://www.group-ib.com/blog/tonto-team/
+Link 7: https://asec.ahnlab.com/en/51746/
+
+### China:35
+Common Name: TA459
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0062/","G0062")
+Toolset / Malware: PlugX, NetTraveler, ZeroT, PCrat, Gh0st, RoyalRoad RTF Weaponizer
+Targets: Central Asian countries, Russia, Belarus, Mongolia, and others
+Overlaps to: ?NetTraveler?
+Link 1: https://www.proofpoint.com/us/threat-insight/post/apt-targets-financial-analysts#.WS3IBVFV4no.twitter
+Link 2: https://www.proofpoint.com/us/blog/threat-insight/above-fold-and-your-inbox-tracing-state-aligned-activity-targeting-journalists
+
+### China:36
+Common Name: Tick
+Secureworks: BRONZE BUTLER
+Symantec: Tick
+Other Names: REDBALDKNIGHT
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0060/","G0060")
+Toolset / Malware: whoami, procdump, VBS, WCE, Mimikatz, gsecdump, PsExec, Daserf, Gofarer, Datper, ABK Downloader, avirra Downloader, Datper, RoyalRoad RTF Weaponizer
+Link 1: https://www.symantec.com/connect/blogs/tick-cyberespionage-group-zeros-japan
+Link 2: https://www.secureworks.jp/resources/rp-bronze-butler
+Link 3: https://researchcenter.paloaltonetworks.com/2017/07/unit42-tick-group-continues-attacks/
+Link 4: http://blog.jpcert.or.jp/2017/08/detecting-datper-malware-from-proxy-logs.html
+Link 5: https://www.secureworks.com/research/bronze-butler-targets-japanese-businesses
+Link 6: http://blog.trendmicro.com/trendlabs-security-intelligence/redbaldknight-bronze-butler-daserf-backdoor-now-using-steganography/
+Link 7: https://blog.talosintelligence.com/2018/10/tracking-tick-through-recent-campaigns.html
+Link 8: https://blog.trendmicro.com/trendlabs-security-intelligence/operation-endtrade-finding-multi-stage-backdoors-that-tick/
+Link 9: https://jsac.jpcert.or.jp/archive/2020/pdf/JSAC2020_8_koike-nakajima_jp.pdf
+Link 10: https://therecord.media/japanese-police-say-tick-apt-is-linked-to-chinese-military/
+
+### China:37
+Common Name: Lucky Cat
+Other Names: Shadow Network, SabPub, TA413 (Proofpoint)
+Operation 1: ENDTRADE
+Targets: A threat actor targets computer networks associated with Tibetan activists, as well as military research and development, aerospace, engineering, and shipping industries in India and Japan.
+Link 1: http://blog.trendmicro.com/trendlabs-security-intelligence/luckycat-redux-inside-an-apt-campaign/
+Link 2: http://www.nartv.org/mirror/shadows-in-the-cloud.pdf
+Link 3: https://securelist.com/blog/incidents/33208/new-version-of-osx-sabpub-confirmed-mac-apt-attacks-19/
+Link 4: http://www.securityweek.com/mac-malware-linked-luckycat-attack-campaign
+Link 5: http://www.infoworld.com/article/2617225/malware/sabpub-malware-proves-macs-are-an-apt-target.html
+Link 6: https://blog.talosintelligence.com/2019/02/exilerat-shares-c2-with-luckycat.html
+Link 7: https://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/the_luckycat_hackers.pdf
+Link 8: https://www.proofpoint.com/us/blog/threat-insight/chinese-apt-ta413-resumes-targeting-tibet-following-covid-19-themed-economic
+
+### China:38
+Common Name: APT40
+CrowdStrike: Leviathan
+Mandiant: APT40
+FireEye: Temp.Periscope
+Other Names: Temp.Jumper, GADOLINIUM, MUDCARP, Hainan Xiandun Technology Company, TA423, Red Ladon, ScanBox
+MITRE ATT&CK: G0065
+Toolset / Malware: AIRBREAK, BADFLICK, PHOTO, HOMEFRY, LUNCHMONEY, MURKYTOP, China Chopper, Beacon, BLACKCOFFEE, CVE-2017-11882, Derusbi, RoyalRoad RTF Weaponizer
+Targets: maritime-related targets across multiple verticals, including engineering firms, shipping and transportation, manufacturing, defense, government offices, and research universities
+Link 1: https://www.proofpoint.com/us/threat-insight/post/leviathan-espionage-actor-spearphishes-maritime-and-defense-targets
+Link 2: https://www.fireeye.com/blog/threat-research/2018/03/suspected-chinese-espionage-group-targeting-maritime-and-engineering-industries.html
+Link 3: https://www.fireeye.com/blog/threat-research/2018/07/chinese-espionage-group-targets-cambodia-ahead-of-elections.html
+Link 4: https://www.fireeye.com/blog/threat-research/2019/03/apt40-examining-a-china-nexus-espionage-actor.html
+Link 5: https://www.anomali.com/blog/analyzing-digital-quartermasters-in-asia-do-chinese-and-indian-apts-have-a-shared-supply-chain
+Link 6: https://lab52.io/blog/leviathan-geostrategy-and-ttp-technical-tactics-and-procedures/
+Link 7: https://prezi.com/view/jGyAzyy5dTOkDrtwsJi5/
+Link 8: https://intrusiontruth.wordpress.com/2020/01/09/what-is-the-hainan-xiandun-technology-development-company/
+Link 9: https://intrusiontruth.wordpress.com/2020/01/10/who-is-mr-gu/
+Link 10: https://intrusiontruth.wordpress.com/2020/01/13/who-else-works-for-this-cover-company-network/
+Link 11: https://intrusiontruth.wordpress.com/2020/01/14/who-is-mr-ding/
+Link 12: https://intrusiontruth.wordpress.com/2020/01/15/hainan-xiandun-technology-company-is-apt40/
+Link 13: https://jsac.jpcert.or.jp/archive/2020/pdf/JSAC2020_8_koike-nakajima_jp.pdf
+Link 14: https://www.microsoft.com/security/blog/2020/09/24/gadolinium-detecting-empires-cloud/
+Link 15: https://www.proofpoint.com/us/blog/threat-insight/chasing-currents-espionage-south-china-sea
+
+### China:39
+Common Name: PassCV
+Secureworks: TG-3279
+Other Names: Winnti Umbrella, China Cracking Group,
+Toolset / Malware: Sabre, Kitkiot, Conpee, Etso, Runxx, dnsenum, s (custom port scanner), rdp_crk, icmp_shell, Jynxkit, Gh0st RAT, NetCommander, Carberp RAT
+Targets: Gaming Companies
+Overlaps to: Winnti
+Comment: Personas: Laurentiu Moon, Sincoder
+Link 1: https://blog.cylance.com/digitally-signed-malware-targeting-gaming-companies
+Link 2: https://401trg.com/burning-umbrella/
+Link 3: https://www.secureworks.com/research/threat-group-3279-targets-the-video-game-industry#up2
+
+### China:40
+Common Name: BARIUM
+Secureworks: TG-2633
+Other Names: Winnti Umbrella, BRONZE ATLAS
+Toolset / Malware: Winnti Rootkit malware
+Targets: Electronic gaming, multimedia, Internet content industries, technology companies
+Overlaps to: Winnti
+Link 1: https://cloudblogs.microsoft.com/microsoftsecure/2017/01/25/detecting-threat-actors-in-recent-german-industrial-attacks-with-windows-defender-atp/?source=mmpc
+Link 2: https://401trg.pw/burning-umbrella/
+
+### China:41
+Common Name: LEAD
+Other Names: Winnti Umbrella
+Toolset / Malware: Winnti Rootkit malware
+Targets: Multinational, multi-industry companies, textiles, chemicals, electronics, pharmaceutical companies, manufacturing
+Overlaps to: Winnti
+Link 1: https://cloudblogs.microsoft.com/microsoftsecure/2017/01/25/detecting-threat-actors-in-recent-german-industrial-attacks-with-windows-defender-atp/?source=mmpc
+Link 2: https://401trg.pw/burning-umbrella/
+Link 3: https://www.france24.com/en/20190404-bayer-victim-cyber-attack-german-media
+
+### China:42
+Common Name: Iron Group
+Other Names: Rocke
+Operation 1: Bayer Cyber Attack
+Toolset / Malware: XBash
+Targets: Cybercrime, Cryptomining, Cryptojacking
+Link 1: https://researchcenter.paloaltonetworks.com/2018/09/unit42-xbash-combines-botnet-ransomware-coinmining-worm-targets-linux-windows/
+Link 2: https://blog.talosintelligence.com/2018/12/cryptomining-campaigns-2018.html
+Link 3: https://unit42.paloaltonetworks.com/malware-used-by-rocke-group-evolves-to-evade-detection-by-cloud-security-products/
+Link 4: https://blog.talosintelligence.com/2018/08/rocke-champion-of-monero-miners.html
+Link 5: https://www.anomali.com/blog/rocke-evolves-its-arsenal-with-a-new-malware-family-written-in-golang#When:18:10:00Z
+
+### China:43
+Common Name: Anchor Panda
+CrowdStrike: Anchor Panda
+Other Names: APT14, APT-14,QAZTeam,ALUMINUM
+Toolset / Malware: Adobe Gh0st, Poison Ivy, Torn RAT
+Targets: This threat actor targets government and private sector entities interested in maritime issues in the South China Sea for espionage purposes. Maritime satellite systems, aerospace companies, and defense contractors.
+Comment: “PdPD” (50 64 50 44) marker for encrypted binaries
+Link 1: http://www.crowdstrike.com/blog/whois-anchor-panda/
+
+### China:44
+Common Name: Aquatic Panda
+MITRE ATT&CK: G0143 <https://attack.mitre.org/groups/G0143/>
+Link 1: https://www.crowdstrike.com/blog/overwatch-exposes-aquatic-panda-in-possession-of-log-4-shell-exploit-tools/
+
+### China:45
+Common Name: Big Panda
+Targets: Financial services firms
+Comment: Mentioned by Alperovitch in 2013 article as targeting financial services industry
+Link 1: http://www.darkreading.com/attacks-and-breaches/crowdstrike-falcon-traces-attacks-back-to-hackers/d/d-id/1110402?
+
+### China:46
+Common Name: Electric Panda
+Comment: Listed on slide 8
+Link 1: http://www.slideshare.net/CrowdStrike/crowd-casts-monthly-you-have-an-adversary-problem
+
+### China:47
+Common Name: Eloquent Panda
+Comment: Mentioned slide 15
+Link 1: http://files.sans.org/summit/Threat_Hunting_Incident_Response_Summit_2016/PDFs/Detecting-and-Responding-to-Pandas-and-Bears-Christopher-Scott-CrowdStrike-and-Wendi-Whitmore-IBM.pdf
+
+### China:48
+Common Name: Emissary Panda
+CrowdStrike: Emissary Panda
+Kaspersky: LuckyMouse
+Secureworks: BRONZE UNION, TG-3390
+Mandiant: APT27
+iSight: TEMP.Hippo
+Cisco (Sourcefire/VRT > Talos): Group 35
+Other Names: ZipToken, Iron Tiger
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0027/","G0027")
+Operation 2: A Tale of Two Targets
+Toolset / Malware: PlugX, China Chopper Webshell, HttpBrowser, Hunter, ASPXTool, wce, gsecdump, nbtscan, htran
+Targets: US Gov and contractors, Western think tanks, Gaming, iGaming, Gambling
+Overlaps to: DEV-0322, Earth Berberoka
+Comment: Suspected South Korean group? https://attack.mitre.org/groups/G0012/
+Link 1: http://www.secureworks.com/cyber-threat-intelligence/threats/threat-group-3390-targets-organizations-for-cyberespionage/
+Link 2: http://newsroom.trendmicro.com/blog/operation-iron-tiger-attackers-shift-east-asia-united-states
+Link 3: https://www.threatconnect.com/blog/threatconnect-discovers-chinese-apt-activity-in-europe/
+Link 4: https://www.secureworks.com/research/bronze-union
+Link 5: https://research.nccgroup.com/2018/04/17/decoding-network-data-from-a-gh0st-rat-variant/
+Link 6: https://securelist.com/luckymouse-hits-national-data-center/86083/
+Link 7: https://securelist.com/luckymouse-ndisproxy-driver/87914/
+Link 8: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+Link 9: https://www.secureworks.com/research/a-peek-into-bronze-unions-toolbox
+Link 10: https://lab52.io/blog/apt27-rootkit-updates/
+Link 11: https://marcoramilli.com/2020/03/19/is-apt27-abusing-covid-19-to-attack-people/
+Link 12: https://www.ptsecurity.com/ww-en/analytics/pt-esc-threat-intelligence/incident-response-polar-ransomware-apt27/
+Link 13: https://decoded.avast.io/luigicamastra/apt-group-targeting-governmental-agencies-in-east-asia
+Link 14: https://www.welivesecurity.com/2020/12/10/luckymouse-ta428-compromise-able-desktop/
+Link 15: https://www.trendmicro.com/en_us/research/21/d/iron-tiger-apt-updates-toolkit-with-evolved-sysupdate-malware-va.html
+Link 16: https://labs.sentinelone.com/thundercats-hack-the-fsb-your-taxes-didnt-pay-for-this-op/
+Link 17: https://blog.group-ib.com/task
+Link 18: https://www.ptsecurity.com/ww-en/analytics/pt-esc-threat-intelligence/space-pirates-tools-and-connections/
+Link 19: https://www.trendmicro.com/en_us/research/22/h/irontiger-compromises-chat-app-Mimi-targets-windows-mac-linux-users.html
+Link 20: https://blog.sekoia.io/luckymouse-uses-a-backdoored-electron-app-to-target-macos/
+Link 21: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/budworm-espionage-us-state
+Link 22: https://www.trendmicro.com/en_us/research/23/c/iron-tiger-sysupdate-adds-linux-targeting.html
+Link 23: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/budworm-tool-update-telecoms-govt
+
+### China:49
+Common Name: Foxy Panda
+CrowdStrike: Foxy Panda
+Operation 1: Iron Tiger
+Targets: Technology & Communications
+Comment: Listed slide 4
+Link 1: http://files.sans.org/summit/Threat_Hunting_Incident_Response_Summit_2016/PDFs/Detecting-and-Responding-to-Pandas-and-Bears-Christopher-Scott-CrowdStrike-and-Wendi-Whitmore-IBM.pdf
+
+### China:50
+Common Name: Gibberish Panda
+CrowdStrike: Gibberish Panda
+Comment: Listed slide 8
+Link 1: http://www.slideshare.net/CrowdStrike/crowd-casts-monthly-you-have-an-adversary-problem
+
+### China:51
+Common Name: Goblin Panda
+CrowdStrike: Goblin Panda
+IRL: Hellsing
+Kaspersky: Cycldek
+Other Names: Cycldek, Conimes Team, China1937CN Team, Temp.Conimes, Earth Zhulong
+Toolset / Malware: ZeGhost, PlugX, tempfun, NewCore RAT, Sisfader, RoyalRoad RTF Weaponizer, BlueCore, RedCore
+Targets: Southeast Asia, Government of Vietnam
+Comment: Weaponizer leaked, new activity wrongly attributed to this long inactive group, possible links to Icefog/Dagger Panda and Temp.Periscope/APT40
+Link 1: http://www.crowdstrike.com/blog/rhetoric-foreshadows-cyber-activity-in-the-south-china-sea/
+Link 2: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-august-goblin-panda/
+Link 3: https://www.anomali.com/blog/analyzing-digital-quartermasters-in-asia-do-chinese-and-indian-apts-have-a-shared-supply-chain
+Link 4: https://www.fortinet.com/blog/threat-research/cta-security-playbook--goblin-panda.html
+Link 5: https://jsac.jpcert.or.jp/archive/2020/pdf/JSAC2020_8_koike-nakajima_jp.pdf
+Link 6: https://securelist.com/cycldek-bridging-the-air-gap/97157/
+Link 7: https://securelist.com/the-leap-of-a-cycldek-related-threat-actor/101243/
+
+### China:52
+Common Name: Hurricane Panda
+CrowdStrike: Hurricane Panda
+Secureworks: BRONZE VINEWOOD
+Mandiant: APT31
+Symantec: Black Vine
+iSight: TEMP.Avengers
+Other Names: Zirconium, TA412
+Operation 2: Op. Poisoned Hurricane
+Toolset / Malware: China Chopper Webshell, PlugX, Mimikatz, Sakula
+Targets: Aerospace, Healthcare, Energy (gas & electric turbine manufacturing), Military and defense, Finance, Agriculture, Technology, Japan, United States, United Kingdom, India, Canada, Brazil, South Africa, Australia, Thailand, South Korea, France, Switzerland, Sweden, Finland, Norway
+Comment: used free DNS servers provided by Hurricane Electric
+Link 1: http://www.crowdstrike.com/blog/cyber-deterrence-in-action-a-story-of-one-long-hurricane-panda-campaign/
+Link 2: http://blog.crowdstrike.com/crowdstrike-discovers-use-64-bit-zero-day-privilege-escalation-exploit-cve-2014-4113-hurricane-panda/
+Link 3: http://blog.airbuscybersecurity.com/post/2015/09/APT-BlackVine-Malware-Sakula
+Link 4: https://www.symantec.com/connect/blogs/black-vine-formidable-cyberespionage-group-targeted-aerospace-healthcare-2012
+Link 5: http://blog.airbuscybersecurity.com/post/2015/10/Malware-Sakula-Evolutions-%28Part-2/2%29
+Link 6: https://blog.confiant.com/uncovering-2017s-largest-malvertising-operation-b84cd38d6b85
+Link 7: https://uk.reuters.com/article/uk-china-cyber-norway-visma/china-hacked-norways-visma-to-steal-client-secrets-investigators-idUKKCN1PV14R
+Link 8: https://raw.githubusercontent.com/GuardaCyber/APT-Groups-and-Operations/master/Reports/FireEye%20Intel%20-%20APT31%20Threat%20Group%20Profile.pdf
+Link 9: https://www.secureworks.com/research/bronze-vinewood-targets-supply-chains
+Link 10: https://research.checkpoint.com/2021/the-story-of-jian/
+Link 11: https://therecord.media/norway-says-chinese-group-apt31-is-behind-catastrophic-2018-government-hack/
+Link 12: https://www.cert.ssi.gouv.fr/ioc/CERTFR-2021-IOC-003/
+Link 13: https://www.sekoia.io/en/walking-on-apt31-infrastructure-footprints/
+Link 14: https://www.proofpoint.com/us/blog/threat-insight/above-fold-and-your-inbox-tracing-state-aligned-activity-targeting-journalists
+Link 15: https://www.ptsecurity.com/ww-en/analytics/pt-esc-threat-intelligence/apt31-cloud-attacks/
+Link 16: https://www.anthropic.com/news/disrupting-AI-espionage
+
+### China:53
+Common Name: Impersonating Panda
+CrowdStrike: Impersonating Panda
+Targets: Financial sector
+
+### China:54
+Common Name: Judgement Panda
+Operation 1: Umbrella Revolution
+Toolset / Malware: Spear-phishing, URL “web bugs” and scheduled tasks to automate credential harvesting
+Targets: Upstream providers (e.g., law firms and managed service providers) to support additional intrusions against high-profile assets
+Link 1: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+
+### China:55
+Common Name: Karma Panda
+CrowdStrike: Karma Panda
+IRL: CactusPete
+Kaspersky: CactusPete
+iSight: Tonto Team
+Other Names: Bisonal (malware), Lone Ranger
+Targets: Dissident groups
+Comment: Listed slide 4
+Link 1: http://files.sans.org/summit/Threat_Hunting_Incident_Response_Summit_2016/PDFs/Detecting-and-Responding-to-Pandas-and-Bears-Christopher-Scott-CrowdStrike-and-Wendi-Whitmore-IBM.pdf
+Link 2: https://securelist.com/apt-trends-report-q1-2019/90643/
+
+### China:56
+Common Name: Keyhole Panda
+CrowdStrike: Keyhole Panda
+Secureworks: Bronze Fleetwood
+iSight: temp.bottle
+Targets: Electronics & Communications
+Comment: Listed slide 4
+Link 1: http://files.sans.org/summit/Threat_Hunting_Incident_Response_Summit_2016/PDFs/Detecting-and-Responding-to-Pandas-and-Bears-Christopher-Scott-CrowdStrike-and-Wendi-Whitmore-IBM.pdf
+
+### China:57
+Common Name: Kryptonite Panda
+Toolset / Malware: 8.t exploit document builder
+Targets: Cambodia
+Link 1: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+
+### China:58
+Common Name: Mustang Panda
+Kaspersky: HoneyMyte
+Secureworks: BRONZE PRESIDENT
+iSight: Temp.Hex
+Other Names: TA416, RedDelta, Earth Preta (TrendMicro), Stately Taurus, Fireant
+MITRE ATT&CK: G0129 <https://attack.mitre.org/groups/G0129/>
+Toolset / Malware: Cobalt Strike, PlugX, ORat, RCSession, Nbtscan, Nmap, Wmiexec, China Chopper web shell, MQsTTang
+Targets: Mining sector in Mongolia, private individuals |=| gathering geo-political and economic intelligence, NGOs, political & law enforcement org in South and East Asia
+Link 1: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+Link 2: https://www.anomali.com/blog/china-based-apt-mustang-panda-targets-minority-groups-public-and-private-sector-organizations#When:17:14:00Z
+Link 3: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/
+Link 4: https://securelist.com/apt-trends-report-q3-2019/94530/
+Link 5: https://www.secureworks.com/research/bronze-president-targets-ngos
+Link 6: https://lab52.io/blog/mustang-panda-recent-activity-dll-sideloading-trojans-with-temporal-c2-servers/
+Link 7: https://go.recordedfuture.com/hubfs/reports/cta-2020-0728.pdf
+Link 8: https://kc.mcafee.com/corporate/index?page=content&id=KB92635&locale=en_US
+Link 9: https://www.proofpoint.com/us/blog/threat-insight/ta416-goes-ground-and-returns-golang-plugx-malware-loader
+Link 10: https://blog.truesec.com/2021/03/07/exchange-zero-day-proxylogon-and-hafnium/
+Link 11: https://www.mcafee.com/blogs/other-blogs/mcafee-labs/operation-dianxun-cyberespionage-campaign-targeting-telecommunication-companies/
+Link 12: https://www.mcafee.com/enterprise/en-us/assets/reports/rp-operation-dianxun.pdf
+Link 13: https://www.proofpoint.com/us/blog/threat-insight/good-bad-and-web-bug-ta416-increases-operational-tempo-against-european
+Link 14: https://www.welivesecurity.com/2022/03/23/mustang-panda-hodur-old-tricks-new-korplug-variant/
+Link 15: https://www.secureworks.com/blog/bronze-president-targets-russian-speakers-with-updated-plugx
+Link 16: https://blog.talosintelligence.com/2022/05/mustang-panda-targets-europe.html
+Link 17: https://www.secureworks.com/blog/bronze-president-targets-government-officials
+Link 18: https://blogs.blackberry.com/en/2022/10/mustang-panda-abuses-legitimate-apps-to-target-myanmar-based-victims
+Link 19: https://www.lac.co.jp/lacwatch/report/20221117_003189.html
+Link 20: https://www.trendmicro.com/en_us/research/22/k/earth-preta-spear-phishing-governments-worldwide.html
+Link 21: https://blogs.blackberry.com/en/2022/12/mustang-panda-uses-the-russian-ukrainian-war-to-attack-europe-and-asia-pacific-targets
+Link 22: https://blog.eclecticiq.com/mustang-panda-apt-group-uses-european-commission-themed-lure-to-deliver-plugx-malware
+Link 23: https://thehackernews.com/2023/03/chinese-hackers-targeting-european.html
+Link 24: https://unit42.paloaltonetworks.com/stately-taurus-attacks-se-asian-government/
+Link 25: https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/
+col48: https://csirt-cti.net/2024/01/23/stately-taurus-targets-myanmar/
+col49: https://csirt-cti.net/2024/02/01/stately-taurus-continued-new-information-on-cyberespionage-attacks-against-myanmar-military-junta/
+col50: https://unit42.paloaltonetworks.com/chinese-apts-target-asean-entities/
+
+### China:59
+Common Name: Night Dragon
+CrowdStrike: Night Dragon
+MITRE ATT&CK: G0014 <https://attack.mitre.org/groups/G0014/>
+Targets: A threat actor compromised U.S. oil companies through spear phishing and remote administration tools. Oil, Energy and Petrochemical (OpNightDragon)
+Link 1: https://kc.mcafee.com/corporate/index?page=content&id=KB71150
+Link 2: http://www.mcafee.com/us/resources/white-papers/wp-global-energy-cyberattacks-night-dragon.pdf
+
+### China:60
+Common Name: Nightshade Panda
+CrowdStrike: Nightshade Panda
+Mandiant: APT9
+Other Names: FlowerLady
+Toolset / Malware: Poison Ivy, PlugX, BIGJOLT,FUNRUN,GH0ST,HOMEUNIX,JIM A,PHOTO,POISON IVY,SKINNYGENE,SOGU,VICEROY,VIPSH ELL,WETHEAD,XDOOR,ZXSHELL
+Targets: HK, US, SG, MY, JP, IN, KR, TH, TW - Aerospace, Agriculture, Construction, Energy, Healthcare, ,High Tech, Media, Transportation
+Link 1: https://otx.alienvault.com/pulse/55bbc68e67db8c2d547ae393/
+Link 2: https://www.aha.org/system/files/media/file/2020/11/hc3-threat-briefing-tlp-white-chinese-state-sponsored-cyber-activity-november-19-2020.pdf
+Link 3: https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Nightshade%20Panda%2C%20APT%209%2C%20Group%2027&n=1#:~:text=Names%2C%20Nightshade%20Panda%20(CrowdStrike)%20APT%209%20(Mandiant),(ASERT)%20FlowerLady%20(Context)%20FlowerShow%20(Context).%20Country%2C%20China.
+
+### China:61
+Common Name: Nomad Panda
+Symantec: Neeedleminer group
+Operation 1: Night Dragon
+Toolset / Malware: 8.t exploit document builder
+Targets: Central Asian nations
+Overlaps to: RedFoxtrot, Moshen Dragon
+Link 1: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+
+### China:62
+Common Name: Pale Panda
+Operation 1: Agriculture in EU
+Toolset / Malware: PlugX
+Comment: Mentioned in 2014 Crowdstrike Global Threat Intel Report pg 22
+Link 1: http://go.crowdstrike.com/rs/281-OBQ-266/images/ReportGlobalThreatIntelligence.pdf
+
+### China:63
+Common Name: Pirate Panda
+CrowdStrike: Pirate Panda
+Other Names: KeyBoys
+MITRE ATT&CK: G0081  <https://attack.mitre.org/groups/G0081/>
+Modus Operandi: Southeast Asia
+Overlaps to: Tropic Trooper & KeyBoy
+Link 1: http://www.crowdstrike.com/blog/rhetoric-foreshadows-cyber-activity-in-the-south-china-sea/
+Link 2: http://www.pwc.co.uk/issues/cyber-security-data-privacy/research/the-keyboys-are-back-in-town.html
+Link 3: https://blog.rapid7.com/2013/06/07/keyboy-targeted-attacks-against-vietnam-and-india/
+Link 4: https://blogs.cisco.com/security/scope-of-keyboy-targeted-malware-attacks
+Link 5: https://citizenlab.ca/2016/11/parliament-keyboy/
+
+### China:64
+Common Name: Poisonous Panda
+CrowdStrike: Poisonous Panda
+Targets: Energy technology, G20, NGOs, Dissident Groups
+Comment: Listed slide 4
+Link 1: http://files.sans.org/summit/Threat_Hunting_Incident_Response_Summit_2016/PDFs/Detecting-and-Responding-to-Pandas-and-Bears-Christopher-Scott-CrowdStrike-and-Wendi-Whitmore-IBM.pdf
+
+### China:65
+Common Name: Predator Panda
+CrowdStrike: Predator Panda
+Toolset / Malware: PlugX
+Targets: Southeast Asia
+Comment: Mentioned pg 22 & 42
+Link 1: http://go.crowdstrike.com/rs/281-OBQ-266/images/ReportGlobalThreatIntelligence.pdf
+
+### China:66
+Common Name: Radio Panda
+CrowdStrike: Radio Panda
+
+### China:67
+Common Name: Sabre Panda
+Targets: Umbrella Revolution
+Comment: Listed in 2014 Global Threat Report (pg 9) - observed in Umbrella Revolution related activity (pg 28)
+Link 1: http://go.crowdstrike.com/rs/281-OBQ-266/images/ReportGlobalThreatIntelligence.pdf
+
+### China:68
+Common Name: Spicy Panda
+Comment: Listed in 2014 Global Threat Report - no more details pg 9
+Link 1: http://go.crowdstrike.com/rs/281-OBQ-266/images/ReportGlobalThreatIntelligence.pdf
+
+### China:69
+Common Name: Stone Panda
+CrowdStrike: Stone Panda
+Secureworks: BRONZE RIVERSIDE
+Mandiant: APT10
+iSight: MenuPass Team
+Palo Alto Unit 42: menuPass
+Other Names: Red Apollo, CVNX, POTASSIUM, Cloud Hopper, Hogfish, TA429, Cicada, TALONITE, DEV-0401
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0045/","G0045")
+Operation 2: Dust Storm
+Operation 3: Cloud Hopper
+Operation 4: ChessMaster
+Toolset / Malware: Poison Ivy, EvilGrab, IEChecker, ChChes, PlugX, RedLeaves, Quasar, CobaltStrike, Trochilus, UPPERCUT (aka ANEL), StoneNetLoader
+Targets: Healthcare; Pharma, Defense, Aerospace, Government, MSP,
+Modus Operandi: Data exfil over common TCP services (RDP, HTTPS)
+Overlaps to: Compromise & Persistence: BUGJUICE, SOGU, SNUGRIDE, Group 27
+Comment: Profile slide 13 & 14
+Link 1: http://www.slideshare.net/CrowdStrike/crowd-casts-monthly-you-have-an-adversary-problem
+Link 2: http://researchcenter.paloaltonetworks.com/2017/02/unit42-menupass-returns-new-malware-new-attacks-japanese-academics-organizations/
+Link 3: https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/rpt-poison-ivy.pdf
+Link 4: https://www.cylance.com/hubfs/2015_cylance_website/assets/operation-dust-storm/Op_Dust_Storm_Report.pdf
+Link 5: https://www.isightpartners.com/2016/02/threatscape-media-highlights-update-week-february-24th/
+Link 6: https://threatpost.com/poison-ivy-rat-spotted-in-three-new-attacks/102022/
+Link 7: https://www.pwc.co.uk/issues/cyber-security-data-privacy/insights/operation-cloud-hopper.html
+Link 8: http://blog.trendmicro.com/trendlabs-security-intelligence/chessmaster-cyber-espionage-campaign/
+Link 9: https://www.us-cert.gov/ncas/alerts/TA17-117A
+Link 10: https://www.accenture.com/t20180423T055005Z__w__/se-en/_acnmedia/PDF-76/Accenture-Hogfish-Threat-Analysis.pdf
+Link 11: https://www.lac.co.jp/lacwatch/people/20180521_001638.html
+Link 12: https://www.fireeye.com/blog/threat-research/2018/09/apt10-targeting-japanese-corporations-using-updated-ttps.html
+Link 13: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+Link 14: https://blog.ensilo.com/uncovering-new-activity-by-apt10
+Link 15: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/cicada-apt10-japan-espionage
+Link 16: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/cicada-apt10-china-ngo-government-attacks
+Link 17: https://www.dragos.com/blog/how-adversaries-use-spear-phishing-to-target-engineering-staff/
+Link 18: https://blog.sygnia.co/revealing-emperor-dragonfly-a-chinese-ransomware-group
+
+### China:70
+Common Name: Temper Panda
+CrowdStrike: Temper Panda
+IRL: Admin338
+Kaspersky: Team338
+FireEye: admin@338
+iSight: 338 Team
+Operation 2: admin@338
+Toolset / Malware: Poison Ivy, jRat, LOWBALL, BUBBLEWRAP
+Targets: Target Gov + Military, DIB, Finiancial/Think Tanks, Telco, Academia, Religious organisations
+Comment: “PdPD” (50 64 50 44) marker for encrypted binaries
+Link 1: https://www.fireeye.com/blog/threat-research/2013/10/know-your-enemy-tracking-a-rapidly-evolving-apt-actor.html
+Link 2: https://www.fireeye.com/blog/threat-research/2015/11/china-based-threat.html
+Link 3: https://www.fireeye.com/blog/threat-research/2015/11/china-based-threat.html
+
+### China:71
+Common Name: Test Panda
+CrowdStrike: Test Panda
+Operation 1: menuPass
+Comment: Listed slide 8
+Link 1: http://www.slideshare.net/CrowdStrike/crowd-casts-monthly-you-have-an-adversary-problem
+
+### China:72
+Common Name: Toxic Panda
+CrowdStrike: Toxic Panda
+Operation 1: Umbrella Revolution
+Targets: Dissident Groups
+Comment: Listed slide 4
+Link 1: http://files.sans.org/summit/Threat_Hunting_Incident_Response_Summit_2016/PDFs/Detecting-and-Responding-to-Pandas-and-Bears-Christopher-Scott-CrowdStrike-and-Wendi-Whitmore-IBM.pdf
+
+### China:73
+Common Name: Twisted Panda
+Overlaps to: Stone Panda, Mustang Panda
+Link 1: https://research.checkpoint.com/2022/twisted-panda-chinese-apt-espionage-operation-against-russians-state-owned-defense-institutes/
+
+### China:74
+Common Name: Union Panda
+CrowdStrike: Union Panda
+Targets: Industrial companies
+Comment: Listed slide 4
+Link 1: http://files.sans.org/summit/Threat_Hunting_Incident_Response_Summit_2016/PDFs/Detecting-and-Responding-to-Pandas-and-Bears-Christopher-Scott-CrowdStrike-and-Wendi-Whitmore-IBM.pdf
+
+### China:75
+Common Name: Vicious Panda
+Link 1: https://research.checkpoint.com/2020/vicious-panda-the-covid-campaign/
+Link 2: https://securelist.com/apt-trends-report-q2-2020/97937/
+
+### China:76
+Common Name: Violin Panda
+CrowdStrike: Violin Panda
+Mandiant: APT8
+FireEye: APT20
+Other Names: Covert Grove
+Operation 1: Nitro Attacks
+Operation 2: th3bug
+Operation 3: Wocao
+Toolset / Malware: Poison Ivy, CAKELOG, CANDYCLOG, COOKIECLOG, CETTRA
+Targets: Energy, Chemical Industry, Healthcare and Pharma
+Comment: Listed slide 12
+Link 1: http://www.slideshare.net/CrowdStrike/crowdcast-monthly-operationalizing-intelligence-34141777
+Link 2: http://www.symantec.com/content/en/us/enterprise/media/security_response/whitepapers/the_nitro_attacks.pdf
+Link 3: https://www.fox-it.com/en/news/whitepapers/operation-wocao-shining-a-light-on-one-of-chinas-hidden-hacking-groups/
+
+### China:77
+Common Name: Wet Panda
+CrowdStrike: Wet Panda
+Toolset / Malware: PlugX
+Targets: Energy
+Comment: Mentioned in 2014 Global Threat Report using PlugX (pg 22)
+Link 1: http://go.crowdstrike.com/rs/281-OBQ-266/images/ReportGlobalThreatIntelligence.pdf
+Link 2: http://www.slideshare.net/CrowdStrike/crowdcast-monthly-operationalizing-intelligence-34141777
+
+### China:78
+Common Name: ?
+Operation 1: Four Element Sword
+Toolset / Malware: UP007, SLServer, Grabber, T9000, Kivars, PlugX, Gh0StRAT, Agent.XST
+Targets: Tibetans, Hong Kong, Taiwanese interests and human rights workers, Uyghur Interests
+Modus Operandi: Active
+Overlaps to: IXESHE (see PWC report)
+Link 1: https://www.arbornetworks.com/blog/asert/four-element-sword-engagement/
+Link 2: https://citizenlab.org/2016/04/between-hong-kong-and-burma/
+Link 3: http://pwc.blogs.com/cyber_security_updates/2016/03/taiwant-election-targetting.html
+
+### China:79
+Common Name: ?
+Operation 1: INOCNATION
+Overlaps to: IXESHE (malware), Etumbot, Numbered Panda
+Link 1: https://web.archive.org/web/20151217200415/https://www.fidelissecurity.com/sites/default/files/FTA_1020_Fidelis_Inocnation_FINAL.pdf
+
+### China:80
+Common Name: ?
+Operation 1: Poisoned Helmand
+Targets: Afghan Government
+Modus Operandi: Watering Hole
+Overlaps to: Operation Poisoned Hurricane
+Link 1: https://www.threatconnect.com/operation-poisoned-helmand/
+
+### China:81
+Common Name: ?
+Mandiant: APT1?
+Operation 1: Titan Rain
+Operation 2: Titan Rain
+Targets: USA
+Comment: web archive link to 12/12/2005 article about Titan Rain, ZDNet link dated 11/23/2005 is similar article
+Link 1: http://web.archive.org/web/20081011233241/http://www.breitbart.com/news/2005/12/12/051212224756.jwmkvntb.html <http://web.archive.org/web/20081011233241/http:/www.breitbart.com/news/2005/12/12/051212224756.jwmkvntb.html>
+Link 2: https://www.zdnet.com/article/security-experts-lift-lid-on-chinese-hack-attacks/
+
+### China:82
+Common Name: ?
+CrowdStrike: Maverick Panda
+IRL: PLA Navy
+Kaspersky: Sykipot
+Mandiant: APT4?
+Operation 1: Sykipot, Getkys, Wyksol
+Targets: DIB (Defence Industrial Base) and other government organizations
+Link 1: https://www.alienvault.com/open-threat-exchange/blog/new-sykipot-developments
+Link 2: http://blog.trendmicro.com/trendlabs-security-intelligence/sykipot-now-targeting-us-civil-aviation-sector-information/
+
+### China:83
+Common Name: Calypso
+Other Names: Links to Skyipot, Pitty Tiger, Comment Crew, Mirage
+Toolset / Malware: Byebe, CMStar, Calypso RAT, PlugX
+Link 1: https://www.ptsecurity.com/ww-en/analytics/calypso-apt-2019/
+Link 2: https://resources.malwarebytes.com/files/2020/04/200407-MWB-COVID-White-Paper_Final.pdf
+Link 3: https://resources.malwarebytes.com/files/2020/04/200407-MWB-COVID-White-Paper_Final.pdf
+
+### China:84
+Common Name: Tropic Trooper
+CrowdStrike: KeyBoy
+IRL: Earth Centaur
+MITRE ATT&CK: G0081 <https://attack.mitre.org/groups/G0081/>
+Toolset / Malware: Poison Ivy, PCShare, Yahoyah
+Targets: Taiwan, High-Tech in Asia, Taiwanese Government, Fossil Fuel Provider, Taiwanese, Philippine, and Hong Kong targets, focusing on their government, healthcare, transportation, and high-tech industries
+Overlaps to: Pirate Panda & KeyBoy
+Comment: Group based in Xiamen, in same area as PLA Navy. Likely a navy SIGINT TRB
+Link 1: http://researchcenter.paloaltonetworks.com/2016/11/unit42-tropic-trooper-targets-taiwanese-government-and-fossil-fuel-provider-with-poison-ivy/
+Link 2: https://blog.trendmicro.com/trendlabs-security-intelligence/tropic-trooper-new-strategy/
+Link 3: https://blog.trendmicro.com/trendlabs-security-intelligence/tropic-troopers-back-usbferry-attack-targets-air-gapped-environments/
+Link 4: https://research.checkpoint.com/2022/chinese-actor-takes-aim-armed-with-nim-language-and-bizarro-aes/
+Link 5: https://www.trendmicro.com/en_us/research/21/l/collecting-in-the-dark-tropic-trooper-targets-transportation-and-government-organizations.html
+
+### China:85
+Common Name: APT41
+Mandiant: APT41
+MITRE ATT&CK: G0096 <https://attack.mitre.org/groups/G0096/>
+Toolset / Malware: CRACKSHOT, GEARSHIFT, HIGHNOON, JUMPALL, POISONPLUG, HOTCHAI, LATELUNCH, LIFEBOAT, LOWKEY, NJRAT, PACMAN, PHOTO, POTROAST, ROCKBOOT, SAGEHIRE, SWEETCANDLE, SOGU, TERA, TIDYELF, WIDETONE, WINTERLOVE, XDoor, Xmrig, ZxShell
+Comment: Overlap with BARIUM and Winnti
+Link 1: https://www.fireeye.com/blog/threat-research/2019/08/apt41-dual-espionage-and-cyber-crime-operation.html
+Link 2: https://www.fireeye.com/blog/threat-research/2019/08/game-over-detecting-and-stopping-an-apt41-operation.html
+Link 3: https://www.fireeye.com/blog/threat-research/2019/10/messagetap-who-is-reading-your-text-messages.html
+Link 4: https://www.bankinfosecurity.com/feds-chinese-hacking-group-undeterred-by-indictment-a-20153
+Link 5: https://therecord.media/taiwan-government-backed-research-institution-apt41-hack
+
+### China:86
+Common Name: Poison Carp
+Other Names: Earth Empusa
+Operation 1: Evil Eye
+Toolset / Malware: ActionSpy, ScanBox, BeEF, Evil Eye
+Targets: This threat actor targets smartphones associated with Tibetan and Uyghur activists for espionage purposes.
+Modus Operandi: Strategic web compromise (watering hole)
+Link 1: https://citizenlab.ca/2019/09/poison-carp-tibetan-groups-targeted-with-1-click-mobile-exploits/
+Link 2: https://googleprojectzero.blogspot.com/2019/08/a-very-deep-dive-into-ios-exploit.html
+Link 3: https://www.volexity.com/blog/2019/09/02/digital-crackdown-large-scale-surveillance-and-exploitation-of-uyghurs/
+Link 4: https://blog.trendmicro.com/trendlabs-security-intelligence/new-android-spyware-actionspy-revealed-via-phishing-attacks-from-earth-empusa/
+Link 5: https://about.fb.com/news/2021/03/taking-action-against-hackers-in-china/
+
+### China:87
+Common Name: AVIVORE
+Operation 1: Airbus Attack
+Toolset / Malware: PlugX, Mimikatz, WmiExec
+Targets: aerospace and defence industries in the UK and Europe
+Link 1: https://www.contextis.com/en/blog/avivore
+Link 2: https://www.cert.ssi.gouv.fr/uploads/CERTFR-2019-CTI-005.pdf
+
+### China:88
+Common Name: APT-C-01
+Other Names: PoisonVine
+Toolset / Malware: Poison Ivy, ZxShell, Kanbox RAT, CVE-2012-0158, CVE-2014-6352, CVE-2017-8759
+Targets: government agencies, military individuals, research institutes, maritime agencies
+Link 1: https://ti.qianxin.com/blog/articles/analysis-of-apt-c-01/
+Link 2: https://ti.qianxin.com/uploads/2018/09/20/6f8ad451646c9eda1f75c5d31f39f668.pdf
+Link 3: http://blogs.360.cn/post/APT_C_01_en.html
+Link 4: https://www.netscout.com/sites/default/files/2019-02/SECR_001_EN-1901%20-%20NETSCOUT%20Threat%20Intelligence%20Report%202H%202018.pdf
+Link 5: https://www.virusbulletin.com/virusbulletin/2019/11/vb2019-paper-vine-climbing-over-great-firewall-longterm-attack-against-china/
+Link 6: https://www.virusbulletin.com/uploads/pdf/conference_slides/2019/VB2019-GuPan.pdf
+
+### China:89
+Common Name: DarkUniverse
+Toolset / Malware: ItaDuke
+Targets: Tibet and Uyghur activists, Syria, Iran, Afghanistan, Tanzania, Ethiopia, Sudan, Russia, Belarus and the United Arab Emirates
+Modus Operandi: Spearphishing w/CVE-2013-0640 weaponized PDF
+Link 1: https://securelist.com/new-uyghur-and-tibetan-themed-attacks-using-pdf-exploits/35465/
+Link 2: https://www.alienvault.com/blogs/labs-research/latest-adobe-pdf-exploit-used-to-target-uyghur-and-tibetan-activists
+Link 3: https://securelist.com/darkuniverse-the-mysterious-apt-framework-27/94897/
+
+### China:90
+Common Name: Taskmasters
+Toolset / Malware: RemShell, 404-Input-shell, Eternal Blue, Scheduled Tasks
+Targets: Military, government, telecommunication, small businesses
+Link 1: https://www.ptsecurity.com/ww-en/analytics/operation-taskmasters-2019/
+Link 2: https://www.youtube.com/watch?v=XYuclHsoQO4&feature=youtu.be
+Link 3: https://blog.group-ib.com/task
+
+### China:91
+Common Name: GALLIUM
+Other Names: Soft Cell, UNSC 2814, Alloy Taurus, Granite Typhoon
+Operation 1: Soft Cell
+Toolset / Malware: BlackMould, China Chopper, PoisonIvy, QuarkBandit, Htran, NBTScan, PsExec, Winrar, Netcat
+Targets: Telecom
+Link 1: https://www.microsoft.com/security/blog/2019/12/12/gallium-targeting-global-telecom/
+Link 2: https://www.cybereason.com/blog/operation-soft-cell-a-worldwide-campaign-against-telecommunications-providers
+Link 3: https://www.cybereason.com/blog/deadringer-exposing-chinese-threat-actors-targeting-major-telcos
+Link 4: https://unit42.paloaltonetworks.com/pingpull-gallium/
+Link 5: https://unit42.paloaltonetworks.com/alloy-taurus/
+
+### China:92
+Common Name: RANCOR
+MITRE ATT&CK: =HYPERLINK("https://attack.mitre.org/groups/G0075/","G0075")
+Toolset / Malware: KHRAT Trojan, Derusbi, Dudell, DDKONG Plugin
+Targets: South-East Asia
+Overlaps to: DragonOK
+Link 1: https://researchcenter.paloaltonetworks.com/2018/06/unit42-rancor-targeted-attacks-south-east-asia-using-plaintee-ddkong-malware-families/
+Link 2: https://meltx0r.github.io/tech/2019/09/11/rancor-apt.html
+Link 3: https://research.checkpoint.com/rancor-the-year-of-the-phish/
+Link 4: https://unit42.paloaltonetworks.com/rancor-cyber-espionage-group-uses-new-custom-malware-to-attack-southeast-asia/
+
+### China:93
+Common Name: ChinaZ
+Toolset / Malware: Linux.BackDoor.Xnote.1, Linux/BillGates.Lite, Linux/UDPfker
+Link 1: https://news.drweb.com/show/?i=9272&lng=en&c=5
+Link 2: https://blog.malwaremustdie.org/2015/08/mmd-0039-2015-chinaz-made-new-malware.html
+Link 3: https://blog.malwaremustdie.org/2016/10/mmd-0060-2016-linuxudpfker-and-chinaz.html
+Link 4: https://www.intezer.com/blog-chinaz-relations/
+Link 5: https://www.intezer.com/blog-chinese-apts-rising-ia-community-may-2019/
+Link 6: https://www.intezer.com/blog-chinaz-introduces-new-undetected-malware/
+Link 7: https://www.botconf.eu/wp-content/uploads/2014/12/2014-2.10-Chinese-Chicken-Multiplatform-DDoS-Botnets.pdf
+
+### China:94
+Common Name: APT-C-37
+CrowdStrike: Slap Bear
+IRL: Papa Bear
+Kaspersky: Pat/Patted Bear
+Link 1: http://blogs.360.cn/post/analysis-of-apt-c-37.html
+Link 2: https://zhuanlan.kanxue.com/article-8168.htm
+Link 3: https://mp.weixin.qq.com/s/lUtXwWjPVMHXfR6oLnXYhQ
+Link 4: https://cybersecurity.att.com/blogs/labs-research/alien-labs-2019-analysis-of-threat-groups-molerats-and-apt-c-37
+
+### China:95
+Common Name: APT-C-27
+CrowdStrike: Goldmouse/Gold Mouse/Gold Rat
+Targets: Middle East
+Overlaps to: Link to OilRig?
+Link 1: https://ti.360.net/blog/articles/apt-c-27-(goldmouse):-suspected-target-attack-against-the-middle-east-with-winrar-exploit-en/
+Link 2: https://blog.360totalsecurity.com/en/the-sample-analysis-of-apt-c-27s-recent-attack/
+Link 3: https://www.pbwcz.cz/Reporty/20180723_CSE_APT27_Syria_v1.pdf
+
+### China:96
+Common Name: Storm Cloud
+Operation 2: Holy Water
+Toolset / Malware: Godlike12, SweetAlerts
+Modus Operandi: Strategic web compromise (watering hole)
+
+### China:97
+Common Name: TA410
+Symantec: Witchetty
+Other Names: FlowingFrog,Flowing Frog,LookingFrog,Looking Frog,JollyFrog,Jolly Frog
+Toolset / Malware: LookBack, FlowCloud
+Targets: utility providers across the U.S
+Overlaps to: APT10
+Link 1: https://www.proofpoint.com/us/blog/threat-insight/ta410-group-behind-lookback-attacks-against-us-utilities-sector-returns-new
+Link 2: https://www.welivesecurity.com/2022/04/27/lookback-ta410-umbrella-cyberespionage-ttps-activity/
+Link 3: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/witchetty-steganography-espionage
+Link 4: https://threatpost.com/apt-id-3-separate-actors/179435/
+Link 5: https://www.securityweek.com/chinese-cyberespionage-group-witchetty-updates-toolset-recent-attacks/
+
+### China:98
+Common Name: SixLittleMonkeys
+CrowdStrike: Microcin
+Toolset / Malware: Microcin, BYEBY, Mikroceen
+Targets: Central Asia, Russian military, Belarussia, Mongolia,
+Overlaps to: Link to Vicious Panda
+Link 1: https://securelist.com/steganography-in-contemporary-cyberattacks/79276/
+Link 2: https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/07170759/Microcin_Technical_4PDF_eng_final_s.pdf
+Link 3: https://www.welivesecurity.com/2020/05/14/mikroceen-spying-backdoor-high-profile-networks-central-asia/
+Link 4: https://securelist.com/microcin-is-here/97353/
+Link 5: https://securelist.com/apt-trends-report-q2-2019/91897/
+
+### China:99
+Common Name: HAFNIUM
+FireEye: UNC2639, UNC2640, UNC2643
+Symantec: Ant
+Operation 2: Operation Exchange Marauder
+Toolset / Malware: Covenant, Procdump, 7-Zip, Nishang, PowerCat
+Targets: Microsoft Exchange Server
+Link 1: https://www.microsoft.com/security/blog/2021/03/02/hafnium-targeting-exchange-servers/
+Link 2: https://www.volexity.com/blog/2021/03/02/active-exploitation-of-microsoft-exchange-zero-day-vulnerabilities/
+Link 3: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/microsoft-exchange-server-protection
+Link 4: https://blog.truesec.com/2021/03/07/exchange-zero-day-proxylogon-and-hafnium/
+Link 5: https://www.microsoft.com/security/blog/2022/04/13/dismantling-zloader-how-malicious-ads-led-to-disabled-security-tools-and-ransomware/
+
+### China:100
+Common Name: Luminous Moth
+Kaspersky: Luminous Moth
+Targets: South East Asia
+Overlaps to: Mustang Panda
+Link 1: https://securelist.com/apt-luminousmoth/103332/
+
+### China:101
+Common Name: Spiral
+Toolset / Malware: SolarWinds Orion API  (CVE-2020-10148), SUPERNOVA
+Link 1: https://www.secureworks.com/blog/supernova-web-shell-deployment-linked-to-spiral-threat-group
+Link 2: https://www.secureworks.com/blog/supernova-web-shell-deployment-linked-to-spiral-threat-group
+
+### China:102
+Common Name: Sparkling Goblin
+Toolset / Malware: CROSSWALK, SideWalk
+Targets: Academic sectors in Macao, Hong Kong and Taiwan, A religious organization in Taiwan, A computer and electronics manufacturer in Taiwan, Government organizations in Southeast Asia, An e-commerce platform in South Korea, The education sector in Canada, Media companies in India, Bahrain, and the USA, A computer retail company based in the USA, Local government in the country of Georgia, Unidentified organizations in South Korea and Singapore,
+Overlaps to: Winnti, APT41
+Link 1: https://www.welivesecurity.com/2021/08/24/sidewalk-may-be-as-dangerous-as-crosswalk/
+Link 2: https://documents.trendmicro.com/assets/white_papers/wp-earth-baku-an-apt-group-targeting-indo-pacific-countries.pdf
+
+### China:103
+Common Name: APT5
+Secureworks: BRONZE FLEETWOOD
+Other Names: MANGANESE
+Toolset / Malware: BRIGHTCREST, SWEETCOLA, SPIRITBOX, PALEJAB, WIDERIM, WINVAULT, HAPPYSAD, BIRDWORLD, FARCRY, CYFREE, FULLSILO, HELLOTHEWORLD, HAZELNUT, GIF89A, SCREENBIND, SHINYFUR, TRUCKBED, LEOUNCIA, FREESWIM, PULLTAB, HIREDHELP, NEDDYHORSE, PITCHFORK, BRIGHTCOMB, ENCORE, TABCTENG, SHORTLEASH, CLEANACT, BRIGHTCYAN, DANCEPARTY, HALFBACK, PUSHBACK, COOLWHIP, LOWBID, TIGHTROPE, DIRTYWORD, AURIGA, KEYFANG, Poison Ivy, Comfoo, Skeleton Key
+Targets: Regional telecommunication providers, Asia-based employees of global telecommunications and tech firms, high-tech manufacturing, and military application technology.
+Overlaps to: UNC2630
+Link 1: https://www.fireeye.com/current-threats/apt-groups.html
+Link 2: https://www.fireeye.com/blog/threat-research/2021/04/suspected-apt-actors-leverage-bypass-techniques-pulse-secure-zero-day.html
+Link 3: https://www.bloomberg.com/news/features/2021-09-02/juniper-mystery-attacks-traced-to-pentagon-role-and-chinese-hackers
+Link 4: https://www.secureworks.com/research/threat-profiles/bronze-fleetwood
+Link 5: https://media.defense.gov/2022/Dec/13/2003131586/-1/-1/0/CSA-APT5-CITRIXADC-V1.PDF
+Link 6: https://duo.com/decipher/apt5-exploiting-new-flaw-in-citrix-adc-and-gateway#:~:text=APT5%2C%20a%20Chinese%20threat%20group%2C%20has%20used,to%20target%20a%20small%20number%20of%20organizations
+
+### China:104
+Common Name: RedFoxtrot
+Toolset / Malware: PlugX-Talisman, ShadowPad, GUNTERS
+Targets: South Asia Telecom & Defense
+Overlaps to: ?Moshen Dragon, Nomad Panda, Goblin Panda, LuckyMouse, Cycldek, Emissary Panda, TG-3390
+Link 1: https://www.recordedfuture.com/redfoxtrot-china-pla-targets-bordering-asian-countries/
+Link 2: https://go.recordedfuture.com/redfoxtrot-insikt-report
+Link 3: https://www.recordedfuture.com/chinese-apt-groups-target-afghan-telecommunications-firm/
+Link 4: https://www.sentinelone.com/labs/moshen-dragons-triad-and-error-approach-abusing-security-software-to-sideload-plugx-and-shadowpad/
+Link 5: https://www.trellix.com/en-us/about/newsroom/stories/threat-labs/plugx-a-talisman-to-behold.html
+
+### China:105
+Common Name: IronHusky
+Toolset / Malware: MysterySnail, CVE-2021-40449
+Overlaps to: Vicious Panda
+Link 1: https://securelist.com/apt-trends-report-q1-2018/85280/https://securelist.com/apt-trends-report-q1-2018/85280/
+Link 2: https://securelist.com/apt-trends-report-q2-2020/97937/
+Link 3: https://securelist.com/mysterysnail-attacks-with-windows-zero-day/104509/
+
+### China:106
+Common Name: Antlion
+Symantec: Antlion
+Toolset / Malware: Xpack, JpgRun, EHAGBPSL, NetSessionEnum
+Targets: Financial Services in ROC (Taiwan)
+Link 1: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/china-apt-antlion-taiwan-financial-attacks
+
+### China:107
+Common Name: DEV-0322
+Other Names: Circle Typhoon
+Operation 2: TiltedTemple
+Targets: US Defense Industrial Base, higher education, consulting services, and information technology sectors
+Modus Operandi: Serv-u Secure FTP, Exploit ZOHO ManageEngine ADSelfService Plus
+Overlaps to: TG-3390, Emissary Panda, APT27
+Link 1: https://www.microsoft.com/security/blog/2021/07/13/microsoft-discovers-threat-actor-targeting-solarwinds-serv-u-software-with-0-day-exploit/
+Link 2: https://www.microsoft.com/security/blog/2021/11/08/threat-actor-dev-0322-exploiting-zoho-manageengine-adselfservice-plus/
+Link 3: https://unit42.paloaltonetworks.com/manageengine-godzilla-nglite-kdcsponge/
+Link 4: https://unit42.paloaltonetworks.com/tiltedtemple-manageengine-servicedesk-plus/
+
+### China:108
+Common Name: Curious Gorge
+Other Names: UNC3742
+Targets: government & military organizations in Ukraine, Russia, Kazakhstan, and Mongolia
+Comment: Subordinate to Strategic Support Force
+Link 1: https://blog.google/threat-analysis-group/tracking-cyber-activity-eastern-europe/
+Link 2: https://blog.google/threat-analysis-group/update-on-cyber-activity-in-eastern-europe/
+
+### China:109
+Common Name: Scarab
+Toolset / Malware: Scieron, Trojan.Scieron, Trojan.Scieron.B,
+Targets: Russia, Ukraine
+Overlaps to: UAC-0026
+Link 1: https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=8bfa7311-fdd9-4f8d-b813-1ab6c9d2c363&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments
+Link 2: https://otx.alienvault.com/pulse/54c7e1e811d4085eb82e0598/
+Link 3: https://cert.gov.ua/article/38097
+Link 4: https://www.sentinelone.com/labs/chinese-threat-actor-scarab-targeting-ukraine/
+Link 5: https://research.checkpoint.com/2022/state-sponsored-attack-groups-capitalise-on-russia-ukraine-war-for-cyber-espionage/
+
+### China:110
+Common Name: BackdoorDiplomacy
+Kaspersky: CloudComputating
+Other Names: BackDip,Quarian
+MITRE ATT&CK: G0135
+Toolset / Malware: Quarian, Turian, Follina
+Comment: Kaspersky = CloudComputating = Chinese in 2Q2017 APT summary, CloudComputating = BackdoorDiplomacy in 3Q2021 APT summary, ESET CloudComputating = BackdoorDiplomacy using Turian & Quarian
+Link 1: https://www.welivesecurity.com/2021/06/10/backdoordiplomacy-upgrading-quarian-turian/
+Link 2: https://securelist.com/?s=CloudComputating
+Link 3: https://www.fortinet.com/blog/threat-research/analysis-of-follina-zero-day
+
+### China:111
+Common Name: Earth Berberoka
+Other Names: GamblingPuppet, Gambling Puppet
+Targets: Chinese gambling websites, one education-related government institution, two IT services companies, and one electronics manufacturing company
+Overlaps to: Emissary Panda, Iron Tiger
+Link 1: https://www.botconf.eu/wp-content/uploads/2022/05/Botconf2022-40-LunghiHorejsi.pdf
+Link 2: https://documents.trendmicro.com/assets/white_papers/wp-operation-earth-berberoka.pdf
+
+### China:112
+Common Name: RedAlpha
+Other Names: DeepCliff
+Overlaps to: DeepCliff, Red Dev 3
+Link 1: https://citizenlab.ca/2018/01/spying-on-a-budget-inside-a-phishing-operation-with-targets-in-the-tibetan-community/
+Link 2: https://go.recordedfuture.com/hubfs/reports/cta-2018-0626.pdf
+Link 3: https://go.recordedfuture.com/hubfs/reports/ta-2022-0816.pdf
+
+### China:113
+Common Name: Bluebottle
+Other Names: OPERA1ER,DESKTOP-GROUP,NXSMS,Common Raven
+Link 1: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/bluebottle-banks-targeted-africa
+
+### China:114
+Common Name: DragonSpark
+Link 1: https://www.sentinelone.com/labs/dragonspark-attacks-evade-detection-with-sparkrat-and-golang-source-code-interpretation/
+
+### China:115
+Common Name: Yanluowang
+Link 1: https://darktrace.com/blog/inside-the-yanluowang-leak-organization-members-and-tactics
+
+### China:116
+Common Name: LuoYu
+Link 1: https://thestack.technology/kaspersky-luoyu-windealer-man-on-the-side/
+
+### China:117
+Common Name: Aoqin Dragon
+Link 1: https://www.sentinelone.com/labs/aoqin-dragon-newly-discovered-chinese-linked-apt-has-been-quietly-spying-on-organizations-for-10-years/
+
+### China:118
+Common Name: WIP19
+Toolset / Malware: SQLMaggie,ScreenCap,WinEggDrop
+Targets: A new threat cluster, called WIP19, has been targeting telecommunications and IT service providers in the Middle East and Asia. The group is believed to be Chinese-speaking and involved in espionage-related activities. WIP19 uses a stolen, legitimate digital certificate issued by a Korean company called DEEPSoft to sign several malicious components. The threat actor has been using several backdoors authored by a Chinese-speaking malware author named WinEggDrop, who has been active since 2014. The activity has some overlap with Operation Shadow Force, but WIP19 represents a more mature actor that uses new malware and techniques. The group utilizes several pieces of malware, including SQLMaggie, a credential dumper, and a keylogger/screen recording component called ScreenCap. The group is said to use a less-common DLL search order hijacking of explorer.exe to load the keylogging and screen recording component.
+Link 1: https://www.sentinelone.com/labs/wip19-espionage-new-chinese-apt-targets-it-service-providers-and-telcos-with-signed-malware/
+
+### China:119
+Common Name: Taidoor
+Other Names: Earth Aughisky, EarthAughisky
+MITRE ATT&CK: G0015
+Toolset / Malware: Roudan,LuckDLL,GrubbyRAT, Taikite,SVCMONDR,SiyBot
+Targets: Earth Aughisky (also known as Taidoor) is an active advanced persistent threat (APT) group that has been consistently targeting specific targets in Taiwan and Japan over the past decade. In a recent research paper titled "The Rise of Earth Aughisky: Tracking the Campaigns Taidoor Started," the researchers provide an overview of the malware families and tools attributed to the group, including Roudan (also known as Taidoor), LuckDLL, GrubbyRAT, Taikite (also known as SVCMONDR), and SiyBot. These malware families and tools have been observed to have components that have yet to be identified or reported, indicating ongoing evolution and adaptation by the APT group. The researchers also highlight connections and overlaps between Earth Aughisky's malware and tools, including shared infrastructure, similar hashing mechanisms, and common logging mechanisms. The insights gained from this research can be used by security analysts and teams to evaluate and enhance their defense measures against Earth Aughisky's activities.
+Link 1: https://www.trendmicro.com/en_nl/research/22/j/tracking-earth-aughiskys-malware-and-changes.html
+
+### China:120
+Common Name: Red Menshen
+Other Names: Red Dev 18
+Link 1: https://malpedia.caad.fkie.fraunhofer.de/actor/red_menshen
+
+### China:121
+Common Name: VAPOR PANDA
+CrowdStrike: VAPOR PANDA
+Targets: VAPOR PANDA leveraged the ProxyLogon exploit chain (CVE-2021-26855, CVE-2021-26857, CVE-2021-26858, and CVE-2021-27065)
+
+### China:122
+Common Name: ETHEREAL PANDA
+CrowdStrike: ETHEREAL PANDA
+Toolset / Malware: GodZilla webshell
+
+### China:123
+Common Name: Nitro
+Other Names: Covert Grove
+Link 1: https://malpedia.caad.fkie.fraunhofer.de/actor/nitro
+
+### China:124
+Common Name: Returned Libra
+Palo Alto Unit 42: Mining Group
+Other Names: 8220,8220 Gang
+Targets: Returned Libra, also known as 8220 Mining Group, is a cloud threat actor group that has been active since at least 2017. Tools commonly employed during their operations are PwnRig or DBUsed which are customized variants of the XMRig Monero mining software. The Returned Libra mining group is believed to have originated from a GitHub fork of the Rocke group's software. Returned Libra has elevated its mining operations with the use of cloud service platform credential scrapping.
+
+### China:125
+Common Name: Yanbian Gang
+Other Names: Yanbian
+Toolset / Malware: FunkyBot,Moqhao
+Link 1: https://www.telekom.com/en/blog/group/article/moqhao-masters-new-tricks-1031484
+
+### China:126
+Common Name: Dark PInk
+Other Names: Saaiwc Group
+Targets: ASEAN, Vietnamese, Malaysian, Indonesian, Cambodian, Philippines, Bosnia and Herzegovina
+Link 1: https://mp.weixin.qq.com/s/G3gUjg9WC96NW4cRPww6gw
+Link 2: https://blog.group-ib.com/dark-pink-apt
+Link 3: https://blog.eclecticiq.com/dark-pink-apt-group-strikes-government-entities-in-south-asian-countries
+Link 4: https://www.group-ib.com/blog/dark-pink-episode-2/
+
+### China:127
+Common Name: UNC3886
+Mandiant: UNC3886
+Link 1: https://www.mandiant.com/resources/blog/esxi-hypervisors-malware-persistence
+Link 2: https://www.mandiant.com/resources/blog/fortinet-malware-ecosystem
+Link 3: https://www.mandiant.com/resources/blog/vmware-detection-containment-hardening
+
+### China:128
+Common Name: FamousSparrow
+CrowdStrike: Famous Sparrow
+Kaspersky: GhostEmperor
+Mandiant: UNC4841
+Other Names: Salt Typhoon
+Targets: US Government wiretap system, via Verizon and AT&T.
+Link 1: https://www.mandiant.com/resources/blog/unc4841-post-barracuda-zero-day-remediation
+Link 2: https://www.cisa.gov/news-events/alerts/2023/08/29/cisa-releases-iocs-associated-malicious-barracuda-activity
+Link 3: https://www.mandiant.com/resources/blog/barracuda-esg-exploited-globally
+Link 4: https://www.barracuda.com/company/legal/esg-vulnerability
+Link 5: https://www.welivesecurity.com/2021/09/23/famoussparrow-suspicious-hotel-guest/
+Link 6: https://www.eset.com/int/about/newsroom/press-releases/research/eset-research-discovers-famoussparrow-apt-group-spying-on-hotels-governments-and-private-companies/
+Link 7: https://www.trendmicro.com/en_us/research/23/h/earth-estries-targets-government-tech-for-cyberespionage.html
+
+### China:129
+Common Name: Volt Typhoon
+CrowdStrike: VANGUARD PANDA
+Secureworks: BRONZE SILHOUETTE
+Symantec: Redfly
+Toolset / Malware: Mimikatz,ProcDump,Nbtscan,SparrowDoor,KV-Botnet,KV,JDY
+Targets: Government, Military industrial complexes, critical infrastructure,Israel,USA,Saudi Arabia,South Africa,Brazil,France,UK,Thailand
+Modus Operandi: preinstalled binaries (living off the land concept)
+Link 1: https://www.microsoft.com/en-us/security/blog/2023/05/24/volt-typhoon-targets-us-critical-infrastructure-with-living-off-the-land-techniques/
+Link 2: https://www.secureworks.com/blog/chinese-cyberespionage-group-bronze-silhouette-targets-us-government-and-defense-organizations
+Link 3: https://www.crowdstrike.com/blog/falcon-complete-thwarts-vanguard-panda-tradecraft/
+Link 4: https://media.defense.gov/2023/May/24/2003229517/-1/-1/0/CSA_Living_off_the_Land.PDF
+Link 5: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/critical-infrastructure-attacks
+Link 6: https://blog.lumen.com/routers-roasting-on-an-open-firewall-the-kv-botnet-investigation/ <https://www.google.com/url?q=https://blog.lumen.com/routers-roasting-on-an-open-firewall-the-kv-botnet-investigation/&sa=D&source=editors&ust=1741199011049737&usg=AOvVaw0kIOkCzL-DNXmTS1T12itW>
+
+### China:130
+Common Name: Sharp Dragon (CHKPT)
+Other Names: Sharp Panda
+Toolset / Malware: VictoryDLL, Soul framework, Cobalt Strike Beacon
+Targets: Shifting to Africa and Caribbean regions
+Link 1: https://research.checkpoint.com/2024/sharp-dragon-expands-towards-africa-and-the-caribbean/

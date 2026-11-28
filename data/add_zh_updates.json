@@ -1,0 +1,395 @@
+[
+ {
+  "common_name": "APT32 (OceanLotus)",
+  "recent_add": "2025-01-20: Qi An Xin's 'Operation hurricane' described what it calls the 'new OceanLotus' (新海莲花) cluster, active mid-2022 to end-2023 and again from 2024-11, using zero-days in endpoint software to push malicious updates at Chinese defence, energy and aviation targets (Cobalt Strike, a Rust trojan, in-memory file-list and named-pipe plugins). 2025-07-28: Qi An Xin reported H1 2025 supply-chain attacks seeking China's foreign-trade policy plans and July 2025 phishing of China-Africa cooperation bodies. 2025-12-08: Qi An Xin's 'Operation Tornado' described attacks since 2022 on China's domestic-platform (Xinchuang) Linux desktops and government networks with .desktop, JAR and EPUB lures (Atril path-traversal N-day), a tailored ELF trojan and the first known supply-chain attack through an internal Xinchuang management server. 2026-01: 360's 2025 annual report says APT-C-00 abused an endpoint-admission server to push backdoors (May to December 2025) and seeded backdoored projects on GitHub. 2026-06-26: a Chinese relay of a foreign vendor study (mid-2024 to 2026-03) says the group pulled back from foreign targets toward Vietnamese domestic ones, with SPECTRALVIPER in a 15-month intrusion at a Vietnamese infrastructure group and the FireAnt MetaKit update supply chain (2025-10 to 2026-03). 2026-08: Qi An Xin's mid-2026 report adds exploitation of an OFD reader RCE on Xinchuang systems from late 2025, FRP tunnelling in H1 2026 and suspected PyPI delivery of ZiChatBot.",
+  "add_aliases": "海莲花 (Chinese name), APT-Q-31 (Qi An Xin)",
+  "links": [
+   "https://www.secrss.com/articles/85828",
+   "https://www.secrss.com/articles/81351",
+   "https://www.secrss.com/articles/74856",
+   "https://www.secrss.com/articles/91634",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf"
+  ]
+ },
+ {
+  "common_name": "APT-C-01 (Poison Vine / GreenSpot)",
+  "recent_add": "2025-03-17: Qi An Xin (which numbers the group APT-Q-20 and says it first disclosed it in June 2015) published an account of the group's operations after obtaining a phishing-server credential the operators had packed into a lure archive by mistake: harvested mailbox passwords stored as text files on the phishing servers and read from Taiwan IP addresses, domains bought through one account, loaders for Cobalt Strike, Sliver and tinyshell, and N-day or weak-password attacks on routers and cameras (about 30% of its exploitation volume). 2026-01: 360's 2025 annual report says APT-C-01 abused a major Chinese mailbox platform around the 20th anniversary of the Anti-Secession Law, and that APT-C-64 (Anonymous 64) scans for digital media system (DMS) servers in the mainland, Hong Kong and Macao to push political video to websites and outdoor screens; 360 adds that most 'official sites' the persona claimed were imitation or abandoned sub-sites. 2026-08: APT-Q-20 ranked ninth by alert volume in Qi An Xin's H1 2026 table of groups attacking China.",
+  "add_aliases": "APT-Q-20 (Qi An Xin)",
+  "links": [
+   "https://www.secrss.com/articles/76715",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "APT-C-65",
+  "recent_add": "2025-02: 360's 2024 annual report first presented APT-C-65 as a new East Asian group that since 2020 scans and exploits web applications on Chinese servers (energy, manufacturing, IT, defence, education and research) and moves laterally with open-source and commercial tools. 2026-01: 360's 2025 annual report ties its activity peaks to Taiwan-related political dates (2022-08 Pelosi visit, 2023-08 Lai Ching-te's US transit, 2024-04 US cyber exercise participation, 2024-12) and describes exploitation of domestic document-security, OA and ERP systems with InstallUtil.exe used to evade process allow-listing.",
+  "links": [
+   "https://www.thepaper.cn/newsDetail_forward_30139997",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf"
+  ]
+ },
+ {
+  "common_name": "APT-C-67",
+  "recent_add": "2026-01: 360's 2025 annual report describes APT-C-67 as focused on internet-exposed video-surveillance and other IoT systems in mainland China, Hong Kong and Macao, found through asset-mapping platforms and mass scanning and exploited with known flaws to collect video and geospatial intelligence; it dates an intrusion at a Chinese technology company to April 2025.",
+  "links": [
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf",
+   "https://world.huanqiu.com/article/4QA1vFRLuiv"
+  ]
+ },
+ {
+  "common_name": "APT-C-62",
+  "recent_add": "2022 (360 annual report, published early 2023): 360 listed APT-C-62 with APT-C-59 as East Asian groups that were fairly active in 2021 and less active in 2022, which predates the 2025 CVERC naming.",
+  "links": [
+   "https://cdn.isc.360.com/iscvideo-bucket/360_APT_Annual_Research_Report_2022.pdf"
+  ]
+ },
+ {
+  "common_name": "APT-Q-14 (ClickOnce)",
+  "recent_add": "2025-04: 360, which tracks the group as APT-C-47, observed ClickOnce delivery with lures built from patent and trademark law-firm fee schedules and a spoofed UK intellectual-property body, and infers a planned push into research via the IP sector. 2025-06-24: Qi An Xin reported the group exploiting an XSS zero-day (since fixed) in a webmail platform so that opening the phishing mail auto-launches the ClickOnce prompt, with Taiwan Strait news lures and C2 at whocanis[.]com; it says the sponsoring service holds many Windows zero-days and undocumented interfaces of Chinese software, and calls APT-Q-14 a subset of DarkHotel.",
+  "add_aliases": "APT-C-47 (360)",
+  "links": [
+   "https://www.secrss.com/articles/80087",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf"
+  ]
+ },
+ {
+  "common_name": "APT-C-60",
+  "recent_add": "2025-04-10: Qi An Xin reported APT-Q-12 exploiting a Foxmail client flaw (QVD-2025-13936, fixed in Foxmail 7.2.25 of 2025-03-28) in which simply clicking the mail triggers code execution, delivering a new Rust trojan; it describes this as a continuation of its 'Operation DevilTiger'. 2026-01: 360's 2025 annual report lists APT-C-60 with DarkHotel as groups hitting Chinese government, overseas missions and Korea-related targets through application zero-days.",
+  "add_aliases": "伪猎者 (360 / Qi An Xin name)",
+  "links": [
+   "https://www.secrss.com/articles/77521",
+   "https://ti.qianxin.com/blog/articles/operation-deviltiger-0day-vulnerability-techniques-and-tactics-used-by-apt-q-12-disclosed-cn",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf"
+  ]
+ },
+ {
+  "common_name": "DarkHotel",
+  "recent_add": "2023 (360 annual report): 360 says DarkHotel used a zero-day in a Chinese mail system against government, research and North Korea-related bodies, after 2022 Firefox zero-days (CVE-2022-26485, CVE-2022-26486) in watering holes. 2024-02 and 2025-06: Qi An Xin states that its APT-Q-11, APT-Q-12, APT-Q-14 and APT-Q-15 clusters all derive from DarkHotel. 2026-01: 360's 2025 annual report says DarkHotel activity against China increased in 2025 with updated tooling (waves in June and later in H2 2025).",
+  "links": [
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf",
+   "https://cdn.isc.360.com/iscvideo-bucket/360_APT_Annual_Research_Report_2022.pdf",
+   "https://ti.qianxin.com/uploads/2024/02/02/dcc93e586f9028c68e7ab34c3326ff31.pdf",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf"
+  ]
+ },
+ {
+  "common_name": "NightEagle",
+  "recent_add": "2025-12-08: Qi An Xin's 'Operation Tornado' report lists APT-Q-95 among groups attacking China's domestic-platform (Xinchuang) systems and government networks. 2026-01: 360's 2025 annual report introduced APT-C-78, a North American group with an Exchange in-memory implant for which 360 issued a self-check tool on 2025-07-03; it looks like the same activity but 360 does not say so (see the APT-C-78 row). 2026-09-18: a Chinese-language summary (Baize Security Lab, on Secrss) of Kaspersky research says NightEagle turned to large and mid-sized companies in Russia, entering through stolen VPN accounts and deploying the fileless .NET backdoor GhostContainer on Exchange with Microsoft Dev Tunnels and rdp2tcp tunnelling; the 'North American' label and the NightEagle name are the summary's, and Kaspersky's own wording was not checked here.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.secrss.com/articles/94086",
+   "https://www.secrss.com/articles/85828",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf"
+  ]
+ },
+ {
+  "common_name": "Equation Group",
+  "recent_add": "2025-10-19: alongside the MSS announcement, China's CNCERT published a technical analysis of the National Time Service Center case, so some technical detail does exist: it says the NSA first used the 'Operation Triangulation' iPhone chain (2022-03 to 2023-04) against more than ten staff phones to obtain credentials, then from 2023-08 to 2024-06 deployed 42 tools in three families it names eHome_0cx (outpost/persistence), Back_eleven (tunnelling) and New_Dsz_Implant (data theft), with four nested encryption layers; no hashes or network indicators are included. 2026-01: 360's 2025 annual report restates these claims under APT-C-40 and says three alleged TAO staff are wanted over the Asian Winter Games case.",
+  "links": [
+   "https://www.secrss.com/articles/84131",
+   "https://china.huanqiu.com/article/4OmmSEVfTWi",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf",
+   "https://world.huanqiu.com/article/4QA1vFRLuiv"
+  ]
+ },
+ {
+  "common_name": "Operation Triangulation",
+  "recent_add": "2025-10-19: China's CNCERT stated in its National Time Service Center report that the US NSA used the 'Triangulation' operation between 2022-03-24 and 2023-04-11 to compromise more than ten staff iPhones there, a formal Chinese government attribution of this campaign to the NSA; Kaspersky, which discovered it, has not attributed it.",
+  "links": [
+   "https://www.secrss.com/articles/84131"
+  ]
+ },
+ {
+  "common_name": "Lamberts",
+  "recent_add": "2023 (360 annual report for 2023, published early 2024): 360 claims APT-C-39 (its CIA designation) attacked Chinese chip and 5G targets in 2023. 2024 (360 annual report for 2024, published 2025-02): 360 claims attacks on Chinese aviation, aerospace, materials-science and new-energy organisations, including trojans pushed through the server side of a Chinese security vendor's office application. These are single-vendor claims with no published indicators; they are the basis for moving last_seen to 2024.",
+  "set": {
+   "last_seen": "2024",
+   "status": "Active"
+  },
+  "links": [
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf",
+   "https://pub1-bjyt.s3.360.cn/bcms/2024%E5%B9%B4%E5%85%A8%E7%90%83%E9%AB%98%E7%BA%A7%E6%8C%81%E7%BB%AD%E6%80%A7%E5%A8%81%E8%83%81%EF%BC%88APT%EF%BC%89%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf",
+   "https://www.thepaper.cn/newsDetail_forward_30139997"
+  ]
+ },
+ {
+  "common_name": "ProjectSauron",
+  "recent_add": "Undated 360 report on US-linked groups (seen 2026-11): 360 equates ProjectSauron/Strider with its APT-C-16 and attributes it to the United States on indirect grounds (English-only strings, the word 'cruft', Remsec's resemblance to Flame, engineering maturity). Single Chinese vendor claim; Kaspersky and Symantec made no attribution.",
+  "add_aliases": "APT-C-16 (360), 索伦之眼 (Chinese name)",
+  "links": [
+   "https://cdn.isc.360.com/iscvideo-bucket/APT_organization_analysis.pdf"
+  ]
+ },
+ {
+  "common_name": "CNC",
+  "recent_add": "2025-03-03 (date confirmed on the Secrss copy): Qi An Xin's 'Operation sea elephant'. 2026-01: 360's 2025 annual report says APT-C-48 mainly used 'XXX's resume' phishing in 2025. 2026-08: Qi An Xin's mid-2026 report says CNC, which it also calls 幼象 and tracks in part as UTG-Q-011, kept using recruitment and CV lures in H1 2026 (RAR with a double-extension executable, VBS stage, OpenSSL-linked remote-control component).",
+  "add_aliases": "UTG-Q-011 (Qi An Xin; treated as a CNC subset), GroupA21, 幼象 (given as a CNC alias in Qi An Xin's 2026 report)",
+  "links": [
+   "https://www.secrss.com/articles/76213",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf",
+   "https://ti.qianxin.com/uploads/2024/02/02/dcc93e586f9028c68e7ab34c3326ff31.pdf"
+  ]
+ },
+ {
+  "common_name": "UNC5174",
+  "recent_add": "2025-05-19: Qi An Xin's 'Operation RUN' report on its cluster UTG-Q-015 (2024-12 watering holes on CSDN and other Chinese developer sites; 2025-03 brute-forcing of government and enterprise web servers; 2025-04 watering holes on Web3, GitLab and e-signature back ends and IM phishing of financial staff; Xnote, Ghost, Vshell, Cobalt Strike, modified nps). Qi An Xin characterises the operators as Chinese-speaking 'offshore patriots' based in Southeast Asia who sell penetration and intelligence services to Southeast Asian companies and institutions and attack mainland targets, which contradicts the Western assessment of a China-MSS contractor. 2026-05-12: Qi An Xin reported a supply-chain compromise of a Chinese-language private IM app's installer delivering SNOWLIGHT and a modified nps tunnel, and said its 2025 report had 'clearly characterised' UNC5174 as this group.",
+  "add_aliases": "UTG-Q-015 (Qi An Xin)",
+  "links": [
+   "https://www.secrss.com/articles/78844",
+   "https://www.secrss.com/articles/90198"
+  ]
+ },
+ {
+  "common_name": "UTG-Q-008",
+  "recent_add": "2024-06-04: publication date of 'Operation Veles' (per the Secrss copy); Qi An Xin describes it as the only UTG cluster attacking Linux exclusively, using a large botnet and fresh relay servers per campaign against China's education and research network. 2025-12-08: Qi An Xin's 'Operation Tornado' names UTG-Q-008 among groups still attacking China's domestic-platform (Xinchuang) systems and government networks.",
+  "set": {
+   "last_seen": "2025"
+  },
+  "links": [
+   "https://www.secrss.com/articles/66754",
+   "https://www.secrss.com/articles/85828"
+  ]
+ },
+ {
+  "common_name": "Earth Berberoka",
+  "recent_add": "2024-07-30: Qi An Xin's 'Operation Giant' report says the group (which it spells BerBeroka and considers to share an origin with DRBControl and TAG-33) breached more than ten large Chinese financial firms from 2020, as well as hospitals and gaming companies, moving from PlugX and Servantshell via its Medialoader to a new Golang trojan it names CLMPSUZ in 2023; Qi An Xin describes the operators as outsourced Chinese-speaking hackers after market-moving financial data, and as separate from Winnti (its APT-Q-29).",
+  "add_aliases": "BerBeroka (Qi An Xin spelling)",
+  "links": [
+   "https://www.secrss.com/articles/68638",
+   "https://ti.qianxin.com/uploads/2024/02/02/dcc93e586f9028c68e7ab34c3326ff31.pdf"
+  ]
+ },
+ {
+  "common_name": "Patchwork",
+  "recent_add": "2025-07-11: Qi An Xin reported the group spoofing university domains for data theft. 2025-12-02: Qi An Xin described StreamSpy, a new trojan that takes commands over WebSocket and moves files over HTTP and resembles the group's Spyder downloader. 2026-01: 360's 2025 annual report says APT-C-09 ran repeated phishing campaigns against China in 2025.",
+  "add_aliases": "摩诃草 (Chinese name), 白象 (Chinese name, 'White Elephant')",
+  "links": [
+   "https://www.secrss.com/articles/85618",
+   "https://www.secrss.com/articles/80795",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf"
+  ]
+ },
+ {
+  "common_name": "Confucius",
+  "recent_add": "2025-09-30: Qi An Xin published source code and test-machine details of the group's tooling (Flask phishing framework 'myproject', DeliveryBoy dropper, FileSplitterr, MadBoy loader, a CMD backdoor) and assessed it as an outsourced operation run by local contractors or individuals. 2026-08: Qi An Xin's mid-2026 report describes H1 2026 attacks on Pakistani government and military targets with LNK plus hidden MSBuild projects loading the Python backdoor AnonDoor.",
+  "add_aliases": "魔罗桫 (Qi An Xin name), APT-Q-40 (Qi An Xin)",
+  "links": [
+   "https://www.secrss.com/articles/83652",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "Bitter",
+  "recent_add": "2026-01: 360's 2025 annual report says APT-C-08 ran large concentrated attacks in July-August 2025 on government bodies in Chinese provinces near the China-India border. 2026-08: Qi An Xin's mid-2026 report describes H1 2026 chains using ACCDR files with Access AutoExec macros and DbgNexum-based loaders, and NUITKA-packed Python samples delivering a command backdoor, a file stealer and Remcos.",
+  "add_aliases": "蔓灵花 (Chinese name)",
+  "links": [
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "SideWinder",
+  "recent_add": "2026-08: Qi An Xin's mid-2026 report ranks APT-Q-39 second by alert volume among groups attacking China in H1 2026 (defence, government, transport, IT) and describes credential-phishing chains against Pakistani and Bangladeshi defence targets, including a 'ZFA_LTS' toolset with fake Chrome PDF viewer and Zimbra pages.",
+  "add_aliases": "响尾蛇 (Chinese name), APT-Q-39 (Qi An Xin)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf",
+   "https://www.secrss.com/specials/2a9cd5c350ecc6ab"
+  ]
+ },
+ {
+  "common_name": "Donot Team",
+  "add_aliases": "肚脑虫 (Chinese name), APT-Q-38 (Qi An Xin)",
+  "links": [
+   "https://www.secrss.com/articles/76126",
+   "https://ti.qianxin.com/uploads/2024/02/02/dcc93e586f9028c68e7ab34c3326ff31.pdf"
+  ]
+ },
+ {
+  "common_name": "Lazarus Group",
+  "add_aliases": "APT-Q-1 (Qi An Xin)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2024/02/02/dcc93e586f9028c68e7ab34c3326ff31.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "Kimsuky",
+  "recent_add": "2025-06-18: Qi An Xin analysed recent Endoor malware used by the group. 2026-08: ranked eighth by alert volume in Qi An Xin's H1 2026 table of groups attacking China (government, defence, research and education).",
+  "add_aliases": "APT-C-55 (360), APT-Q-2 (Qi An Xin)",
+  "links": [
+   "https://www.secrss.com/articles/79877",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf",
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf"
+  ]
+ },
+ {
+  "common_name": "APT37 (ScarCruft)",
+  "recent_add": "2026-08: Qi An Xin's mid-2026 report claims APT37 compromised a Chinese game company and tampered with its update channel to push malicious updates to Windows and Android users from a particular ethnic community, some at critical-infrastructure units in north-east China, using a RokRAT variant with a stealthy Python persistence method.",
+  "add_aliases": "APT-Q-3 (Qi An Xin)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "APT28",
+  "recent_add": "2026-08: Qi An Xin's mid-2026 report says that, following a UK intelligence disclosure in early 2026, it found signs of APT28 DNS hijacking inside China via free Vmess proxies shared by Russian-speaking V2ray users, whose DNS requests were forwarded to APT28-controlled resolvers; the purpose is unknown. It ranks APT-Q-76 fourth by alert volume in China for H1 2026.",
+  "add_aliases": "APT-C-20 (360), APT-Q-76 (Qi An Xin)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf",
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf"
+  ]
+ },
+ {
+  "common_name": "APT29",
+  "recent_add": "2026-08: Qi An Xin's mid-2026 report gives APT-Q-77 as its number for APT29. In 2023 Qi An Xin used APT-Q-77 for a then-unnamed cluster (active since 2022-07) that phished Chinese organisations during national cyber-exercises, impersonated Qi An Xin itself, used MicroBackdoor, Cobalt Strike, a Rust trojan and Chisel, and targeted chip makers and China's overseas energy projects; if the numbering is consistent, Qi An Xin is attributing that China-targeting activity to APT29, but it has not said so explicitly.",
+  "add_aliases": "APT-C-25 (360), APT-Q-77 (Qi An Xin, per its 2026 mid-year report)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf",
+   "https://www.secrss.com/articles/58815",
+   "https://ti.qianxin.com/uploads/2024/02/02/dcc93e586f9028c68e7ab34c3326ff31.pdf",
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf"
+  ]
+ },
+ {
+  "common_name": "Turla",
+  "recent_add": "2026-08: Qi An Xin's mid-2026 report ranks APT-Q-78 (its number for Turla) third by alert volume among groups attacking China in H1 2026 (government, defence). Its 2023 annual report described APT-Q-78 as interested in China's land, natural-resource and geological data, entering through web zero-days and N-days (sqlmap over SoftEther VPN) and using cloud-drive API trojans, WordPress relays and VMProtect-packed second stages. This is a single-vendor claim of Turla activity against China.",
+  "add_aliases": "APT-C-29 (360), APT-Q-78 (Qi An Xin)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf",
+   "https://ti.qianxin.com/uploads/2024/02/02/dcc93e586f9028c68e7ab34c3326ff31.pdf",
+   "https://www.secrss.com/specials/2a9cd5c350ecc6ab",
+   "https://pub1-bjyt.s3.360.cn/bcms/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E7%90%83APT%E5%A8%81%E8%83%81%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf"
+  ]
+ },
+ {
+  "common_name": "Sandworm",
+  "recent_add": "2026-08-08: per a Chinese-language summary of a CERT-UA alert, UAC-0002 (a sub-cluster of UAC-0145, i.e. Sandworm) posted fake system-administrator jobs on the Ukrainian site robota.ua under the name ATLAS Business Group and ran full mock interviews over Telegram to compromise IT staff.",
+  "add_aliases": "APT-C-13 (360), APT-Q-79 (Qi An Xin)",
+  "links": [
+   "https://www.secrss.com/articles/93070",
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "Gamaredon",
+  "add_aliases": "APT-C-53 (360), APT-Q-82 (Qi An Xin)",
+  "links": [
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "Cloud Atlas",
+  "add_aliases": "APT-Q-81 (Qi An Xin)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "MuddyWater",
+  "add_aliases": "APT-Q-54 (Qi An Xin)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "OilRig (APT34)",
+  "add_aliases": "APT-C-49 (360), APT-Q-57 (Qi An Xin 2026 mid-year report; a 2021 Qi An Xin article used APT-Q-53)",
+  "links": [
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf",
+   "https://www.secrss.com/specials/2a9cd5c350ecc6ab"
+  ]
+ },
+ {
+  "common_name": "Charming Kitten (APT35)",
+  "add_aliases": "APT-C-51 (360), APT-Q-55 (Qi An Xin)",
+  "links": [
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "Arid Viper",
+  "add_aliases": "双尾蝎 (Chinese name), APT-Q-63 (Qi An Xin)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf",
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf"
+  ]
+ },
+ {
+  "common_name": "Blind Eagle",
+  "add_aliases": "盲眼鹰 (Chinese name)",
+  "links": [
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "Transparent Tribe",
+  "add_aliases": "透明部落 (Chinese name)",
+  "links": [
+   "https://cdn.isc.360.com/isc-cxo/2023APT_report.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "APT41",
+  "add_aliases": "APT-Q-29 (Qi An Xin number for Winnti)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2024/02/02/dcc93e586f9028c68e7ab34c3326ff31.pdf",
+   "https://ti.qianxin.com/uploads/2026/11/04/fefaec38142b03406fe3def64ea5af7a.pdf"
+  ]
+ },
+ {
+  "common_name": "Caracal Kitten",
+  "add_aliases": "沙猁猫 (Qi An Xin name)",
+  "links": [
+   "https://ti.qianxin.com/uploads/2024/02/02/dcc93e586f9028c68e7ab34c3326ff31.pdf"
+  ]
+ },
+ {
+  "common_name": "Prince of Persia (Infy)",
+  "add_aliases": "APT-C-07 (360), 美人鱼 (Chinese name, 'Mermaid')",
+  "links": [
+   "https://ti.qianxin.com/blog/"
+  ]
+ },
+ {
+  "common_name": "APT-C-12 (Sapphire Mushroom)",
+  "recent_add": "2021-10 to 2022 (360 annual report for 2022): after about a year of dormancy the group resumed attacks on Chinese telecom and defence units in October 2021 by taking over a Chinese vendor's VPN servers to push components of its Winsta_Dropper family, a method 360 compares to DarkHotel's 2020 VPN exploitation; affected users were still seen in 2022. 360 files the group under 'East Asia - other' without naming a country.",
+  "add_aliases": "蓝宝菇 (Chinese name)",
+  "links": [
+   "https://cdn.isc.360.com/iscvideo-bucket/360_APT_Annual_Research_Report_2022.pdf",
+   "https://ti.qianxin.com/blog/"
+  ]
+ },
+ {
+  "common_name": "APT-C-27",
+  "add_aliases": "黄金鼠 (Chinese name)",
+  "links": [
+   "https://ti.qianxin.com/blog/"
+  ]
+ },
+ {
+  "common_name": "Molerats",
+  "add_aliases": "月光鼠 (Qi An Xin name)",
+  "links": [
+   "https://ti.qianxin.com/blog/"
+  ]
+ },
+ {
+  "common_name": "Vermin",
+  "recent_add": "2024 (360 annual report, published 2025-02): 360, which tracks the group as APT-C-46 (Luhansk), reported 2024 attacks on Ukrainian government and military bodies using prisoner-of-war themed emails with CHM files that run obfuscated PowerShell to install SPECTR and FIRMACHAGENT.",
+  "add_aliases": "APT-C-46 (360, 'Luhansk')",
+  "links": [
+   "https://pub1-bjyt.s3.360.cn/bcms/2024%E5%B9%B4%E5%85%A8%E7%90%83%E9%AB%98%E7%BA%A7%E6%8C%81%E7%BB%AD%E6%80%A7%E5%A8%81%E8%83%81%EF%BC%88APT%EF%BC%89%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A.pdf"
+  ]
+ }
+]

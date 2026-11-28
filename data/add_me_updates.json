@@ -1,0 +1,94 @@
+[
+ {
+  "common_name": "Predatory Sparrow (Gonjeshke Darande)",
+  "add_aliases": "گنجشک درنده, הדרור הטורף, العصفور المفترس",
+  "set": {
+   "confidence": "Confirmed",
+   "sponsor": "Israel and the United States, per Iran's Passive Defense Organization (head Gholamreza Jalali, on 'intelligence analyses', for the October 2021 fuel attack); US officials told the New York Times it was Israeli; Israel has not confirmed any tie"
+  },
+  "recent_add": "Iranian official position (symmetric-confidence rule): four days after the 2021-10-26 fuel-payment attack, Passive Defense Organization head Gholamreza Jalali said intelligence analyses showed it was carried out by the United States, Israel and 'another foreign country', and in November 2023 he again pointed to Israel (Radio Farda); in December 2023 he said the fuel-attack malware was an APT-class tool still under analysis, and the National Cyberspace Center blamed 'foreign enemies' for the 2022 steel-plant attack without naming a country. Hebrew press (Anashim uMachshevim) notes opinion is divided on whether the group is Israeli. 2025-06-24: Telegram blocked the group's channel after the Nobitex hack. 2026-06-23: card and transfer systems at Bank Melli, Saderat, Tejarat and others were disrupted; the central-bank-affiliated Informatics Services Corporation called it a cyberattack, First Vice-President Aref said it could not be pinned on an enemy and blamed weak security; no claim by this group was found, so last_seen stays 2025.",
+  "links": [
+   "https://www.radiofarda.com/a/iran-cyber-attack-ai/32681688.html",
+   "https://www.zoomit.ir/tech-iran/413712-cyber-attack-to-gas-stations/",
+   "https://parsi.euronews.com/2025/06/22/who-is-gonjeshke-darande-group-behind-the-cyber-attack-in-iran",
+   "https://www.iranintl.com/202506172934"
+  ]
+ },
+ {
+  "common_name": "Void Manticore (Handala)",
+  "add_aliases": "חנדלה, حنظله, Banished Kitten front company Parsian Afzar Rayan Borna (per Iran International / Nariman Gharib)",
+  "recent_add": "2025-01-25: researcher Nariman Gharib, citing Iran International, named Tehran firm Parsian Afzar Rayan Borna as the cover company for Banished Kitten under the MOIS Internal Security Deputy. 2025-07: Handala claimed a breach of Iran International and leaked staff identities. 2025-08-13: Iran International said Handala is run by Banished Kitten under MOIS internal-security deputy Seyed Yahya Hosseini Panjaki (already US-sanctioned) and named an alleged channel administrator and his MOIS handler (unverified outside that outlet). 2025-11-29: leaked personal details of Unit 8200 soldiers. 2025-12-03: Gharib showed that a 15 November 2025 'Israeli airport security' claim actually pictured Bangkok's Suvarnabhumi airport. 2026-01: leaked photos from former minister Ayelet Shaked's phone. 2026-02: claimed data on 10,000 Clalit health-fund patients. 2026-03: offered a USD 250,000 bounty on two critics, defaced the Academy of the Hebrew Language site, leaked about 300 emails from FBI Director Kash Patel's personal account (27 March); the US offered up to USD 10 million for information on members. 2026-04: claimed access to the phone of former IDF chief Herzi Halevi (Ynet) and to Israeli defence contractor PSK Wind Technologies.",
+  "links": [
+   "https://blog.narimangharib.com/posts/2025%2F08%2F1755123023755",
+   "https://blog.narimangharib.com/posts/2025%2F01%2F1737809674529",
+   "https://blog.narimangharib.com/posts/2025%2F12%2F1764764643623",
+   "https://he.wikipedia.org/wiki/חנדלה_(קבוצת_האקרים)"
+  ]
+ },
+ {
+  "common_name": "Agrius",
+  "add_aliases": "בלאק שאדו, سایه سیاه, Deadwood, DEV-0022, Jahatpardaz (front company named by Persian diaspora reporting)",
+  "recent_add": "2024 (Cybertech Tel Aviv): Israel National Cyber Directorate head Gaby Portnoy publicly said Black Shadow works for Iran's Intelligence Ministry out of a Tehran front company founded in 2013 that poses as an IT support and software firm, uses the names Agrius and Malek Team, and cooperates with Hezbollah's Lebanese Cedar; he cited CyberServe, the Atraf dating site, two attacks on Ziv hospital (the second blocked) and an attack on the Justice Ministry; Iran International published the office location and staff names. 2024-11-22: researcher Nariman Gharib named the firm as Jahatpardaz and published six further alleged members, reporting repeated office moves after each exposure.",
+  "links": [
+   "https://www.ynetnews.com/business/article/sjfovcfec",
+   "https://blog.narimangharib.com/posts/2024%2F11%2F1732317343135"
+  ]
+ },
+ {
+  "common_name": "Charming Kitten (APT35)",
+  "add_aliases": "Department 40 (اداره ۴۰, IRGC-IO Unit 1500, per leak reporting), Fresh Feline, بچه گربه جذاب",
+  "recent_add": "2025-09-30 to 2025-12: the 'KittenBusters' (گربه‌شکن‌ها) GitHub leak, analysed in Persian by Nariman Gharib, describes the group as Department 40 of IRGC Intelligence Organization Unit 1500, led by Abbas Rahravi (alias Abbas Hosseini), with 60+ staff in five centres, sub-teams (Aghigh women's unit, Pelak 1, a Karaj intrusion team, a Marzdaran team for Gulf neighbours, a phishing team) and three named front companies; contents include ProxyShell target lists for Turkey, Saudi Arabia, Kuwait, South Korea, Lebanon and Iran, monthly performance reports, payslips, a document said to be stolen from the IAEA, the 'Kashef' surveillance platform and claimed access to police, airline and telecom systems in the UAE, Jordan, Egypt and Afghanistan. The leak also alleges support for assassination plotting. Leaker unknown; documents not independently authenticated here.",
+  "links": [
+   "https://blog.narimangharib.com/posts/2025%2F11%2F1763938840948",
+   "https://blog.narimangharib.com/posts/2025%2F09%2F1759266283738"
+  ]
+ },
+ {
+  "common_name": "Chafer (APT39)",
+  "add_aliases": "Amnban Sharif Advanced Technologies (alleged contractor, per leak reporting)",
+  "recent_add": "2025-07-19: Persian-language researcher Nariman Gharib published 'Amnban files', gigabytes of leaked internal data from Tehran firm Amnban (Sharif Advanced Technologies) showing reconnaissance and attack planning against some 20 airlines (including Turkish Airlines, Emirates, Qatar Airways, Etihad, flydubai, Royal Jordanian, Wizz Air) and logistics firms (FedEx, DHL, USPS, Aramex), plus social-engineering of crypto-exchange staff; he ties the company and its CEO to APT39 and the MOIS. Single-source claim, not confirmed by a government or vendor.",
+  "links": [
+   "https://blog.narimangharib.com/posts/2025%2F07%2F1752917718209"
+  ]
+ },
+ {
+  "common_name": "APT15",
+  "recent_add": "2025-03-16: Iran's AFTA Strategic Management Center (presidency-affiliated) announced it had identified APT15 (it listed the aliases Vixen Panda, Backdoor Diplomacy and Nickel) inside important Iranian organisations with access to sensitive information, and said it had cut the group's access to critical infrastructure; AFTA did not name a sponsoring state (Radio Farda notes others tie the group to China).",
+  "links": [
+   "https://www.radiofarda.com/a/hackers-infiltrating-iran-s-infrastructure/33349692.html"
+  ]
+ },
+ {
+  "common_name": "Cyber Toufan",
+  "recent_add": "Background from Hebrew sources: the November 2023 Signature-IT breach wiped more than 1,000 servers, took the Israel State Archives' online catalogue offline for about six months and leaked personal data of roughly 13,000 archive users; Haaretz and Maariv linked the group to Iran, and the Knesset Science and Technology Committee discussed the incident on 2024-03-11.",
+  "links": [
+   "https://he.wikipedia.org/wiki/מתקפת_הסייבר_על_ארכיון_המדינה",
+   "https://main.knesset.gov.il/activity/committees/science/news/pages/11324.aspx",
+   "https://www.maariv.co.il/news/israel/Article-1058182"
+  ]
+ },
+ {
+  "common_name": "WeRedEvils",
+  "recent_add": "Dispute noted in Hebrew press: Mako (2023-11-08) reported commentators doubting the group is Israeli at all and suggesting Iranian operators, citing Persian-style phrasing and awkward Hebrew; Trustwave describes it as Israeli. Hebrew sources list further unverified 2023 claims (Imam Hossein hospital ransom demand, Iranian judiciary and oil-sector leaks) and a January 2024 claim against the Lebanese Forces party website.",
+  "links": [
+   "https://he.wikipedia.org/wiki/Red_Evils",
+   "https://www.mako.co.il/news-money/tech12/Article-848b4804adaab81027.htm"
+  ]
+ },
+ {
+  "common_name": "APT28",
+  "recent_add": "2026-01-12 (reported): Recorded Future described APT28 credential-harvesting campaigns from February to September 2025 against staff of a Turkish energy and nuclear research agency, a European think tank and organisations in Central Asia.",
+  "links": [
+   "https://securityaffairs.com/186801/apt/credential-harvesting-attacks-by-apt28-hit-turkish-european-and-central-asian-organizations.html"
+  ]
+ },
+ {
+  "common_name": "Cyber Islamic Resistance (Electronic Operations Room)",
+  "add_aliases": "المقاومة السيبرانية الإسلامية",
+  "recent_add": "2026-02-28/03-01: CloudSEK's Arabic-language report listed DieNet (شبكة دينت) claiming DDoS on government portals, telecoms, airports and banks in Bahrain, Qatar, the UAE, Kuwait and Saudi Arabia in the first two days of the war; the UAE had said on 22-23 February that it foiled AI-enabled attacks on government, financial and vital sectors (attribution unconfirmed). 2026-04: UAE cybersecurity chief Mohamed Al Kuwaiti said attacks on UAE infrastructure rose from 200,000 to 600,000 since the war began (unit not stated in the report), shifting from DDoS to breaches, wipers and ransomware; UAE firm Cypherleak called the Iran-aligned groups independent actors rather than part of the state.",
+  "links": [
+   "https://www.cloudsek.com/ar/blog/middle-east-escalation-israel-iran-us-cyber-war-2026",
+   "https://www.thenationalnews.com/future/technology/2026/04/10/iranian-cyber-attacks-move-from-disruptive-to-complex-threats-in-gulf"
+  ]
+ }
+]

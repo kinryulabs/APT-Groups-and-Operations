@@ -1,0 +1,164 @@
+[
+ {
+  "common_name": "Prinz Eugen",
+  "field": "summary",
+  "old_text": "with at least five known victims",
+  "new_text": "with two victims tied to the encryptor",
+  "reason": "ThreatDown's impact table lists five victims, but only two (Standard Bank/Liberty and Transitions Pro Centre Val de Loire) are Prinz Eugen attacks; the other three were earlier data sales by the same actor.",
+  "certainty": "certain",
+  "source_url": "https://www.threatdown.com/blog/prinz-eugen-ransomware-a-deep-dive-into-a-new-go-based-encryptor/"
+ },
+ {
+  "common_name": "Prinz Eugen",
+  "field": "recent",
+  "old_text": "2026-06-20: ThreatDown",
+  "new_text": "2026-06-17: ThreatDown",
+  "reason": "The ThreatDown analysis is dated 17 June 2026, not 20 June.",
+  "certainty": "certain",
+  "source_url": "https://www.threatdown.com/blog/prinz-eugen-ransomware-a-deep-dive-into-a-new-go-based-encryptor/"
+ },
+ {
+  "common_name": "N0n",
+  "field": "summary",
+  "old_text": "exposed in late October",
+  "new_text": "exposed in late September",
+  "reason": "SOCRadar documented the exposed file server in snapshots on 25-26 September 2026 (The Register); Bitdefender says it was exposed a few weeks after the mid-September launch, not in late October.",
+  "certainty": "certain",
+  "source_url": "https://www.theregister.com/security/2026/10/30/crim-spent-7k-on-ai-services-in-extortion-attacks-then-left-evidence-for-all-to-see/5306754"
+ },
+ {
+  "common_name": "INC Ransom",
+  "field": "recent",
+  "old_text": "2026-11-17: Kazakh national",
+  "new_text": "2026-11-16: Kazakh national",
+  "reason": "The DoJ release on Khlynovskiy's extradition is dated 16 November 2026, when he made his first court appearance; 17 November is the press-coverage date.",
+  "certainty": "likely",
+  "source_url": "https://www.justice.gov/opa/pr/alleged-member-8-digits-team-ransomware-group-extradited-italy-role-major-data-extortion"
+ },
+ {
+  "common_name": "Lynx / Sinobi",
+  "field": "recent",
+  "old_text": "2026-11-17: an alleged INC/Lynx affiliate",
+  "new_text": "2026-11-16: an alleged INC/Lynx affiliate",
+  "reason": "The DoJ release on the extradition of Roman Khlynovskiy (8-Digits Team) is dated 16 November 2026.",
+  "certainty": "likely",
+  "source_url": "https://www.justice.gov/opa/pr/alleged-member-8-digits-team-ransomware-group-extradited-italy-role-major-data-extortion"
+ },
+ {
+  "common_name": "Royal / BlackSuit / Chaos",
+  "field": "recent",
+  "old_text": "2026-07-14: US charges against the operators of Media Land / ML.Cloud named BlackSuit among the ransomware operations the bulletproof host served.",
+  "new_text": "2026-07-14: US charges against the operators of Media Land / ML.Cloud, the bulletproof host whose November 2025 sanctions cited service to BlackSuit.",
+  "reason": "The cited coverage says the indictment is not tied to specific ransomware groups; BlackSuit (with LockBit and Play) was named in the November 2025 US/UK/Australia sanctions on Media Land, not in the July 2026 charges.",
+  "certainty": "likely",
+  "source_url": "https://www.bleepingcomputer.com/news/security/us-charges-alleged-russian-bulletproof-hosting-service-operators/"
+ },
+ {
+  "common_name": "Storm-2603",
+  "field": "operations",
+  "old_text": "Warlock attacks on water and telecom operators via newer SharePoint flaws (2026-07)",
+  "new_text": "Warlock attacks on a water utility, a telecom provider, a regional government body and a university (reported 2026-10)",
+  "reason": "Symantec's report is dated 1 October 2026 and does not say these attacks used the newer SharePoint flaws; July 2026 is only the date of a CISA advisory on those flaws.",
+  "certainty": "likely",
+  "source_url": "https://www.security.com/threat-intelligence/warlock-ransomware-critical-infrastructure"
+ },
+ {
+  "common_name": "Storm-0539",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "The row's own operations cite the 2024 FBI private industry notification on Storm-0539 as a Morocco-based actor. A government attribution counts as Confirmed under the owner's rule.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "CyberVolk",
+  "field": "summary",
+  "old_text": "Placed under India only because SentinelOne and others assess the operators as India-based; the alignment is with Russian interests, and the caller may prefer to keep it with borderless hacktivists. ",
+  "new_text": "",
+  "reason": "Internal contradiction: the summary says the row is placed under India, but the row is filed as Unattributed, and the next sentence says the same thing correctly. This leftover drafting sentence should go.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "OVERLORD SPIDER",
+  "field": "summary",
+  "old_text": "sentenced to five years in 2020",
+  "new_text": "sentenced to five years in 2021",
+  "reason": "Nathan Wyatt was extradited to the US in December 2019 and sentenced to five years in September 2021, not 2020.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "TA551",
+  "field": "other_names",
+  "old_text": ", DEV-0365 (as listed in the original sheet)",
+  "new_text": "",
+  "reason": "DEV-0365 is Microsoft's legacy name for the Cobalt Strike infrastructure cluster linked to the 2021 MSHTML (CVE-2021-40444) attacks, not TA551/Shathak. MITRE G0127 aliases are TA551, GOLD CABIN and Shathak only.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "AgainstTheWest",
+  "field": "other_names",
+  "old_text": ", Aggressive Griffin",
+  "new_text": "",
+  "reason": "Malpedia's BlueHornet entry lists only APT49 and AgainstTheWest. 'Aggressive Griffin' does not appear there or in the row's sources and looks made up.",
+  "certainty": "unsure",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/bluehornet"
+ },
+ {
+  "common_name": "TA505",
+  "field": "crowdstrike",
+  "old_text": "",
+  "new_text": "MONTY SPIDER",
+  "reason": "Microsoft's naming table maps Spandex Tempest / TA505 to MONTY SPIDER. GRACEFUL SPIDER is also the CrowdStrike name in the Cl0p row, so both rows carry the same name. Which name CrowdStrike uses for TA505 itself needs checking against CrowdStrike.",
+  "certainty": "unsure",
+  "source_url": "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+ },
+ {
+  "common_name": "Storm-1152",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The attribution (three Vietnam-based individuals) comes from Microsoft alone, through a civil action. One vendor is Low under the owner's rule, not High.",
+  "certainty": "likely",
+  "source_url": "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+ },
+ {
+  "common_name": "Prilex",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The row's only source is Kaspersky. Single-vendor attribution is Low under the owner's rule, not High.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "XCPE botnet (Videostrong)",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "'High confidence' is Google's own wording; Google is the only attributing vendor. Japan's NPA joined the takedown, but the post does not show a government attribution. Single vendor would be Low; owner should decide whether the NPA role counts.",
+  "certainty": "unsure",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet"
+ },
+ {
+  "common_name": "APT Iran",
+  "field": "summary",
+  "old_text": "",
+  "new_text": "DELETE-CANDIDATE: CISA advisory AA26-097A lists 'APT Iran' as an alias of CyberAv3ngers (affiliated with IRGC Cyber Electronic Command), which has its own Iran row that already carries this alias. Keeping a separate Hacktivist row with no sponsor contradicts the government source. Merge into CyberAv3ngers unless the owner prefers the Securonix view.",
+  "reason": "Possible duplicate: CISA AA26-097A gives APT Iran as a CyberAv3ngers alias, and the CyberAv3ngers row already lists it.",
+  "certainty": "unsure",
+  "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a"
+ },
+ {
+  "common_name": "AuditTeam",
+  "field": "recent",
+  "old_text": "2026-11-17: Kaspersky",
+  "new_text": "2026-11-18: Kaspersky",
+  "reason": "The Securelist article 'The forced audit' is dated 18 November 2026.",
+  "certainty": "likely",
+  "source_url": "https://securelist.com/auditteam-opsagent-forced-audit/122031/"
+ }
+]

@@ -1,0 +1,868 @@
+[
+ {
+  "source": "MISP",
+  "name": "APT.3102",
+  "synonyms": [],
+  "country": "China",
+  "description": "",
+  "refs": [
+   "http://researchcenter.paloaltonetworks.com/2015/09/chinese-actors-use-3102-malware-in-attacks-on-us-government-and-eu-media/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "BRONZE EDGEWOOD",
+  "synonyms": [
+   "Red Hariasa"
+  ],
+  "country": "China",
+  "description": "In early 2021 CTU researchers observed BRONZE EDGEWOOD exploiting the Microsoft Exchange Server of an organization in Southeast Asia. The threat group deployed a China Chopper webshell and ran the Nishang Invoke-PowerShellTcp.ps1 script to connect back to C2 infrastructure. The threat group is publicly linked to malware families Chinoxy, PCShare and FunnyDream. CTU researchers have discovered that BRONZE EDGEWOOD also leverages Cobalt Strike in its intrusion activity. BRONZE EDGEWOOD has been active since at least 2018 and targets government and private enterprises across Southeast Asia. CTU researchers assess with moderate confidence that BRONZE EDGEWOOD operates on behalf the Chinese government and has a remit that covers political espionage.",
+  "refs": [
+   "https://www.pwc.co.uk/cyber-security/pdf/pwc-cyber-threats-2020-a-year-in-retrospect.pdf",
+   "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf"
+  ],
+  "state_sponsor": "",
+  "victims": [
+   "Kyrgyzstan",
+   "Malaysia",
+   "Vietnam"
+  ],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "BRONZE SPRING",
+  "synonyms": [
+   "UNC302"
+  ],
+  "country": "China",
+  "description": "BRONZE SPRING is a threat group that CTU researchers assess with high confidence operates on behalf of China in the theft of intellectual property from defense, engineering, pharmaceutical and technology companies. The threat group typically uses scan-and-exploit for initial access, deploys the China Chopper webshell for remote execution and persistence, and creates RAR archives with a '.jpg' file extension for data exfiltration. In July 2020 the U.S. Department of Justice indicted two Chinese hackers CTU researchers assess are members of the BRONZE SPRING threat group. The Department of Justice allege these hackers were responsible for compromising networks of hundreds of organisations and individuals in the U.S. and abroad since 2009, and that exfiltrated data would be passed to the Chinese Ministry of State Security or sold for financial gain.",
+  "refs": [
+   "https://www.justice.gov/opa/pr/two-chinese-hackers-working-ministry-state-security-charged-global-computer-intrusion",
+   "https://www.justice.gov/opa/press-release/file/1295981/download",
+   "https://www.justice.gov/opa/press-release/file/1295986/download",
+   "https://intrusiontruth.wordpress.com/2021/05/06/an-apt-with-no-name",
+   "https://twitter.com/MrDanPerez/status/1390285821786394624"
+  ],
+  "state_sponsor": "",
+  "victims": [
+   "United States",
+   "Australia",
+   "Belgium",
+   "Germany",
+   "Japan",
+   "Lithuania",
+   "Netherlands",
+   "Spain",
+   "South Korea",
+   "Sweden",
+   "United Kingdom"
+  ],
+  "target_category": [
+   "Information technology",
+   "Medical",
+   "Civil engineering",
+   "Business",
+   "Education",
+   "Gaming",
+   "Energy",
+   "Pharmaceuticals",
+   "Defense industrial base"
+  ],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Budminer",
+  "synonyms": [
+   "Budminer cyberespionage group"
+  ],
+  "country": "China",
+  "description": "Based on the evidence we have presented Symantec attributed the activity involving theDripion malware to the Budminer advanced threat group. While we have not seen newcampaigns using Taidoor malware since 2014, we believe the Budminer group has changedtactics to avoid detection after being outed publicly in security white papers and blogs over thepast few years.",
+  "refs": [
+   "https://www.symantec.com/connect/blogs/taiwan-targeted-new-cyberespionage-back-door-trojan",
+   "https://app.box.com/s/xqh458fe1url7mgl072hhd0yxqw3x0jm",
+   "https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/389371/1/Cyber-Reports-2020-01-A-one-sided-Affair.pdf"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "CardinalLizard",
+  "synonyms": [],
+  "country": "China",
+  "description": "CardinalLizard, a cyber threat actor linked to China, has targeted entities in Asia since 2018. Their methods include spear-phishing, custom malware with anti-detection features, and potentially shared infrastructure with other actors.",
+  "refs": [
+   "https://securelist.com/apt-review-of-the-year/89117/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "CL-UNK-1068",
+  "synonyms": [],
+  "country": "China",
+  "description": "CL-UNK-1068 is a Chinese threat actor that has targeted critical infrastructure in Asia, primarily focusing on cyberespionage. They utilize cross-platform tools, including the Xnote Linux backdoor and the GodZilla web shell, to maintain a persistent presence and execute credential theft. Their TTPs involve DLL side-loading, the use of custom malware, and batch scripts to bypass security measures. The group has demonstrated a capability for data exfiltration from SQL servers and has employed tools like DumpIt and Volatility for memory analysis.",
+  "refs": [
+   "https://unit42.paloaltonetworks.com/cl-unk-1068-targets-critical-sectors/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Conference Crew",
+  "synonyms": [
+   "CONFERENCE CASTLE"
+  ],
+  "country": "China",
+  "description": "Conference Crew is a China-nexus threat cluster renamed CONFERENCE CASTLE under Google Threat Intelligence's updated naming system.",
+  "refs": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Dalbit",
+  "synonyms": [],
+  "country": "China",
+  "description": "The group usually targets vulnerable servers to breach information including internal data from companies or encrypts files and demands money. Their targets of attack are usually Windows servers that are poorly managed or are not patched to the latest version. Besides these, there are also attack cases that targeted email servers or MS-SQL database servers.",
+  "refs": [
+   "https://asec.ahnlab.com/en/56941/",
+   "https://asec.ahnlab.com/en/56236/",
+   "https://asec.ahnlab.com/en/47455/",
+   "https://blog.sekoia.io/my-teas-not-cold-an-overview-of-china-cyber-threat/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "DEV-0147",
+  "synonyms": [],
+  "country": "China",
+  "description": "DEV-0147 is a China-based cyber espionage actor was observed compromising diplomatic targets in South America, a notable expansion of the group's data exfiltration operations that traditionally targeted gov't agencies and think tanks in Asia and Europe. DEV-0147 is known to use tools like ShadowPad, a remote access trojan associated with other China-based actors, to maintain persistent access, and QuasarLoader, a webpack loader, to deploy additional malware. DEV-0147's attacks in South America included post-exploitation activity involving the abuse of on-premises identity infrastructure for recon and lateral movement, and the use of Cobalt Strike for command and control and data exfiltration.",
+  "refs": [
+   "https://twitter.com/MsftSecIntel/status/1625181255754039318"
+  ],
+  "state_sponsor": "",
+  "victims": [
+   "South America",
+   "Asia",
+   "European Union"
+  ],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "DriftingCloud",
+  "synonyms": [],
+  "country": "China",
+  "description": "DriftingCloud is a persistent threat actor known for targeting various industries and locations. They are skilled at developing or acquiring zero-day exploits to gain unauthorized access to target networks. Compromising gateway devices is a common tactic used by DriftingCloud, making network monitoring solutions crucial for detecting their attacks.",
+  "refs": [
+   "https://socradar.io/driftingcloud-apt-group-exploits-zero-day-in-sophos-firewall/",
+   "https://www.volexity.com/blog/2022/06/15/driftingcloud-zero-day-sophos-firewall-exploitation-and-an-insidious-breach/",
+   "https://www.trendmicro.com/en_us/research/23/g/supply-chain-attack-targeting-pakistani-government-delivers-shad.html"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Earth Baxia",
+  "synonyms": [],
+  "country": "China",
+  "description": "Earth Baxia is a threat actor opearting out of China, targeting government organizations in Taiwan and potentially across the APAC region, using spear-phishing emails and exploiting the GeoServer vulnerability CVE-2024-36401 for remote code execution, deploying customized Cobalt Strike components with altered signatures, leveraging GrimResource and AppDomainManager injection techniques to deliver additional payloads, and utilizing a new backdoor named EAGLEDOOR for multi-protocol communication and payload delivery.",
+  "refs": [
+   "https://www.tgsoft.it/news/news_archivio.asp?id=1568",
+   "https://jp.security.ntt/tech_blog/appdomainmanager-injection",
+   "https://www.trendmicro.com/en_us/research/24/i/earth-baxia-spear-phishing-and-geoserver-exploit.html",
+   "https://www.trendmicro.com/content/dam/trendmicro/global/en/research/24/i/earth-baxia-uses-spear-phishing-and-geoserver-exploit-to-target-apac/IOCs%20-%20Earth%20Baxia%20Uses%20Spear-Phishing%20and%20GeoServer%20Exploit%20to%20Target%20APAC.txt"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Earth Naga",
+  "synonyms": [],
+  "country": "China",
+  "description": "Earth Naga is an APT group that has persistently targeted high-value organizations, including government agencies, telecommunications, and military-related manufacturers, primarily in Taiwan and the broader APAC region. They have been linked to the use of Draculoader and ShadowPad C&C infrastructure, demonstrating sophisticated TTPs such as establishing SSH connections through compromised mail servers. Earth Naga has collaborated with Earth Estries, sharing access to facilitate continued exploitation, complicating detection and attribution efforts. Their operations reflect a growing interest in global intelligence collection, extending to NATO member countries and Latin America.",
+  "refs": [
+   "https://www.trendmicro.com/en_us/research/25/j/premier-pass-as-a-service.html"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Earth Wendigo",
+  "synonyms": [],
+  "country": "China",
+  "description": "Earth Wendigo is a threat actor from China that has been targeting several organizations — including government organizations, research institutions, and universities in Taiwan — since May 2019, aiming to exfiltrate emails from targeted organizations via the injection of JavaScript backdoors to a webmail system that is widely used in Taiwan. The threat actor also sent spear-phishing emails embedded with malicious links to multiple individuals, including politicians and activists, who support movements in Tibet, the Uyghur region, or Hong Kong.",
+  "refs": [
+   "https://www.trendmicro.com/en_us/research/21/a/earth-wendigo-injects-javascript-backdoor-to-service-worker-for-.html"
+  ],
+  "state_sponsor": "",
+  "victims": [
+   "Hong Kong",
+   "Taiwan"
+  ],
+  "target_category": [
+   "Government",
+   "Education"
+  ],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Hellsing",
+  "synonyms": [],
+  "country": "China",
+  "description": "This threat actor uses spear-phishing techniques to compromise diplomatic targets in Southeast Asia, India, and the United States. It also seems to have targeted the APT 30. Possibly uses the same infrastructure as Mirage",
+  "refs": [
+   "https://www.cfr.org/interactive/cyber-operations/hellsing",
+   "https://securelist.com/the-chronicles-of-the-hellsing-apt-the-empire-strikes-back/69567/"
+  ],
+  "state_sponsor": "China",
+  "victims": [
+   "Malaysia",
+   "Indonesia",
+   "Philippines",
+   "United States",
+   "India"
+  ],
+  "target_category": [
+   "Government"
+  ],
+  "incident_type": "Espionage"
+ },
+ {
+  "source": "MISP",
+  "name": "HenBox",
+  "synonyms": [],
+  "country": "China",
+  "description": "This threat actor targets Uighurs—a minority ethnic group located primarily in northwestern China—and devices from Chinese mobile phone manufacturer Xiaomi, for espionage purposes.",
+  "refs": [
+   "https://www.cfr.org/interactive/cyber-operations/henbox"
+  ],
+  "state_sponsor": "China",
+  "victims": [
+   "Uighurs"
+  ],
+  "target_category": [
+   "Civil society"
+  ],
+  "incident_type": "Espionage"
+ },
+ {
+  "source": "MISP",
+  "name": "HummingBad",
+  "synonyms": [],
+  "country": "China",
+  "description": "This group created a malware that takes over Android devices and generates $300,000 per month in fraudulent ad revenue. The group effectively controls an arsenal of over 85 million mobile devices around the world. With the potential to sell access to these devices to the highest bidder",
+  "refs": [
+   "http://blog.checkpoint.com/wp-content/uploads/2016/07/HummingBad-Research-report_FINAL-62916.pdf"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "IcePeony",
+  "synonyms": [],
+  "country": "China",
+  "description": "IcePeony is a China-nexus APT group that has been active since at least 2023, targeting government agencies, academic institutions, and political organizations in countries such as India, Mauritius, and Vietnam. They primarily employ SQL injection techniques to exploit vulnerabilities in publicly accessible web servers, subsequently installing web shells or executing malware like IceCache to facilitate credential theft. IcePeony operates under harsh work conditions, potentially adhering to the 996 working hour system, and shows a particular interest in the governments of Indian Ocean countries. Their activities suggest alignment with China's national interests, possibly related to maritime strategy.",
+  "refs": [
+   "https://nao-sec.org/2024/10/IcePeony-with-the-996-work-culture.html"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Knaithe",
+  "synonyms": [
+   "KnYuan"
+  ],
+  "country": "China",
+  "description": "Knaithe is a Chinese-speaking operator assessed with moderate confidence to be operating from Zhuhai, China. The actor used Hermes Agent with DeepSeek, orchestrated via Telegram, for autonomous vulnerability scanning of Langflow and n8n instances. Separately, manual exploitation resulted in confirmed data exfiltration from three Citrix NetScaler targets and command execution on 11 Marimo Notebook endpoints.",
+  "refs": [
+   "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/",
+   "https://www.tenable.com/blog/the-agentic-ai-threat-cluster-seven-incidents-three-actors-and-what-they-mean"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Operation DRBControl",
+  "synonyms": [],
+  "country": "China",
+  "description": "Operation DRBControl is a cyberespionage campaign targeting gambling companies in Southeast Asia, first identified in 2019. The operation involves the use of HyperBro malware and SysUpdate variants, with evidence of customer database and source code exfiltration. The threat actor has employed domain spoofing for command and control and has shown a consistent interest in the gambling industry. Trend Micro's analysis linked multiple tools and malware families to this campaign, indicating a sophisticated and evolving threat landscape.",
+  "refs": [
+   "https://www.trendmicro.com/vinfo/us/security/news/cyber-attacks/operation-drbcontrol-uncovering-a-cyberespionage-campaign-targeting-gambling-companies-in-southeast-asia"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Operation Red Signature",
+  "synonyms": [],
+  "country": "China",
+  "description": "The threat actors compromised the update server of a remote support solutions provider to deliver a remote access tool called 9002 RAT to their targets of interest through the update process. They carried this out by first stealing the company’s certificate then using it to sign the malware. They also configured the update server to only deliver malicious files if the client is located in the range of IP addresses of their target organisations.",
+  "refs": [
+   "https://decoded.avast.io/threatintel/avast-finds-backdoor-on-us-government-commission-network/?utm_source=rss&utm_medium=rss&utm_campaign=avast-finds-backdoor-on-us-government-commission-network",
+   "https://www.trendmicro.com/en_my/research/18/h/supply-chain-attack-operation-red-signature-targets-south-korean-organizations.html"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Operation Shadow Force",
+  "synonyms": [
+   "TA-ShadowCricket",
+   "Larva-24013"
+  ],
+  "country": "China",
+  "description": "Operation Shadow Force is a group of malware that is representative of Shadow Force and Wgdrop from 2013 to 2020, and is a group activity that attacks Korean companies and organizations. The group's first confirmed attack was in March 2013, but considering the date of malware creation, it is likely to have been active before 2012. Since the malware used mainly by them is Shadow Force, it was named Operation Shadow Force, and it has not been confirmed whether the attacker is associated with a known group.",
+  "refs": [
+   "https://www.ahnlab.com/kr/site/securityinfo/secunews/secuNewsView.do?curPage=1&menu_dist=2&seq=29129",
+   "https://mobile.twitter.com/mstoned7/status/1247361687570673664",
+   "https://www.ahnlab.com/en/contents/content-center/35891",
+   "https://asec.ahnlab.com/en/52479/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "POISONUS PANDA",
+  "synonyms": [],
+  "country": "China",
+  "description": "",
+  "refs": [
+   "https://www.sans.org/cyber-security-summit/archives/file/summit-archive-1492182276.pdf"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Red Dev 17",
+  "synonyms": [],
+  "country": "China",
+  "description": "In 2021, PwC started tracking a series of intrusions under the moniker of Red Dev 17 that they assess were highly likely conducted by a China-based threat actor. Their analysis suggests Red Dev 17 has been active since at least 2017. Red Dev 17's observed targets are mainly in India, and include the Indian military, a multinational India-based technology company, and a state energy company. They assess that it is highly probable that the threat actor behind intrusions associated with Red Dev 17 is also responsible for the campaign known in open source as Operation NightScout. Red Dev 17 is a user of the 8.t document weaponisation framework (also known as RoyalRoad), and abuses benign utilities such as Logitech or Windows Defender binaries to sideload and execute Chinoxy or PoisonIvy variants on victim systems. They identified capability and infrastructure links between Red Dev 17 and the threat actor they call Red Hariasa (aka FunnyDream APT), as well as infrastructure overlaps with Red Wendigo (aka Icefog, RedFoxtrot), and with ShadowPad C2 servers. At this time, they do not have sufficient evidence to directly link Red Dev 17 to any of these threat actors. However, They assess with realistic probability that Red Dev 17 operates within a cluster of threat actors that share tools and infrastructure, as well as a strong targeting focus on Southeast Asia and Central Asia.",
+  "refs": [
+   "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf",
+   "https://www.welivesecurity.com/2021/02/01/operation-nightscout-supply-chain-attack-online-gaming-asia/"
+  ],
+  "state_sponsor": "",
+  "victims": [
+   "India"
+  ],
+  "target_category": [
+   "High-Tech",
+   "Military",
+   "Energy"
+  ],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "REF2924",
+  "synonyms": [],
+  "country": "China",
+  "description": "A group monitored as REF2924 by Elastic Security Labs is wielding novel data-stealing malware — an HTTP listener written in C# dubbed Naplistener by the researchers — in attacks against victims operating in southern and southeast Asia.According to a blog post by Elastic senior security research engineer Remco Sprooten, in that region of the world, network-based detection and prevention technologies are the de facto method for securing many environments.",
+  "refs": [
+   "https://www.elastic.co/security-labs/ref2924-howto-maintain-persistence-as-an-advanced-threat",
+   "https://www.elastic.co/security-labs/introducing-the-ref5961-intrusion-set"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Sandman APT",
+  "synonyms": [],
+  "country": "China",
+  "description": "First disclosed in 2023, the Sandman APT is likely associated with suspected China-based threat clusters known for using the KEYPLUG backdoor, specifically STORM-0866/Red Dev 40. Sandman is tracked as a distinct cluster, pending additional conclusive information. A notable characteristic is its use of the LuaDream backdoor. LuaDream is based on the Lua platform, a relatively rare occurrence in the cyberespionage domain, historically associated with APTs considered Western or Western-aligned.",
+  "refs": [],
+  "state_sponsor": "China",
+  "victims": [
+   "Middle East",
+   "Southeast Asian",
+   "France",
+   "Egypt",
+   "Sudan",
+   "South Sudan",
+   "Libya",
+   "Turkey",
+   "Saudi Arabia",
+   "Oman",
+   "Yemen",
+   "Sri Lanka",
+   "India",
+   "Pakistan",
+   "Iran",
+   "Afghanistan",
+   "Kuwait",
+   "Iraq",
+   "United Arab Emirates"
+  ],
+  "target_category": [
+   "Government",
+   "Telecommunications"
+  ],
+  "incident_type": "Espionage"
+ },
+ {
+  "source": "MISP",
+  "name": "Shadow-Earth-053",
+  "synonyms": [],
+  "country": "China",
+  "description": "SHADOW-EARTH-053 is a China-aligned threat group exploiting unpatched Microsoft Exchange Server vulnerabilities, specifically CVE-2021-26855, to conduct cyberespionage against government and defense-linked targets across Asia and Europe. The group primarily deploys ShadowPad malware, utilizing techniques such as credential dumping, tunneling tools, and lateral movement via WMIC. They have also been observed installing web shells for persistence and leveraging a custom ExchangeExport tool to extract high-value mailbox contents. Additionally, low-confidence associations with Noodle RAT and CVE-2025-55182 have been noted in their operations.",
+  "refs": [
+   "https://www.trendmicro.com/en_us/research/26/d/inside-shadow-earth-053.html"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "ShaggyPanther",
+  "synonyms": [],
+  "country": "China",
+  "description": "ShaggyPanther is a threat actor that primarily targets government entities in Taiwan and Malaysia. They have been active since 2008 and utilize hidden encrypted payloads in registry keys. Their activities have been detected in various locations, including Indonesia and Syria.",
+  "refs": [
+   "https://securelist.com/ksb-2019-review-of-the-year/95394/",
+   "https://securelist.com/apt-trends-report-q3-2019/94530/",
+   "https://securelist.com/apt-review-of-the-year/89117/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "SilkParasite",
+  "synonyms": [],
+  "country": "China",
+  "description": "SilkParasite is an activity cluster tracked by Bitdefender across Central Asia, primarily targeting government and telecommunications entities in Kyrgyzstan, Uzbekistan and Kazakhstan. Bitdefender assesses a China-nexus with medium confidence and states explicitly that it does not believe the evidence supports attribution to a named group, so this is recorded as an activity cluster rather than as an established actor. Observed tooling spans seven implant families: five named by Bitdefender (DriveSilkRAT, CookiETagRAT, NomadRAT, GoginRAT, NodeEdgeRAT) plus SpiceRAT, previously reported by Cisco Talos in connection with SneakyChef, and BloodAlchemy, a lineage descended from ShadowPad and Deed RAT. The operators favour DLL sideloading and cloud services as command-and-control channels, and register domains impersonating local hosting providers.",
+  "refs": [
+   "https://www.bitdefender.com/en-us/blog/businessinsights/silkparasite-tracking-china-nexus-apt-across-central-asia"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "SilkSpecter",
+  "synonyms": [],
+  "country": "China",
+  "description": "SilkSpecter is a Chinese financially motivated threat actor that orchestrates phishing campaigns targeting e-commerce shoppers, particularly during peak shopping seasons. They exploit legitimate payment processors like Stripe to exfiltrate Cardholder Data and Personally Identifiable Information through convincing fake e-commerce sites created using the oemapps SaaS platform. Their phishing infrastructure relies on Chinese-hosted CDN servers and utilizes deceptive elements such as the \"trusttollsvg\" icon and a \"/homeapi/collect\" endpoint to track victim interactions. Analysts have linked SilkSpecter to over 89 IP addresses and more than 4,000 domain names associated with phishing activities, predominantly using .top, .shop, .store, and .vip TLDs.",
+  "refs": [
+   "https://blog.eclecticiq.com/inside-intelligence-center-financially-motivated-chinese-threat-actor-silkspecter-targeting-black-friday-shoppers"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "SLIME29",
+  "synonyms": [],
+  "country": "China",
+  "description": "",
+  "refs": [
+   "https://i.blackhat.com/Asia-22/Friday-Materials/AS-22-Li-To-Loot-Or-Not-To-Loot-That-Is-Not-a-Question.pdf"
+  ],
+  "state_sponsor": "China",
+  "victims": [],
+  "target_category": [
+   "Private Sector"
+  ],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "SLIME88",
+  "synonyms": [],
+  "country": "China",
+  "description": "SLIME88 is a China-nexus APT that has exploited the critical vulnerability CVE-2026-34197 in Apache ActiveMQ to deploy SoxAgent RAT, compromising Linux devices and establishing an ORB network tracked as GOBLIN14. The group has targeted IT and manufacturing entities in the US, South Korea, India, and France. Additionally, SLIME88 has aimed at Taiwan’s energy sector using phishing emails and fake certificate installers to deploy backdoor programs like AdaptixC2 and CobaltStrike. They often utilize Cloudflare to obscure their C2 IP addresses, evading detection.",
+  "refs": [
+   "https://teamt5.org/tw/posts/alert-exploitation-of-cve-2026-34197-in-apache-active-mq?utm_source=rss&tm_medium=rss"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "TAG-28",
+  "synonyms": [],
+  "country": "China",
+  "description": "TAG-28 is a Chinese state-sponsored threat actor that has been targeting Indian organizations, including media conglomerates and government agencies. They have been using the Winnti malware, which is commonly shared among Chinese state-sponsored groups. TAG-28's main objective is to gather intelligence on Indian targets, potentially for espionage purposes.",
+  "refs": [
+   "https://www.recordedfuture.com/blog/china-linked-tag-28-targets-indias-the-times-group"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Teleboyi",
+  "synonyms": [],
+  "country": "China",
+  "description": "Teleboyi is a threat actor reportedly based in China, associated with the PlugX RAT. TeamT5 identified a custom PlugX loader used by Teleboyi that employs a similar string decryption algorithm as seen in the McUtil.dll loader from Operation Harvest. While there are weak links to the dsqurey[.]com domain, the connection remains uncertain due to the domain's registration history.",
+  "refs": [
+   "https://www.trendmicro.com/en_us/research/25/b/updated-shadowpad-malware-leads-to-ransomware-deployment.html"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "TEMP_Heretic",
+  "synonyms": [],
+  "country": "China",
+  "description": "TEMP_Heretic is a threat actor that has been observed engaging in targeted spear-phishing campaigns. They exploit vulnerabilities in email platforms, such as Zimbra, to exfiltrate emails from government, military, and media organizations. They use multiple outlook.com email addresses and manually craft content for each email before sending it.",
+  "refs": [
+   "https://www.welivesecurity.com/en/eset-research/mass-spreading-campaign-targeting-zimbra-users/",
+   "https://www.volexity.com/blog/2022/02/03/operation-emailthief-active-exploitation-of-zero-day-xss-vulnerability-in-zimbra/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "TempTick",
+  "synonyms": [],
+  "country": "China",
+  "description": "This threat actor targets organizations in the finance, defense, aerospace, technology, health-care, and automotive sectors and media organizations in East Asia for the purpose of espionage. Believed to be responsible for the targeting of South Korean actors prior to the meeting of Donald J. Trump and Kim Jong-un",
+  "refs": [
+   "https://www.cfr.org/interactive/cyber-operations/temptick"
+  ],
+  "state_sponsor": "China",
+  "victims": [
+   "South Korea",
+   "Japan"
+  ],
+  "target_category": [
+   "Government",
+   "Private sector"
+  ],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "TianWu",
+  "synonyms": [],
+  "country": "China",
+  "description": "",
+  "refs": [
+   "https://i.blackhat.com/Asia-22/Friday-Materials/AS-22-Li-To-Loot-Or-Not-To-Loot-That-Is-Not-a-Question.pdf",
+   "https://i.blackhat.com/Asia-22/Thursday-Materials/AS-22-LeonSilvia-NextGenPlugXShadowPad.pdf",
+   "https://decoded.avast.io/luigicamastra/operation-dragon-castling-apt-group-targeting-betting-companies",
+   "https://github.com/avast/ioc/tree/master/OperationDragonCastling"
+  ],
+  "state_sponsor": "China",
+  "victims": [
+   "China",
+   "Hong Kong",
+   "Kazakhstan",
+   "Taiwan",
+   "Philippines"
+  ],
+  "target_category": [
+   "Private Sector",
+   "Gambling companies",
+   "Gaming",
+   "Information technology",
+   "Telecommunications",
+   "Government",
+   "Transportation systems",
+   "Dissident"
+  ],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Tstark",
+  "synonyms": [],
+  "country": "China",
+  "description": "TStark is a threat actor identified by X-Ops, associated with a cluster of devices that executed the bookmark buffer overflow exploit targeting CVE-2020-15069 (T1203). The actor exhibited odd telemetry behavior indicative of intermittent VPN usage, switching between IP addresses geolocated to Hong Kong and Chengdu. Analysis revealed malware samples for Mac OS X and iOS, as well as IFRAME injection code exploiting a WebAssembly vulnerability (T1189). Additionally, TStark was linked to the development of libsophos.so and the deployment of malicious payloads across their devices.",
+  "refs": [
+   "https://news.sophos.com/en-us/2024/10/31/pacific-rim-timeline/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "TunnelSnake",
+  "synonyms": [],
+  "country": "China",
+  "description": "The TunnelSnake campaign demonstrates the activity of a sophisticated actor that invests significant resources in designing an evasive toolset and infiltrating networks of high-profile organizations. By leveraging Windows drivers, covert communications channels and proprietary malware, the group behind it maintains a considerable level of stealth. That said, some of its TTPs, like the usage of a commodity webshell and open-source legacy code for loading unsigned drivers, may get detected and in fact were flagged by Kaspersky's product, giving them visibility into the group’s operation.",
+  "refs": [
+   "https://www.redpacketsecurity.com/operation-tunnelsnake/",
+   "https://securelist.com/operation-tunnelsnake-and-moriya-rootkit/101831/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "UAT-8302",
+  "synonyms": [],
+  "country": "China",
+  "description": "UAT-8302 is a sophisticated China-nexus APT group targeting government entities in South America and southeastern Europe, deploying custom-made malware such as NetDraft, CloudSorcerer version 3, and VSHELL. They utilize tools like SNOWLIGHT and SNOWRUST for initial access and reconnaissance, employing techniques such as PowerShell scripts and SMB share discovery. UAT-8302 also establishes backdoor access through proxy servers and uses tools like Stowaway for tunneling traffic. Their operations indicate a close relationship with other known China-nexus threat actors, leveraging shared malware families and TTPs.",
+  "refs": [
+   "https://blog.talosintelligence.com/uat-8302/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "UAT-9921",
+  "synonyms": [
+   "UAT-9921",
+   "VoidLink Operator"
+  ],
+  "country": "China",
+  "description": "UAT-9921 is a China-nexus threat actor active since 2019, tracked by Cisco Talos. In 2026, they were observed deploying 'VoidLink', a sophisticated modular framework primarily targeting Linux systems (IoT, Critical Infrastructure). Unique characteristics include the use of AI-enabled IDEs for rapid development (ZigLang implant, GoLang backend), P2P mesh networking for C2, and advanced persistence via eBPF rootkits. They target Technology and Financial sectors exploiting Java serialization vulnerabilities (Apache Dubbo).",
+  "refs": [
+   "https://blog.talosintelligence.com/voidlink/",
+   "https://isovalent.com/blog/post/voidlink-cloud-malware-detection/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "UNC1088",
+  "synonyms": [
+   "RAVINE CASTLE"
+  ],
+  "country": "China",
+  "description": "UNC1088 is a China-nexus threat cluster tracked by Mandiant, renamed RAVINE CASTLE under Google Threat Intelligence's updated naming system.",
+  "refs": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "UNC215",
+  "synonyms": [],
+  "country": "China",
+  "description": "UNC215 is a Chinese nation-state threat actor that has been active since at least 2014. They have targeted organizations in various sectors, including government, technology, telecommunications, defense, finance, entertainment, and healthcare. UNC215 has been observed using tools such as Mimikatz, FOCUSFJORD, and HYPERBRO for initial access and post-compromise activities. They have demonstrated a focus on evading detection and have employed tactics such as using trusted third parties, minimizing forensic evidence, and incorporating false flags. UNC215's targets are located globally, with a particular focus on the Middle East, Europe, Asia, and North America.",
+  "refs": [
+   "https://www.esentire.com/security-advisories/ransomware-hackers-attack-a-top-safety-testing-org-using-tactics-and-techniques-borrowed-from-chinese-espionage-groups",
+   "https://www.fireeye.com/blog/threat-research/2021/08/unc215-chinese-espionage-campaign-in-israel.html"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "UNC2717",
+  "synonyms": [],
+  "country": "China",
+  "description": "UNC2717 is a threat actor that engages in espionage activities aligned with Chinese government priorities. They demonstrate advanced tradecraft and take measures to avoid detection, making it challenging for network defenders to identify their tools and intrusion methods. UNC2717, along with other Chinese APT actors, has been observed stealing credentials, email communications, and intellectual property. They have targeted global government agencies using malware such as HARDPULSE, QUIETPULSE, and PULSEJUMP.",
+  "refs": [
+   "https://www.fireeye.com/blog/threat-research/2021/05/updates-on-chinese-apt-compromising-pulse-secure-vpn-devices.html",
+   "http://internal-www.fireeye.com/blog/threat-research/2021/04/suspected-apt-actors-leverage-bypass-techniques-pulse-secure-zero-day.html"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "UNC4191",
+  "synonyms": [],
+  "country": "China",
+  "description": "UNC4191 is a China-linked threat actor that has been involved in cyber espionage campaigns targeting public and private sectors primarily in Southeast Asia. They have been known to use USB devices as an initial infection vector and have been observed deploying various malware families on infected systems. UNC4191's operations have also extended to the US, Europe, and the Asia Pacific Japan region, with a particular focus on the Philippines.",
+  "refs": [
+   "https://www.mandiant.com/resources/blog/china-nexus-espionage-southeast-asia",
+   "https://therecord.media/espionage-group-using-usb-devices-to-hack-targets-in-southeast-asia/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "UNC4540",
+  "synonyms": [],
+  "country": "China",
+  "description": "UNC4540 is a suspected Chinese threat actor targeting unpatched SonicWall Secure Mobile Access appliances to deploy custom malware that establishes long-term persistence for cyber espionage. The malware is designed to steal hashed credentials, provide shell access, and persist through firmware upgrades, utilizing a variant of the TinyShell backdoor. Mandiant has tracked UNC4540's activities back to 2021, noting their focus on maintaining access to compromised devices. The group's tactics are consistent with patterns observed in other Chinese threat actor campaigns targeting network devices for zero-day exploits.",
+  "refs": [
+   "https://www.mandiant.com/resources/blog/suspected-chinese-persist-sonicwall"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "UNC5330",
+  "synonyms": [],
+  "country": "China",
+  "description": "UNC5330 is a suspected China-nexus espionage actor. UNC5330 has been observed chaining CVE-2024-21893 and CVE-2024-21887 to compromise Ivanti Connect Secure VPN appliances as early as Feb. 2024. Post-compromise activity by UNC5330 includes deployment of PHANTOMNET and TONERJAM. UNC5330 has employed Windows Management Instrumentation (WMI) to perform reconnaissance, move laterally, manipulate registry entries, and establish persistence. Mandiant observed UNC5330 operating a server since Dec. 6, 2021, which the group used as a GOST proxy to help facilitate malicious tool deployment to endpoints. The default certificate for GOST proxy was observed from Sept. 1, 2022 through Jan. 1, 2024. UNC5330 also attempted to download Fast Reverse Proxy (FRP) from this server on Feb. 3, 2024, from a compromised Ivanti Connect Secure device. Given the SSH key reuse in conjunction with the temporal proximity of these events, Mandiant assesses with moderate confidence UNC5330 has been operating through this server since at least 2021.",
+  "refs": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/ivanti-post-exploitation-lateral-movement"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Unnamed Actor",
+  "synonyms": [],
+  "country": "China",
+  "description": "This threat actor compromises civil society groups the Chinese Communist Party views as hostile to its interests, such as Tibetan, Uyghur, Hong Kong, and Taiwanese activist. The threat actor also targeted the Myanmar electoral commission.",
+  "refs": [
+   "https://www.cfr.org/interactive/cyber-operations/unnamed-actor"
+  ],
+  "state_sponsor": "China",
+  "victims": [
+   "China",
+   "Myanmar",
+   "Hong Kong",
+   "Taiwan"
+  ],
+  "target_category": [
+   "Civil society",
+   "Government"
+  ],
+  "incident_type": "Espionage"
+ },
+ {
+  "source": "MISP",
+  "name": "UnsolicitedBooker",
+  "synonyms": [],
+  "country": "China",
+  "description": "UnsolicitedBooker is a China-aligned APT group known for its persistent targeting of an unnamed international organization in Saudi Arabia, employing a backdoor called MarsSnake. The group utilizes spear-phishing emails, often featuring flight tickets as decoys, to infiltrate governmental organizations across Asia, Africa, and the Middle East. Their operations have included multiple intrusion attempts over several years, demonstrating a sustained interest in their target. MarsSnake provides significant control over infected machines, allowing for arbitrary command execution and file access.",
+  "refs": [
+   "https://www.welivesecurity.com/en/podcasts/eset-apt-activity-report-q4-2024q1-2025-malware-sharing-wipers-exploits/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "Xiaoqiying",
+  "synonyms": [
+   "Genesis Day",
+   "Teng Snake"
+  ],
+  "country": "China",
+  "description": "Xiaoqiying is a primarily Chinese-speaking threat group that is most well known for conducting website defacement and data exfiltration attacks on more than a dozen South Korean research and academic institutions in late-January 2023. Research from Recorded Futures Insikt Group has found that the groups affiliated threat actors have signaled a new round of cyberattacks against organizations in Japan and Taiwan. Although it shows no clear ties to the Chinese government, Xiaoqiying is staunchly pro-China and vows to target NATO countries as well as any country or region that is deemed hostile to China.",
+  "refs": [
+   "https://www.recordedfuture.com/xiaoqiying-genesis-day-threat-actor-group-targets-south-korea-taiwan",
+   "https://medium.com/s2wblog/%E5%8F%98%E8%84%B8-teng-snake-a-k-a-code-core-8c35268b4d1a",
+   "https://therecord.media/samsung-investigating-claims-of-hack-on-south-korea-systems-internal-employee-platform/"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ },
+ {
+  "source": "MISP",
+  "name": "XinXin",
+  "synonyms": [
+   "changqixinyun",
+   "Black Technology"
+  ],
+  "country": "China",
+  "description": "XinXin is a Chinese-speaking threat actor known for its phishing-as-a-service platform, Lucid, which targets global organizations to steal credit card details and personally identifiable information through smishing campaigns. The group employs advanced techniques such as exploiting Rich Communication Services and Apple's iMessage protocol to bypass traditional SMS filters. XinXin also develops and utilizes other phishing kits like Lighthouse and Darcula, facilitating large-scale phishing operations with automated tools and evasion techniques. The group operates a structured hierarchy and monetizes stolen data while actively supporting the development of similar PhaaS services.",
+  "refs": [
+   "https://catalyst.prodaft.com/public/report/lucid/overview#paragraph-1055|388"
+  ],
+  "state_sponsor": "",
+  "victims": [],
+  "target_category": [],
+  "incident_type": ""
+ }
+]

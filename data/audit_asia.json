@@ -1,0 +1,191 @@
+[
+ {
+  "common_name": "Kimsuky",
+  "field": "other_names",
+  "old_text": "Red Kim (KrCERT, APT-C-55 (Qihoo 360), APT-Q-2 (QiAnXin), ITG16 (IBM), Larva-24005 (AhnLab; Kimsuky sub-group), APT-C-55 (360), APT-Q-2 (Qi An Xin)",
+  "new_text": "Red Kim (KrCERT, per lazarus.day), APT-C-55 (360), APT-Q-2 (QiAnXin), ITG16 (IBM), Larva-24005 (AhnLab; Kimsuky sub-group)",
+  "reason": "Garbled merge: unclosed parenthesis after 'Red Kim (KrCERT' and APT-C-55 and APT-Q-2 each listed twice.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Lazarus Group",
+  "field": "other_names",
+  "old_text": "Void Imugi (Trend Micro, Operation Sharpshooter (McAfee campaign, 2018), APT-Q-1 (Qi An Xin)",
+  "new_text": "Void Imugi (Trend Micro)",
+  "reason": "Garbled merge: unclosed parenthesis, APT-Q-1 repeated (already listed as 'APT-Q-1 (QiAnXin)'), and Operation Sharpshooter is a McAfee campaign name, not an alias of the actor.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Lazarus Group",
+  "field": "summary",
+  "old_text": "the 2013 Whois Hacking Team / NewRomanic Cyber Army Team personas and ",
+  "new_text": "",
+  "reason": "Internal contradiction: the summary says the Whois Hacking Team / NewRomanic Cyber Army Team personas were separated out, but both are still listed in this row's other_names and there is no separate row for them.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Lazarus Group",
+  "field": "recent",
+  "old_text": " and Bitget more than USD 387M (about 2026-10)",
+  "new_text": "",
+  "reason": "No cited link supports a Bitget theft of more than USD 387M; the TRM Labs 2026 page cited on the TraderTraitor row covers Drift Protocol and KelpDAO and does not mention Bitget.",
+  "certainty": "unsure",
+  "source_url": "https://www.trmlabs.com/resources/blog/north-korea-stole-76-of-all-crypto-hack-value-in-2026-with-just-two-attacks"
+ },
+ {
+  "common_name": "TraderTraitor",
+  "field": "recent",
+  "old_text": "attributed to TraderTraitor by TRM Labs and, per The Record, the FBI",
+  "new_text": "attributed to North Korea by TRM Labs, which ties the laundering to the TraderTraitor playbook",
+  "reason": "The cited TRM Labs page attributes KelpDAO to North Korea and says the laundering follows 'the well-worn TraderTraitor playbook' but does not explicitly name TraderTraitor; no cited link shows an FBI attribution of KelpDAO.",
+  "certainty": "likely",
+  "source_url": "https://www.trmlabs.com/resources/blog/north-korea-stole-76-of-all-crypto-hack-value-in-2026-with-just-two-attacks"
+ },
+ {
+  "common_name": "DarkHotel",
+  "field": "other_names",
+  "old_text": ", Tardigrade Spider",
+  "new_text": "",
+  "reason": "'Tardigrade Spider' is not a DarkHotel alias in Malpedia or in Microsoft's Zigzag Hail mapping; CrowdStrike's 'Spider' suffix denotes eCrime and its DarkHotel name is SHADOW CRANE.",
+  "certainty": "likely",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/darkhotel"
+ },
+ {
+  "common_name": "DarkHotel",
+  "field": "recent",
+  "old_text": "No DarkHotel-branded primary research was found for 2024-2026 before's search budget ran out; ",
+  "new_text": "",
+  "reason": "Garbled and false: the same field goes on to cite 360's 2023 and 2025 annual reports and Qi An Xin 2024-2025 reports about DarkHotel activity.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "DarkHotel",
+  "field": "status",
+  "old_text": "",
+  "new_text": "Active",
+  "reason": "Internal contradiction: 'recent' cites 360's 2025 annual report saying DarkHotel activity against China increased in 2025, and Microsoft's Zigzag Hail (which includes active APT-C-60) maps to it, so Dormant with last_seen 2022 is inconsistent.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "DarkHotel",
+  "field": "last_seen",
+  "old_text": "",
+  "new_text": "2025",
+  "reason": "See status: the row's own recent field reports 2025 activity (360 2025 annual report).",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "APT-C-01 (Poison Vine / GreenSpot)",
+  "field": "summary",
+  "old_text": "Entry written from analyst memory: the session's search budget ran out before sources could be retrieved, so no links are given. ",
+  "new_text": "",
+  "reason": "False and contradicted by the row itself: the row carries eight links (Qi An Xin, 360, Global Times, People's Daily, The Record and others) and detailed dated items.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "UNC3782",
+  "field": "summary",
+  "old_text": " This row is from analyst memory of Google/Mandiant reporting; it could not be re-verified because the session's web-search budget ran out, so no links are given and details should be checked before publication.",
+  "new_text": " Described in press coverage of Mandiant's M-Trends 2025.",
+  "reason": "Internal contradiction: the row does give a link (The Hacker News, 2025-04) and its recent field cites that coverage, so 'no links are given' is false.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "APT-Q-14 (ClickOnce)",
+  "field": "other_names",
+  "old_text": "related QiAnXin cluster APT-Q-15, ",
+  "new_text": "",
+  "reason": "APT-Q-15 is a separate Qi An Xin cluster with its own row in this workbook; listing it among this row's aliases conflates the two (the overlap is already described in overlaps).",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Bahamut",
+  "field": "mitre_id",
+  "old_text": "",
+  "new_text": "",
+  "reason": "G0112 is MITRE's Windshift group (Bahamut is only an associated name); the workbook's separate WindShift row already carries G0112, so the same ID sits on two rows.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Patchwork",
+  "field": "links",
+  "old_text": "https://attack.mitre.org/groups/",
+  "new_text": "https://attack.mitre.org/groups/G0040/",
+  "reason": "The link is the generic MITRE groups index, not Patchwork's page; Patchwork is G0040 (confirmed in the ATT&CK STIX bundle).",
+  "certainty": "certain",
+  "source_url": "https://attack.mitre.org/groups/G0040/"
+ },
+ {
+  "common_name": "Andariel",
+  "field": "other_names",
+  "old_text": "Clasiopa, ",
+  "new_text": "",
+  "reason": "Clasiopa is Symantec's name for a separate actor targeting materials research (2023) that Symantec did not attribute to North Korea; it is not in Microsoft's Onyx Sleet alias list or MITRE's Andariel aliases. Could not fetch the Symantec page to settle it.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "UAT-5394",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single vendor (Cisco Talos) names this cluster; the workbook rule is Low for single-vendor attribution.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "UTA0137",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single vendor (Volexity) names this cluster and rates the Pakistan link only moderate; the workbook rule is Low for single-vendor attribution.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "WASSONITE",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single vendor (Dragos), which does not name a country; the workbook rule is Low for single-vendor attribution.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Stealth Mango and Tangelo",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single vendor (Lookout 2018 report); the workbook rule is Low for single-vendor attribution.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Moonstone Sleet",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Microsoft is the only vendor that tracks Moonstone Sleet (the other links relay Microsoft's findings); the workbook rule is Low for single-vendor attribution, not High.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "APT-C-62",
+  "field": "first_seen",
+  "old_text": "",
+  "new_text": "2021",
+  "reason": "Internal contradiction: first_seen is blank but the row's recent field says 360's 2022 annual report described APT-C-62 as fairly active in 2021.",
+  "certainty": "likely",
+  "source_url": ""
+ }
+]

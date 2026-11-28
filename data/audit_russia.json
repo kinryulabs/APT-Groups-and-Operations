@@ -1,0 +1,335 @@
+[
+ {
+  "common_name": "Energetic Bear",
+  "field": "summary",
+  "old_text": "four FSB officers",
+  "new_text": "three FSB officers",
+  "reason": "The March 2022 unsealing covered three FSB Center 16 officers (Akulov, Gavrilov, Tyukov) for the Dragonfly campaign. The fourth defendant, Evgeny Gladkikh, worked for the Ministry of Defence institute TsNIIKhM (Triton), not the FSB.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Doppelganger",
+  "field": "summary",
+  "old_text": "and sanctioned its leaders in September 2024",
+  "new_text": "in September 2024 (OFAC had sanctioned SDA, Structura and their leaders in March 2024)",
+  "reason": "The 4 Sep 2024 actions were the seizure of 32 domains plus charges and sanctions against RT staff (Kalashnikov, Afanasyeva). SDA, Structura and their founders Gambashidze and Tupikin were designated by OFAC in March 2024. The cited SecurityWeek page names only the RT employees.",
+  "certainty": "likely",
+  "source_url": "https://www.securityweek.com/us-targets-russian-election-influence-operation-with-charges-sanctions-domain-seizures/"
+ },
+ {
+  "common_name": "GREYVIBE",
+  "field": "operations",
+  "old_text": "DroneLink campaign with WireGuard lure (2025-2026)",
+  "new_text": "DroneLink campaign using fake drone-charity sites (2026-03/04; link to GREYVIBE strongly suspected, still under investigation)",
+  "reason": "WithSecure describes DroneLink as fake charity sites supporting Ukrainian FPV drone units, seen March-April 2026. WireGuard is shared post-compromise tooling, not a lure, and the link to GREYVIBE is only strongly suspected.",
+  "certainty": "certain",
+  "source_url": "https://www.withsecure.com/en/resources-hub/w-labs/greyvibe/"
+ },
+ {
+  "common_name": "InedibleOchotense",
+  "field": "overlaps",
+  "old_text": "ESET notes loose overlap with Sandworm-related activity; treat as a possible Sandworm sub-cluster.",
+  "new_text": "",
+  "reason": "Neither ESET's Q2-Q3 2025 APT report page nor the cited SecurityWeek article states any overlap with Sandworm; both describe the actor only as Russia-aligned. The Sandworm row's 'possible sub-cluster: InedibleOchotense (ESET)' rests on the same claim.",
+  "certainty": "unsure",
+  "source_url": "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2025-q3-2025"
+ },
+ {
+  "common_name": "RomCom",
+  "field": "summary",
+  "old_text": "burning three zero-days in 2023-2025",
+  "new_text": "burning four zero-days in 2023-2025",
+  "reason": "The row's own operations list four zero-days: CVE-2023-36884 (2023), CVE-2024-9680 and CVE-2024-49039 (2024 chain), and CVE-2025-8088 (2025).",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Rybar",
+  "field": "last_seen",
+  "old_text": "",
+  "new_text": "2026",
+  "reason": "On 2026-07-13 the UK sanctioned ten people connected to Rybar LLC for spreading anti-Ukraine narratives and for alleged election interference in Moldova and Armenia, so activity was reported after 2024.",
+  "certainty": "certain",
+  "source_url": "https://www.bleepingcomputer.com/news/security/eu-and-uk-hit-russia-with-first-joint-cyber-sanctions-package/"
+ },
+ {
+  "common_name": "Rybar",
+  "field": "recent",
+  "old_text": "No later primary reporting was verified.",
+  "new_text": "2026-07-13: the UK sanctioned ten people connected to Rybar LLC for anti-Ukraine narratives and alleged election interference in Moldova and Armenia.",
+  "reason": "The claim that nothing later was found is wrong: there was a joint EU/UK sanctions action in July 2026 (UK listing).",
+  "certainty": "certain",
+  "source_url": "https://www.bleepingcomputer.com/news/security/eu-and-uk-hit-russia-with-first-joint-cyber-sanctions-package/"
+ },
+ {
+  "common_name": "BlackJack",
+  "field": "overlaps",
+  "old_text": "Kaspersky found tooling overlap with Twelve.",
+  "new_text": "Kaspersky found tooling overlap with Twelve (not shown on the cited page).",
+  "reason": "The row's only link (Securelist, three hacktivist clusters) carries BlackJack only as a tag. It says nothing about BlackJack's tools (Shamoon-derived wiper, LockBit), Fuxnet, M9 or an overlap with Twelve. The row itself says 'details from prior knowledge'. Needs a real source.",
+  "certainty": "unsure",
+  "source_url": "https://securelist.com/three-hacktivist-apt-clusters-tools-and-ttps/117324/"
+ },
+ {
+  "common_name": "BO Team",
+  "field": "other_names",
+  "old_text": ", Lifting Zmiy (Solar 4RAYS), Hoody Hyena (BI.ZONE)",
+  "new_text": "",
+  "reason": "None of the row's fetched sources (The Record x2, Lawfare) gives these aliases; they give only Black Owl. Lifting Zmiy is, as far as I know, a separate 4RAYS cluster known for abusing elevator-controller servers. This needs a source before the equivalence is kept.",
+  "certainty": "unsure",
+  "source_url": "https://therecord.media/pro-ukraine-hacker-group-black-owl-major-threat-russia"
+ },
+ {
+  "common_name": "NoName057(16)",
+  "field": "other_names",
+  "old_text": ", BOUNTY JACKAL (CrowdStrike)",
+  "new_text": "",
+  "reason": "This repeats the name already in the crowdstrike column, which the spec forbids.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "BIA (NoviSpy operators)",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The attribution rests on a single source (Amnesty, which says 'high confidence'). No government or second vendor confirms it, so under the workbook rule it is Low, not Medium.",
+  "certainty": "likely",
+  "source_url": "https://securitylab.amnesty.org/latest/2024/12/serbia-a-digital-prison-spyware-and-cellebrite-used-on-journalists-and-activists/"
+ },
+ {
+  "common_name": "PhantomCaptcha",
+  "field": "first_seen",
+  "old_text": "",
+  "new_text": "2025",
+  "reason": "PhantomCaptcha was first a SentinelLABS name for an October 2025 fake-CAPTCHA/WebSocket RAT spear-phishing operation against Ukraine-related organisations. If ESET's cluster is the same, first_seen is 2025 and the row omits the originating vendor. I did not fetch it this session.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "IT Army of Ukraine",
+  "field": "recent",
+  "old_text": "(per Lawfare, October 2026)",
+  "new_text": "(late May 2026, two weeks after CyberOwl's 11 May release, per Lawfare's October 2026 article)",
+  "reason": "Lawfare places the BaseTool release about two weeks after 11 May 2026. October 2026 is only the article's publication date, so the row's wording misdates the event.",
+  "certainty": "likely",
+  "source_url": "https://www.lawfaremedia.org/article/the-cyber-corps--ukraine-s-least-understood-cyber-actor"
+ },
+ {
+  "common_name": "Sandworm",
+  "field": "recent",
+  "old_text": "2026-10-22: ESET reported a UAC-0099 to Sandworm hand-off",
+  "new_text": "2025-11: ESET reported a UAC-0099 to Sandworm hand-off",
+  "reason": "SecurityWeek's November 2025 coverage of ESET's Q2-Q3 2025 report already describes Sandworm and UAC-0099 working together against the grain sector. The ESET Q2-Q3 2026 report does not mention Sandworm. The 2026-10-22 date looks wrong, but the detailed hand-off may come from a later ESET publication I did not find.",
+  "certainty": "unsure",
+  "source_url": "https://www.securityweek.com/destructive-russian-cyberattacks-on-ukraine-expand-to-grain-sector/"
+ },
+ {
+  "common_name": "Gamaredon",
+  "field": "recent",
+  "old_text": ", with refined PteroPSDoor/PteroVDoor",
+  "new_text": "",
+  "reason": "ESET's Q2-Q3 2026 report calls PteroPSDoor a new tool that Gamaredon 'started using' in 2026, and ESET's Q2-Q3 2025 report page does not mention PteroPSDoor or PteroVDoor. Crediting them to 2025-11 contradicts the row's own 2026-10-28 entry.",
+  "certainty": "unsure",
+  "source_url": "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026"
+ },
+ {
+  "common_name": "Void Blizzard",
+  "field": "recent",
+  "old_text": "2026-07-24: CISA",
+  "new_text": "2026-07-23: CISA",
+  "reason": "Advisory AA26-204A was released on 23 July 2026 (day 204 of 2026), not 24 July.",
+  "certainty": "certain",
+  "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a"
+ },
+ {
+  "common_name": "Void Blizzard",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "Formal government attribution exists: the Dutch AIVD/MIVD named Laundry Bear as Russian state-supported, and the 27-agency advisory AA26-204A (US, Dutch, UK and others) attributes it to the Russian state. Under the workbook rule that is Confirmed, not High.",
+  "certainty": "certain",
+  "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a"
+ },
+ {
+  "common_name": "Storm-1516",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "The UK government designated CGE in December 2025, saying it is linked to the Russian intelligence services and has coordinated support for Storm-1516. A government sanction naming the network is Confirmed under the workbook rule.",
+  "certainty": "likely",
+  "source_url": "https://www.gov.uk/government/publications/uk-action-against-russian-foreign-information-warfare/new-uk-action-against-foreign-information-warfare"
+ },
+ {
+  "common_name": "UNC5792",
+  "field": "sponsor",
+  "old_text": "",
+  "new_text": "FSB Border Guard Service (per US State Department Rewards for Justice, 2026-06)",
+  "reason": "The row's own recent field and the cited article say the US State Department (RFJ) described UNC5792 as associated with the FSB Border Guards, but sponsor is blank.",
+  "certainty": "likely",
+  "source_url": "https://www.bleepingcomputer.com/news/security/us-offers-10-million-for-hackers-targeting-whatsapp-signal-users/"
+ },
+ {
+  "common_name": "UNC5792",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "A US government Rewards for Justice offer of up to USD 10 million formally names UNC5792 as an FSB Border Guards group. Under the workbook rule a government attribution or wanted notice is Confirmed, not Medium.",
+  "certainty": "likely",
+  "source_url": "https://www.bleepingcomputer.com/news/security/us-offers-10-million-for-hackers-targeting-whatsapp-signal-users/"
+ },
+ {
+  "common_name": "UNC4221",
+  "field": "sponsor",
+  "old_text": "",
+  "new_text": "Russian military services (per US State Department Rewards for Justice, 2026-06)",
+  "reason": "The RFJ announcement cited in the row describes UNC4221 as working on behalf of the Russian military services, but sponsor is blank.",
+  "certainty": "likely",
+  "source_url": "https://www.bleepingcomputer.com/news/security/us-offers-10-million-for-hackers-targeting-whatsapp-signal-users/"
+ },
+ {
+  "common_name": "UNC4221",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "The US State Department (RFJ, 2026-06-29) formally named UNC4221 as a Russian military cyber group and offered a reward. That is a government attribution, so Confirmed rather than Medium.",
+  "certainty": "likely",
+  "source_url": "https://www.bleepingcomputer.com/news/security/us-offers-10-million-for-hackers-targeting-whatsapp-signal-users/"
+ },
+ {
+  "common_name": "UTA0352",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The only source is Volexity, which itself assesses the Russian link with medium confidence. A single vendor is Low under the workbook rule.",
+  "certainty": "likely",
+  "source_url": "https://www.volexity.com/blog/2025/04/22/phishing-for-codes-russian-threat-actors-target-microsoft-365-oauth-workflows/"
+ },
+ {
+  "common_name": "UTA0355",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Volexity is the only vendor tracking UTA0355 (its April and December 2025 reports), so it is single-vendor and should be Low.",
+  "certainty": "likely",
+  "source_url": "https://securityonline.info/russian-apt-uta0355-steals-microsoft-365-oauth-tokens-via-fake-security-conference-lures-and-whatsapp-support/"
+ },
+ {
+  "common_name": "UTA0355",
+  "field": "recent",
+  "old_text": "Late 2025: Volexity",
+  "new_text": "2025-12-04: Volexity",
+  "reason": "The conference-lure report (Belgrade Security Conference and Brussels Indo-Pacific Dialogue) has a known date: Volexity published it on 4 December 2025.",
+  "certainty": "likely",
+  "source_url": "https://securityonline.info/russian-apt-uta0355-steals-microsoft-365-oauth-tokens-via-fake-security-conference-lures-and-whatsapp-support/"
+ },
+ {
+  "common_name": "UNC5976",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Google GTIG (2026-08-21) is the only source, and it ties the cluster to no specific service, only to a 'potential' alternative Russian service. That is single-vendor, so Low.",
+  "certainty": "likely",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia"
+ },
+ {
+  "common_name": "UNC7005",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "High",
+  "reason": "Two independent vendors (Google GTIG as UNC7005 and Microsoft as Storm-2945, the CaptiveCrunch report) both independently assess it as Russian and APT29-linked. That fits High better than Medium.",
+  "certainty": "unsure",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia"
+ },
+ {
+  "common_name": "Sandworm",
+  "field": "recent",
+  "old_text": "UAC-0002 (a sub-cluster of UAC-0145, i.e. Sandworm)",
+  "new_text": "UAC-0002 (CERT-UA's main identifier for Sandworm)",
+  "reason": "The relationship is reversed. CERT-UA's core designation for Sandworm is UAC-0002, and UAC-0145, UAC-0133 and others are its sub-clusters. Malpedia lists UAC-0145 as a Sandworm alias. The item rests only on a second-hand Chinese summary.",
+  "certainty": "unsure",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/sandworm"
+ },
+ {
+  "common_name": "Z-Pentest",
+  "field": "recent",
+  "old_text": "France attributed the attacks to Iran's Shahid Kaveh (2026-11-09)",
+  "new_text": "France attributed the October 2026 wave to Iran's Shahid Kaveh (2026-11-09) but not the November wave",
+  "reason": "France's 2026-11-09 statement attributed only the October refrigeration attacks to Shahid Kaveh, not the later November wave that Unit 42's 2026-11-03 article covers. The row says France attributed 'the attacks' generally.",
+  "certainty": "likely",
+  "source_url": "https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/"
+ },
+ {
+  "common_name": "Z-Pentest",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "The US DoJ release of 2025-12-09 describes CARR as 'also known as Z-Pentest' and says per the indictment the GRU founded, funded and directed it, and the group is also named in joint advisory AA25-343A. A formal government attribution means Confirmed under the workbook's rule.",
+  "certainty": "likely",
+  "source_url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-combat-two-russian-state-sponsored-cyber-criminal"
+ },
+ {
+  "common_name": "YoroTrooper",
+  "field": "recent",
+  "old_text": " 2026-10: press reporting on Cisco Talos research (UAT-6275) described targeting of a Russian refinery and government bodies.",
+  "new_text": "",
+  "reason": "None of the row's links supports this. The Recorded Future TAG-193 page names UAT-6275 but mentions no refinery, and the securitylab.ru link is a 2026-02 F6 annual-report story that does not mention Talos or a refinery. I could not find the claimed source.",
+  "certainty": "unsure",
+  "source_url": "https://www.securitylab.ru/news/568827.php"
+ },
+ {
+  "common_name": "YoroTrooper",
+  "field": "recent",
+  "old_text": "counted Silent Lynx among APT groups first disclosed by it in 2025",
+  "new_text": "counted Silent Lynx among APT groups first publicly disclosed in 2025",
+  "reason": "The securitylab.ru article lists Silent Lynx among groups publicly disclosed for the first time in 2025, but it does not say F6 disclosed it. Silent Lynx was named by Seqrite.",
+  "certainty": "likely",
+  "source_url": "https://www.securitylab.ru/news/568827.php"
+ },
+ {
+  "common_name": "0day Technologies",
+  "field": "summary",
+  "old_text": "Sanctioned by the US Treasury in February 2023 as an FSB contractor.",
+  "new_text": "Sanctioned by the US Treasury in February 2023 for providing databases of Western citizens' personal data to Russian intelligence.",
+  "reason": "The 2023-02-24 OFAC designation, as reported, called 0Day a Moscow cybersecurity consulting firm that provided PII databases to Russian intelligence. The 'FSB contractor' link comes from the 2020 leak and Nisos, not from Treasury.",
+  "certainty": "likely",
+  "source_url": "https://therecord.media/treasury-department-hits-russian-disinformation-operators-with-sanctions/"
+ },
+ {
+  "common_name": "Golden Falcon",
+  "field": "tools",
+  "old_text": "NSO Pegasus (procured)",
+  "new_text": "NSO Pegasus (purchase sought)",
+  "reason": "Qihoo 360 found contracts showing the group tried to buy Pegasus but no evidence that Pegasus was delivered or used, so 'procured' overclaims.",
+  "certainty": "likely",
+  "source_url": "https://www.cybersecurity-help.cz/blog/792.html"
+ },
+ {
+  "common_name": "Golden Falcon",
+  "field": "sponsor",
+  "old_text": "",
+  "new_text": "",
+  "reason": "Neither cited source (Malpedia APT-C-34, cybersecurity-help summary of the 360 report) names a sponsoring state or Kazakh security services. They describe only a well-resourced actor with field operatives in Kazakhstan, so the 'assessed by Qihoo 360' sponsor looks unsupported.",
+  "certainty": "unsure",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt-c-34"
+ },
+ {
+  "common_name": "Nomadic Octopus",
+  "field": "overlaps",
+  "old_text": "Qihoo 360 reported overlap between DustSquad and Golden Falcon / APT-C-34.",
+  "new_text": "Kaspersky reportedly linked Golden Falcon / APT-C-34 (Qihoo 360) to DustSquad.",
+  "reason": "The DustSquad link to Golden Falcon was reportedly made by Kaspersky, not Qihoo 360, which presented Golden Falcon as a new actor. The Golden Falcon row in this batch correctly credits Kaspersky, so the two rows contradict each other.",
+  "certainty": "likely",
+  "source_url": "https://www.cybersecurity-help.cz/blog/792.html"
+ },
+ {
+  "common_name": "TeamSpy Crew",
+  "field": "last_seen",
+  "old_text": "",
+  "new_text": "2013",
+  "reason": "The only activity reporting in the row is the 2013 CrySyS/Kaspersky exposure; the 2018 CrySyS Territorial Dispute post concerns older NSA data. Nothing supports activity in 2017.",
+  "certainty": "unsure",
+  "source_url": ""
+ }
+]

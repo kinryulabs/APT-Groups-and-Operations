@@ -1,0 +1,141 @@
+[
+ {
+  "common_name": "Lazarus Group",
+  "recent_add": "2024-11-21: South Korean National Police Agency attributed the 2019 theft of 342,000 ETH (about KRW 58 billion then) from a domestic exchange to North Korea, citing DPRK IP addresses, asset tracing and FBI cooperation. 2025-03-04: the National Intelligence Service (NIS) warned of North Korean software supply-chain intrusions via IT service providers and business software flaws. 2025-11: NSHC, which tracks Lazarus as SectorA01 and includes fake-recruiter interview activity under it, analysed a fake Deriv trading app (Tsunami tooling) seen in 2025-05. 2026-07-30: KISA/KrCERT published the joint advisory (NIS, National Police Agency, KISA, Financial Security Institute) on state-backed watering-hole and phishing attacks; S2W the same day detailed the SIGNBT malware cluster used against South Korea. 2026-08: AhnLab split the Xctdoor/CRAT operators out as Larva-26005 (own row). Earlier official record: police attributed the security-certification software exploitation case to Lazarus (2023-04-19), and Seoul sanctioned RGB cyber organisations on 2023-02-10 (see the 110th Research Center row).",
+  "add_aliases": "TA-GiantAnt (AhnLab current name), Red Dot (AhnLab legacy), 라자루스, Greedyman (KrCERT, per lazarus.day), RGB-D3 (IssueMakersLab), APT-Q-1 (QiAnXin), ITG03 (IBM), Void Imugi (Trend Micro, per lazarus.day)",
+  "links": [
+   "https://www.ahnlab.com/en/service/threat-actor-naming",
+   "https://krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&pageIndex=1&nttId=72144&menuNo=205020",
+   "https://medium.com/@nshcthreatrecon/a-tsunami-sweeping-the-cyber-battlefield-analysis-of-sectora01s-hacking-activities-e4d006baae2f",
+   "https://s2w.medium.com/detailed-analysis-of-signbt-malware-cluster-504fc3ab4ecf",
+   "https://www.police.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1002&q_bbscttSn=20241121131429670&q_tab=&q_searchKeyTy=&q_searchVal=&q_rowPerPage=10&q_currPage=1&q_sortName=&q_sortOrder=&",
+   "https://www.nis.go.kr:4016/CM/1_4/view.do?seq=337"
+  ]
+ },
+ {
+  "common_name": "APT38 (BlueNoroff)",
+  "recent_add": "2026-07: AhnLab monthly APT group report notes BlueNoroff luring victims into fake video meetings from hijacked Telegram accounts and using ClickFix to steal wallets and credentials.",
+  "add_aliases": "SectorA06 (NSHC), Red Carpet (KrCERT, per lazarus.day), Putrid Slug (Cloudflare), 블루노로프",
+  "links": [
+   "https://asec.ahnlab.com/ko/95038/",
+   "https://lazarus.day/actors/alias/bluenoroff"
+  ]
+ },
+ {
+  "common_name": "Andariel",
+  "recent_add": "2024-08-05: South Korean cyber-security agencies (NCSC-led joint advisory) warned that Kimsuky and Andariel were stealing construction and machinery technology. 2024-12: AhnLab reported Andariel attacks on Korean asset-management and DLP solutions (SmallTiger); 2025-01: AhnLab documented its RID-hijacking technique. 2026-09-16: S2W tracks the Medusa ransomware intrusion at a US healthcare organisation that Symantec linked to Andariel as puNK-012, because the exact Lazarus sub-organisation is unconfirmed. Earlier official record: Seoul police with the FBI attributed defence-technology theft and ransomware proceeds sent to North Korea to Andariel, tracing access to Ryugyong-dong, Pyongyang (2023-12-05); police and DAPA attributed defence-contractor intrusions to Lazarus, Andariel and Kimsuky (2024-04-23).",
+  "set": {
+   "proofpoint": "TA430"
+  },
+  "add_aliases": "SectorA04 (NSHC), puNK-012 (S2W, provisional), Red Light (KrCERT, per lazarus.day), 안다리엘, Foolish Slug (Cloudflare), Hive0079 (IBM)",
+  "links": [
+   "https://ncsc.go.kr/main/cop/bbs/selectBoardArticle.do?bbsId=SecurityAdvice_main&nttId=146934&pageIndex=1&searchCnd2=",
+   "https://medium.com/s2wblog/ransomware-landscape-in-h1-2026-statistics-and-key-issues-f15683e233cd",
+   "https://www.police.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1002&q_bbscttSn=20240423132830276&q_tab=&q_searchKeyTy=&q_searchVal=&q_rowPerPage=10&q_currPage=1&q_sortName=&q_sortOrder=&",
+   "https://lazarus.day/actors/alias/andariel"
+  ]
+ },
+ {
+  "common_name": "Kimsuky",
+  "recent_add": "2025-04-16: National Police Agency attributed to North Korea a campaign of 126,266 spoofed emails to 17,744 people (2024-11 to 2025-01), including the fake Defense Counterintelligence Command martial-law document lure; the release does not name a group. 2025-05 to 2025-09: AhnLab tracked Larva-25004 (Kimsuky-related) signing malware with stolen Korean certificates (Nexaweb) and trojanising a Bizbox Alpha messenger update server (HttpSpy, HttpTroy, NikiDoor). 2025-10-02: AhnLab named the operator in the APT Down leak Larva-25010; 2025-10-17: NIS confirmed intrusions into the Onnara government system through G-VPN with six stolen GPKI certificates (2022-09 to 2025-07) but said evidence was insufficient to name the actor, noting Chinese-language traces, while Phrack had named Kimsuky. 2025-12-22: Financial Security Institute report Campaign Dark Prism on state-backed LNK malware (2024-01 to 2025-09). 2026-04: ESTsecurity saw a move from GitHub to GitLab staging. 2026-07: AhnLab reported PebbleDash and PrxClient against foreign-affairs staff. 2026-08: ENKI reported H1 2026 attacks on South Korea and Japan using Chrome Remote Desktop and AnyDesk. 2026-08 to 2026-10: Genians described AI-generated decoys, local LLM testing and Operation GitPower, which targeted Ukrainian diplomacy and security experts (2026-08-06 to 2026-09-16) via GitHub, GitLab and Codeberg. 2026-10-12: AhnLab linked Funhouse ransomware (successor of the Endpoint/Midnight family, subject of a 2026-04-16 police and KISA advisory) to Kimsuky through a shared Quasar RAT loader. 2026-11-15: Genians attributed NodeLinkRAT (Node.js RAT, public note service as C2) to Kimsuky with moderate confidence. Earlier official record: South Korea was the first state to sanction Kimsuky (2023-06-02, with a joint ROK-US advisory).",
+  "add_aliases": "김수키, 탈륨, SectorA05 (NSHC), Larva-25004 (AhnLab, Kimsuky-related), Larva-25010 (AhnLab name for the APT Down operator; attribution disputed), puNK-004 (S2W, DocSwap Android operators; Kimsuky link tentative), SeedpuNK (S2W, AppleSeed subgroup), Phisherman (KrCERT, per lazarus.day), Red Kim (KrCERT, per lazarus.day), APT-C-55 (Qihoo 360), APT-Q-2 (QiAnXin), ITG16 (IBM)",
+  "links": [
+   "https://www.genians.co.kr/blog/threat_intelligence/operation-gitpower",
+   "https://www.genians.co.kr/blog/threat_intelligence/nodelinkrat",
+   "https://asec.ahnlab.com/ko/95774",
+   "https://www.nis.go.kr/CM/1_4/view.do?seq=376",
+   "https://asec.ahnlab.com/ko/90292/",
+   "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=373737",
+   "https://police.go.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1002&q_bbscttSn=20250416073941062&q_tab=&q_searchKeyTy=&q_searchVal=&q_rowPerPage=10&q_currPage=1&q_sortName=&q_sortOrder=&",
+   "https://www.fsec.or.kr/bbs/detail?menuNo=244&bbsNo=11839"
+  ]
+ },
+ {
+  "common_name": "APT37 (ScarCruft)",
+  "recent_add": "2025-08-07: S2W attributed a postal-code-lure campaign to ChinopuNK, its name for the ScarCruft subgroup behind Chinotto, with NubSpy (PubNub C2), the Rust backdoor CHILLYCHINO, FadeStealer and VCD ransomware. 2025-12-21: Genians Operation Artemis (HWP OLE objects and DLL side-loading delivering RoKRAT, 2025-08 to 2025-11). 2026-02: S2W noted RoKRAT delivery shifting from LNK to HWP OLE droppers. 2026-04-12: Genians described Facebook and Telegram pretexting leading to a tampered Wondershare PDFelement installer. 2026-06-15: Genians reported the Python-based NarwhalRAT with a pCloud dead-drop resolver. 2026-07-13: Genians Operation Capsule Vault (RoKRAT via ISO/PIF chain, emails sent 2026-06-22) and S2W analysis of Android BirdCall repackaged in the Zangi messenger. AhnLab counted 17 TA-RedAnt activities in its 2024-10 to 2025-09 statistics, third after Lazarus (31) and Kimsuky (27).",
+  "add_aliases": "금성121 (ESTsecurity, Geumseong121), 레드아이즈, SectorA02 (NSHC), ChinopuNK (S2W subgroup), DogpuNK (S2W), puNK-006 (S2W), Squid Werewolf (BI.ZONE), ITG10 (IBM), UCID902 (Interlab), Black Shoggoth (PwC), Moldy Pisces (Unit 42, 2021)",
+  "links": [
+   "https://www.genians.co.kr/blog/threat_intelligence/rokrat_capsule_vault",
+   "https://www.genians.co.kr/blog/threat_intelligence/narwhalrat",
+   "https://www.genians.co.kr/blog/threat_intelligence/pretexting",
+   "https://medium.com/s2wblog/scarcrufts-new-language-whispering-in-pubnub-crafting-backdoor-in-rust-striking-with-ransomware-21628cb8b56e",
+   "https://s2w.medium.com/detailed-analysis-of-birdcall-malware-marsqurading-as-zangi-messenger-b80db8f5c320",
+   "https://www.genians.co.kr/blog/threat_intelligence/dll",
+   "https://download.ahnlab.com/kr/site/brochure/2025_Threat_Analysis_2026_Predictions_kr.pdf"
+  ]
+ },
+ {
+  "common_name": "Konni",
+  "recent_add": "2025-02-14: S2W analysed LINKON, a Konni LNK downloader disguised as a Financial Services Commission virtual-asset inspection document (2025-01 sample). 2026-01-18: Genians Operation Poseidon: spear-phishing impersonating South Korean financial institutions and North Korean human-rights groups, hiding download links behind Google Ads and Naver ad-click redirects and loading EndRAT through AutoIt.",
+  "set": {
+   "trendmicro": "Earth Imp",
+   "secureworks": "NICKEL JUNIPER",
+   "mandiant": "UNC4531"
+  },
+  "add_aliases": "코니, SectorA07 (NSHC), puNK-001 (S2W, Konni-related), Crooked Pisces (Unit 42, 2021), Hermit (Tencent)",
+  "links": [
+   "https://www.genians.co.kr/blog/threat_intelligence/spear-phishing",
+   "https://s2w.inc/en/resource/detail/758",
+   "https://www.genians.co.kr/blog/threat_intelligence/kakaotalk",
+   "https://lazarus.day/actors/alias/konni"
+  ]
+ },
+ {
+  "common_name": "Contagious Interview",
+  "recent_add": "2026-02-26: ENKI documented GitHub repositories with malicious VS Code task files delivering BeaverTail, InvisibleFerret and OtterCookie. 2026-03: NSHC, which reports this activity inside its SectorA (North Korea) set, highlighted StoatWaffle and Go-based macOS stealers in its monthly report.",
+  "links": [
+   "https://www.enki.co.kr/media-center/blog/contagious-interview-campaign-abusing-vscode-distributed-on-github",
+   "https://medium.com/@nshcthreatrecon/monthly-threat-actor-group-intelligence-report-march-2026-1f371f29a108"
+  ]
+ },
+ {
+  "common_name": "Famous Chollima (DPRK IT workers)",
+  "recent_add": "2024-12-26: South Korea sanctioned 15 IT workers (14 from the 313 General Bureau of the Munitions Industry Department) and the Chosun Geumjeong Economic Information Technology Exchange Company. 2025-08-27: Japan-US-ROK joint statement on DPRK IT workers. 2026-07-31: South Korean foreign ministry and National Police Agency issued a joint IT-worker advisory with the US, Japan, UK, Australia, Canada, France, Germany, Italy, the Netherlands and New Zealand. Earlier official record: on 2023-05-23 Seoul designated the Chinyong (Jinyong) Information Technology Cooperation Company (Ministry of Defence), Tongmyong Technology Trading Company (Munitions Industry Department), the Kumsong Academy and seven individuals, jointly with OFAC for Chinyong and Kim Sang Man.",
+  "add_aliases": "북한 IT 인력",
+  "links": [
+   "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377471&page=1&pitem=10",
+   "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=375771&page=1&pitem=10",
+   "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376343",
+   "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=373689&page=1"
+  ]
+ },
+ {
+  "common_name": "UAT-5394",
+  "recent_add": "2026-07-21: Hauri analysed a MoonPeak (XenoRAT-based) infection in the South Korean gaming industry delivered by an LNK disguised as a game-character design file, sharing a mutex with earlier MoonPeak samples; Hauri does not use the UAT-5394 name. 2026-10: XenoRAT remains among payloads in AhnLab monthly reports on APT attacks in South Korea.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://hauri.co.kr/security/security_view.html?intSeq=90"
+  ]
+ },
+ {
+  "common_name": "APT-C-60",
+  "recent_add": "2026-08-20: AhnLab monthly APT group report lists Larva-25001 delivering SpyGlace through Proton Drive and RAR/LNK chains and tags the item APT-C-60; AhnLab keeps its own unidentified-actor label.",
+  "add_aliases": "Larva-25001 (AhnLab, SpyGlace distributor)",
+  "links": [
+   "https://asec.ahnlab.com/ko/95038/"
+  ]
+ },
+ {
+  "common_name": "Gamaredon",
+  "add_aliases": "SectorC08 (NSHC)",
+  "links": [
+   "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "TraderTraitor",
+  "recent_add": "2026-07-01: S2W published an analysis of North Korean money-laundering infrastructure after the Bybit theft. 2026-11-04: S2W published an incident analysis of the Binance hot-wallet compromise and multi-chain theft.",
+  "links": [
+   "https://lazarus.day/reports/binance-hot-wallet-compromise-and-multi-chain-asset-theft-incident-analysis-report-QdrvA/"
+  ]
+ },
+ {
+  "common_name": "Gunra",
+  "recent_add": "2026-07-30: AhnLab Operation Double Barrel and the South Korean joint advisory (NIS, National Police Agency, KISA, Financial Security Institute): Gunra intrusions shared exploited Korean financial-security software flaws, malware, SSH key fingerprints and tunnelling infrastructure with a state-sponsored group; AhnLab judges them separate actors that shared tools or cooperated to a limited extent.",
+  "links": [
+   "https://asec.ahnlab.com/en/94696/"
+  ]
+ }
+]

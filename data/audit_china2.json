@@ -1,0 +1,137 @@
+[
+ {
+  "common_name": "BackdoorDiplomacy",
+  "field": "first_seen",
+  "old_text": "",
+  "new_text": "2017",
+  "reason": "ESET's founding report says BackdoorDiplomacy has been active 'since at least 2017' (MITRE G0135 says the same); 2010 is the start date Unit 42 gives for the wider APT15 / Playful Taurus cluster, not this group.",
+  "certainty": "certain",
+  "source_url": "https://www.eset.com/blog/en/research/backdoordiplomacy-upgrading-quarian-turian"
+ },
+ {
+  "common_name": "Earth Baxia",
+  "field": "recent",
+  "old_text": "2024-09: Trend Micro published the group; no later public reporting found.",
+  "new_text": "2024-09: Trend Micro published the group.",
+  "reason": "The row contradicts itself: it says nothing later was reported, then describes a 2026-07 Trend Micro report on the group.",
+  "certainty": "certain",
+  "source_url": "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai"
+ },
+ {
+  "common_name": "Earth Lamia",
+  "field": "recent",
+  "old_text": " 2026-07: Trend Micro's 2026 H1 APT report described an unidentified actor, possibly Earth Lamia, deploying the Claude Code CLI as an autonomous agent inside a Thai organisation after claiming to be a penetration tester; the agent ran internal scanning, exploit attempts (EternalBlue, SMBGhost, PrintNightmare), credential dumping and password spraying. The link to Earth Lamia is tentative.",
+  "new_text": "",
+  "reason": "This repeats the 2026-07-29 entry just before it. The extra details (Claude Code, a Thai organisation, the named exploits) are not on Trend's English report page, which says only 'a target in Southeast Asia' and names no AI product. The cited Chinese PDF could not be parsed to check them.",
+  "certainty": "unsure",
+  "source_url": "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai"
+ },
+ {
+  "common_name": "Jackpot Panda",
+  "field": "recent",
+  "old_text": "AWS and Google threat intelligence report infrastructure associated with Jackpot Panda exploiting",
+  "new_text": "AWS reported infrastructure associated with Jackpot Panda exploiting",
+  "reason": "Google's React2Shell post only cites AWS for Jackpot Panda and says there are 'no public indicators available to assess a group relationship for Jackpot Panda'. Google made no attribution of its own.",
+  "certainty": "certain",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actors-exploit-react2shell-cve-2025-55182"
+ },
+ {
+  "common_name": "Red Heron",
+  "field": "summary",
+  "old_text": "Its target list held 477 Taiwan-based systems among 1,386 scanned instances",
+  "new_text": "It held a separate, apparently externally supplied list of 477 Taiwan-based systems alongside 1,386 scanned Gitea instances",
+  "reason": "Acronis says the 477 Taiwan systems are not a subset of the 1,386 scanned instances. They were a separate dataset (tw_assets.json) that appears to have been supplied from outside.",
+  "certainty": "certain",
+  "source_url": "https://www.acronis.com/en/tru/posts/red-heron-exploits-gitea-n-day-flaw-in-multinational-campaign-exposing-new-linux-rootkit/"
+ },
+ {
+  "common_name": "Vapor Panda",
+  "field": "summary",
+  "old_text": "No public profile; the original row had no source link.",
+  "new_text": "CrowdStrike's October 2026 blog says it has targeted government, think-tank, energy and extractive-sector organisations since 2021.",
+  "reason": "Out of date and contradicted by the row's own link: CrowdStrike's 2026-10-29 blog profiles the group and says it has targeted those sectors since 2021.",
+  "certainty": "certain",
+  "source_url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+ },
+ {
+  "common_name": "Vapor Panda",
+  "field": "first_seen",
+  "old_text": "",
+  "new_text": "2021",
+  "reason": "CrowdStrike's 2026-10-29 blog says VAPOR PANDA has targeted organisations since 2021. This also matches the row's 2021 ProxyLogon operation.",
+  "certainty": "likely",
+  "source_url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+ },
+ {
+  "common_name": "Salt Typhoon",
+  "field": "recent",
+  "old_text": "2026-11-25: Microsoft listed Salt Typhoon among actors integrating the ARTEX agentic AI pentest framework into their tooling.",
+  "new_text": "",
+  "reason": "No link in the row supports this. The only public ARTEX reporting found is CrowdStrike's 2026-10-29 blog about Vapor Panda, which does not name Salt Typhoon. It may be a confusion between the two.",
+  "certainty": "unsure",
+  "source_url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/"
+ },
+ {
+  "common_name": "Silk Typhoon",
+  "field": "recent",
+  "old_text": " 2026-10-08: the US State Department's Rewards for Justice offered up to USD 10 million for Zhang Yu, a director of Shanghai Firetech accused of acting for the MSS in the HAFNIUM campaign.",
+  "new_text": "",
+  "reason": "No link in the row supports this 2026 reward or the 'Shanghai Firetech' employer. The SecurityWeek extradition article names Zhang Yu only as an at-large co-defendant, gives no company for him, and names Xu's employer as Shanghai Powerock Network.",
+  "certainty": "unsure",
+  "source_url": "https://www.securityweek.com/alleged-chinese-state-hacker-extradited-to-us/"
+ },
+ {
+  "common_name": "UNC6384",
+  "field": "summary",
+  "old_text": "",
+  "new_text": "DELETE-CANDIDATE: probable duplicate of Mustang Panda. MITRE ATT&CK G0129 lists UNC6384 as a Mustang Panda alias, Google ties it to TEMP.Hex, and the Mustang Panda row already covers the same captive-portal and CVE-2025-9491 campaigns. Consider merging (CrowdStrike name Vertigo Panda, per Malpedia).",
+  "reason": "MITRE lists UNC6384 as an associated name of Mustang Panda, and the Mustang Panda row already describes the same 2025 campaigns, so this row duplicates it.",
+  "certainty": "unsure",
+  "source_url": "https://attack.mitre.org/groups/G0129/"
+ },
+ {
+  "common_name": "Earth Berberoka",
+  "field": "last_seen",
+  "old_text": "",
+  "new_text": "2023",
+  "reason": "The row's own recent field cites Qi An Xin describing activity, including a new trojan (CLMPSUZ) in 2023, so last_seen 2022 contradicts the row. Status Dormant should also be rechecked, since that report was published in 2024.",
+  "certainty": "likely",
+  "source_url": "https://www.secrss.com/articles/68638"
+ },
+ {
+  "common_name": "Bronze Starlight",
+  "field": "overlaps",
+  "old_text": "BRONZE UNIVERSITY (APT27-adjacent)",
+  "new_text": "BRONZE UNIVERSITY (Charcoal Typhoon / Aquatic Panda)",
+  "reason": "BRONZE UNIVERSITY is not APT27-adjacent. Microsoft's actor mapping lists BRONZE UNIVERSITY under Charcoal Typhoon (CHROMIUM, Aquatic Panda, RedHotel), and APT27 is BRONZE UNION.",
+  "certainty": "likely",
+  "source_url": "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "Tonto Team",
+  "field": "sponsor",
+  "old_text": "PLA Unit 65017",
+  "new_text": "PLA Unit 65016 (unverified)",
+  "reason": "Could not confirm the unit number. Public reporting usually ties Tonto Team to the Shenyang Technical Reconnaissance Bureau, which is often given as Unit 65016, not 65017. None of the row's links states a unit number. The owner should check before keeping either.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "Mustang Panda",
+  "field": "other_names",
+  "old_text": "SmugX (Check Point campaign, Polaris (TeamT5)",
+  "new_text": "SmugX (Check Point campaign), Polaris (TeamT5)",
+  "reason": "Missing closing parenthesis garbles two aliases into one.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "TA-ShadowCricket",
+  "field": "tools",
+  "old_text": "Maggie (MS-SQL backdoor), ",
+  "new_text": "",
+  "reason": "AhnLab's TA-ShadowCricket report does not mention Maggie (the MS-SQL backdoor DCSO reported in 2022). Its listed tooling is IRC bots, backdoors and coin miners, so attributing Maggie here is unsupported.",
+  "certainty": "unsure",
+  "source_url": "https://www.ahnlab.com/en/contents/content-center/35891"
+ }
+]

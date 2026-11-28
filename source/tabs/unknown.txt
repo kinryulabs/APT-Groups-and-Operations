@@ -1,0 +1,515 @@
+
+### Unknown:1
+col1: Unknown / Unmapped Actors
+HEADER (sheet row 2): Common Name | Other Name 1 | Other Name 2 | Other Name 3 | Other Name 4 | Operation 1 | Operation 2 | Operation 3 | Toolset / Malware | Targets | Comment | Link 1 | Link 2 | Link 3 | Link 4 | Link 5 | Link 6 | Link 7 | Link 8 | Link 9 | Link 10
+
+### Unknown:3
+Common Name: Crouching Yeti
+Comment: Links to Energetic Bear
+Link 1: https://securelist.com/blog/research/65240/energetic-bear-more-like-a-crouching-yeti/
+
+### Unknown:4
+Common Name: NewRomanic Cyber Army Team
+Toolset / Malware: Whois Wiper
+Link 1: http://www.mcafee.com/us/resources/white-papers/wp-dissecting-operation-troy.pdf
+
+### Unknown:5
+Common Name: The Whois Hacking Team
+Link 1: http://www.mcafee.com/us/resources/white-papers/wp-dissecting-operation-troy.pdf
+
+### Unknown:6
+Common Name: ItaDuke
+
+### Unknown:7
+Common Name: Roaming Tiger
+Operation 1: Roaming Tiger
+Operation 2: TOPNEWS
+Toolset / Malware: SOGU, GHOST, TEMPFUN, FIRSTBLOOD, PI
+Targets: Gov, Oil and Gas, Aerospace, Defense in UZ, MN, MY, RU, BY, KZ, US, Tibet, UA
+Link 1: http://researchcenter.paloaltonetworks.com/2015/12/bbsrat-attacks-targeting-russian-organizations-linked-to-roaming-tiger/
+Link 2: https://speakerdeck.com/ashley920/into-the-fog-the-return-of-icefog-apt
+
+### Unknown:8
+Common Name: Blue Termite
+Other Name 1: Emdivi
+Other Name 2: Cloudy Omega
+Operation 1: Blue Termite
+Toolset / Malware: Emdivi
+Targets: This threat actor is believed to have been responsible for the Japan Pension Service incident. It is also known as Emdivi and Cloudy Omega.
+Comment: =HYPERLINK("https://securelist.com/apt-trends-report-q1-2019/90643/","Possible link to APT10")
+Link 1: http://www.kaspersky.com/about/news/virus/2015/Blue-Termite-A-Sophisticated-Cyber-Espionage-Campaign-is-After-High-Profile-Japanese-Targets
+Link 2: https://web.archive.org/web/20160303010953/http://www.kaspersky.com/about/news/virus/2015/Blue-Termite-A-Sophisticated-Cyber-Espionage-Campaign-is-After-High-Profile-Japanese-Targets
+Link 3: http://www.symantec.com/connect/blogs/operation-cloudyomega-ichitaro-zero-day-and-ongoing-cyberespionage-campaign-targeting-japan
+Link 4: http://blog.trendmicro.com/trendlabs-security-intelligence/attackers-target-organizations-in-japan-transform-local-sites-into-cc-servers-for-emdivi-backdoor/
+
+### Unknown:9
+Common Name: Suckfly
+Toolset / Malware: tcpscan, smbscan, wce, gsecdump, credentialdumper
+Targets: South Korea, India
+Comment: Alleged to be China based
+Link 1: http://www.symantec.com/connect/blogs/suckfly-revealing-secret-life-your-code-signing-certificates
+Link 2: http://www.symantec.com/connect/blogs/indian-organizations-targeted-suckfly-attacks
+
+### Unknown:10
+Common Name: ?
+Operation 1: Groundbait
+Toolset / Malware: Win32/Prikormka
+Link 1: http://www.welivesecurity.com/wp-content/uploads/2016/05/Operation-Groundbait.pdf
+
+### Unknown:11
+Common Name: SPIVY
+Toolset / Malware: PoisonIvy, CVE-2015-2545
+Targets: Organisations in Hong Kong
+Link 1: =HYPERLINK("http://researchcenter.paloaltonetworks.com/2016/04/unit42-new-poison-ivy-rat-variant-targets-hong-kong-pro-democracy-activists/","http://researchcenter.paloaltonetworks.com/2016/04/unit42-new-poison-ivy-rat-variant-targets-hong-kong-pro-democracy-activists/")
+
+### Unknown:12
+Common Name: EvilPost
+Toolset / Malware: CVE-2015-2545
+Targets: Japanese Defence Sector
+Comment: C2 Server in Japan
+Link 1: https://www.fireeye.com/blog/threat-research/2015/12/the-eps-awakens-part-two.html
+
+### Unknown:13
+Common Name: Danti
+Toolset / Malware: CVE-2015-2545
+Targets: Kazakhstan, Kyrgyzstan, Uzbekistan, Myanmar, Nepal and the Philippines
+Comment: probably related to NetTraveller and DragonOK
+Link 1: https://securelist.com/analysis/publications/74828/cve-2015-2545-overview-of-current-threats/
+
+### Unknown:14
+Common Name: ?
+Operation 1: IronGate
+Targets: Industrial Control Systems (ICS)
+Comment: MitM, Sandbox Evasion
+Link 1: https://www.fireeye.com/blog/threat-research/2016/06/irongate_ics_malware.html
+
+### Unknown:15
+Common Name: Evanescent Bat
+Comment: Tracked by Crowdstrike
+
+### Unknown:16
+Common Name: NewsBeef
+Link 1: https://securelist.com/blog/software/74503/freezer-paper-around-free-meat/
+
+### Unknown:17
+Common Name: Poseidon
+Link 1: https://securelist.com/blog/research/73673/poseidon-group-a-targeted-attack-boutique-specializing-in-global-cyber-espionage/
+
+### Unknown:18
+Common Name: Ghoul
+Operation 1: Operation Ghoul
+Targets: mainly industrial, engineering and manufacturing organizations in more than 30 countries
+Comment: Financial interests
+Link 1: https://securelist.com/blog/research/75718/operation-ghoul-targeted-attacks-on-industrial-and-engineering-organizations/
+
+### Unknown:19
+Common Name: FruityArmor
+Other Name 2: Stealth Falcon
+Toolset / Malware: MS16-120 / CVE-2016-3393 0day exploits, 0day CVE-2018-8453, PowerShell backdoor, CVE-2018-8611
+Targets: Middle Eastern region
+Link 1: https://securelist.com/blog/research/76396/windows-zero-day-exploit-used-in-targeted-attacks-by-fruityarmor-apt/
+Link 2: https://securelist.com/cve-2018-8453-used-in-targeted-attacks/88151/
+Link 3: https://securelist.com/zero-day-in-windows-kernel-transaction-manager-cve-2018-8611/89253/
+Link 4: https://www.welivesecurity.com/en/eset-research/stealth-falcon-preying-middle-eastern-skies-deadglyph/
+
+### Unknown:20
+Common Name: Snake Wine
+Toolset / Malware: Ham Backdoor, Tofu Backdoor
+Targets: Japanese Targets
+Comment: Tracked by Cylance
+Link 1: https://www.cylance.com/en_us/blog/the-deception-project-a-new-japanese-centric-threat.html
+
+### Unknown:21
+Common Name: APT5
+Other Name 1: Manganese
+Toolset / Malware: Leouncia
+Targets: Telecommunications and technology companies, particularly in Southeast Asia, as well as high-tech manufacturing firms and military application technology
+Link 1: https://www.fireeye.com/current-threats/apt-groups.html
+Link 2: https://twitter.com/bkMSFT/status/1164881831830929411
+Link 3: https://www.zdnet.com/article/a-chinese-apt-is-now-going-after-pulse-secure-and-fortinet-vpn-servers/
+
+### Unknown:22
+Common Name: Sowbug
+Toolset / Malware: Felismus
+Targets: South American and Southeast Asian governments
+Comment: Tracked by Symantec
+Link 1: https://www.symantec.com/connect/blogs/sowbug-cyber-espionage-group-targets-south-american-and-southeast-asian-governments
+
+### Unknown:23
+Common Name: Triton
+Other Name 1: TRISIS
+Link 1: https://ics-cert.us-cert.gov/MAR-17-352-01-HatMan%E2%80%94Safety-System-Targeted-Malware
+Link 2: https://www.fireeye.com/blog/threat-research/2017/12/attackers-deploy-new-ics-attack-framework-triton.html
+Link 3: https://www.fireeye.com/blog/threat-research/2018/10/triton-attribution-russian-government-owned-lab-most-likely-built-tools.html
+
+### Unknown:24
+Common Name: ?
+Operation 1: Olympic Destroyer
+Toolset / Malware: Olympic Destroyer (destructive malware), PsExec
+Targets: Winter Olympics in Pyeongchang, South Korea; adversaries looking for information from the games but instead they are aimed to disrupt the games
+Comment: Probably Sandworm Team.  Highly sophisticated false flag
+Link 1: http://blog.talosintelligence.com/2018/02/olympic-destroyer.html
+Link 2: https://www.recordedfuture.com/olympic-destroyer-malware/
+Link 3: http://www.intezer.com/2018-winter-cyber-olympics-code-similarities-cyber-attacks-pyeongchang/
+Link 4: https://www.endgame.com/blog/technical-blog/stopping-olympic-destroyer-new-process-injection-insights
+Link 5: https://securelist.com/olympicdestroyer-is-here-to-trick-the-industry/84295/
+Link 6: https://securelist.com/the-devils-in-the-rich-header/84348/
+Link 7: https://blog.talosintelligence.com/2018/02/who-wasnt-responsible-for-olympic.html
+Link 8: https://research.checkpoint.com/new-strain-of-olympic-destroyer-droppers/
+
+### Unknown:25
+Common Name: Orangeworm
+Toolset / Malware: Kwampirs backdoor
+Targets: Known victims include healthcare providers, pharmaceuticals, IT solution providers for healthcare and equipment manufacturers that serve the healthcare industry, likely for the purpose of corporate espionage
+Comment: Possibly FIN10 Tracked by Symantec cybercriminal
+Link 1: https://www.symantec.com/blogs/threat-intelligence/orangeworm-targets-healthcare-us-europe-asia
+Link 2: https://www.databreaches.net/team-orangeworm-claims-to-be-dumping-carepartners-data-from-2018-breach/
+Link 3: https://www.databreaches.net/team_orangeworm-issues-new-threats-to-carepartners/
+Link 4: https://lab52.io/blog/orangeworm-group-kwampirs-analysis-update/
+Link 5: https://blog.reversinglabs.com/blog/unpacking-kwampirs-rat
+
+### Unknown:26
+Common Name: FIN10
+Targets: Casinos and mining (natural resources)
+Comment: cybercriminal
+Link 1: https://www2.fireeye.com/rs/848-DID-242/images/rpt-fin10.pdf
+
+### Unknown:27
+Common Name: BlackTech
+Other Name 1: Palmerworm
+Other Name 2: Phantom of Routers
+Other Name 4: G0098
+Operation 1: PLEAD
+Operation 2: Shrouded Crossbow
+Operation 3: Waterbear
+Toolset / Malware: BendyBear
+Targets: targets in East Asia, particularly Taiwan, and occasionally, Japan and Hong Kong
+Comment: Probably Chinese actor, "PLEAD" and Waterbear labels apply to: (1) actors, (2) malware and (3) operations
+Link 1: https://blog.trendmicro.com/trendlabs-security-intelligence/following-trail-blacktech-cyber-espionage-campaigns/
+Link 2: https://documents.trendmicro.com/assets/appendix-following-the-trail-of-blacktechs-cyber-espionage-campaigns.pdf
+Link 3: https://blogs.jpcert.or.jp/en/2018/03/malware-tscooki-7aa0.html
+Link 4: https://blog.jpcert.or.jp/2018/06/plead-downloader-used-by-blacktech.html
+Link 5: https://www.welivesecurity.com/2018/07/09/certificates-stolen-taiwanese-tech-companies-plead-malware-campaign/
+Link 6: https://www.welivesecurity.com/2019/05/14/plead-malware-mitm-asus-webstorage/
+Link 7: https://blogs.jpcert.or.jp/en/2019/09/tscookie-loader.html
+Link 8: https://blogs.jpcert.or.jp/en/2019/11/icondown-downloader-used-by-blacktech.html
+Link 9: https://blog.trendmicro.com/trendlabs-security-intelligence/waterbear-is-back-uses-api-hooking-to-evade-security-product-detection/
+Link 10: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/palmerworm-blacktech-espionage-apt
+col22: https://unit42.paloaltonetworks.com/bendybear-shellcode-blacktech/
+col23: https://blogs.jpcert.or.jp/en/2021/10/gh0sttimes.html
+col24: https://vblocalhost.com/conference/presentations/back-to-blacktech-an-analysis-of-recent-blacktech-operations-and-an-open-directory-full-of-exploits/
+col25: https://www.trendmicro.com/en_us/research/24/d/earth-hundun-waterbear-deuterbear.html
+
+### Unknown:29
+Common Name: White Company
+Operation 1: Shaheen
+Targets: Pakistani government and military — in particular, the Pakistani Air Force
+Link 1: https://threatvector.cylance.com/en_us/home/the-white-company-inside-the-operation-shaheen-espionage-campaign.html
+
+### Unknown:30
+Common Name: Silence Group
+Toolset / Malware: Malicious CHM files, Truebot
+Targets: Targets are located in Eastern Europe and Russia
+Link 1: https://reaqta.com/2019/01/silence-group-targeting-russian-banks/
+Link 2: https://www.group-ib.com/media/silence/
+Link 3: https://www.group-ib.com/resources/threat-research/silence_moving-into-the-darkside.pdf
+Link 4: https://www.group-ib.com/resources/threat-research/silence_2.0.going_global.pdf
+Link 5: https://www.group-ib.com/media/silence_ta505_attacks_in_europe/
+
+### Unknown:31
+Common Name: Whitefly
+Operation 1: SingHealth
+Toolset / Malware: CVE-2016-0051, Vcrodat, Nibatad, Termite, Mimikatz
+Targets: Healthcare, media, telecommunications, and engineering sectors. Singapore
+Comment: Has been seen targeting organisations based in Singaport and additionally some multinational organizations with a presence in Singapore.
+Link 1: https://www.symantec.com/blogs/threat-intelligence/whitefly-espionage-singapore
+
+### Unknown:32
+Common Name: Roaming Mantis
+Other Name 1: Shaoye
+Toolset / Malware: malicious APK, MITRE: S0509, Wroba.o
+Targets: Russia, Japan, India, Bangladesh, Kazakhstan, Azerbaijan, Iran and Vietnam
+Comment: July 2020 Cybereason assessed it is a Chinese TA
+Link 1: https://securelist.com/it-threat-evolution-q2-2019/91994/
+Link 2: https://securelist.com/roaming-mantis-uses-dns-hijacking-to-infect-android-smartphones/85178/
+Link 3: https://securelist.com/roaming-mantis-dabbles-in-mining-and-phishing-multilingually/85607/
+Link 4: https://securelist.com/roaming-mantis-part-3/88071/
+Link 5: https://securelist.com/roaming-mantis-part-iv/90332/
+Link 6: https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/moqhao-related-android-spyware-targeting-japan-and-korea-found-on-google-play/
+Link 7: https://securelist.com/roaming-mantis-part-v/96250/
+Link 8: https://www.cybereason.com/blog/research/fakespy-masquerades-as-postal-service-apps-around-the-world
+Link 9: https://securelist.com/roaming-mantis-reaches-europe/105596/
+Link 10: https://securelist.com/roaming-mantis-dns-changer-in-malicious-mobile-app/108464/
+col22: https://www.kaspersky.com/about/press-releases/2023_roaming-mantis-uses-dns-changers-to-target-users-via-compromised-public-routers
+col23: https://www.mcafee.com/blogs/other-blogs/mcafee-labs/moqhao-evolution-new-variants-start-automatically-right-after-installation/
+
+### Unknown:33
+Common Name: LYCEUM
+Other Name 1: HEXANE
+Other Name 2: Siamesekitten
+Toolset / Malware: DanBot, DanDrop, Invoke-Obfuscation, PowerShell, PoshC2
+Targets: Middle East, Kuwait, South Africa
+Comment: Most likely Iranian group
+Link 1: https://www.secureworks.com/blog/lyceum-takes-center-stage-in-middle-east-campaign
+Link 2: https://dragos.com/resource/hexane/
+Link 3: https://www.clearskysec.com/wp-content/uploads/2021/08/Siamesekitten.pdf
+Link 4: https://research.checkpoint.com/2022/state-sponsored-attack-groups-capitalise-on-russia-ukraine-war-for-cyber-espionage/
+
+### Unknown:34
+Common Name: APT-C-37
+Other Name 1: Papa Bear
+Link 1: http://blogs.360.cn/post/analysis-of-apt-c-37.html
+Link 2: https://zhuanlan.kanxue.com/article-8168.htm
+Link 3: https://mp.weixin.qq.com/s/lUtXwWjPVMHXfR6oLnXYhQ
+Link 4: https://cybersecurity.att.com/blogs/labs-research/alien-labs-2019-analysis-of-threat-groups-molerats-and-apt-c-37
+
+### Unknown:35
+Common Name: APT-C-38
+Other Name 1: Saber Lion
+Other Name 2: ZooPark
+Link 1: http://blogs.360.cn/post/analysis-of-APT-C-38.html
+
+### Unknown:36
+Common Name: Storm Cloud
+Toolset / Malware: BRAINDAMAGE, GOSLU, STITCH, PLUGDAT
+Targets: Tibetan Community
+Comment: Likely a Chinese group
+Link 1: https://www.volexity.com/blog/2020/03/31/storm-cloud-unleashed-tibetan-community-focus-of-highly-targeted-fake-flash-campaign/
+
+### Unknown:37
+Common Name: Chimera
+Other Name 2: GELSEMIUM
+Toolset / Malware: OwlProxy, SessionManager
+Targets: Taiwan semiconductors
+Comment: Likely a Chinese group, inconclusive overlap w/Winnti
+Link 1: https://cycraft.com/download/%5BTLP-White%5D20200415%20Chimera_V4.1.pdf
+Link 2: https://blog.fox-it.com/2021/01/12/abusing-cloud-services-to-fly-under-the-radar/
+Link 3: https://cycrafttechnology.medium.com/threat-attribution-chimera-under-the-radar-7c4cce390efd
+Link 4: https://medium.com/@cycraft_corp/taiwan-government-targeted-by-multiple-cyberattacks-in-april-2020-3b20cea1dc20?source=rss-2eb56b81d7e4------2
+Link 5: https://i.blackhat.com/USA-20/Thursday/us-20-Chen-Operation-Chimera-APT-Operation-Targets-Semiconductor-Vendors.pdf
+Link 6: https://lab52.io/blog/chimera-apt-updates-on-its-owlproxy-malware/
+Link 7: https://www.welivesecurity.com/wp-content/uploads/2021/06/eset_gelsemium.pdf
+Link 8: https://securelist.com/owowa-credential-stealer-and-remote-access/105219/
+Link 9: https://securelist.com/the-sessionmanager-iis-backdoor/106868/
+Link 10: https://www.fortinet.com/blog/threat-research/pivnoxy-and-chinoxy-puppeteer-analysis
+
+### Unknown:38
+Common Name: AcidBox
+Other Name 1: MagicScroll
+Link 1: https://unit42.paloaltonetworks.com/acidbox-rare-malware/
+Link 2: https://securelist.com/apt-trends-report-q2-2020/97937/
+Link 3: https://www.epicturla.com/blog/acidbox-clustering
+
+### Unknown:39
+Common Name: FIN12
+Comment: Link or overlap to BlackCat/ALPHV Microsoft:DEV-0237, Microsoft:DEV-0504, Conti
+Link 1: https://www.mandiant.com/resources/fin12-ransomware-intrusion-actor-pursuing-healthcare-targets
+Link 2: https://www.microsoft.com/security/blog/2022/06/13/the-many-lives-of-blackcat-ransomware/
+
+### Unknown:40
+Common Name: White Tur
+Link 1: https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/threat-actor-of-in-tur-est.html
+
+### Unknown:41
+Common Name: Keksec
+Other Name 1: FreakOut
+Other Name 2: Necro
+Other Name 3: Kek Security
+Toolset / Malware: EnemyBot
+Targets: VMware Workspace ONE, Adobe ColdFusion, WordPress, PHP Scriptcase, IoT, Android
+Comment: cybercriminal
+Link 1: https://research.checkpoint.com/2021/freakout-leveraging-newest-vulnerabilities-for-creating-a-botnet/
+Link 2: https://blog.netlab.360.com/not-really-new-pyhton-ddos-bot-n3cr0m0rph-necromorph/
+Link 3: https://blog.netlab.360.com/necro-shi-yong-tor-dong-tai-yu-ming-dga-shuang-sha-windows-linux/
+Link 4: https://blog.netlab.360.com/necro-shi-yong-tor-dong-tai-yu-ming-dga-shuang-sha-windows-linux/
+Link 5: https://www.lacework.com/blog/the-kek-security-network/
+Link 6: https://www.uptycs.com/blog/discovery-of-simps-botnet-leads-ties-to-keksec-group
+Link 7: https://research.checkpoint.com/2021/freakout-leveraging-newest-vulnerabilities-for-creating-a-botnet/
+Link 8: https://www.lacework.com/blog/keksec-tsunami-ryuk/
+Link 9: https://vblocalhost.com/uploads/VB2021-Jin-Tu.pdf
+Link 10: https://www.fortinet.com/blog/threat-research/enemybot-a-look-into-keksecs-latest-ddos-botnet
+col22: https://cybersecurity.att.com/blogs/labs-research/rapidly-evolving-iot-malware-enemybot-now-targeting-content-management-system-servers
+
+### Unknown:42
+Common Name: BlueHornet
+Other Name 1: AgainstTheWest
+Other Name 2: APT49
+Targets: major organizations and APTs originating in Russia, China, Iran, North Korea
+Link 1: https://cyberint.com/blog/research/bluehornet-one-apt-to-terrorize-them-all/
+
+### Unknown:43
+Common Name: Worok
+Toolset / Malware: Proxy Shell, CVE-2021-34523
+Targets: Central & SE Asia, Middle East, South Africa
+Comment: Inconclusive: Chinese actor. Partial overlap with TA428 and LuckyMouse
+Link 1: https://www.welivesecurity.com/2022/09/06/worok-big-picture/
+
+### Unknown:44
+Common Name: GhostSec
+Link 1: https://www.cybersecurity-help.cz/blog/2882.html
+
+### Unknown:45
+Common Name: NB65
+Link 1: https://www.bleepingcomputer.com/news/security/hackers-use-contis-leaked-ransomware-to-attack-russian-companies/
+
+### Unknown:46
+Common Name: GNG
+Link 1: https://therecord.media/russia-or-ukraine-hacking-groups-take-sides/
+
+### Unknown:47
+Common Name: BlackByte
+Link 1: https://blog.talosintelligence.com/the-blackbyte-ransomware-group-is/
+
+### Unknown:48
+Common Name: WIP26
+Link 1: https://www.sentinelone.com/labs/wip26-espionage-threat-actors-abuse-cloud-infrastructure-in-targeted-telco-attacks/
+
+### Unknown:49
+Common Name: YoroTrooper
+Link 1: https://blog.talosintelligence.com/yorotrooper-espionage-campaign-cis-turkey-europe/
+
+### Unknown:50
+Common Name: Medusa
+Link 1: https://www.bleepingcomputer.com/news/security/medusa-ransomware-gang-picks-up-steam-as-it-targets-companies-worldwide/
+
+### Unknown:51
+Common Name: Mysterious Metador
+Other Name 1: Mystery Metador
+Link 1: https://www.sentinelone.com/labs/the-mystery-of-metador-an-unattributed-threat-hiding-in-telcos-isps-and-universities/
+Link 2: https://www.securityweek.com/researchers-crowdsourcing-effort-identify-mysterious-metador-apt/#:~:text=Application%20Security-,Researchers%20Crowdsourcing%20Effort%20to%20Identify%20Mysterious%20Metador%20APT,the%20Middle%20East%20and%20Africa.
+
+### Unknown:52
+Common Name: Winter Vivern
+Other Name 2: UAC-0114
+Toolset / Malware: APERETIF
+Targets: Lithuania, India, Vatican, Slovakia, Poland, Ukraine, Italy, India, sectors: govt., telecom
+Link 1: https://www.domaintools.com/resources/blog/winter-vivern-a-look-at-re-crafted-government-maldocs/
+Link 2: https://lab52.io/blog/winter-vivern-all-summer/
+Link 3: https://www.sentinelone.com/labs/winter-vivern-uncovering-a-wave-of-global-espionage/
+Link 4: https://cert.gov.ua/article/3761023
+
+### Unknown:53
+Common Name: Dark Power
+Link 1: https://www.trellix.com/en-us/about/newsroom/stories/research/shining-light-on-dark-power.html
+
+### Unknown:54
+Common Name: Toddy Cat
+Link 1: https://www.kaspersky.com/about/press-releases/2022_toddycat-an-advanced-threat-actor-targets-high-profile-entities-with-new-malware
+Link 2: https://socprime.com/blog/toddycat-apt-targets-microsoft-exchange-servers-to-deploy-samurai-backdoor-and-ninja-trojan/
+
+### Unknown:55
+Common Name: La Piovra
+Link 1: https://redpiranha.net/news/threat-intelligence-report-june-13-june-19-2023
+
+### Unknown:56
+Common Name: Snatch
+Other Name 1: Snatch group
+Other Name 2: Snatch ransomware
+Other Name 3: Snatch gang
+
+### Unknown:57
+Common Name: Unsafe
+Other Name 1: Unsafe group
+Other Name 2: Unsafe ransomware
+Other Name 3: Unsafe gang
+
+### Unknown:58
+Common Name: Darkrace
+Other Name 1: Darkrace group
+Other Name 2: Darkrace ransomware
+Other Name 3: Darkrace gang
+
+### Unknown:59
+Common Name: Noescape
+Other Name 1: Noescape group
+Other Name 2: Noescape ransomware
+Other Name 3: Noescape gang
+
+### Unknown:60
+Common Name: Golden Jackal
+Other Name 1: GoldenJackal
+Toolset / Malware: JackalControl, JackalWorm, JackalSteal, JackalPerInfo,JackalScreenWatcher
+Targets: GoldenJackal is an APT group, active since 2019, that usually targets government and diplomatic entities in the Middle East and South Asia. Despite the fact that they began their activities years ago, this group is generally unknown and, as far as we know, has not been publicly described.
+
+We started monitoring the group in mid-2020 and have observed a constant level of activity that indicates a capable and stealthy actor. The main feature of this group is a specific toolset of .NET malware, JackalControl, JackalWorm, JackalSteal, JackalPerInfo and JackalScreenWatcher
+Link 1: https://securelist.com/goldenjackal-apt-group/109677/
+
+### Unknown:61
+Common Name: SCARLETEEL
+Other Name 1: ScarletEel
+Targets: SCARLETEEL was discovered by cybersecurity intelligence firm Sysdig while responding to an incident in one of their customers' cloud environments.
+Comment: cryptojacking, DDoS
+Link 1: https://sysdig.com/blog/cloud-breach-terraform-data-theft/
+Link 2: https://www.scmagazine.com/news/cloud-security/scarleteel-targets-aws-fargate-launches-ddos-as-a-service-campaigns
+
+### Unknown:62
+Common Name: Black Kingdom
+Other Name 1: Black KingDom
+Other Name 2: Black Kingdom gang
+Other Name 3: Black Kingdom ransom
+Toolset / Malware: ChackLogsPL
+Targets: Black Kingdom ransomware appeared on the scene back in 2019, but we observed some activity again in 2021. The ransomware was used by an unknown adversary for exploiting a Microsoft Exchange vulnerability (CVE-2021-27065).
+
+The complexity and sophistication of the Black Kingdom family cannot bear a comparison with other Ransomware-as-a-Service (RaaS) or Big Game Hunting (BGH) families. The ransomware is coded in Python and compiled to an executable using PyInstaller; it supports two encryption modes: one generated dynamically and one using a hardcoded key. Code analysis revealed an amateurish development cycle and a possibility to recover files encrypted with Black Kingdom with the help of the hardcoded key. The industry already provided a script to recover encrypted files in case they were encrypted with the embedded key.
+Link 1: https://securelist.com/black-kingdom-ransomware/102873/
+Link 2: https://www.bleepingcomputer.com/news/security/black-kingdom-ransomware-hacks-networks-with-pulse-vpn-flaws/
+
+### Unknown:63
+Common Name: Void Balaur
+Link 1: https://www.sentinelone.com/labs/the-sprawling-infrastructure-of-a-careless-mercenary/
+
+### Unknown:64
+Common Name: RansomHouse
+Targets: AMD
+Link 1: https://techcrunch.com/2022/06/28/amd-extortion-ransomhouse/
+Link 2: https://webz.io/dwp/new-ransomware-group-ransomhouse-is-it-real-or-fake/
+
+### Unknown:65
+Common Name: CiphBit
+
+### Unknown:66
+Common Name: ThreeAM
+Other Name 1: THREEAMTIME,3AM
+Toolset / Malware: ThreeAM, 3 AM,3AM
+Link 1: https://www.bleepingcomputer.com/news/security/hackers-use-new-3am-ransomware-to-save-failed-lockbit-attack/
+
+### Unknown:67
+Common Name: Ransomed.vc
+Other Name 1: RansomedVC
+Other Name 2: Ransomed group
+Other Name 3: RansomForums
+Other Name 4: Ransomed
+Link 1: https://flashpoint.io/blog/ransomed-uncertain-cyber-threat/
+
+### Unknown:68
+Common Name: Qilin
+Other Name 1: Qilin Gang, Qilin Group
+Toolset / Malware: Agenda,Qilin
+Targets: The ransomware-as-a-service group (RaaS) — also known by the name “Agenda” — initially emerged in July 2022, attacking a slate of healthcare organizations, tech companies and more across the world.
+
+They have victimized at least 12 organizations since July 2022 from Canada, the United States, Colombia, France, Netherlands, Serbia, the United Kingdom and Japan. The group explicitly tells affiliates it will not attack countries within the Commonwealth of Independent States, including Russia and several neighbors.
+Link 1: https://therecord.media/researchers-infiltrate-qilin-ransomware
+Link 2: https://www.group-ib.com/blog/qilin-ransomware/
+
+### Unknown:69
+Common Name: Earth Kapre
+Other Name 1: RedCurl
+Other Name 2: Red Wolf
+Targets: The espionage group Earth Kapre (aka RedCurl and Red Wolf) has been actively conducting phishing campaigns targeting organizations in Russia, Germany, Ukraine, the United Kingdom, Slovenia, Canada, Australia, and the US. It uses phishing emails that contain malicious attachments (.iso and .img), which lead to successful infections upon opening. This triggers the creation of a scheduled task for persistence, alongside the unauthorized collection and transmission of sensitive data to command-and-control (C&C) servers.
+Link 1: https://www.trendmicro.com/en_us/research/24/c/unveiling-earth-kapre-aka-redcurls-cyberespionage-tactics-with-t.html <https://www.google.com/url?q=https://www.trendmicro.com/en_us/research/24/c/unveiling-earth-kapre-aka-redcurls-cyberespionage-tactics-with-t.html&sa=D&source=editors&ust=1711266719313314&usg=AOvVaw20ESVJIIVxNIRoogbGXEJ7>
+Link 2: https://orkl.eu/taEntry/79e95381-8008-48dc-b981-fd66e1c46ca6
+
+### Unknown:70
+Common Name: INC Ransom
+Other Name 1: Inc. Ransom
+Other Name 2: INC ransomware
+Other Name 3: INC ransomware group
+Operation 1: Inc. ransomware
+Toolset / Malware: INC Virus,IncRansom
+Targets: INC Ransom is a new ransomware group that emerged in August 2023, spreading ransomware with the same name.  From the start of the operation till mid-September of the same year the group leaked the data of more than a dozen victims on their blog similarly to other groups of this type.  The ransomware group exercises double and triple extortion on them.
+
+The INC Ransom group was first observed by security researchers in early August 2023.
+The group’s victims are mostly private sector businesses and the also includes a government organization and a charity association. All known victims are exclusively from Western countries with the majority of them from the United States and Europe (a single victim was from Singapore).
+Link 1: https://www.cybereason.com/blog/threat-alert-inc-ransomware
+Link 2: https://www.sentinelone.com/anthology/inc-ransom/
+Link 3: https://www.malwarebytes.com/blog/threat-intelligence/2023/09/ransomware-review-september-2023

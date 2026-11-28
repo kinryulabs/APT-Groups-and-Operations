@@ -1,0 +1,254 @@
+[
+ {
+  "common_name": "ShinyHunters / Scattered LAPSUS$ Hunters",
+  "field": "mitre_id",
+  "old_text": "",
+  "new_text": "G1057",
+  "reason": "MITRE ATT&CK has a ShinyHunters group, G1057 (aliases ShinyHunters, UNC6240, Bling Libra), but the field is blank.",
+  "certainty": "certain",
+  "source_url": "https://attack.mitre.org/groups/G1057/"
+ },
+ {
+  "common_name": "ShinyHunters / Scattered LAPSUS$ Hunters",
+  "field": "recent",
+  "old_text": "(FBI confirmed exposure, scale unverified)",
+  "new_text": "(the FBI said only that it was investigating 'unauthorized activity affecting FBIjobs.gov' and did not confirm a breach or data theft)",
+  "reason": "Overclaim. The cited BleepingComputer article says the FBI was investigating and did not confirm that its systems were breached or data stolen.",
+  "certainty": "likely",
+  "source_url": "https://bleepingcomputer.com/news/security/shinyhunters-claims-fbi-hack-data-theft-in-peoplesoft-zero-day-breach"
+ },
+ {
+  "common_name": "ShinyHunters / Scattered LAPSUS$ Hunters",
+  "field": "recent",
+  "old_text": "2026-09-26: Mandiant reported",
+  "new_text": "2026-09-25: Mandiant reported",
+  "reason": "Krebs dates the Mandiant/GTIG PeopleSoft CVE-2026-35273 mass-exploitation report to 25 September 2026.",
+  "certainty": "likely",
+  "source_url": "https://krebsonsecurity.com/2026/09/dutch-police-arrest-reformed-hacker-in-shiny-hunters-investigation/"
+ },
+ {
+  "common_name": "ShinyHunters / Scattered LAPSUS$ Hunters",
+  "field": "recent",
+  "old_text": "FBI announced a further arrest tied to the FBIJobs breach (2026-10-09)",
+  "new_text": "FBI announced a further arrest tied to the FBIJobs breach (2026-10-09)",
+  "reason": "The cited Malwarebytes article (2026-10-07) covers only the Khader and van der Stap arrests, does not tie either to the FBIJobs breach and mentions no FBI announcement. No row link supports an FBI-announced arrest on 2026-10-09.",
+  "certainty": "unsure",
+  "source_url": "https://www.malwarebytes.com/blog/news/2026/10/another-shinyhunters-suspect-arrested"
+ },
+ {
+  "common_name": "ShinyHunters / Scattered LAPSUS$ Hunters",
+  "field": "recent",
+  "old_text": "2026-09: defaced Cl0p's leak site;",
+  "new_text": "2026-09: defaced Cl0p's leak site;",
+  "reason": "Krebs describes ShinyHunters extorting Cl0p and a Cl0p meme posted by 'Rey' on 2026-09-22, but no leak-site defacement. No row link supports a defacement.",
+  "certainty": "unsure",
+  "source_url": "https://krebsonsecurity.com/2026/09/dutch-police-arrest-reformed-hacker-in-shiny-hunters-investigation/"
+ },
+ {
+  "common_name": "ShinyHunters / Scattered LAPSUS$ Hunters",
+  "field": "mandiant",
+  "old_text": ", UNC6395 (Salesloft Drift campaign; link to ShinyHunters claimed, not confirmed by Google)",
+  "new_text": "",
+  "reason": "The row itself says Google does not confirm UNC6395 is linked to ShinyHunters, so it does not belong in the Mandiant equivalence column. Keep it as a claimed overlap only (see the next correction).",
+  "certainty": "likely",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift"
+ },
+ {
+  "common_name": "ShinyHunters / Scattered LAPSUS$ Hunters",
+  "field": "overlaps",
+  "old_text": "feud with Cl0p.",
+  "new_text": "feud with Cl0p. UNC6395 (Salesloft Drift campaign): ShinyHunters claimed it, Google has not confirmed the link.",
+  "reason": "Moves UNC6395 out of the Mandiant column into overlaps, where an unconfirmed claim belongs.",
+  "certainty": "likely",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift"
+ },
+ {
+  "common_name": "Scattered Spider",
+  "field": "other_names",
+  "old_text": ", SHADOW-AETHER-015 (Trend Micro)",
+  "new_text": "",
+  "reason": "SHADOW-AETHER-015 is already in the trendmicro column. The spec says names in a vendor column are not repeated in other_names.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Blind Eagle",
+  "field": "trendmicro",
+  "old_text": "",
+  "new_text": "",
+  "reason": "APT-C-36 is Qihoo 360's designation, not a Trend Micro name, and it is already in other_names as 'APT-C-36 (360)'. Trend Micro has no distinct public name for this actor.",
+  "certainty": "likely",
+  "source_url": "https://attack.mitre.org/groups/G0099/"
+ },
+ {
+  "common_name": "Evilnum",
+  "field": "kaspersky",
+  "old_text": "",
+  "new_text": "",
+  "reason": "DeathStalker is a separate actor row in the workbook ('Unattributed: DeathStalker'). This row itself calls it 'overlapping, not identical', so it is not an equivalence and should not sit in the Kaspersky column. It is already in overlaps.",
+  "certainty": "likely",
+  "source_url": "https://www.welivesecurity.com/2020/07/09/more-evil-deep-look-evilnum-toolset/"
+ },
+ {
+  "common_name": "VantaCore",
+  "field": "actor_type",
+  "old_text": "",
+  "new_text": "eCrime",
+  "reason": "F6, the only source, describes VantaCore as a pro-Ukrainian group whose main goal is financial gain ('прежде всего — нажиться на жертве'), running a RaaS with double and triple extortion. That makes it a financially motivated crew, not a hacktivist. Still non-state.",
+  "certainty": "likely",
+  "source_url": "https://www.f6.ru/blog/vantacore/"
+ },
+ {
+  "common_name": "Lumma Stealer operators",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "On 2026-07-13 the EU sanctioned alleged Lumma Stealer developers Maksim Voronin and Maksim Gordienko, and the UK sanctioned people linked to the operation. Under the workbook rule, a formal government attribution is Confirmed. The row's own recent field records this.",
+  "certainty": "likely",
+  "source_url": "https://www.bleepingcomputer.com/news/security/eu-and-uk-hit-russia-with-first-joint-cyber-sanctions-package/"
+ },
+ {
+  "common_name": "BianLian",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "The joint US/Australian advisory AA23-136A (updated 2024-11) assesses the group as likely Russia-based. The row cites that advisory, and a government advisory attribution is Confirmed under the workbook rule.",
+  "certainty": "likely",
+  "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-136a"
+ },
+ {
+  "common_name": "UNC6229",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The summary itself says 'Single-vendor tracking' (Google only). The rule makes single-vendor attribution Low, not Medium.",
+  "certainty": "certain",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/vietnamese-actors-fake-job-posting-campaigns"
+ },
+ {
+  "common_name": "UNC6229",
+  "field": "recent",
+  "old_text": "No 2026 follow-up was found before's search budget ran out.",
+  "new_text": "No 2026 follow-up was found.",
+  "reason": "Garbled text ('before's search budget ran out') left over from the research process.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Water Saci",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "All the row's sources are Trend Micro (plus one news write-up of Trend's research). Single-vendor attribution is Low under the workbook rule.",
+  "certainty": "likely",
+  "source_url": "https://www.trendmicro.com/en_us/research/25/l/water-saci.html"
+ },
+ {
+  "common_name": "RUBYCARP",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The Romanian attribution rests on Sysdig alone, the only source. Single-vendor attribution is Low.",
+  "certainty": "likely",
+  "source_url": "https://sysdig.com/blog/rubycarp-romanian-botnet-group/"
+ },
+ {
+  "common_name": "ROBOT SPIDER",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The Brazil placement comes only from CrowdStrike's adversary page, the row's only source. Single-vendor attribution is Low.",
+  "certainty": "likely",
+  "source_url": "https://www.crowdstrike.com/en-us/adversaries/robot-spider/"
+ },
+ {
+  "common_name": "PLUMP SPIDER",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The Brazil origin is stated only by CrowdStrike; the other identifiers on its page are names, not independent attributions. Single-vendor attribution is Low.",
+  "certainty": "likely",
+  "source_url": "https://www.crowdstrike.com/en-us/adversaries/plump-spider/"
+ },
+ {
+  "common_name": "Storm-1175",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The China origin rests only on Microsoft's naming table, and the summary concedes the blog does not discuss origin. Single-vendor attribution is Low.",
+  "certainty": "likely",
+  "source_url": "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+ },
+ {
+  "common_name": "Storm-3119",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "The China origin comes only from Microsoft's naming table. Resecurity described the ecosystem but the row cites only Microsoft. Single-vendor attribution is Low.",
+  "certainty": "likely",
+  "source_url": "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+ },
+ {
+  "common_name": "3AM (ThreeAM)",
+  "field": "recent",
+  "old_text": "2026-11-03: a 3AM affiliate encrypted",
+  "new_text": "2026-09 (reported 2026-11-03): a 3AM affiliate encrypted",
+  "reason": "Wrong date. 2026-11-03 is the date of the BleepingComputer report. Bitdefender dates the intrusion to 10-19 September 2026 (about 37 of nearly 50 machines encrypted).",
+  "certainty": "certain",
+  "source_url": "https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/"
+ },
+ {
+  "common_name": "Anubis (ransomware)",
+  "field": "recent",
+  "old_text": "2026-10: claimed Winn-Dixie and Leadec",
+  "new_text": "2026-08: claimed Winn-Dixie; 2026-10 report: claimed Leadec",
+  "reason": "Wrong date. BlackFog's October 2026 roundup says Anubis made the Winn-Dixie claim in August; only the Leadec claim (4 TB, US$6M demand) falls in the October report.",
+  "certainty": "likely",
+  "source_url": "https://www.blackfog.com/the-state-of-ransomware-october-2026/"
+ },
+ {
+  "common_name": "Kairos",
+  "field": "recent",
+  "old_text": "2026-10: claimed",
+  "new_text": "2026-09-30: claimed",
+  "reason": "Wrong date. BlackFog says the CNEH was listed on Kairos's leak site on 30 September, not in October.",
+  "certainty": "likely",
+  "source_url": "https://www.blackfog.com/the-state-of-ransomware-october-2026/"
+ },
+ {
+  "common_name": "Qakbot operators (MALLARD SPIDER)",
+  "field": "status",
+  "old_text": "",
+  "new_text": "Active",
+  "reason": "Status contradicts the row. The DoJ indictment, reported 2025-05-22, says Gallyamov kept operating after the 2023 takedown, running spam-bomb attacks on US victims as recently as January 2025. last_seen is 2025, and the spec defines Active as public reporting in 2024-2026.",
+  "certainty": "likely",
+  "source_url": "https://www.bleepingcomputer.com/news/security/us-indicts-leader-of-qakbot-botnet-linked-to-ransomware-attacks/"
+ },
+ {
+  "common_name": "ExfilSquad",
+  "field": "operations",
+  "old_text": "claiming 15 organisations including Microsoft (2026-07-26)",
+  "new_text": "claiming 15 organisations including Microsoft (2026-07-26)",
+  "reason": "Could not confirm that Microsoft itself was a claimed victim. Resecurity's list does not include Microsoft and mentions Microsoft Power Pages only as a targeted system type. Fortra's title refers to 'Microsoft D365 data' (customer data in Dynamics 365), which suggests a misreading. Fortra and SOCRadar returned 403.",
+  "certainty": "unsure",
+  "source_url": "https://www.resecurity.com/blog/article/exfilsquad-targets-new-victims-shares-data-via-torrents"
+ },
+ {
+  "common_name": "KryBit",
+  "field": "recent",
+  "old_text": "2026-04-13: rival group 0APT breached KryBit and published its admin panel, exposing two administrators, five affiliates and 20 victims under negotiation.",
+  "new_text": "2026-04-13: rival group 0APT breached KryBit and published its admin panel, exposing two administrators, five affiliates and 20 victims under negotiation.",
+  "reason": "The Register (2026-04-14) says the leak was spotted on 12 April and held only a few files: plaintext operator/affiliate credentials and five wallet addresses. It gives no administrator, affiliate or victim counts. The Infosecurity link returned 403, so the counts could not be verified.",
+  "certainty": "unsure",
+  "source_url": "https://www.theregister.com/2026/04/14/0apt_krybit_spat/"
+ },
+ {
+  "common_name": "Ayyildiz Tim",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "High requires several independent vendors, but the row cites only CrowdStrike, whose THUNDERBOLT JACKAL page backs the identity and the pro-government stance. The Turkish origin is otherwise the group's own claim.",
+  "certainty": "unsure",
+  "source_url": "https://www.crowdstrike.com/adversaries/thunderbolt-jackal"
+ }
+]

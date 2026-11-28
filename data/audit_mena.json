@@ -1,0 +1,182 @@
+[
+ {
+  "common_name": "Syrian Electronic Army",
+  "field": "crowdstrike",
+  "old_text": "",
+  "new_text": "Deadeye Hawk",
+  "reason": "CrowdStrike's current adversary profile for this actor is DEADEYE HAWK (Syria, community identifiers SEA, APT-C-27, APT-C-37); Deadeye Jackal is the old hacktivist-era name and belongs in other_names.",
+  "certainty": "certain",
+  "source_url": "https://www.crowdstrike.com/en-us/adversaries/deadeye-hawk/"
+ },
+ {
+  "common_name": "Syrian Electronic Army",
+  "field": "other_names",
+  "old_text": "DEADEYE HAWK (CrowdStrike current name; profile also lists APT-C-27 and APT-C-37 as community identifiers)",
+  "new_text": "Deadeye Jackal (CrowdStrike legacy name)",
+  "reason": "Companion to the crowdstrike column fix: the current CrowdStrike name moves to the vendor column, the legacy name to other_names.",
+  "certainty": "certain",
+  "source_url": "https://www.crowdstrike.com/en-us/adversaries/deadeye-hawk/"
+ },
+ {
+  "common_name": "StrongPity",
+  "field": "microsoft",
+  "old_text": "",
+  "new_text": "Magenta Dust",
+  "reason": "Microsoft's mapping lists Magenta Dust (origin Türkiye) with other names PROMETHIUM, StrongPity; the legacy element name PROMETHIUM belongs in other_names per the spec.",
+  "certainty": "certain",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "StrongPity",
+  "field": "other_names",
+  "old_text": "APT-C-41 (360)",
+  "new_text": "PROMETHIUM (Microsoft legacy), APT-C-41 (360)",
+  "reason": "Companion to moving the legacy Microsoft name out of the microsoft column.",
+  "certainty": "certain",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "StrongPity",
+  "field": "summary",
+  "old_text": " No current Microsoft weather name is known, so the legacy element name is left in the Microsoft column.",
+  "new_text": "",
+  "reason": "False: Microsoft's current name is Magenta Dust (mapping feed), so this sentence contradicts the microsoft column.",
+  "certainty": "certain",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "StrongPity",
+  "field": "summary",
+  "old_text": "but no vendor has made a firm attribution",
+  "new_text": "but only Microsoft's naming table assigns it an origin (Türkiye) and no vendor has published a firm attribution",
+  "reason": "Microsoft's public taxonomy lists Magenta Dust / PROMETHIUM / StrongPity with origin Türkiye, so 'no vendor' is wrong; single-vendor, so confidence Low is still right.",
+  "certainty": "likely",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "Predatory Sparrow (Gonjeshke Darande)",
+  "field": "other_names",
+  "old_text": "Israel and the United States, per Iran's Passive Defense Organization (head Gholamreza Jalali, on 'intelligence analyses', for the October 2021 fuel attack); US officials told the New York Times it was Israeli; Israel has not confirmed any tie, ",
+  "new_text": "",
+  "reason": "Attribution commentary was pasted into the alias field; these are not names of the actor (the same content is already in recent/summary).",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Predatory Sparrow (Gonjeshke Darande)",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Medium",
+  "reason": "Internal contradiction: the summary says country Israel 'with medium confidence' while the field says High. No security vendors attribute it to Israel (only press and anonymous US officials), so High (several vendors) is not met; owner may instead argue Confirmed from the Iranian Passive Defense Organization statement under the symmetric rule.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "NSO Group",
+  "field": "overlaps",
+  "old_text": "(Intellexa / Cytrox is owned by another researcher)",
+  "new_text": "(Intellexa / Cytrox has its own row under Greece)",
+  "reason": "Garbled and false as written: Intellexa is not 'owned by a researcher'; the workbook tracks it as 'Intellexa (Predator)' under Greece (apt.py find).",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Candiru",
+  "field": "recent",
+  "old_text": "Google and IAB Europe removed Discover-Tech from vendor registries.",
+  "new_text": "Google cut Discover-Tech off from its ad exchanges and IAB Europe suspended its vendor status.",
+  "reason": "The cited Security Affairs article says Google ended Discover-Tech's ad-exchange access and IAB Europe suspended its vendor status, not that either removed it from a registry; TechCrunch does not mention either.",
+  "certainty": "likely",
+  "source_url": "https://securityaffairs.com/201015/hacking/adfection-beyond-the-click"
+ },
+ {
+  "common_name": "Candiru",
+  "field": "tools",
+  "old_text": "CHAINSHOT exploit kit, ",
+  "new_text": "",
+  "reason": "CHAINSHOT is the Flash exploit framework Kaspersky tied to FruityArmor (Stealth Falcon) and SandCat; I know of no public report tying it to Candiru / DevilsTongue, and none of the row's links do.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "Candiru",
+  "field": "overlaps",
+  "old_text": "CHAINSHOT exploit kit also seen with Stealth Falcon and SandCat. ",
+  "new_text": "",
+  "reason": "Same issue: no cited source links Candiru to CHAINSHOT.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "Stealth Falcon",
+  "field": "overlaps",
+  "old_text": " and Candiru-linked activity",
+  "new_text": "",
+  "reason": "CHAINSHOT was reported shared by FruityArmor and SandCat (Kaspersky); a Candiru link is not supported by any cited source.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "Dark Caracal",
+  "field": "recent",
+  "old_text": ", noting Bandook distribution stopped as Poco RAT began",
+  "new_text": "",
+  "reason": "The Record's write-up of the Positive Technologies report says Dark Caracal 'may be replacing' Bandook and gives 355 Bandook cases Feb 2023-Sep 2024 overlapping Poco RAT from June 2024; it does not say Bandook stopped. Arctic Wolf (2026) also saw Bandook still deployed. PT page itself was unreachable (TLS error).",
+  "certainty": "unsure",
+  "source_url": "https://therecord.media/dark-caracal-hackers-poco-rat-bandook"
+ },
+ {
+  "common_name": "Storm-2227",
+  "field": "actor_type",
+  "old_text": "",
+  "new_text": "eCrime",
+  "reason": "Microsoft's RedVDS blog lists Storm-2227 explicitly among the 'cybercriminal actors' that used RedVDS; that is the only public information, so eCrime fits better than Unknown.",
+  "certainty": "likely",
+  "source_url": "https://www.microsoft.com/en-us/security/blog/2026/01/14/inside-redvds-how-a-single-virtual-desktop-provider-fueled-worldwide-cybercriminal-operations/"
+ },
+ {
+  "common_name": "Kasablanka",
+  "field": "actor_type",
+  "old_text": "",
+  "new_text": "eCrime",
+  "reason": "Malpedia's actor card describes Kasablanka as 'a cyber-criminal organization' (citing Talos 2022-2023); the row has Unknown.",
+  "certainty": "likely",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/kasablanka"
+ },
+ {
+  "common_name": "Bluehawk CI",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Confirmed requires a government attribution; the row's only evidence is Meta's December 2021 report (single source, summary says 'thinly documented').",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "Cognyte",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Medium",
+  "reason": "Confirmed requires a government indictment/sanction/advisory; the row cites only Meta's 2021 report and press, no government action.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "QuaDream",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "High",
+  "reason": "Confirmed requires a government attribution; the evidence is Citizen Lab plus Microsoft (two independent researchers = High). No government action is cited.",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "Arid Viper",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "Under the symmetric rule, a formal government attribution is Confirmed: the IDF publicly attributed the honey-trap / fake dating-app campaigns against soldiers (e.g. GlanceLove 2018, listed in operations) to Hamas. Owner to decide whether IDF spokesperson statements count.",
+  "certainty": "unsure",
+  "source_url": ""
+ }
+]

@@ -1,0 +1,149 @@
+[
+ {
+  "common_name": "Paper Werewolf",
+  "recent_add": "2026-04-16: BI.ZONE described a February 2026 campaign in which Paper Werewolf spread the EchoGather RAT through a Telegram channel as a fake Starlink device registration tool and hijacked Telegram accounts. 2026-05-13: BI.ZONE reported March-April 2026 phishing against Russian industrial, financial and transport organisations with a new PaperGrabber stealer and a custom shellcode-based Mythic implant. 2026-08-18: F6's forensics lab published an incident investigation of a GOFFEE intrusion. 2026-09: Angara Security described GOFFEE's COW agent (successor to its Poseidon-based agent), interest in Exchange servers and attacks through contractors. 2026-10-27: F6 listed GOFFEE among nine pro-state groups using AI-built tools in 2026. Positive Technologies counted 60 (Q2) and 118 (Q3 2026) unique GOFFEE samples.",
+  "links": [
+   "https://bi.zone/eng/expertise/blog/kamen-nozhnitsy-bumaga-novyy-instrumentariy-v-atakakh-klastera-paper-werewolf/",
+   "https://bi.zone/eng/expertise/blog/triedinoe-zlo-oborotni-atakuyut-sotrudnikov-silovykh-struktur/",
+   "https://bi.zone/eng/expertise/blog/paper-werewolf-atakuet-rossiyu-s-ispolzovaniem-uyazvimosti-nulevogo-dnya-v-winrar/",
+   "https://www.f6.ru/blog/goffee-report-2026/",
+   "https://habr.com/ru/companies/angarasecurity/articles/1078582/",
+   "https://habr.com/ru/companies/angarasecurity/articles/1072676/"
+  ]
+ },
+ {
+  "common_name": "Core Werewolf",
+  "recent_add": "2026-08-18: BI.ZONE detailed the June-July 2026 campaign against Russia's public sector and defence industry: 7zSFX and Rust droppers sent by email and Telegram install the custom CoreRAT (in use since March 2026, replacing UltraVNC); one decoy matched a document used by Vortex Werewolf (SkyCloak), so BI.ZONE raised the possibility that the two clusters share development infrastructure or are one group. 2026: Kaspersky (Securelist) reported Awaken Likho moving to its own TokenBuoy and TokenBuoySH backdoors (article title seen; body not retrievable). Positive Technologies' Q2 2026 review lists the group as PseudoGamaredon using executable lures about missile and drone danger.",
+  "links": [
+   "https://bi.zone/eng/news/core-werewolf-vooruzhilsya-sobstvennym-troyanom-udalennogo-dostupa/",
+   "https://bi.zone/eng/expertise/blog/core-werewolf-menyaet-klyki-troyan-corerat-v-atakakh-na-rossiyskie-organizatsii/",
+   "https://securelist.ru/awaken-likho-tokenbuoy/116536/",
+   "https://habr.com/ru/companies/pt/articles/1060330/"
+  ]
+ },
+ {
+  "common_name": "Sticky Werewolf",
+  "recent_add": "2026-02-18: F6, which calls Sticky Werewolf one of the most active pro-Ukrainian APT groups (the origin claim is F6's), documented a separate group, PseudoSticky, deliberately imitating its tools and even using its name as an archive password; F6 sees no direct link between the two.",
+  "links": [
+   "https://www.f6.ru/blog/pseudo-sticky/",
+   "https://habr.com/ru/companies/F6/articles/1000928/"
+  ]
+ },
+ {
+  "common_name": "Rare Werewolf",
+  "recent_add": "2026-11-17: F6 reported autumn 2026 Rezet experiments with AI-built tools for automating and scaling phishing, RustDesk-based access and a ready-made attack panel it calls AnyDoor; F6 describes Rezet as one of the most active groups attacking Russia in 2026, also hitting Belarus and Kazakhstan. Positive Technologies ranked Rare Werewolf first by unique samples in both Q2 (224) and Q3 2026 (296), noting AnyDesk-based espionage chains.",
+  "links": [
+   "https://www.f6.ru/blog/rezet-ai/",
+   "https://habr.com/ru/companies/F6/articles/1108442/",
+   "https://habr.com/ru/companies/pt/articles/1108368/",
+   "https://habr.com/ru/companies/pt/articles/1060330/",
+   "https://www.securitylab.ru/news/579291.php"
+  ]
+ },
+ {
+  "common_name": "Head Mare",
+  "recent_add": "PhantomCore (the name F6 and Positive Technologies use; equated with Head Mare in press reporting, not by those vendors in the articles read): 2026-01-22: F6 blocked 19 and 21 January 2026 mailings ('technical specification for approval') to Russian companies and dates the group to 2022. 2026-04-16: Positive Technologies described a January 2026 intrusion where PhantomCore entered through a video-conferencing platform flaw and held domain-admin access for about two weeks. 2026-04-17: F6 reported the new KermitRAT. 2026-09-08: Positive Technologies reported PhantomCore abusing misconfigured 1C servers on Linux, ReverseSSH tunnels and the croc file-transfer tool. 2026-10-27: F6 found the CyberStrikeAI AI pentest platform on a PhantomCore-linked server.",
+  "links": [
+   "https://habr.com/ru/companies/F6/articles/987734/",
+   "https://www.securitylab.ru/news/571657.php",
+   "https://habr.com/ru/companies/F6/articles/1024486/",
+   "https://habr.com/ru/companies/pt/articles/1079944/",
+   "https://www.securitylab.ru/news/579291.php"
+  ]
+ },
+ {
+  "common_name": "BO Team",
+  "recent_add": "2026-07-22: Positive Technologies' Q2 2026 review reported BO Team phishing with ODT documents exploiting CVE-2026-21509 and RAR archives carrying the BrockenDoor backdoor.",
+  "links": [
+   "https://habr.com/ru/companies/pt/articles/1060330/"
+  ]
+ },
+ {
+  "common_name": "Cloud Atlas",
+  "recent_add": "2026-07-13: Positive Technologies reported a May 2026 Cloud Atlas campaign that routed HTA delivery through chains of oEmbed requests on compromised WordPress sites; targets were Russian energy, defence-industry and transport organisations with a focus on Crimea, and some documents were aimed at users in Iraq.",
+  "links": [
+   "https://habr.com/ru/companies/pt/articles/1057682/",
+   "https://habr.com/ru/companies/pt/articles/1060330/"
+  ]
+ },
+ {
+  "common_name": "ExCobalt",
+  "recent_add": "2026-03-03: Positive Technologies reported Mythic Likho using tools from the (Ex)Cobalt arsenal, suggesting shared development or contacts. 2026-11-16: Positive Technologies' Q3 2026 review still lists ExCobalt as active, persisting on Linux hosts through cron and added SSH authorized_keys.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.securitylab.ru/news/569956.php",
+   "https://habr.com/ru/companies/pt/articles/1108368/"
+  ]
+ },
+ {
+  "common_name": "XDSpy",
+  "recent_add": "2025-05-27: BI.ZONE reported two March 2025 campaigns by Silent Werewolf (its name for the cluster using XDSpy's XDigo malware) against Russian and Moldovan organisations with new loaders. 2026-07-22: Positive Technologies' Q2 2026 review lists XDSpy phishing Russian organisations with ZIP archives containing HTA files.",
+  "add_aliases": "Silent Werewolf (BI.ZONE; equivalence inferred from the shared XDigo malware)",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://bi.zone/eng/expertise/blog/silent-werewolf-ispolzuet-novye-zagruzchiki-v-atakakh-na-rossiyskie-i-moldavskie-organizatsii/",
+   "https://habr.com/ru/companies/pt/articles/1060330/"
+  ]
+ },
+ {
+  "common_name": "IAmTheKing",
+  "recent_add": "2026-07-22: Positive Technologies' Q2 2026 review counted 72 unique IAmTheKing samples among groups attacking Russian organisations (third most active by sample count), indicating the cluster is active again.",
+  "set": {
+   "status": "Active",
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://habr.com/ru/companies/pt/articles/1060330/"
+  ]
+ },
+ {
+  "common_name": "Armored Likho",
+  "recent_add": "2026-04-16: BI.ZONE introduced Eagle Werewolf (active since at least May 2023; state bodies, industry and drone makers) after a February 2026 campaign in which it compromised a drone-focused Telegram channel to spread Rust and Go droppers, the Go2Tunnel SSH tunneller and the new Rust AquilaRAT. 2026-08-13: Kaspersky attributed with high confidence a fake charity-donation app campaign (found May 2026) to Armored Likho, also known as Eagle Werewolf, with the Rust Still Toolkit (Still Sync steals Telegram sessions, Still Audio records the microphone) sharing an encryption key with AquilaRAT. 2026-10-27: F6 listed Eagle Werewolf among nine pro-state groups using AI-built tools in 2026.",
+  "links": [
+   "https://securelist.ru/armored-likho-still-toolkit/116417/",
+   "https://bi.zone/eng/expertise/blog/triedinoe-zlo-oborotni-atakuyut-sotrudnikov-silovykh-struktur/",
+   "https://www.securitylab.ru/news/579291.php"
+  ]
+ },
+ {
+  "common_name": "UNC5174",
+  "recent_add": "2026-03-14: Solar 4RAYS' annual report (via SecurityLab) said the East Asian group it tracks as Snowy Mogwai (UNC5174) was seen attacking Russian telecom companies and government bodies for espionage for the first time in 2025.",
+  "add_aliases": "Snowy Mogwai (Solar 4RAYS)",
+  "links": [
+   "https://www.securitylab.ru/news/570357.php"
+  ]
+ },
+ {
+  "common_name": "Cyber Partisans",
+  "recent_add": "2026-03-14: Solar 4RAYS, which tracks the group as Partisan Zmiy, classes it as a full APT group with espionage goals rather than hacktivists and attributes the summer 2025 Aeroflot attack to it; Solar's H1 2026 report again lists Partisan Zmiy among the few known clusters confirmed in its investigations. 2026-02-11: Russian press (Anti-Malware.ru; article not retrievable from this network) reported APT groups joining forces against Russian critical infrastructure, naming GOFFEE and Cyberpartisans-BY among those seen in joint campaigns.",
+  "add_aliases": "Partisan Zmiy (Solar 4RAYS), Cyberpartisans-BY",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.securitylab.ru/news/570357.php",
+   "https://www.anti-malware.ru/news/2026-02-11-111332/49021",
+   "https://www.comnews.ru/content/247223/2026-09-04/2026-w36/1010/khakery-ii-protiv-veb-servisov"
+  ]
+ },
+ {
+  "common_name": "StingyBasilisk",
+  "recent_add": "2026-11-12: Positive Technologies (PT ESC IR) published its analysis: active since at least April 2022, found in early 2026, agents controlled over Windows named pipes, persistence via COM hijacking (SilentCOM) and Time Providers (TediousLoader), the CunningDoor loader spread over SMB from February 2026, and raw-socket sniffing to learn C2 addresses; PT assesses espionage and finds no link to any known group.",
+  "links": [
+   "https://habr.com/ru/companies/pt/articles/1106872/"
+  ]
+ },
+ {
+  "common_name": "YoroTrooper",
+  "recent_add": "2025-10-02: BI.ZONE's Cavalry Werewolf report (May-August 2025 phishing posing as Kyrgyz officials, FoalShell and StallionRAT) lists YoroTrooper, SturgeonPhisher, Silent Lynx, Comrade Saiga, ShadowSilk and also Tomiris as aliases of the cluster. 2026-02-02: F6's annual report counted Silent Lynx among APT groups first disclosed by it in 2025.",
+  "links": [
+   "https://bi.zone/eng/expertise/blog/cavalry-werewolf-atakuet-rossiyu-cherez-doveritelnye-otnosheniya-mezhdu-gosudarstvami/",
+   "https://bi.zone/eng/news/kibershpiony-stali-pritvoryatsya-gossluzhashchimi-kyrgyzstana/",
+   "https://www.securitylab.ru/news/568827.php"
+  ]
+ }
+]

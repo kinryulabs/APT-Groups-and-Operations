@@ -1,0 +1,192 @@
+
+### _Taxonomies:1
+col1: Naming Taxonomies
+HEADER (sheet row 2): Country / Selector | FireEye / Mandiant / Trellix | CrowdStrike | Kaspersky | DELL SecureWorks | DELL SecureWorks (old) | Palo Alto Unit 42 (2022-*) | Check Point | Trend Micro Labs | Cisco Talos | Verisign iDefense | Microsoft Windows Defender Research | Microsoft (2023-*) | Symantec | 360.0 | Dragos | Thalos Group | ProofPoint | Sophos | RecordedFuture | IBM X-Force | Elastic
+
+### _Taxonomies:3
+Country / Selector: Name Space
+CrowdStrike: Animals
+DELL SecureWorks: Metals
+DELL SecureWorks (old): Threat Group (TG)
+Palo Alto Unit 42 (2022-*): Star Constellations + modifier word
+Trend Micro Labs: Elements
+Verisign iDefense: Fish Names
+Microsoft Windows Defender Research: Elements, Trees, Volcano, DEV
+Microsoft (2023-*): Environmental Hazards
+Symantec: Bug Names
+Dragos: Minerals
+RecordedFuture: Color + NATO Phonetic Alphabet word
+
+### _Taxonomies:4
+Country / Selector: Generic
+FireEye / Mandiant / Trellix: APT[X]
+DELL SecureWorks (old): TG-[X]
+Cisco Talos: Group [X]
+360.0: APT-C-[X]
+Thalos Group: ATK-[#]
+ProofPoint: TA[#]
+
+### _Taxonomies:5
+Country / Selector: China
+CrowdStrike: [X] Panda
+Kaspersky: [X] Dragon*
+DELL SecureWorks: BRONZE [X]
+Palo Alto Unit 42 (2022-*): [X] Taurus
+Microsoft (2023-*): Typhoon
+
+### _Taxonomies:6
+Country / Selector: Russia
+CrowdStrike: [X] Bear
+Kaspersky: [X] Duke*
+DELL SecureWorks: IRON [X]
+Palo Alto Unit 42 (2022-*): [X] Ursa
+Microsoft (2023-*): Blizzard
+
+### _Taxonomies:7
+Country / Selector: North Korea
+CrowdStrike: [X] Chollima
+DELL SecureWorks: NICKEL [X]
+Palo Alto Unit 42 (2022-*): [X] Pisces
+Microsoft (2023-*): Sleet
+
+### _Taxonomies:8
+Country / Selector: South Korea
+CrowdStrike: [X] Crane
+DELL SecureWorks: TUNGSTEN [X]
+Microsoft (2023-*): Hail
+
+### _Taxonomies:9
+Country / Selector: Iran
+CrowdStrike: [X] Kitten
+DELL SecureWorks: COBALT [X]
+Palo Alto Unit 42 (2022-*): [X] Serpens
+Microsoft (2023-*): Sandstorm
+
+### _Taxonomies:10
+Country / Selector: India
+CrowdStrike: [X] Tiger
+DELL SecureWorks: ZINC [X]
+Palo Alto Unit 42 (2022-*): [X] Gemini
+
+### _Taxonomies:11
+Country / Selector: Vietnam
+CrowdStrike: [X] Buffalo
+DELL SecureWorks: TIN [X]
+Microsoft (2023-*): Cyclone
+
+### _Taxonomies:12
+Country / Selector: Lebanon
+Check Point: [X] Cedar
+Microsoft (2023-*): Rain
+
+### _Taxonomies:13
+Country / Selector: Syria
+CrowdStrike: [X] Hawk
+
+### _Taxonomies:14
+Country / Selector: Arab Countries
+Kaspersky: [X] Falcon
+Trend Micro Labs: [X] Viper **
+
+### _Taxonomies:15
+Country / Selector: Pakistan
+CrowdStrike: [X] Leopard
+DELL SecureWorks: COPPER [X]
+Palo Alto Unit 42 (2022-*): [X] Draco
+
+### _Taxonomies:16
+Country / Selector: Georgia
+CrowdStrike: [X] Lynx
+
+### _Taxonomies:17
+Country / Selector: Turkey
+CrowdStrike: [X] Wolf
+Microsoft (2023-*): Dust
+
+### _Taxonomies:18
+Country / Selector: Colombia
+CrowdStrike: [X] Ocelot
+
+### _Taxonomies:19
+Country / Selector: Egypt
+CrowdStrike: [X] Sphinx
+
+### _Taxonomies:20
+Country / Selector: Kasakhstan
+CrowdStrike: [X] Saiga
+
+### _Taxonomies:21
+Country / Selector: Criminal / Financial
+FireEye / Mandiant / Trellix: FIN[X]
+CrowdStrike: [X] Spider
+DELL SecureWorks: GOLD [X]
+Palo Alto Unit 42 (2022-*): [X] Libra
+Trend Micro Labs: Water [X]
+Microsoft Windows Defender Research: Volcanos, e.g. CHIMBORAZO, TAAL
+Microsoft (2023-*): Tempest
+
+### _Taxonomies:22
+Country / Selector: Activists
+CrowdStrike: [X] Jackal
+Palo Alto Unit 42 (2022-*): [X] Virgo
+Trend Micro Labs: Wind [X]
+
+### _Taxonomies:23
+Country / Selector: Espionage
+CrowdStrike: [X] Bat **
+Trend Micro Labs: Earth [X]
+
+### _Taxonomies:24
+Country / Selector: Damage / Destruction
+Trend Micro Labs: Fire [X]
+
+### _Taxonomies:25
+Country / Selector: BEC
+Palo Alto Unit 42 (2022-*): [X] Orion
+
+### _Taxonomies:26
+Country / Selector: Private Sector Offensive Actors
+Microsoft Windows Defender Research: Plants, e.g. KNOTWEED, SORGHUM
+Microsoft (2023-*): Tsunami
+
+### _Taxonomies:27
+Country / Selector: Influence Operations
+Microsoft (2023-*): Flood
+
+### _Taxonomies:28
+Country / Selector: Ransom
+Palo Alto Unit 42 (2022-*): [X] Scorpius
+
+### _Taxonomies:29
+Country / Selector: Temporary
+FireEye / Mandiant / Trellix: TEMP.[X]**
+Palo Alto Unit 42 (2022-*): CLU[X]
+Microsoft Windows Defender Research: DEV-[#]
+Microsoft (2023-*): Storm
+
+### _Taxonomies:30
+Country / Selector: Uncategorized Intrusion Clusters
+FireEye / Mandiant / Trellix: UNC[X]
+DELL SecureWorks (old): TG[X]
+Trend Micro Labs: Void [X]
+Dragos: TAT[X]
+ProofPoint: UNK[X]
+Sophos: STAC[X]
+RecordedFuture: TAG-[X]
+IBM X-Force: HIVE[X]
+Elastic: REF[X]
+
+### _Taxonomies:32
+Country / Selector: URL (with explanations)
+FireEye / Mandiant / Trellix: https://www.mandiant.com/resources/blog/how-mandiant-tracks-uncategorized-threat-actors
+CrowdStrike: https://www.crowdstrike.com/blog/naming-adversaries-and-why-it-matters-to-security-teams/ <https://www.crowdstrike.com/blog/meet-the-adversaries/>
+DELL SecureWorks: https://www.secureworks.com/research/threat-profiles
+Palo Alto Unit 42 (2022-*): https://unit42.paloaltonetworks.com/unit-42-threat-group-naming-update/
+Microsoft (2023-*): https://www.microsoft.com/en-us/security/blog/2023/04/18/microsoft-shifts-to-a-new-threat-actor-naming-taxonomy/
+Thalos Group: https://cyberthreathitmap.thalesgroup.com/attackers
+
+### _Taxonomies:34
+Country / Selector: * not consistently used / malware focused
+
+### _Taxonomies:35
+Country / Selector: ** not used anymore

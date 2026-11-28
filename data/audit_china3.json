@@ -1,0 +1,335 @@
+[
+ {
+  "common_name": "Liminal Panda",
+  "field": "recent",
+  "old_text": "2026-11-16: Enea",
+  "new_text": "2026-11-11: Enea",
+  "reason": "Enea's post 'The enemy within: tracking LIMINAL PANDA and SilentAir' is dated 11 November 2026 (Key Takeaways added 12 November), not 16 November.",
+  "certainty": "certain",
+  "source_url": "https://www.enea.com/insights/the-enemy-within-tracking-liminal-panda-and-silentair-through-mobile-networks/"
+ },
+ {
+  "common_name": "APT15",
+  "field": "recent",
+  "old_text": "No further 2025-2026 reporting verified. ",
+  "new_text": "",
+  "reason": "Internal contradiction: the same field goes on to list a 2025-03 AFTA report and a 2026-02 TeamT5 item, so the statement that nothing further was verified for 2025-2026 is false as written.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "BlackTech",
+  "field": "recent",
+  "old_text": "No 2025-2026 report was located (search budget exhausted before a dedicated query returned results). ",
+  "new_text": "",
+  "reason": "Internal contradiction: the field itself lists 2025-01 JSAC2025 (TeamT5), 2026-01 NSB, 2026-02 TeamT5 and 2026-08 Bloomberg items, so 'no 2025-2026 report was located' is false.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Earth Krahang",
+  "field": "recent",
+  "old_text": "No later vendor reporting under this name was found. ",
+  "new_text": "",
+  "reason": "Internal contradiction: the field then lists the 2026-07-29 Trend Micro H1 report and the JSAC2026 PONDSNAKE attribution to Earth Krahang, both confirmed on the fetched pages.",
+  "certainty": "certain",
+  "source_url": "https://blogs.jpcert.or.jp/en/2026/02/jsac2026day1.html"
+ },
+ {
+  "common_name": "GTG-1002",
+  "field": "summary",
+  "old_text": "with no corroborating vendor aliases",
+  "new_text": "; Microsoft maps GTG-1002 to Storm-2634 in its naming table",
+  "reason": "The row's own microsoft column carries Storm-2634, and Microsoft's public mapping lists Storm-2634 (China) with other name GTG-1002, so 'no corroborating vendor aliases' is wrong.",
+  "certainty": "certain",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "UAT-4356 (ArcaneDoor)",
+  "field": "summary",
+  "old_text": "a China nexus has been suggested by third-party infrastructure analysis and press reporting but is unconfirmed",
+  "new_text": "Microsoft names it Crystal Typhoon (Storm-1849, UAT4356) with origin China in its naming table, the only vendor to state a country",
+  "reason": "The summary says only third parties and press suggest China, but Microsoft's own naming table (and the row's microsoft column) lists Crystal Typhoon = Storm-1849 / UAT4356 with origin China; Microsoft's 2026-11-25 ARTEX blog also names Crystal Typhoon.",
+  "certainty": "likely",
+  "source_url": "https://github.com/microsoft/mstic/blob/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+ },
+ {
+  "common_name": "BlackTech",
+  "field": "other_names",
+  "old_text": "Phantom of Routers (talk title, not an alias), ",
+  "new_text": "",
+  "reason": "The row itself says this is a conference talk title, not an alias; it does not belong in the alias list.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "APT15",
+  "field": "other_names",
+  "old_text": ", SocialNetworkTeam (TeamT5; mapping to this row inferred from the shared legacy name)",
+  "new_text": "",
+  "reason": "Alias inferred by the researcher, not stated by any vendor: the row's own recent field says TeamT5 does not spell out the equivalence to APT15. Unit 42's and Malpedia's APT15 alias lists carry 'Social Network Team' only as a legacy name, not TeamT5's current SocialNetworkTeam cluster.",
+  "certainty": "likely",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/apt15"
+ },
+ {
+  "common_name": "Storm-0940",
+  "field": "other_names",
+  "old_text": "",
+  "new_text": "",
+  "reason": "None of these are aliases of Storm-0940. CovertNetwork-1658 / Quad7 / 7777 / xlogin are the router botnet, which Microsoft describes as infrastructure run by a separate China-based operator (the row's overlaps says so too). GTIG says UNC7228 only overlaps with Storm-0940 and does not say they are the same actor. Microsoft's naming table gives Storm-0940 no other names.",
+  "certainty": "likely",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/"
+ },
+ {
+  "common_name": "APT41",
+  "field": "other_names",
+  "old_text": "VANADINITE (Dragos, overlap), ",
+  "new_text": "",
+  "reason": "Dragos describes VANADINITE only as overlapping or associated with Winnti activity, and the row marks it 'overlap'. An overlap-only name does not belong in the alias list. It can go in overlaps if wanted.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "APT41",
+  "field": "other_names",
+  "old_text": "Operation ShadowHammer (2019 ASUS Live Update supply-chain campaign), ",
+  "new_text": "",
+  "reason": "This is a campaign name, not an actor alias. It is already listed in operations (ASUS ShadowHammer 2018-2019).",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Aoqin Dragon",
+  "field": "mandiant",
+  "old_text": "",
+  "new_text": "",
+  "reason": "SentinelOne only notes a possible overlap with Mandiant's UNC94, and the cell says so ('possible overlap'). A possible overlap is not Mandiant's name for this actor. UNC94 is already in overlaps.",
+  "certainty": "likely",
+  "source_url": "https://www.sentinelone.com/labs/aoqin-dragon-newly-discovered-chinese-linked-apt-has-been-quietly-spying-on-organizations-for-10-years/"
+ },
+ {
+  "common_name": "TA413",
+  "field": "other_names",
+  "old_text": "",
+  "new_text": "",
+  "reason": "'LuckyCat (overlap)' is marked as an overlap only, and Lucky Cat is a separate row. It is already covered in overlaps and should not be listed as an alias.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Naikon",
+  "field": "mandiant",
+  "old_text": "",
+  "new_text": "Naikon Team",
+  "reason": "Google treats Naikon and APT30 as different actors: its July 2026 rename table gives 'Naikon Team' -> NAIKON CASTLE and 'APT30' -> ISTHMUS CASTLE as separate entries, and MITRE keeps APT30 (G0013) separate. So APT30 is not Mandiant's name for Naikon. APT30 stays in overlaps.",
+  "certainty": "likely",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/"
+ },
+ {
+  "common_name": "Naikon",
+  "field": "gtig",
+  "old_text": "",
+  "new_text": "NAIKON CASTLE",
+  "reason": "ISTHMUS CASTLE is GTIG's new name for APT30, which Google tracks separately from Naikon Team (NAIKON CASTLE). It should not sit in this row's gtig column.",
+  "certainty": "likely",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/"
+ },
+ {
+  "common_name": "Red Menshen",
+  "field": "crowdstrike",
+  "old_text": "",
+  "new_text": "",
+  "reason": "DecisiveArchitect is not a CrowdStrike name: CrowdStrike names China-nexus adversaries 'X Panda'. Malpedia's Red Menshen synonyms are only Earth Bluecrow and Red Dev 18, and Elastic's BPFDoor write-up credits only PwC's Red Menshen. I could not establish who coined DecisiveArchitect, so if it is kept it belongs in other_names.",
+  "certainty": "unsure",
+  "source_url": "https://malpedia.caad.fkie.fraunhofer.de/actor/red_menshen"
+ },
+ {
+  "common_name": "Taidoor",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "The row's own summary says CISA, FBI and DoD attributed Taidoor to Chinese government actors (August 2020 MAR). Under the workbook rule, a formal government attribution is Confirmed, not High.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "CloudSorcerer",
+  "field": "summary",
+  "old_text": " Added from analyst knowledge; no source link retrieved in this revision.",
+  "new_text": "",
+  "reason": "This is false: the row carries two Securelist links, for the CloudSorcerer report and the EastWind report, which support the summary.",
+  "certainty": "likely",
+  "source_url": "https://securelist.com/cloudsorcerer-new-apt-cloud-actor/113056/"
+ },
+ {
+  "common_name": "TA413",
+  "field": "summary",
+  "old_text": " Thin entry added from analyst knowledge; no source link retrieved in this revision.",
+  "new_text": "",
+  "reason": "This is false: the row carries three archived Proofpoint and Recorded Future links.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "CeranaKeeper",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only ESET names and attributes it (other vendors fold the activity into Mustang Panda). Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Earth Minotaur",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Trend Micro reports it. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "TAG-112",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Recorded Future reports it. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "TheWizards",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only ESET names it; Talos found WizardNet on DKnife infrastructure but did not name the operator. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "UAT-8837",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Cisco Talos reports it. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "UNC5330",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Mandiant reports it. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "UNC6508",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Google GTIG reports it (press only relays GTIG). Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Earth Longzhi",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Trend Micro reports it under this name. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Aoqin Dragon",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only SentinelOne reports it (UNC94 is a possible overlap only). Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Curious Gorge",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Google TAG reports it and makes the PLA SSF attribution. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "RedEcho",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Recorded Future reports it (MITRE only catalogues it). Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "UNC4191",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Mandiant reports it. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Storm-0062",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Microsoft reports it. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Earth Krahang",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Trend Micro reports it. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "SilkParasite",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Bitdefender reports it ('medium' is Bitdefender's own confidence). Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Warp Panda",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only CrowdStrike reports it. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "UNC215",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Mandiant reports it. Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "REF5961",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: only Elastic reports it under this name (Kaspersky links EAGERBEE to a different name, CoughingDown). Under the workbook rule (Low = single vendor), Medium is too high.",
+  "certainty": "likely",
+  "source_url": ""
+ }
+]

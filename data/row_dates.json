@@ -1,0 +1,4727 @@
+{
+"0day Technologies": {
+"hash": "83a7bdb4a0bd4368",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"110th Research Center (Technical Reconnaissance Bureau)": {
+"hash": "5983c2e48ad08d38",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"3AM (ThreeAM)": {
+"hash": "398d4ab5eb4cfe3f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"8220 Gang": {
+"hash": "f6fef382094571df",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"8Base / Phobos": {
+"hash": "d602cbb6ddca744d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"AITencShell APT": {
+"hash": "12c1e89df2a5f885",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ALLANITE": {
+"hash": "e4518dba8ddc3a6d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ALPHV / BlackCat": {
+"hash": "4edbc79dbb24be61",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"ALTDOS / DESORDEN": {
+"hash": "33a4476748decc00",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"ANDROMEDA SPIDER": {
+"hash": "0798fdeba4e15714",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT Iran": {
+"hash": "f18b8e7c66b44d90",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-01 (Poison Vine / GreenSpot)": {
+"hash": "33a0f0404782a747",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-12 (Sapphire Mushroom)": {
+"hash": "7b6a4d8cc7c32f50",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-27": {
+"hash": "6dac37d8f175ccf2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-37": {
+"hash": "2dbd8eacdd4aa66b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-44": {
+"hash": "9c761bc318954270",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-57": {
+"hash": "cbfbd2f817037d63",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT-C-59": {
+"hash": "ede6d1ffc71cc73d",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT-C-60": {
+"hash": "03e2084c7e5eb73f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-61": {
+"hash": "c44df38fa2e03d34",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT-C-62": {
+"hash": "fffa3cc9d6001ae4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-63": {
+"hash": "5bd79b3c1e605989",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT-C-65": {
+"hash": "792d0333b9ed41e1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-67": {
+"hash": "b18e6759501d6b6c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-C-68": {
+"hash": "2fea65d6289474e7",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT-C-70": {
+"hash": "b41d2cb143fb0cc8",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT-C-76": {
+"hash": "a4fad20a4a8bb5a6",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT-C-78": {
+"hash": "d40e19030158523f",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT-Q-11 (ShadowTiger)": {
+"hash": "b509ada8db5c9175",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-Q-14 (ClickOnce)": {
+"hash": "1e2bfa8cde97b83d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT-Q-15": {
+"hash": "365a0aec1ae302a9",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT-Q-41": {
+"hash": "956761f85bfc6a1b",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"APT1": {
+"hash": "63804d2e57b86be7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT10": {
+"hash": "04bedd07b51bf4ad",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT12": {
+"hash": "f5d58d4954020adb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT15": {
+"hash": "ddee98dd14fc7023",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT16": {
+"hash": "b4bbe6b9bc19a693",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT17": {
+"hash": "1218b314acf52dc3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT18": {
+"hash": "ec249ce327ff469f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT19": {
+"hash": "2ba06a131c9105cb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT2": {
+"hash": "6d22eb00fbded615",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"APT20": {
+"hash": "11c34f32559f96cc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT21": {
+"hash": "5efd00dab96f456b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT22": {
+"hash": "218a5f83e2f4c944",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT27": {
+"hash": "f0578399c0ba88f6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT28": {
+"hash": "6343163635db0da0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT29": {
+"hash": "6ef311d7db26e194",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT3": {
+"hash": "9c913d0721dee4ad",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"APT31": {
+"hash": "cb72f3babb9eafae",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT32 (OceanLotus)": {
+"hash": "e0207b630531f01b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT33": {
+"hash": "b351f58ad672e23e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT37 (ScarCruft)": {
+"hash": "0916f2583936e753",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT38 (BlueNoroff)": {
+"hash": "80fce9860ae2aa96",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT4": {
+"hash": "4a5ed111b84496b1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT40": {
+"hash": "a0f1e9faed76b707",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT41": {
+"hash": "2af36a983de3b225",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT42": {
+"hash": "999da6719be2361a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT5": {
+"hash": "dd64bb2672283059",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"APT6": {
+"hash": "80efb5061da5ce8a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"AREA SpA": {
+"hash": "c4531e614e48343d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"AVIVORE": {
+"hash": "eee22e8c57f0e926",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Ability Inc": {
+"hash": "a986b874b776c8d9",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"AcidBox": {
+"hash": "6152b26f1b4eff01",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Actor240524": {
+"hash": "446ab402546042e1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"AeroBlade": {
+"hash": "9b05f8f07ecc1ee6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"AgainstTheWest": {
+"hash": "0630b58c0f946c6d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Agrius": {
+"hash": "484785e74f2ef230",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Akira": {
+"hash": "6427730bec94211d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Altahrea Team": {
+"hash": "f79db59bcefb96bc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Amadey / StealC operators": {
+"hash": "fed79dcf0264e5a0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Amaranth-Dragon": {
+"hash": "a4037fe0641e9443",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Anchor Panda": {
+"hash": "e028a522d8fc6d86",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Andariel": {
+"hash": "a0d274c373805e51",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Animal Farm": {
+"hash": "26bfeedff5022a1b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Anomaly Six": {
+"hash": "3afee74f8e463df3",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"AnonGhost": {
+"hash": "770b6b7c0d0a9d05",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"AnonSecKh": {
+"hash": "2ea37c12f91d22b3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Anonymous": {
+"hash": "2f362b0ed426700a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Anonymous Sudan": {
+"hash": "031c023efd5a3240",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Antlion": {
+"hash": "072260745082c547",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Anubis (ransomware)": {
+"hash": "09270a647af3a66c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Aoqin Dragon": {
+"hash": "a6e9e509e4b97541",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"AppMilad": {
+"hash": "b004b8372403de61",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Appin (Hangover Group)": {
+"hash": "fd7e6fe1ecab3855",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Aquatic Panda": {
+"hash": "1d1c5b89fd098ef4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Arid Viper": {
+"hash": "f769a864a27a3bb2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Armored Likho": {
+"hash": "2285d3d31ea9ad75",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Aslan Neferler Tim": {
+"hash": "95a954cf6eb751c9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Atesh": {
+"hash": "bf656eed1cca11dc",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"AtlasCross": {
+"hash": "b0b64f557f570ca1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"AudiA6 (laundering service)": {
+"hash": "c0f764d0b15c0d1b",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"AuditTeam": {
+"hash": "723e1f10a2c2da20",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Axiom": {
+"hash": "bd1e7754401601b6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Ayyildiz Tim": {
+"hash": "1fcf4d69cb37032c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"AzzaSec": {
+"hash": "4e9318d74124ecd7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BAMBOO SPIDER": {
+"hash": "8d6fc7754f62ac1a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BIA (NoviSpy operators)": {
+"hash": "6e71fe2a42e85590",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BLACKATOM": {
+"hash": "6fbc7d8b76222bd0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"BO Team": {
+"hash": "d0a0745eed3ccfb6",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"BOSON SPIDER": {
+"hash": "8a2646cca86bca29",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"BRAIN SPIDER": {
+"hash": "ae493e0b22a8bdf4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BRONZE SPRING": {
+"hash": "77c3227285cc6c04",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"BYOD (ransomware)": {
+"hash": "5e3c87d47aaa5ab7",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Backdoor (3ackd0or)": {
+"hash": "1312d7c43d7e018e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BackdoorDiplomacy": {
+"hash": "51e9a7f3767e5e19",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BadRory": {
+"hash": "98e21ebc97be47f2",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Bahamut": {
+"hash": "031535d5b5a75149",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Bearlyfy": {
+"hash": "76f2038ec8e30827",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"BellTroX (Dark Basin)": {
+"hash": "e9227d30d10304c6",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Berry Sandstorm": {
+"hash": "0674f0a079023fcc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BianLian": {
+"hash": "fd932d8a1bbb44f9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Big Panda": {
+"hash": "1bc1011eb2c73218",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Bignosa": {
+"hash": "162e1c5af760aac7",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Bitter": {
+"hash": "cf0615b89de6d0aa",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Bjorka": {
+"hash": "9a3f4b3a40a2286b",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Bl00dy": {
+"hash": "1802837a40e8d545",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Black Basta": {
+"hash": "d6c940178c7ae495",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Black Cube": {
+"hash": "7e5d6ac5c5427a90",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Black Kingdom": {
+"hash": "870dc0c057acd078",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Black Reward": {
+"hash": "d1d4f5e98badf804",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BlackByte": {
+"hash": "834abae99a0d944d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BlackGear": {
+"hash": "11dd0906d8d4f2a7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BlackJack": {
+"hash": "398de2f7de22dffb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BlackOasis": {
+"hash": "6b0eb60af2a24347",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BlackTech": {
+"hash": "b26dbf46b33a4fcd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Blackfield": {
+"hash": "a86d93de8f72c197",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Blackwood": {
+"hash": "68fcaa2923ac6643",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BladedFeline": {
+"hash": "bc3f3a48c4dc421e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Blind Eagle": {
+"hash": "94c65cdb5b2e28ff",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Bloody Wolf": {
+"hash": "1cca940208cfe34f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Blue Mockingbird": {
+"hash": "bf6d0a61e8ce35c5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Blue Ocean Technologies": {
+"hash": "eb4b361345704255",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Blue Termite": {
+"hash": "18792a94e5738be4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BlueProxy": {
+"hash": "565bc9541f32e15f",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"Bluehawk CI": {
+"hash": "7c17e5f6938379c0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Boldend": {
+"hash": "736ec536cf84d5d9",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"BrazenBamboo": {
+"hash": "9c7573d8edae9008",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Bronze Starlight": {
+"hash": "85541d5df12c1d32",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"BugDrop": {
+"hash": "ea1d6af32bbdfc66",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Buhtrap": {
+"hash": "2d3ac9db5e311c34",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CHERNOVITE": {
+"hash": "9f8339c064614517",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"CL-STA-1009": {
+"hash": "3a865a9c5d68d030",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"CL-STA-1020": {
+"hash": "eafb867a52e5187d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"CL-STA-1087": {
+"hash": "7075084fef92524f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CL-STA-1238": {
+"hash": "33e031f7792b9b45",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CL-UNK-1068": {
+"hash": "add12faddfb485d6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CNC": {
+"hash": "6ec3c29c85c39cc7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"COLDRIVER": {
+"hash": "38b4e78917dadfa6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"COSEINC": {
+"hash": "6d88ff4a5ba93c48",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cactus": {
+"hash": "d8d3870402ceee26",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Calypso": {
+"hash": "c58c1abb61d923cb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Candiru": {
+"hash": "d77b9a754c14f95b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Caracal Kitten": {
+"hash": "e927b75e0d063581",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Carbanak (Anunak)": {
+"hash": "e37430b52bf70936",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Carberp gang": {
+"hash": "7b34d8548cf46452",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Carderbee": {
+"hash": "48907db937d890ac",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"CardinalLizard": {
+"hash": "d14f53933d5c1a2b",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Careto": {
+"hash": "b0457bbd66992e6a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cavern Manticore": {
+"hash": "323e648dde8395ee",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cellebrite": {
+"hash": "018db8e384a732e2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CeranaKeeper": {
+"hash": "84984ac89aa419a7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Chafer (APT39)": {
+"hash": "5e35052b6dfc0120",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"ChainedShark": {
+"hash": "bbe3a311312fbb72",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"ChamelGang": {
+"hash": "1662f8219cef08d8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Charming Kitten (APT35)": {
+"hash": "56f0675b6a714120",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Chaya_004": {
+"hash": "1a528c5272842068",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Chimera": {
+"hash": "c1ee201122146d1a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ChinaZ": {
+"hash": "d9051490a48aab2e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"CiphBit": {
+"hash": "c9a07fb4d5036fd7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Circle Typhoon": {
+"hash": "94b7ab36e48a4636",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Circles": {
+"hash": "fb21669ba55543ff",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Citrine Sleet (AppleJeus)": {
+"hash": "4b097f0c1abf2b24",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cl0p (FIN11 / Lace Tempest)": {
+"hash": "395e3d632c564e38",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Clay Typhoon": {
+"hash": "8e9b836b5ecad146",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cleaver (Cutting Kitten)": {
+"hash": "bc874bbd92c7184b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Clever Kitten": {
+"hash": "11b9c63332e36c40",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cloud Atlas": {
+"hash": "3efb532174f077ff",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CloudSorcerer": {
+"hash": "d19984d2aefa813f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cobalt Group (COBALT SPIDER)": {
+"hash": "50afdedd71aab1cb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cobwebs Technologies": {
+"hash": "b0ab5c8470a71e3d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Codefinger": {
+"hash": "f0679184933be9d5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Cognyte": {
+"hash": "3d4a6f0fc5a8f0f6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Coinbase Cartel": {
+"hash": "58b7beafa5c394d5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Conference Crew": {
+"hash": "ed7bca7b83a7d02a",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Confucius": {
+"hash": "0fbdc31c02ee1e16",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Contagious Interview": {
+"hash": "b747ae2ab5210a42",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CopperDragon": {
+"hash": "fcb3e16802b43d04",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CopyKittens": {
+"hash": "54139eb5d9e9e140",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Coral Sleet": {
+"hash": "b5051f9affb22ec7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CoralRaider": {
+"hash": "f0b1009865685f65",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Core Werewolf": {
+"hash": "30f33dd0544db455",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Cosmic Leopard (GravityRAT)": {
+"hash": "bcb309ad5da6e423",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CostaRicto": {
+"hash": "7194ec0ccc88f355",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"CrazyHunter": {
+"hash": "b852429769996d3e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Crescent Typhoon": {
+"hash": "43d18efdac2bb989",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Crimson Palace (STAC1248 / STAC1870 / STAC1305)": {
+"hash": "4e92d13c116f3dcf",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Crowdfense": {
+"hash": "f0bb5e963b093f8e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Curious Gorge": {
+"hash": "819e352d28831c8b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Curly COMrades": {
+"hash": "dd199ad81c4399b0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Cyber Anarchy Squad": {
+"hash": "d9cd1b2b1ca2cd12",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cyber Army of Russia Reborn": {
+"hash": "6a9665e085fd2cae",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cyber Berkut": {
+"hash": "3e16012799d404a7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cyber Corps": {
+"hash": "4161d21f8e33e40d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cyber Fattah": {
+"hash": "3595a894257a4286",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Cyber Islamic Resistance (Electronic Operations Room)": {
+"hash": "7b21b69851a70392",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cyber Partisans": {
+"hash": "310138fc0d244c7d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cyber Toufan": {
+"hash": "a8175737a29cc68b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CyberAv3ngers": {
+"hash": "ef71a4e23bffbfc1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CyberRoot Risk Advisory": {
+"hash": "2943763160ee9ebd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"CyberVolk": {
+"hash": "9648b353fd860019",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Cyberbit": {
+"hash": "81ff6fbef609bdcd",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"DENOmination Group": {
+"hash": "f260f0bb5e3a8823",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"DEV-0147": {
+"hash": "9068dd89d29d1742",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DEV-0343 (Gray Sandstorm)": {
+"hash": "dab512d1a917c3d2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DEXTOROUS SPIDER": {
+"hash": "cb3e63747a09159b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DNSpionage": {
+"hash": "69bae6e3a439bf06",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DSIRF (KNOTWEED)": {
+"hash": "7ceecaee1d22dd94",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DUNGEON SPIDER": {
+"hash": "c23f0e0cad3e761e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"DanaBot operators (SCULLY SPIDER)": {
+"hash": "970fac5b164ebced",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Danti": {
+"hash": "6a0a4c07b00881d0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Dark Caracal": {
+"hash": "d562ba6f303b9836",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Dark Pink": {
+"hash": "8a874dcff1c38bae",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Dark Power": {
+"hash": "a15c0d2cae434e6f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Dark Storm Team": {
+"hash": "144e5dc56d378ceb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DarkBlinders": {
+"hash": "fab0ffbc844b2156",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DarkHotel": {
+"hash": "255f7fce66670ccc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DarkHydrus": {
+"hash": "2950a759c6f8989b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DarkUniverse": {
+"hash": "5560f61d0a9efa10",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DarkVishnya": {
+"hash": "5c70d6215f29e93f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Darkrace": {
+"hash": "67e5e9a2c9cfba66",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Dataflow Security": {
+"hash": "10847c212131de1d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Daxin (unnamed actor)": {
+"hash": "cbfd6da6d81c087f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"DeadLock": {
+"hash": "c91890a9a547858e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"DeathStalker": {
+"hash": "85da1d15e3b2e306",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Deep Panda": {
+"hash": "1afc14e11ae35020",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DigiTask": {
+"hash": "87f724acf5869c9f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Domestic Kitten": {
+"hash": "f604b8a82439163f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Donot Team": {
+"hash": "f75d49418857ef10",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DoppelPaymer (DOPPEL SPIDER)": {
+"hash": "23e76371666c037d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Doppelganger": {
+"hash": "3a2f146c82ba2448",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DragonForce": {
+"hash": "ef280c70f1726bb7",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"DragonForce Malaysia": {
+"hash": "3724140e3259d1a3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DragonOK": {
+"hash": "999c2bbb144792a9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"DragonSpark": {
+"hash": "e07d4b56c2b203e5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Dreamlab Technologies": {
+"hash": "97a1e208b5a0853f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"DriftingCloud": {
+"hash": "3223c171f1dbe806",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Ducktail": {
+"hash": "f6fda974bbf788db",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Duqu Group": {
+"hash": "b376b7d7e516ad67",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"EXOTIC LILY": {
+"hash": "a236c2184d86c610",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Ammit": {
+"hash": "4c11763a2334170d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Baxia": {
+"hash": "0e279502aa120558",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Berberoka": {
+"hash": "16ce610c20fa2387",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Krahang": {
+"hash": "50694a0fd199d62d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Kurma": {
+"hash": "a939514b6ba89e8d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Lamia": {
+"hash": "a57acd2ebd7265fd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Longzhi": {
+"hash": "0e8cc59ac0e2d0b4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Minotaur": {
+"hash": "f0b02c9640011f30",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Wendigo": {
+"hash": "4d2a920d00b216c9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Earth Yako": {
+"hash": "b2624e19d7e0e7ab",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Edalat-e Ali": {
+"hash": "319c13f209542de9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"El Machete": {
+"hash": "1073edd3b8ac515a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Elderwood": {
+"hash": "922a34c542eb16d6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Electric Powder": {
+"hash": "7acabd42b9580e8c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Eloquent Panda": {
+"hash": "1a176c68a0959ae3",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Embargo": {
+"hash": "edf08f4ccb4601c1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Ember Bear": {
+"hash": "b353edfe866cc972",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Emennet Pasargad (Cotton Sandstorm)": {
+"hash": "6ef5631e402e63fb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"EmpireMonkey": {
+"hash": "abd48e83a51ac3a7",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"EncryptHub": {
+"hash": "a0d02d340df19878",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Energetic Bear": {
+"hash": "a1c78c8c016d55b6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Equation Group": {
+"hash": "6dffd634231c566a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Evanescent Bat": {
+"hash": "0b1ee830dd6cd82e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Evasive Panda": {
+"hash": "b6efd9bc806d8d20",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Everest": {
+"hash": "11de05c8b39f1275",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Evil Corp (INDRIK SPIDER)": {
+"hash": "7ae89d68d967b77d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"EvilPost": {
+"hash": "72b98a5fb56c38da",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Evilnum": {
+"hash": "fae8f2c96c55f3df",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ExCobalt": {
+"hash": "b05720480703b67c",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"ExfilSquad": {
+"hash": "42af85863ef44a0e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Exilware": {
+"hash": "4e3436f59c065ee9",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Exodus Intelligence": {
+"hash": "076fa65e6cc37e0e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"FIN10": {
+"hash": "9a2891721e0403e9",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"FIN12": {
+"hash": "9f1984af51c0ddaf",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"FIN13": {
+"hash": "267c9bc0e3e6761a",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"FIN4": {
+"hash": "aa554835c5958be0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"FIN5": {
+"hash": "5914e33301692752",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"FIN6 (SKELETON SPIDER)": {
+"hash": "a5d84dd5ac5b4b01",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"FIN7": {
+"hash": "310cb7b4c74b0fa5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"FIN8": {
+"hash": "31d072571bc4fded",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"FUNNULL (Triad Nexus)": {
+"hash": "ca6a52a3d63ef07d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Fallaga Team": {
+"hash": "753c15172da77415",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Famous Chollima (DPRK IT workers)": {
+"hash": "b24b966edaf8abca",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"FamousSparrow": {
+"hash": "e581c944d6d5d651",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Fatimion Cyber Team (FAD Team)": {
+"hash": "f18d2e531ceffb22",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Ferocious Kitten": {
+"hash": "ed8106adf67149d3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"FilthyFeline": {
+"hash": "3ec580eeb64f8898",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"FinFisher": {
+"hash": "b60dd77b62e03d9a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Fink Telecom Services": {
+"hash": "7b40608c4a897ea5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Flax Typhoon": {
+"hash": "c5e93f98874be1b9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Flowershop": {
+"hash": "1f4eb884f6ad53eb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Flying Kitten (Ajax Security Team)": {
+"hash": "2f2ffb18c1260069",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"FlyingYeti": {
+"hash": "0d18034f5a84f16d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Fog": {
+"hash": "e5402d4c5d6b5fdd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Four Element Sword (operation, unnamed actor)": {
+"hash": "1467bbfd5699724f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Fox Tempest": {
+"hash": "4e234711fa4b83e8",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Foxy Panda": {
+"hash": "48be1fd1aca2f1b6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"FullofDeep": {
+"hash": "e549fa73a7a807d3",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"FunnyDream": {
+"hash": "f1d0b2dc56f95ef3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GALLIUM": {
+"hash": "99f91ea0e1f9eeb5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GCMAN": {
+"hash": "74ee98ad6ada1bc2",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"GNG": {
+"hash": "45aea94ec410fde4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GOLD GALLEON": {
+"hash": "da81bbd1940c2ea6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GOLD MELODY (PROPHET SPIDER / UNC961)": {
+"hash": "cd9b1c75dc4c2df9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GOLD SKYLINE": {
+"hash": "bab1c799e3c53f0d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GOSSIPGIRL": {
+"hash": "9b0ac9d7061ca2c6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GREYVIBE": {
+"hash": "6aa8dbc110c26ac0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GTG-1002": {
+"hash": "e838ee6f69ad78d0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GTG-14020": {
+"hash": "a789dccdcef2f486",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GTG-17003": {
+"hash": "37fa1ea935bee3c0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GTG-30004": {
+"hash": "04c0dd31005e957d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GTG-50027": {
+"hash": "51b01eaa4a675592",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Gallmaker": {
+"hash": "0c6b458fb0c3b486",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Gamaredon": {
+"hash": "919cd7099d6b677a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Gelsemium": {
+"hash": "1f4a42e68083b532",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GhostNet": {
+"hash": "48f31cb4c7770637",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GhostRedirector": {
+"hash": "b484336baf8507d8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GhostSec": {
+"hash": "68511deb45f3f422",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Ghostwriter": {
+"hash": "a74a72c447adc7b2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Gibberish Panda": {
+"hash": "b33474cabec84292",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Glacial Panda": {
+"hash": "ffbd18f970610600",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Goblin Panda": {
+"hash": "d0fa9b60c5da3b66",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Gold Lowell (SamSam)": {
+"hash": "246714d413bf331e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"GoldFactory": {
+"hash": "23b4a36f9f4d9be5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Golden Chickens (VENOM SPIDER)": {
+"hash": "2c637c0c708ee067",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Golden Falcon": {
+"hash": "18a528a29231be43",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"GoldenJackal": {
+"hash": "cf9452eaae116361",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Gootloader operators": {
+"hash": "421dd683cbdae4c0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"GopherWhisper": {
+"hash": "70c7b4179faff361",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Gorbag": {
+"hash": "267ff60408544176",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Gorgon Group": {
+"hash": "52bfee0d6ab9311c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Grandoreiro": {
+"hash": "3a0410a7d23c29fc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Grayling": {
+"hash": "98f123b18284f6a7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Greedy Sponge": {
+"hash": "a7c8b5bde10f0452",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Greenbug": {
+"hash": "44a5f81adc4eb5cb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Grimfengxi": {
+"hash": "a26c1c036bf724c2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Groundbait": {
+"hash": "8fde61fc789e1514",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Group5": {
+"hash": "13470704035340c0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Guacamaya": {
+"hash": "a240c2cb6440fb1f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"GuardZoo operators": {
+"hash": "a8a390e8e7eab475",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Guildma (Astaroth) operators": {
+"hash": "7d4e4d75ed61cee5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Gunra": {
+"hash": "33c7951bc0b1655f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"HOUND SPIDER": {
+"hash": "8e03e56bb084ddef",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Head Mare": {
+"hash": "661d06f61c79fdda",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Hellhounds": {
+"hash": "c862759d1c7dd9ad",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Hellsing": {
+"hash": "ee5e989b0e7b2bfb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"HiddenArt": {
+"hash": "e26580d86fa2eee0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Higaisa": {
+"hash": "a708115c36e8ba4e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Hitcore Corp": {
+"hash": "f230f46d4e38f0b4",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Hive": {
+"hash": "61812e96fbff9fe0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Holy League": {
+"hash": "91a989c76068d9ea",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Hooshyaran-e Vatan": {
+"hash": "d1f87144084261b8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Hydrochasma": {
+"hash": "d9e4f861a0131136",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"IAmTheKing": {
+"hash": "fe43e2b3c6ed6a22",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"INC Ransom": {
+"hash": "32e7d137c8caaa9c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"INDOHAXSEC": {
+"hash": "a57299326cfda60c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"INOCNATION (operation, unnamed actor)": {
+"hash": "adf66389dc3fb564",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"IPS Intelligence": {
+"hash": "63cc868d5d938311",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"IRONGATE": {
+"hash": "48262625cbf8aef7",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"IT Army of Ukraine": {
+"hash": "84fe088754d4e83e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ITSecTeam": {
+"hash": "f600ef7d4400bb6d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"IceFog": {
+"hash": "bed364be2b63b46b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"IcePeony": {
+"hash": "1811f01bb645a204",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Ikaruz Red Team": {
+"hash": "0a1961c1976aa83a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Impersonating Panda": {
+"hash": "a7c87ad245cece38",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Indian Cyber Force": {
+"hash": "cd593dfd759c8a5b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"IndigoZebra": {
+"hash": "9822a83aa0cfa2dd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"InedibleOchotense": {
+"hash": "3ceda6a26db91d09",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Innefu Labs": {
+"hash": "8a6ce6fdfcd1038d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Insanet": {
+"hash": "797dbd5aa60bffd0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Insolent Werewolf": {
+"hash": "3df759fbf8c2d89d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"IntelBroker": {
+"hash": "8d24cb6311af16fc",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Intellexa (Predator)": {
+"hash": "1609b4c5cfa38524",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Interionet": {
+"hash": "413687bf2d6235c1",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Interlock": {
+"hash": "2ba8de834a15a448",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"InvisiMole": {
+"hash": "4280d76dfe1079c0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Iridium (Australian Parliament hack)": {
+"hash": "f6cf03425a070cb8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"IronHusky": {
+"hash": "e83446adf4ed99a3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Izz ad-Din al-Qassam Cyber Fighters": {
+"hash": "4df0f86196d96063",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"JADEPUFFER": {
+"hash": "829a60878526a8ab",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Jabaroot": {
+"hash": "e54f6b0e6e3aded9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Jackpot Panda": {
+"hash": "fc161b2ad8fccb9a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"JadeProx": {
+"hash": "c314ab725e7b4957",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Jewelbug": {
+"hash": "85f6abd56459ba40",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Kairos": {
+"hash": "b578bf94b04ae54d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Karakurt": {
+"hash": "1b7dab4a05d93d33",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Kasablanka": {
+"hash": "65b5d207c76b63ac",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Keksec": {
+"hash": "c75d89782b672cc8",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"KelvinSecurity": {
+"hash": "7450b8981332d020",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Keymous+": {
+"hash": "94f4f3ce8ba406fd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"KillSec": {
+"hash": "4253368d50c276f9",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Killnet": {
+"hash": "90a38ba5ceade9c1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Kimsuky": {
+"hash": "bcec7467302f87a1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"KongTuke": {
+"hash": "b8526758bd5eff6f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Konni": {
+"hash": "acd237ffa05ac217",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"KryBit": {
+"hash": "03b614000b25ab59",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Kvant Scientific Research Institute": {
+"hash": "5fa4bf615a7281d6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"L3Harris Trenchant": {
+"hash": "3b832f89c887ef6d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LAPSUS$": {
+"hash": "b29ebb40da4bc9b6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LEAKY CASTLE": {
+"hash": "22ceb96a11b2451f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LUNAR SPIDER": {
+"hash": "45ab0f3ec2d8c137",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"La Piovra": {
+"hash": "7b0217d77d6dbdda",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Lab Dookhtegan": {
+"hash": "2751bc27cad21160",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Lamberts": {
+"hash": "36eb9cd153024e81",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Lancefly": {
+"hash": "142b1bf5fccd629e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Larva-26005": {
+"hash": "21b885fc52e1e874",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Lazarus Group": {
+"hash": "c811277d1c8e80fb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LazyScripter": {
+"hash": "6e0c2711e568acf8",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Leafminer": {
+"hash": "ab273c76568c7ec8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Leopard Typhoon": {
+"hash": "831ca958091de199",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Libyan Scorpions": {
+"hash": "adbac9ce2bfb4e50",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"LightBasin (UNC1945)": {
+"hash": "c0d3e4ad974c9041",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Lilac Typhoon": {
+"hash": "bd8b17a86eef138c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LilacSquid": {
+"hash": "ba7aeb5c0a228db3",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Liminal Panda": {
+"hash": "897737eb941023a1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Lizard Squad": {
+"hash": "70ada72d5f25c412",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LockBit": {
+"hash": "fcbee852fc10176a",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Locksmith Panda": {
+"hash": "4f177f91a34d3129",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"London Blue": {
+"hash": "6c3d892a7d2bdb8e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LongNosedGoblin": {
+"hash": "9a5503708032bd46",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Lotus Blossom": {
+"hash": "0964445004f98b5d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LuBian mining pool bitcoin theft (2020; CVERC claim, unnamed actor)": {
+"hash": "3f88182df9dac09a",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"Lucky Cat": {
+"hash": "20ae769f17654935",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LuminousMoth": {
+"hash": "2b14953824851ee4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Lumma Stealer operators": {
+"hash": "f622384a937da872",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Luna Tempest": {
+"hash": "1c61e9267d34b4d0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"LuoYu": {
+"hash": "05fd0465c01f41e1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Lyceum (HEXANE)": {
+"hash": "6a5f4df092d5a92c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Lynx / Sinobi": {
+"hash": "1e0b290854e343d3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"MAGNETIC SPIDER": {
+"hash": "355998c62466df4a",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"MIMIC SPIDER": {
+"hash": "dea409b739e9cc44",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"MONTY SPIDER": {
+"hash": "2499ee883817d351",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"MORH4x": {
+"hash": "1d55cc1819d233da",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"MUMMY SPIDER (Emotet)": {
+"hash": "4108640b3c182d55",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Madi": {
+"hash": "9afa04fd99f62493",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Magic Kitten": {
+"hash": "86df72b6ba2d0698",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"MalKamak": {
+"hash": "96eb0509ebe70efd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Mallox (TargetCompany)": {
+"hash": "239911d67bd051a5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Malteiro": {
+"hash": "a6d7bbdaf571c889",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Mana Team": {
+"hash": "c7880817b288d30e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Media Land (bulletproof hosting)": {
+"hash": "c05b4552c34e8da3",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Medusa": {
+"hash": "d2db9475c152b810",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Mekotio": {
+"hash": "d573045b9fb42ef6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Memento Labs (formerly Hacking Team)": {
+"hash": "629798cff0d7b31e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"MerlinX (Equus Technologies)": {
+"hash": "051a28416aa3d4d3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Metador": {
+"hash": "08ce33c899132346",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"MirrorFace": {
+"hash": "b2cd4dbd9ca741cc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Moafee": {
+"hash": "93e8b9523cf77158",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ModifiedElephant": {
+"hash": "06d1cd73b9206642",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Mofang": {
+"hash": "a026426e0babb69f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Molerats": {
+"hash": "e47c0ed331a2e6a7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Mollitiam Industries": {
+"hash": "3f05b22ed8854f4c",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Monti": {
+"hash": "fa94a1588b711544",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Moonstone Sleet": {
+"hash": "5be6cad6338544b7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Moses Staff": {
+"hash": "b04874ce5f96c723",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"MoustachedBouncer": {
+"hash": "982008c12ca0b46d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"MuddyWater": {
+"hash": "ddd9ae1a95db30bf",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Mustang Panda": {
+"hash": "1ba70dfa79573fa0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Mysterious Elephant": {
+"hash": "993218c41f0706e2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Mysterious Team Bangladesh": {
+"hash": "1730574b04a9f6b7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Mysterious Werewolf": {
+"hash": "0fcaa75c5b0a8899",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Mythic Likho": {
+"hash": "e5b3b84fa6849b75",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"N0n": {
+"hash": "b5cbb2cd7d37fc6f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"N4ughtySecTU": {
+"hash": "541c8ebd0c843fda",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"NB65": {
+"hash": "35a846fb770e80c7",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"NGC5081": {
+"hash": "ebfcab2311540701",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"NSO Group": {
+"hash": "4cac7767b7c9003c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"NTC Vulkan": {
+"hash": "fef1a804b6e211b3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Naikon": {
+"hash": "1dce3d7dea72c284",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Negg Group": {
+"hash": "6698297e9d5eb608",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Nemesis Kitten (COBALT MIRAGE)": {
+"hash": "f1c69b9cf67144fa",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Neo_Net": {
+"hash": "5aff138e0936a3cb",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"NewsPenguin": {
+"hash": "034c9ac2b5448c29",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Nexa Technologies (Amesys)": {
+"hash": "89db7d6899a8728d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Night Dragon": {
+"hash": "04f9e0676bc051b0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"NightEagle": {
+"hash": "66feb19ed83d3dcb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"NightSpire": {
+"hash": "09ef2aabaf201a17",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Nightshade Panda": {
+"hash": "ca3195f5dfca5a29",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"NilePhish": {
+"hash": "6119f42fa67b912a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Nitro": {
+"hash": "23afd907324a8a42",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"NoEscape": {
+"hash": "ad6a2ea31c96fe9a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"NoName057(16)": {
+"hash": "e3035968bc14a787",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"NodeStealer operators": {
+"hash": "82a245f148342a62",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Nomadic Octopus": {
+"hash": "db68e2285bcb05d3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"OPERA1ER": {
+"hash": "586ddff3ff7915dc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"OVERLORD SPIDER": {
+"hash": "1498b67afc4cb8a6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Obsidian Sandstorm": {
+"hash": "b29e2c9c80750d0d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Obstinate Mogwai": {
+"hash": "8e1169c858bae7e5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"OilAlpha": {
+"hash": "0191837ff11d63a4",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"OilRig (APT34)": {
+"hash": "76718d477d219fab",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"OnionDog": {
+"hash": "2d0c3be63c807aa0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Operation DRBControl (unnamed actor)": {
+"hash": "029821f06f027c7e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Operation Dragon Weave (unnamed actor)": {
+"hash": "7324eaa66b96d961",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Operation ForumTroll": {
+"hash": "4ec817a062729097",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Operation Ghoul": {
+"hash": "18173e06ccf9907c",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Operation GriefLure (unnamed actor)": {
+"hash": "6e54f0163ce6965e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Operation HollowQuill": {
+"hash": "434dd56892070197",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Operation Honeybee (unnamed actor)": {
+"hash": "1e80a8afb4bafbfe",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Operation Parliament": {
+"hash": "4ed6cb260c080f19",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Operation Poisoned Helmand (unnamed actor)": {
+"hash": "a724626d80673f10",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Operation Red Signature (unnamed actor)": {
+"hash": "610f26282fd721ff",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Operation Silent Watch (OxtaRAT operators)": {
+"hash": "a9c11bc9ecb9e2c8",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Operation Triangulation": {
+"hash": "6d8fe6606f4f3dd0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Operation Zero": {
+"hash": "54bad322ce3c5411",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Orangeworm": {
+"hash": "76c98f27ec56b0f1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"OurMine": {
+"hash": "f7fc8cd518d22ebe",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Outrider Tiger": {
+"hash": "13ab9a6c6be9698a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"PIZZO SPIDER": {
+"hash": "1ac142159510d0c1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"PLATINUM": {
+"hash": "e9e66454b1d7164d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"PLUMP SPIDER": {
+"hash": "e92e4f10e0ac9829",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"POLONIUM": {
+"hash": "6f0f83e1ccc656e7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"PRISONBREAK": {
+"hash": "755ec54d77d46268",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"PXA Stealer operators (Lone None)": {
+"hash": "f15cb83c5085c54f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Pacha Group": {
+"hash": "7611dfadef1a3224",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Pale Panda": {
+"hash": "026a645b36a05388",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Paper Werewolf": {
+"hash": "a966da7b54724f5b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Paragon Solutions": {
+"hash": "c8b1ebf53bea3bcb",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"PassCV": {
+"hash": "dda9428e4d5d3a2a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Patched Lightning": {
+"hash": "dde5ed88f4b7a1a9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Patchwork": {
+"hash": "7c49cbb0f5c7588a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Pearl Sleet": {
+"hash": "d3042dba92bf5d36",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Phantom Atlas": {
+"hash": "92e0b386ab9ee0e4",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Phantom Taurus": {
+"hash": "5f3f9bad20733d2a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"PhantomCaptcha": {
+"hash": "8c8ff279c1c0aafe",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Phlox Tempest": {
+"hash": "910de738224bde4d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"PicSix": {
+"hash": "d880b2384348e5bd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Pioneer Kitten (Fox Kitten)": {
+"hash": "2a78d2e44cc73ea2",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Pitty Tiger": {
+"hash": "36dcba2d0d639a0e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Play": {
+"hash": "d4e13c963fb3ff6c",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"PlushDaemon": {
+"hash": "e5a1cc1a319d8875",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Poison Carp": {
+"hash": "7f7f9b9147c7e54e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Poisonous Panda": {
+"hash": "981507a8db5e1940",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Poseidon Group": {
+"hash": "12e4032a77455701",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Positive Technologies": {
+"hash": "e5b8ef838f7709ed",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Predator Panda": {
+"hash": "39cc570f54140085",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Predatory Sparrow (Gonjeshke Darande)": {
+"hash": "1ededc49ae86f41d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Prilex": {
+"hash": "b651df99324993e1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Prince of Persia (Infy)": {
+"hash": "f6946348a6a11ea8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Prinz Eugen": {
+"hash": "a34e1e80b559bb13",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Project Raven": {
+"hash": "e84fc2deb0f3f861",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Project TajMahal": {
+"hash": "7db9a8e277880b87",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ProjectSauron": {
+"hash": "9217ecb3c8d34b86",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Protect Electronic Systems": {
+"hash": "91d640919cf28589",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"PseudoSticky": {
+"hash": "b5c714a88b4e10fc",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"PurpleHaze": {
+"hash": "33af69bfae698c79",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"QTFY": {
+"hash": "d0f5fadf26ae4867",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Qakbot operators (MALLARD SPIDER)": {
+"hash": "550d2e36b88b1879",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Qilin (Agenda)": {
+"hash": "8ff7446cd41d886f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"QuaDream": {
+"hash": "e6a1bc410b438edb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RANCOR": {
+"hash": "8d3f558380eef843",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RCS Lab": {
+"hash": "755f48d0cec8908a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RE#TURGENCE": {
+"hash": "905ecd82fcbffac0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"REF2924": {
+"hash": "0e4054d2749a3e7a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"REF5961": {
+"hash": "3d96374618b4d7ef",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"REvil (Sodinokibi) / GandCrab": {
+"hash": "5bb7a09455cd6ae0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ROBOT SPIDER": {
+"hash": "727534530f81719b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RTM": {
+"hash": "8e93a386d31f4b0e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"RUBYCARP": {
+"hash": "43e270a8a405c156",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Radiant Research Labs": {
+"hash": "2e2a714e09083289",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Rampant Kitten": {
+"hash": "648ad0eab6e29db3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RansomHouse": {
+"hash": "8168be9149564fcd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RansomHub": {
+"hash": "993221aede2d6b55",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Ransomed.vc": {
+"hash": "b178d474cf8bcf61",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Rare Werewolf": {
+"hash": "14f9bc6d8e08d422",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Ravin Academy": {
+"hash": "ac07654bba66167e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Rayzone Group": {
+"hash": "627173d1fc7879da",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Red Akodon": {
+"hash": "42b6b1e6e9c5aaad",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Red Dev 17": {
+"hash": "59dbd422a099c256",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Red Heron": {
+"hash": "1e0354617e4ae169",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Red Menshen": {
+"hash": "514895fc91acd168",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Red Stinger": {
+"hash": "e0c8cdf4514683d6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RedAlpha": {
+"hash": "b3179345269b12bb",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"RedCurl": {
+"hash": "34e06023f339d7e3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RedEcho": {
+"hash": "39c74b553ddb094d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RedFoxtrot": {
+"hash": "ef92e9bc7732c27d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RedKitten": {
+"hash": "fda4ae8fc7ab9e2a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RedLine / META Stealer operators": {
+"hash": "012644fc6448f5f5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"RedNovember": {
+"hash": "222833c62b64b317",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Regin": {
+"hash": "3d3c592e35a116bd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Rhadamanthys operators": {
+"hash": "50f2a15467a7abd2",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Rhysida": {
+"hash": "5383a6e25b908344",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"RipperSec": {
+"hash": "c79cefbb0b0830a5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Roaming Mantis": {
+"hash": "cd0dc25ec1571678",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Roaming Tiger": {
+"hash": "54968388bb454bbc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Rocke": {
+"hash": "417a7795230a6c16",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Rocket Kitten": {
+"hash": "4766e303e550212f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"RomCom": {
+"hash": "0a43385bef501436",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Royal / BlackSuit / Chaos": {
+"hash": "7b19ceefe65e2692",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Ruby Sleet": {
+"hash": "5030a6f0cc3d6ece",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Rybar": {
+"hash": "51a4a3ba0b5854e0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SALTY SPIDER": {
+"hash": "295098483c8a56f0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SCARLETEEL": {
+"hash": "cda7bbc68c868cd0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SHADOW-EARTH-053": {
+"hash": "69081bdfd84c7010",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SHADOW-EARTH-067": {
+"hash": "04f32d504c441834",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SHADOW-EARTH-068": {
+"hash": "64175afd7b6ec79c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SHADOW-WATER-063": {
+"hash": "0163de9f1ec397f0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SHARK SPIDER": {
+"hash": "4e666702e846a8eb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SINGING SPIDER": {
+"hash": "db1ece0f17a1a823",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SIO (Spyrtacus)": {
+"hash": "5aa3cae61645116f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SLIM SPIDER": {
+"hash": "f267b224e36f1544",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SLIME22": {
+"hash": "7cad4028c4c3ae11",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SLIME27": {
+"hash": "6c3f6468782f57a7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SLIME60": {
+"hash": "8743b16eb931d810",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SLIME86": {
+"hash": "eb7a6d5d14ff9413",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SLIME88": {
+"hash": "f26cfa25c0f286f2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SN_BLACKMETA": {
+"hash": "50f96281815e1024",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SPIRAL": {
+"hash": "c4dbb6483271e632",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SPIVY": {
+"hash": "e40a357402eb39ad",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"STATIC SPIDER": {
+"hash": "c5661aee6c91d55e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"STIBNITE": {
+"hash": "56f66564c8de247c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SVCMONDR": {
+"hash": "06b83bfc4546d756",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sabre Panda": {
+"hash": "a43f4796a363ef64",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SafePay": {
+"hash": "3cb1d7d01fe2d6fb",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Salt Typhoon": {
+"hash": "dc88c59c9c98ddbb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SandCat": {
+"hash": "00daa680369801d6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sandman": {
+"hash": "d5cc874e9c456ab1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sandworm": {
+"hash": "310139890b19a141",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sapphire Werewolf": {
+"hash": "73c677cf31b6082c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Scarab": {
+"hash": "088fb4b77c265903",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Scarlet Mimic": {
+"hash": "50c11a91a6e47025",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Scarred Manticore (UNC1860)": {
+"hash": "5cc5b8b7d1ca0846",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Scattered Canary": {
+"hash": "5dfdfd314956cb58",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Scattered Spider": {
+"hash": "8703640effcbd332",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sea Turtle": {
+"hash": "f3c7063eb3c542d8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sector16": {
+"hash": "2bb709830f152cf1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sefid Flood": {
+"hash": "589d305c617f3ca3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Server Killers": {
+"hash": "399841fa84c6d28b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ShaggyPanther": {
+"hash": "2b63f1fcb01f361f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Shahid Hemmat": {
+"hash": "c6f2ab0fc7a7f85f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Shamoon (Cutting Sword of Justice)": {
+"hash": "81c339ea9004ba35",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sharp Dragon": {
+"hash": "02e6583707ec39dd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Shedding Zmiy": {
+"hash": "4dd525b79298e6ea",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Shifty Jackal": {
+"hash": "e5cb0b9acb3ab018",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"ShinyHunters / Scattered LAPSUS$ Hunters": {
+"hash": "0b5b9f3a074af2b0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SideCopy": {
+"hash": "8a9bd7e3c42900d3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SideWinder": {
+"hash": "410ff298dc0e6553",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SiegedSec": {
+"hash": "001cc782f308a0df",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Silence": {
+"hash": "52f8a6ec025bbed5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Silent Crow": {
+"hash": "7e3a93990d3561d1",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Silent Librarian (Mabna Institute)": {
+"hash": "45d657687f98690b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Silent Ransom Group (Luna Moth)": {
+"hash": "a838e1d4c58a4f3d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SilentAir": {
+"hash": "f1b3750a05cf9f31",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Silk Typhoon": {
+"hash": "e30d2f39ce6aadff",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SilkParasite": {
+"hash": "ef2498146c58e71b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Silver Fox": {
+"hash": "da95bf5b6e047d5a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SilverTerrier": {
+"hash": "70618450449660c3",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Sima": {
+"hash": "37665b23198152e4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SiribClone": {
+"hash": "b7c4ca5bd43f3751",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SixLittleMonkeys": {
+"hash": "ef5bcb5998ac379f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Slingshot": {
+"hash": "aaa5aacda0cfc758",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SlippyNunchucks": {
+"hash": "3562f26795e1cb56",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Smishing Triad": {
+"hash": "cb0e4fab8b8e62a8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Snatch": {
+"hash": "b23ac51846449298",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sneaky2FA / Kratos PhaaS": {
+"hash": "3cf55738bf09f75b",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SneakyChef": {
+"hash": "3fb477eaab704ea6",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SocGholish operators (TA569 / Mustard Tempest)": {
+"hash": "5cadc13d1054e5c2",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Solntsepek": {
+"hash": "759270bc0a6920cd",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SongXY": {
+"hash": "916af693dcee9639",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Sowbug": {
+"hash": "d7703b6bbc5b1c54",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Space Pirates": {
+"hash": "938bcc9665bc8980",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Spamouflage": {
+"hash": "c283d4963bf63057",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"SparklingGoblin": {
+"hash": "03a8a2188107ef9d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Spicy Panda": {
+"hash": "a6624b707767b1aa",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Spirals": {
+"hash": "79ae2dbe0a5256b1",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Starry Addax": {
+"hash": "5afc2b6b5701a70c",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Static Tundra": {
+"hash": "55c18215687dade9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Stealth Falcon": {
+"hash": "b11eea4d6d1b6cec",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Stealth Mango and Tangelo": {
+"hash": "27422dc0ae4e5fc8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Stealth Soldier": {
+"hash": "0cc61fbf6b42d552",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sticky Werewolf": {
+"hash": "c1e5242973ebcdd5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"StingyBasilisk": {
+"hash": "a382262d1cde957c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-0062": {
+"hash": "7daad8ed3f3a4cd7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-0249": {
+"hash": "3771b9bac239fcfa",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-0501": {
+"hash": "10bfc7fd20657b1b",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-0539": {
+"hash": "0c758a9f284fbd16",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-0558": {
+"hash": "0e24a6391626c49d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-0867": {
+"hash": "3e0243e63fb22898",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-0940": {
+"hash": "c246a2fd4dec76ef",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-1084 (DarkBit)": {
+"hash": "a74ee3c0da7ce22a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-1113": {
+"hash": "962d151c5efc326f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-1133": {
+"hash": "c82ad03cfc2e0a4e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-1152": {
+"hash": "65d9c0b52198da5c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-1175": {
+"hash": "67389172fb65d05c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-1249": {
+"hash": "21c18394fa0c2d51",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-1516": {
+"hash": "805109e6dd26a76d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-1674": {
+"hash": "0b32d4b55b422a45",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-1679": {
+"hash": "fcfb8829565cbf16",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-1811": {
+"hash": "a3cee09b6347f071",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-2035": {
+"hash": "a85d5a067f50f485",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-2227": {
+"hash": "746044dbff45470b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-2372": {
+"hash": "66fb6bf0b9233afe",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-2460": {
+"hash": "b3afce6cff16715d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-2570": {
+"hash": "fd0f98cf6a7615f9",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-2603": {
+"hash": "476fedcbea5e69c1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-2657": {
+"hash": "6fb7f8664c75c2dc",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-2990": {
+"hash": "f7e69742fdb36d7d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Storm-3119": {
+"hash": "f6c0ddf10f79c75d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Storm-3358": {
+"hash": "4a2d563f6d5cb14d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"StrongPity": {
+"hash": "b1db15ff76ff4fb9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Suckfly": {
+"hash": "50830aab5bd45ba9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Sunglow Blizzard": {
+"hash": "a0476528c55ba920",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Swan Vector": {
+"hash": "f07e1cb39827a854",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"SyTech": {
+"hash": "ab50934fe789d11c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Syrian Electronic Army": {
+"hash": "9a354d0f5b4c3786",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA-ShadowCricket": {
+"hash": "af63cbe14daa1f10",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA2101 (Maze / TWISTED SPIDER)": {
+"hash": "c7e515fc2ee1c943",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA2536": {
+"hash": "c3effb25d84fccd0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"TA2541": {
+"hash": "567d44ba4cc579d4",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"TA2725": {
+"hash": "6fdd2c1e0d71c197",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"TA410": {
+"hash": "144281cf9d096270",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA413": {
+"hash": "67cbd75a7b1dcda5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA428": {
+"hash": "e3c7253b3c51047f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA459": {
+"hash": "917cc8e676809a7c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA482": {
+"hash": "8d860703afa6dbd2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA505": {
+"hash": "c6bb70eaeb6ce3f0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA516": {
+"hash": "0e3e5af6e984cf47",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA543": {
+"hash": "f7716518713b0a89",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA544": {
+"hash": "a5148d63535d36e5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA545": {
+"hash": "45a4271ec770a4d1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA551": {
+"hash": "dfb43c1fdd71a684",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA555": {
+"hash": "ba4df4359ca6219b",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"TA558": {
+"hash": "fcf74e9e72ab543e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA564": {
+"hash": "61711bb2e8d10c7b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA571": {
+"hash": "5a443cd46a4ce82a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA577": {
+"hash": "08e6965646407007",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TA578": {
+"hash": "cb04582abcea5adb",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"TAG-112": {
+"hash": "2d29c345db6e5d6d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TAG-28": {
+"hash": "91d85b89c122cca8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TEMP.Veles": {
+"hash": "1d1354840d03eddd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TEMP_Heretic": {
+"hash": "a379947fb03c7df0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TGR-STA-1030": {
+"hash": "a17b083ccaaf5eba",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TStark": {
+"hash": "6ab0d8a9c6b19f09",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Taidoor": {
+"hash": "3cca77131f64cf33",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Tapandegan": {
+"hash": "a8339ccd60b1f720",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TaskMasters": {
+"hash": "aa193208ccf345c3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Team Insane PK": {
+"hash": "b729db29cbb3cf4e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Team Jorge": {
+"hash": "38b1aef29343d94e",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"TeamPCP": {
+"hash": "64bb05c31992e25c",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"TeamSpy Crew": {
+"hash": "4a82f71ff31bdf8d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TeamTNT": {
+"hash": "66b5af0c004751cb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Teleboyi": {
+"hash": "796db082741614ff",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Telemancon": {
+"hash": "42a0d8028ab8f400",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Tempting Cedar": {
+"hash": "9ac9d87e8afd52a5",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Test Panda": {
+"hash": "9c2caae6346f305a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TetrisPhantom": {
+"hash": "e50c08897f417ab7",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"The Com": {
+"hash": "b1c72d904d2925bc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"The Gentlemen": {
+"hash": "ffdbd898c1fe8231",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"The White Company": {
+"hash": "1e9c49b7bb296f9e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TheWizards": {
+"hash": "8ff86cdcf3d9d659",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Threat Group-1314": {
+"hash": "c725b13e2cfafa71",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"TianWu": {
+"hash": "0ccae5880e7aff5b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Tick": {
+"hash": "9a299732fc7e07a0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Titan Panda": {
+"hash": "c258cb31d2bab825",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Titan Rain (operation)": {
+"hash": "a4726f06f139c002",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ToddyCat": {
+"hash": "f934ba0fb2d66629",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Toka": {
+"hash": "5a4234d700a74dd8",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Tomato Tempest": {
+"hash": "c9e822242de16187",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Tomiris": {
+"hash": "50a4e5e92f28e720",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Tonto Team": {
+"hash": "92ec1ffbab32f880",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Torch Panda": {
+"hash": "7236dc6b9d0ac58d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Tortoiseshell (Imperial Kitten)": {
+"hash": "58c33f2b1e4372ce",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Toxic Panda": {
+"hash": "d53b8944f9a19df2",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"ToyMaker": {
+"hash": "358209c92c7e584b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Tracer Kitten": {
+"hash": "c8b6f0f45365f202",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TraderTraitor": {
+"hash": "7cc71e1be4519b4f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Transparent Tribe": {
+"hash": "1131fb1c0dfe938f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Tropic Trooper": {
+"hash": "649d91b73ae8f689",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TrueChaos": {
+"hash": "d3b41dca62d552e7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TrueL IT": {
+"hash": "405832f3161ec28f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Tumbleweed Typhoon": {
+"hash": "5dde57718bc91d7e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Tunisian Cyber Army": {
+"hash": "040962988d4578b8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TunnelSnake (unnamed actor)": {
+"hash": "6e97270d6b5c2822",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Turbine Panda": {
+"hash": "13120585c528714a",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"TurkHackTeam": {
+"hash": "93e3f57c2eb41dfc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Turla": {
+"hash": "490aeb6910bf25b2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Twelve": {
+"hash": "0596ade7db78beb7",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Twisted Panda": {
+"hash": "e63f9dadf96cb9bd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"TwoNet": {
+"hash": "c3d2ecf59ba84b97",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Tyui Worm": {
+"hash": "3cc1fee0cc766f77",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"UAC-0050": {
+"hash": "3c1237713e23ac58",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAC-0063": {
+"hash": "cf68f83bd49eff51",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAC-0094": {
+"hash": "60ffd064edd90879",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UAC-0099": {
+"hash": "38e60327b5791fcd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAC-0184": {
+"hash": "ac9f2277128c2b2e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAC-0200": {
+"hash": "20456bdc0dc72bc7",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UAC-0218": {
+"hash": "c60646b14668c8ec",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UAC-0219": {
+"hash": "322e0ed204a03ee9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAC-0226": {
+"hash": "cbb47e1946789d57",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAC-0227": {
+"hash": "eeb6e5587f9bbc63",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAC-0239": {
+"hash": "63f86202fe4abb56",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UAC-0241": {
+"hash": "30e7c8195e7ac43a",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UAC-0244": {
+"hash": "9e13a31437dee2d4",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UAC-0245": {
+"hash": "13578b7094f82092",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UAC-0255 (Cyber Serp)": {
+"hash": "ab7c5f35006a7644",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-10147": {
+"hash": "25611d6af2882c50",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-11473": {
+"hash": "1b1580e861de817e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-11795": {
+"hash": "4129e6fd9bd5e528",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UAT-4356 (ArcaneDoor)": {
+"hash": "54aa3aa50c375c33",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-5394": {
+"hash": "fda48039fca9dfe9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-5918": {
+"hash": "049069b908a61d17",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-6382": {
+"hash": "2bb9d062f71108c2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-7237": {
+"hash": "1027eaa1ae0131e9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-7810": {
+"hash": "d20af9cf7f3e8f42",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-8099": {
+"hash": "b5c31093b1ad5869",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-8302": {
+"hash": "fa0e30437e74388c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-8837": {
+"hash": "49ee67b9a47a27dd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-9244": {
+"hash": "a3d04858f8bc9c1c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-9686": {
+"hash": "ef8ea5bc9657e67e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UAT-9921": {
+"hash": "ef36d44fc4b6befc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC1069 (CryptoCore)": {
+"hash": "f86dbb8a9c151304",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC1088": {
+"hash": "54a1135408a762e9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC1549 (Nimbus Manticore)": {
+"hash": "e65f7ad92cbce9dd",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC215": {
+"hash": "34c7cd3d966c4677",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC2717": {
+"hash": "6625e2bb708d1c80",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC3569": {
+"hash": "62db6067a89acb8b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC3782": {
+"hash": "ff80f6a67c227fb2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC3886": {
+"hash": "753045d9bedf5f83",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC3890": {
+"hash": "7ae9381a379b23ac",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC4191": {
+"hash": "f21551568a386543",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC4221": {
+"hash": "6753b7429ffd342e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC4540": {
+"hash": "a4bdb3fa7624910d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC4841": {
+"hash": "2b2283adfcd91c8f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC4990": {
+"hash": "297232ac2e37bb4d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC5174": {
+"hash": "922428c14a16680b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC5221": {
+"hash": "2806c62aac824c34",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC5325": {
+"hash": "1144221474cb96c8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC5330": {
+"hash": "ba8e990131379293",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC5537": {
+"hash": "97672a5fa41fa5b6",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UNC5792": {
+"hash": "28e087707351b614",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC5812": {
+"hash": "cf113730ccf6be88",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC5976": {
+"hash": "7006c093431dbb47",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC6032": {
+"hash": "988815668ac2ebcf",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UNC6201": {
+"hash": "1a29359f58c29b96",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC6229": {
+"hash": "74d7e21eb08ea919",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC6293": {
+"hash": "ff60cf3905a670d3",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UNC6353": {
+"hash": "9e8f037f488e0e5a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC6384": {
+"hash": "8235595852b6beb0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UNC6485": {
+"hash": "9125a475d69f4793",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UNC6508": {
+"hash": "5d48f7974a856cc8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC6748": {
+"hash": "6651a48499a3214b",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UNC7005": {
+"hash": "46f68c1cf45210c1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNC7017": {
+"hash": "dcdfe233f23cea15",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UNG0002": {
+"hash": "d0c3ae1c307eb148",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNION SPIDER": {
+"hash": "e263ef239233c2ff",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UNK_AcademicFlare": {
+"hash": "6497b7c722436ab6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNK_CraftyCamel": {
+"hash": "fe7721126fb3e43a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNK_LateNight": {
+"hash": "dbfb07dee80ee77b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNK_MassTraction": {
+"hash": "ad20878903ed5d4d",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"UNK_QuietRacket": {
+"hash": "c2f2b07174d25b51",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNK_RemoteRogue": {
+"hash": "5db79978784173c5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UNK_SmudgedSerpent": {
+"hash": "70e811984b5aa0f2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"US intelligence intrusions into Chinese technology and defence firms (CNCERT cases, unnamed actor)": {
+"hash": "e497516ccf352c62",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"USDoD": {
+"hash": "b96828b543986aa3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTA0137": {
+"hash": "544aa9949d28dc41",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTA0218": {
+"hash": "d3d2b2dfcadcb777",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTA0352": {
+"hash": "1bb190052936511a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTA0355": {
+"hash": "7965084200bed02f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTA0388": {
+"hash": "27480dccc3c0cf58",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTA0533": {
+"hash": "790306c7a72921b9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTA0560": {
+"hash": "3f30790a89ad83bf",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTA0576": {
+"hash": "0dc5a4b00fed6365",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTG-Q-008": {
+"hash": "48912232e5476c82",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UTG-Q-020": {
+"hash": "8ede44c9abc00005",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"UTG-Q-021": {
+"hash": "02b68332073a9052",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"UTG-Q-022": {
+"hash": "09c34c4af4990ab6",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"Ukrainian Cyber Alliance": {
+"hash": "3b0a7e8eb1eba5fc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Unfading Sea Haze": {
+"hash": "3474510d658e7e1f",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Unicorn": {
+"hash": "6f2bcaad3e893871",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Union Panda": {
+"hash": "b5bd8501a4e9ea54",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Unit 8200": {
+"hash": "209dacc7df476291",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"United Cyber Caliphate": {
+"hash": "dbabd4f687a4978a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Unnamed APT (PT ESC, State Duma election lures 2026)": {
+"hash": "d1d48e0ca5eec104",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Unsafe": {
+"hash": "8e285e52aa2ec22a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UnsolicitedBooker": {
+"hash": "064f693b99497aa6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Uprising till Overthrow": {
+"hash": "3263fabda37c9dcc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"UserSec": {
+"hash": "71c4fb539c806fb9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"VASTech": {
+"hash": "f9b87b38f194b9f6",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"VajraEleph": {
+"hash": "1f51a78d977657ea",
+"date": "2026-11-28",
+"added": "2026-11-28"
+},
+"Vanilla Tempest (Vice Society)": {
+"hash": "6b18a1e24a527807",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"VantaCore": {
+"hash": "1750e68dd84d80cb",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Vapor Panda": {
+"hash": "f192f9b9531ec5f8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Variston": {
+"hash": "3364a8bfc58f9c0f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Vault Panda": {
+"hash": "88019278d77b7ab4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Vault Viper": {
+"hash": "2ed09550836dd78d",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Velvet Ant": {
+"hash": "f56fa8f64279734c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Vermin": {
+"hash": "2de59ed214a649a3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Versatile Werewolf": {
+"hash": "0e59eb9e40b125a6",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Vicious Panda": {
+"hash": "a19965eeb7a4f42b",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Void Balaur": {
+"hash": "d47f89fbc9f1ccf8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Void Blizzard": {
+"hash": "2325a09820ae2ed9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Void Manticore (Handala)": {
+"hash": "4b72328bd4240097",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Volant Manticore": {
+"hash": "d58a71c9b676efb4",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Volatile Cedar": {
+"hash": "3f581a814198432f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Volt Typhoon": {
+"hash": "e21bf3e44d737997",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Vortex Werewolf": {
+"hash": "0840254ebc181638",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"WASSONITE": {
+"hash": "57b446e6a118ee10",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"WIP19": {
+"hash": "5945157115fb97e2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"WIP26": {
+"hash": "b9d7d3a407b47620",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"WIRTE": {
+"hash": "451e57fb6006b5a7",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"WIZARD SPIDER (TrickBot / Ryuk / Conti)": {
+"hash": "82d4010013e05ce2",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"WOLD SPIDER": {
+"hash": "4c27a58ba25f23ad",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Warp Panda": {
+"hash": "a1394a2a7d7d9511",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Water Saci": {
+"hash": "7cae1b348629a714",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"WeRedEvils": {
+"hash": "f3de4427f43f01ef",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Weaver Ant": {
+"hash": "c895307c30d86136",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Wheat Tempest": {
+"hash": "647cf3505d782cb4",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"White Tur": {
+"hash": "c1157aeea700a9f5",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Whitefly": {
+"hash": "419a80c55e4c9925",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Wild Neutron": {
+"hash": "d2f76192c674201a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"WindShift": {
+"hash": "347cd92e51dce210",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Windigo": {
+"hash": "03ef544b0b457b07",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Wine Tempest": {
+"hash": "c437a8c9f7a8772f",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Winter Vivern": {
+"hash": "49a13a3d0beb678a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Wisteria Tsunami": {
+"hash": "417addb35d8bbcb1",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"World Leaks (ex Hunters International)": {
+"hash": "79fdc44507ecd2e0",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"Worok": {
+"hash": "70c2862f7876a60e",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"XCPE botnet (Videostrong)": {
+"hash": "23eb8a018f4dd103",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"XDSpy": {
+"hash": "7c4509e1c3e48069",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"XE Group": {
+"hash": "4715395bcd475909",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"XakNet Team": {
+"hash": "9ecb82e3a87ce06a",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Yanbian Gang": {
+"hash": "0da52e9abfdb1169",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Yanluowang": {
+"hash": "c77e5c1da028085c",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Yemen Cyber Army": {
+"hash": "e334df344b1fd8ad",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"YoroTrooper": {
+"hash": "9c17e29132820ff3",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Yulong Flood": {
+"hash": "1b8170abc0f98faa",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Z-Pentest": {
+"hash": "ff6980053b2681cc",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ZOMBIE SPIDER": {
+"hash": "c7f0b52ea5581709",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Zarya": {
+"hash": "25ccf6b1eb5d4cb0",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ZeroCleare / Dustman operators (Bapco attack)": {
+"hash": "2a72cfa399d203d6",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"Zerodium": {
+"hash": "84c58b6ba7a01432",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"ZooPark": {
+"hash": "8c643df1056054f8",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"admin@338": {
+"hash": "53fe4f9e8312bada",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"eSurv": {
+"hash": "354fe927bca63fdf",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"k0t": {
+"hash": "4f47859a47f31588",
+"date": "2026-11-27",
+"added": "2026-11-27"
+},
+"theMx0nday": {
+"hash": "414b0a54982bf5f9",
+"date": "2026-11-28",
+"added": "2026-11-27"
+},
+"trovicor": {
+"hash": "1cc7ca55a63b6045",
+"date": "2026-11-28",
+"added": "2026-11-27"
+}
+}

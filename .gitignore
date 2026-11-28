@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+source/mitre/
+source/misp/
+# secrets never live here; config is /etc/apt-sheet/env
+*.env
+*sa*.json.key

@@ -1,0 +1,53 @@
+[
+ {
+  "common_name": "Intellexa (Predator)",
+  "add_aliases": "Aliada Group Inc. (BVI entity directed by Tal Dilian, OFAC-designated 2024-09-16), Thalestris Limited, Balinese Ltd and Peterbald Ltd (renamed Israeli Cytrox entities), Cytrox EMEA Ltd, Cytrox Software Ltd, Passitora Ltd (formerly WS WiSpear Systems), WiSpear, Senpai Technologies Ltd, Krikel (Greek reseller whose owner was convicted in 2026)",
+  "recent_add": "2026-02-26: an Athens misdemeanour court convicted Tal Dilian, Sara Hamou, Felix Bitzios and Krikel owner Yiannis Lavranos over the Predatorgate wiretapping; sentences of 126 years 8 months each are capped at 8 years and all four remain free pending appeal.",
+  "links": [
+   "https://home.treasury.gov/news/press-releases/jy2581",
+   "https://www.amnesty.org/en/latest/news/2026/02/greece-spyware-scandal/",
+   "https://www.icij.org/news/2026/02/greek-court-convicts-intellexa-founder-tal-dilian-three-others-in-wiretapping-scandal/",
+   "https://citizenlab.ca/intellexa-founder-three-others-sentenced-to-8-years-in-prison-over-greek-spyware-scandal/",
+   "https://www.atlanticcouncil.org/in-depth-research-reports/report/mythical-beasts-and-where-to-find-them-mapping-the-global-spyware-market-and-its-threats-to-national-security-and-human-rights/"
+  ]
+ },
+ {
+  "common_name": "FinFisher",
+  "add_aliases": "FinFisher Labs GmbH, Lench IT Solutions (UK entity, per xorl), Vilicius Holding GmbH (parent, per xorl), Elaman GmbH (German distributor of FinSpy)",
+  "links": [
+   "https://www.atlanticcouncil.org/in-depth-research-reports/report/mythical-beasts-and-where-to-find-them-mapping-the-global-spyware-market-and-its-threats-to-national-security-and-human-rights/",
+   "https://privacyinternational.org/blog/1522/six-things-we-know-latest-finfisher-documents",
+   "https://xorl.wordpress.com/offensive-security-private-companies-inventory/"
+  ]
+ },
+ {
+  "common_name": "Cognyte",
+  "add_aliases": "Verint Systems (former parent; Cognyte is its spun-off intelligence business)",
+  "links": [
+   "https://xorl.wordpress.com/offensive-security-private-companies-inventory/"
+  ]
+ },
+ {
+  "common_name": "RCS Lab",
+  "add_aliases": "RCS S.p.A., RCS ETM Sicurezza S.p.A., Aurora Group (former parent, acquired by Cy4Gate in 2022)",
+  "links": [
+   "https://www.atlanticcouncil.org/in-depth-research-reports/report/mythical-beasts-and-where-to-find-them-mapping-the-global-spyware-market-and-its-threats-to-national-security-and-human-rights/",
+   "https://xorl.wordpress.com/offensive-security-private-companies-inventory/"
+  ]
+ },
+ {
+  "common_name": "BellTroX (Dark Basin)",
+  "add_aliases": "BellTroX InfoTech Services Private Ltd.",
+  "links": [
+   "https://www.atlanticcouncil.org/in-depth-research-reports/report/mythical-beasts-and-where-to-find-them-mapping-the-global-spyware-market-and-its-threats-to-national-security-and-human-rights/",
+   "https://xorl.wordpress.com/offensive-security-private-companies-inventory/"
+  ]
+ },
+ {
+  "common_name": "Team Jorge",
+  "add_aliases": "Advanced Impact Media Solutions (AIMS; listed by xorl as a company, it is Team Jorge's platform)",
+  "links": [
+   "https://xorl.wordpress.com/offensive-security-private-companies-inventory/"
+  ]
+ }
+]

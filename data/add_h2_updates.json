@@ -1,0 +1,475 @@
+[
+ {
+  "common_name": "UNC5221",
+  "recent_add": "2026-11-20: Google GTIG reported ARMORY CASTLE pivoting from a BeyondTrust Remote Support appliance (CVE-2026-102764) into VMware vCenter and ESXi using vCenter zero-day CVE-2026-123890, with new tooling BONESAW, SAWSNAKE (SAML token forging), SLIMSAVAGE and CAGEMATCH web shells, the BEARBONES SSH backdoor and the Slack-based LAZYBONES backdoor.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere"
+  ],
+  "set": {
+   "gtig": "ARMORY CASTLE"
+  }
+ },
+ {
+  "common_name": "COLDRIVER",
+  "recent_add": "2026-11-18: Google GTIG (now calling the actor COLD RELIC) published a case study of a late-2025 intrusion at a US organisation via a stolen Super Admin account, MFA fatigue and residential proxies, followed in 2026 by impersonation of that victim's staff over an encrypted messaging app to phish Entra ID credentials and register rogue MFA devices at a second US organisation.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise"
+  ],
+  "set": {
+   "gtig": "COLD RELIC"
+  }
+ },
+ {
+  "common_name": "APT42",
+  "recent_add": "2026-11-17: Google GTIG's AI Threat Tracker, using the new name CALANQUE ION (previously APT42), reported the group using LLMs including Gemini to augment reconnaissance and targeted social engineering.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+  ],
+  "set": {
+   "gtig": "CALANQUE ION"
+  }
+ },
+ {
+  "common_name": "UNC1069 (CryptoCore)",
+  "recent_add": "2026-11-17: Google GTIG described suspected MIDNIGHT NEPTUNE intrusions at cryptocurrency firms in North America and Europe using SynthID-watermarked fake recruiter personas, ClickFix lures, a modified .claude/settings.json in internal repositories that downloads the SOMBERMEME backdoor when Claude Code starts, and GitHub tokens named after Microsoft Copilot; Unit 42 (2026-10-07) equates Midnight Neptune with Alluring Pisces / Sapphire Sleet.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+   "https://unit42.paloaltonetworks.com/web3-cloud-supply-chain-attacks/"
+  ],
+  "set": {
+   "gtig": "MIDNIGHT NEPTUNE"
+  }
+ },
+ {
+  "common_name": "APT38 (BlueNoroff)",
+  "recent_add": "2026-06-17: Microsoft attributed the Mastra npm supply-chain compromise to Sapphire Sleet (hijacked maintainer account, 140+ @mastra packages pulling the typosquat easy-day-js with a Node.js implant).  2026-07-30: Amazon attributed, with medium confidence, the npm compromises of typo-crypto (Mar 2025), debug and chalk (Sep 2025) and axios (Mar 2026) to Sapphire Sleet / BlueNoroff.  2026-10-07: Unit 42 (as Alluring Pisces) tied the axios, Mastra and Rust arrayref crate poisonings together as a campaign to steal cloud credentials from developer machines and CI/CD pipelines.",
+  "links": [
+   "https://www.microsoft.com/en-us/security/blog/2026/06/17/postinstall-payload-inside-mastra-npm-supply-chain-compromise/",
+   "https://www.bleepingcomputer.com/news/security/amazon-links-debug-chalk-npm-supply-chain-attacks-to-north-korean-hackers/",
+   "https://unit42.paloaltonetworks.com/web3-cloud-supply-chain-attacks/"
+  ]
+ },
+ {
+  "common_name": "ShinyHunters / Scattered LAPSUS$ Hunters",
+  "recent_add": "2026-09-26: Mandiant reported a renewed UNC6240 mass-exploitation wave against Oracle PeopleSoft CVE-2026-35273 using a URL-encoded path to bypass WAF rules, deploying JSP web shells, the SIDEEYE backdoor, Neo-reGeorg and MeshAgent across dozens of systems.  2026-10-10: Edward Dubrovsky, a Canadian ransomware-negotiation executive, was arrested in Pennsylvania in a sealed extortion case reportedly linked to ShinyHunters (link not confirmed by the FBI).  2026-11-20: Unit 42 (as Bling Libra) mapped Com-affiliated vishing/extortion clusters CL-CRI-1116 (Redact, ex BlackFile), CL-CRI-1147 (Pink), CL-CRI-1182 (Falcon), CL-CRI-1192 (Helix, Google UNC6671), CL-CRI-1264 (Vortex) and CL-CRI-1274 (Cinder).",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft",
+   "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/",
+   "https://www.bleepingcomputer.com/news/security/cyber-exec-arrested-in-case-allegedly-tied-to-shinyhunters-hackers/"
+  ],
+  "set": {
+   "unit42": "Bling Libra"
+  },
+  "add_aliases": "Bling Libra, CL-CRI-1192 (Helix), CL-CRI-1264 (Vortex)"
+ },
+ {
+  "common_name": "Flax Typhoon",
+  "recent_add": "2026-10-08: FBI, CISA, NSA and partners in the UK, Australia, Canada, Japan, New Zealand and Spain published advisory AA26-281A on actors enabled by Integrity Technology Group (overlapping Flax Typhoon / Ethereal Panda / RedJuliett): MicroScan (1,300+ scripts, in use since 2017), EBurst password spraying of Exchange and Microsoft 365, SoftEther persistence, Curlc4 and office-cli mail theft; the FBI disrupted the tooling the same day.  2026-07-29: Trend Micro's 2026 H1 APT report said Earth Naga (Flax Typhoon) built a backdoor loader with AI-assisted coding.",
+  "links": [
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a",
+   "https://www.bleepingcomputer.com/news/security/fbi-disrupts-chinese-hacking-tools-used-to-breach-critical-infrastructure/",
+   "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai"
+  ]
+ },
+ {
+  "common_name": "Gamaredon",
+  "recent_add": "2026-10-28: ESET's Q2-Q3 2026 APT report noted a significant decline in Gamaredon activity, an updated PteroBox file stealer, the new PteroPSDoor and use of Turla's VBScript tool Rezzuar.  2026-06: Trend Micro (as Earth Dahu) reported Gamaredon still exploiting WinRAR CVE-2025-8088 against Ukrainian targets through at least April 2026.",
+  "links": [
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026",
+   "https://www.trendmicro.com/en_us/research/26/f/old-winrar-flaw-fuels-attacks-on-ukraine.html",
+   "https://securityaffairs.com/193476/apt/russian-apts-still-exploiting-patched-winrar-flaw-cve-2025-8088.html"
+  ],
+  "set": {
+   "trendmicro": "Earth Dahu"
+  },
+  "add_aliases": "Earth Dahu"
+ },
+ {
+  "common_name": "Ghostwriter",
+  "recent_add": "2026-10-28: ESET reported that FrostyNeighbor carried out a destructive attack on a Ukrainian manufacturing company important to the transport sector, the first destructive attack by a Belarus-aligned actor ESET has documented in Europe (Q2-Q3 2026).",
+  "links": [
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026"
+  ]
+ },
+ {
+  "common_name": "Contagious Interview",
+  "recent_add": "2026-09-19: a joint Japanese, US, Australian and German advisory on 'WaterPlum' (Contagious Interview) counted at least 30,000 infected devices in 100+ countries between Dec 2025 and Jul 2026, 7,000+ crypto wallets hit and about USD 10.7M moved to North Korea (BeaverTail, InvisibleFerret, OtterCookie, OtterCandy, StoatWaffle).  2026-10-28: ESET reported DeceptiveDevelopment shifting from fake job interviews to software supply-chain compromises, harvesting developer credentials and injecting code into public and private repositories.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/north-korean-waterplum-hackers-infected-30-000-devices-worldwide/",
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026"
+  ],
+  "add_aliases": "WaterPlum"
+ },
+ {
+  "common_name": "UAC-0099",
+  "recent_add": "2026-10-08: ESET detailed the evolution of the MATCHBOIL downloader and MATCHWOK backdoor (samples Apr 2024 to Apr 2026; new C&C timer, .NET Reactor, decoy GUIs, DLL variant).  2026-10-22: ESET documented MythicRatatoskr, a Go backdoor using the Yggdrasil mesh network, deployed by UAC-0099 at a Ukrainian grain logistics firm in July 2025 before access was handed to Sandworm for a wiper attack; ESET assesses UAC-0099 as Russia-aligned with medium confidence.  2026-10-28: ESET noted the group planting a decoy request for nuclear-weapon instructions in a script comment to trip LLM-based analysis safeguards.",
+  "links": [
+   "https://www.eset.com/blog/en/research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+   "https://www.eset.com/blog/en/research/matchboil-new-tricks-same-old-evil-intentions/",
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026"
+  ],
+  "set": {
+   "last_seen": "2026"
+  }
+ },
+ {
+  "common_name": "Sandworm",
+  "recent_add": "2026-10-22: ESET reported a UAC-0099 to Sandworm hand-off: after UAC-0099 breached a Ukrainian grain logistics company (July 2025), Sandworm wiped it on 2025-09-17 using SDelete pushed via Active Directory Group Policy.",
+  "links": [
+   "https://www.eset.com/blog/en/research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/"
+  ]
+ },
+ {
+  "common_name": "FamousSparrow",
+  "recent_add": "2026-09-17: ESET attributed the new modular C++ backdoor SparroWocky, replacing SparrowDoor, to FamousSparrow, used against Latin American governments since at least Aug 2025 (about 90% of observed targets in the region).  2026-10-28: ESET's Q2-Q3 report kept the group focused on South American governments.  2026-11-10: Check Point described 'CopperDragon', a possible digital quartermaster supplying the Sparrow framework (SparrowDoor, CopperDoor aka SparroWocky, SparrowShell) to FamousSparrow and other China-nexus actors.",
+  "links": [
+   "https://www.eset.com/blog/en/research/beware-sparrowock-backdoor-bites-commands-catch/",
+   "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/",
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026"
+  ],
+  "set": {
+   "last_seen": "2026"
+  }
+ },
+ {
+  "common_name": "Salt Typhoon",
+  "recent_add": "2026-11-10: Check Point's CopperDragon report listed Earth Estries among users of the shared Sparrow malware framework.  2026-11-25: Microsoft listed Salt Typhoon among actors integrating the ARTEX agentic AI pentest framework into their tooling.",
+  "links": [
+   "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/",
+   "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+  ]
+ },
+ {
+  "common_name": "UAT-9244",
+  "recent_add": "2026-11-10: Check Point named UAT-9244 among the China-nexus actors using tools of the Sparrow framework that it attributes to the supplier cluster CopperDragon.",
+  "links": [
+   "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/"
+  ]
+ },
+ {
+  "common_name": "Tropic Trooper",
+  "recent_add": "2026-11-10: Check Point named Tropic Trooper among the China-nexus actors using Sparrow-framework tools supplied by the cluster it calls CopperDragon.",
+  "links": [
+   "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/"
+  ]
+ },
+ {
+  "common_name": "Storm-0940",
+  "recent_add": "2026-10-21: Microsoft assessed that Storm-0940, using the ARTEX agentic AI pentest framework from about September 2026, compromised a ConnectWise multi-tenant application and attempted sign-ins to 2,250+ downstream tenants, hitting hundreds of organisations with privileged cloud access reached in under three hours in some cases.",
+  "links": [
+   "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+   "https://securityaffairs.com/201501/apt/microsoft-links-connectwise-breach-to-china-linked-group-using-ai-pentesting-tool-artex.html"
+  ],
+  "set": {
+   "last_seen": "2026"
+  }
+ },
+ {
+  "common_name": "OilRig (APT34)",
+  "recent_add": "2026-10-28: ESET reported that the OilRig subgroup FilthyFeline resumed operations, mainly against Israeli entities plus a few US companies, and took over access to an Uzbek cellular data provider previously compromised by BladedFeline.",
+  "links": [
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026"
+  ]
+ },
+ {
+  "common_name": "BladedFeline",
+  "recent_add": "2026-10-28: ESET reported that an Uzbek cellular data provider BladedFeline had compromised was taken over by sibling OilRig subgroup FilthyFeline.",
+  "links": [
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026"
+  ]
+ },
+ {
+  "common_name": "MuddyWater",
+  "recent_add": "2026-07-29: Trend Micro's H1 2026 APT report said Earth Vetala combined its own tools with a rented criminal backdoor and resolved C&C through blockchain lookups.  2026-10-28: ESET reported MuddyWater resuming after a quieter period, mainly against Israel with some US companies.",
+  "links": [
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026",
+   "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai"
+  ]
+ },
+ {
+  "common_name": "Lazarus Group",
+  "recent_add": "2026-09-08: Rapid7 reported a 'ted backdoor' compiled into HAProxy, trojanised Linux daemons and curlRAT at South Korean automotive and media firms, attributed to DPRK with medium confidence (infrastructure linked by others to APT37, some overlap with a Lazarus campaign).  2026-10-28: ESET reported Lazarus resuming drone-sector targeting through recruitment-themed social engineering.",
+  "links": [
+   "https://www.rapid7.com/blog/post/tr-dprk-apts-ted-backdoor-curlrat-target-south-korean-media-automotive-sectors/",
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026"
+  ]
+ },
+ {
+  "common_name": "APT37 (ScarCruft)",
+  "recent_add": "2026-10-28: ESET reported ScarCruft targeting an unnamed African country, possibly to oversee a North Korean worker scheme or watch Russian activity there; Rapid7 (2026-09-08) noted third-party links between APT37 and the infrastructure of a HAProxy 'ted backdoor' campaign in South Korea.",
+  "links": [
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026",
+   "https://securityaffairs.com/198656/apt/north-korea-linked-hackers-hide-a-backdoor-inside-haproxy.html"
+  ]
+ },
+ {
+  "common_name": "APT31",
+  "recent_add": "2026-09-09: Proofpoint (TA412) and Volexity (JungleBamboo) reported APT31 as the first user, from 2026-08-28, of the BlueMoon exploit kit chaining Chrome CVE-2026-85046 and CVE-2026-87491 with Windows CVE-2026-85880, against US NGOs, mining companies and commodity traders, delivering the GemStone / LONGTALE malicious browser extension; three other clusters adopted the kit within days.",
+  "links": [
+   "https://www.proofpoint.com/us/blog/threat-insight/once-bluemoon-multiple-state-aligned-threat-actors-rapidly-adopt-novel-exploit",
+   "https://www.volexity.com/blog/2026/09/09/mind-the-patch-gap-multiple-chinese-threat-actors-chain-0-day-exploits-in-chrome-windows/"
+  ],
+  "set": {
+   "last_seen": "2026",
+   "gtig": "TIDE CASTLE"
+  },
+  "add_aliases": "JungleBamboo (Volexity)"
+ },
+ {
+  "common_name": "Aquatic Panda",
+  "recent_add": "2026-06-16: ESET (as FishMonger) published two previously undocumented Windows variants of SprySOCKS, WIN_DRV (with a kernel driver hiding connections, processes and files) and WIN_PLUS, seen in 2023-2024 against governments in Honduras, Taiwan, Thailand and Pakistan.",
+  "links": [
+   "https://www.eset.com/blog/en/research/fishmongers-arsenal-upgraded-sprysocks-windows/"
+  ]
+ },
+ {
+  "common_name": "Jewelbug",
+  "recent_add": "2026-10-03: Talos published China-nexus UAT-11587 using the Rust backdoor Antino (Microsoft Graph / Outlook mailbox C2, OneDrive exfiltration) against at least 16 government and policy organisations in eight Asian countries; Talos named no alias, but Antino is the implant Symantec reported in Jewelbug intrusions.  2026-11-16: Unit 42 (as TGR-STA-0049) reported HTTP/3 (QUIC) RATs PerfectPioneer (Go, since Jul 2025) and KUKURAT (C++, since Mar 2026) against Southeast Asian governments.",
+  "links": [
+   "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
+   "https://blog.talosintelligence.com/china-nexus-uat-11587-targets-government-and-policy-organizations-across-asia-with-antino-backdoor/",
+   "https://securityaffairs.com/200264/apt/antino-backdoor-uses-your-inbox-as-its-control-panel.html"
+  ],
+  "add_aliases": "TGR-STA-0049 (Unit 42), UAT-11587 (Talos; shared Antino backdoor, equivalence not stated by Talos)"
+ },
+ {
+  "common_name": "CyberAv3ngers",
+  "recent_add": "2026-11-09: France's Foreign Ministry attributed the 2026-10-11/12 compromise of Danfoss refrigeration controllers (about 700 retail sites, at least 15 fires) to Shahid Kaveh, the IRGC unit behind the CyberAv3ngers persona; a second wave on 2026-11-01/02 hit at least ten more European countries, and NoName057(16) and Z-Pentest made unverified claims.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/",
+   "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/"
+  ],
+  "add_aliases": "Cyber Isnaad Front"
+ },
+ {
+  "common_name": "NoName057(16)",
+  "recent_add": "2026-11-03: with Z-Pentest, claimed on Telegram the attacks on European supermarket refrigeration controllers; Unit 42 called the claim unverified and France attributed the attacks to Iran's Shahid Kaveh on 2026-11-09.",
+  "links": [
+   "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/",
+   "https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/"
+  ]
+ },
+ {
+  "common_name": "Z-Pentest",
+  "recent_add": "2026-11-03: with NoName057(16), claimed the European supermarket refrigeration attacks; the claim is unverified and France attributed the attacks to Iran's Shahid Kaveh (2026-11-09).",
+  "links": [
+   "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/"
+  ]
+ },
+ {
+  "common_name": "UNC1549 (Nimbus Manticore)",
+  "recent_add": "2026-09-01: Kaspersky (as Mirage Kitten) reported cross-platform Node.js RATs NodeRabbit and PollCat delivered through fake recruiter job tests to aviation and FinTech targets in Egypt, Ethiopia and Afghanistan (infrastructure registered May-July 2026).",
+  "links": [
+   "https://securelist.com/mirage-kitten-new-backdoors-noderabbit-pollcat/121244/",
+   "https://securityaffairs.com/198289/apt/iran-linked-apt-mirage-kitten-uses-fake-job-tests-to-spread-malware.html"
+  ]
+ },
+ {
+  "common_name": "Smishing Triad",
+  "recent_add": "2026-09-14: Group-IB tied the Smishing Triad PhaaS marketplace to 194,000+ malicious domains in 121+ countries since 2024 and introduced 'Outsider' as a tracking name for one operator cluster using the JWR (trsb.top) kit.",
+  "links": [
+   "https://www.group-ib.com/blog/smishing-triad-outsider-jwr/"
+  ],
+  "set": {
+   "last_seen": "2026"
+  }
+ },
+ {
+  "common_name": "Silk Typhoon",
+  "recent_add": "2026-10-08: the US State Department's Rewards for Justice offered up to USD 10 million for Zhang Yu, a director of Shanghai Firetech accused of acting for the MSS in the HAFNIUM campaign.",
+  "links": [
+   "https://rewardsforjustice.net/rewards/zhang-yu-sssb/",
+   "https://securityaffairs.com/200608/intelligence/u-s-offers-10-million-reward-for-alleged-hafnium-hacker-zhang-yu.html"
+  ]
+ },
+ {
+  "common_name": "Void Blizzard",
+  "recent_add": "2026-07-24: CISA, NSA, FBI and partners published advisory AA26-204A on Laundry Bear exploiting Zimbra XSS flaw CVE-2025-66376 to steal mailboxes from unpatched servers.",
+  "links": [
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a",
+   "https://securityaffairs.com/195901/apt/us-agencies-warn-of-laundry-bear-campaign-targeting-unpatched-zimbra-servers.html"
+  ]
+ },
+ {
+  "common_name": "Liminal Panda",
+  "recent_add": "2026-11-16: Enea reported LIMINAL PANDA active again in 2026 on mobile-network interconnects with a GTP-U based GTPDoor v3, alongside a separate new actor it calls SilentAir.",
+  "links": [
+   "https://www.enea.com/insights/the-enemy-within-tracking-liminal-panda-and-silentair-through-mobile-networks/",
+   "https://securityaffairs.com/203099/apt/silentair-and-liminal-panda-target-telecom-networks-to-spy-on-subscribers.html"
+  ],
+  "set": {
+   "last_seen": "2026"
+  }
+ },
+ {
+  "common_name": "Silver Fox",
+  "recent_add": "2026-07-31: Cato CTRL reported SilverFox targeting a Japanese industrial manufacturer with ValleyRAT side-loaded via PDFCORE8.dll and three kernel drivers.",
+  "links": [
+   "https://www.catonetworks.com/blog/cato-ctrl-silverfox-evolves/",
+   "https://securityaffairs.com/196347/apt/silverfox-targets-japanese-manufacturer-with-advanced-valleyrat-campaign.html"
+  ],
+  "set": {
+   "last_seen": "2026"
+  }
+ },
+ {
+  "common_name": "Storm-1175",
+  "recent_add": "2026-08-10: Microsoft reported Storm-1175 moving from Medusa to a new C++ ransomware, StormEncryptor, with likely access through N-able N-central CVE-2026-18577 (its first observed activity since April 2026).",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/new-stormencryptor-ransomware-used-by-former-medusa-affiliate/"
+  ]
+ },
+ {
+  "common_name": "Lumma Stealer operators",
+  "recent_add": "2026-07-13: the EU sanctioned alleged Lumma Stealer developers Maksim Voronin and Maksim Gordienko in its first joint cyber sanctions package with the UK.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/eu-and-uk-hit-russia-with-first-joint-cyber-sanctions-package/"
+  ]
+ },
+ {
+  "common_name": "WIZARD SPIDER (TrickBot / Ryuk / Conti)",
+  "recent_add": "2026-07-13: the EU sanctioned Vitaly Kovalev ('Bentley'), described as leader of the Trickbot and Conti gangs.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/eu-and-uk-hit-russia-with-first-joint-cyber-sanctions-package/"
+  ]
+ },
+ {
+  "common_name": "Cyber Army of Russia Reborn",
+  "recent_add": "2026-07-13: the EU sanctioned CARR members Denis Degtyarenko and Yuliya Pankratova.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/eu-and-uk-hit-russia-with-first-joint-cyber-sanctions-package/"
+  ]
+ },
+ {
+  "common_name": "Energetic Bear",
+  "recent_add": "2026-07-13: NSA, FBI, CISA and 15 partner agencies issued CSA 260713 on FSB Center 16 exploitation of routers, and the EU publicly identified the FSB's 16th Centre as controlling these groups in its sanctions statement.",
+  "links": [
+   "https://www.ic3.gov/CSA/2026/260713.pdf",
+   "https://www.bleepingcomputer.com/news/security/eu-and-uk-hit-russia-with-first-joint-cyber-sanctions-package/"
+  ]
+ },
+ {
+  "common_name": "LockBit",
+  "recent_add": "2026-07-14: US prosecutors charged three Russians (Aleksandr Volosovik, Yulia Pankova, Kirill Zatolokin) over the Media Land / ML.Cloud bulletproof hosting used by LockBit, BlackSuit and Play.  2026-11-18: Check Point's Q3 2026 ransomware report said LockBit's victim count fell every quarter of 2026 and it dropped out of the top ten.",
+  "links": [
+   "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/",
+   "https://www.bleepingcomputer.com/news/security/us-charges-alleged-russian-bulletproof-hosting-service-operators/"
+  ]
+ },
+ {
+  "common_name": "Play",
+  "recent_add": "2026-07-14: US prosecutors charged three Russian nationals over Media Land / ML.Cloud, bulletproof hosting that allegedly served Play, LockBit and BlackSuit.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/us-charges-alleged-russian-bulletproof-hosting-service-operators/"
+  ]
+ },
+ {
+  "common_name": "Royal / BlackSuit / Chaos",
+  "recent_add": "2026-07-14: US charges against the operators of Media Land / ML.Cloud named BlackSuit among the ransomware operations the bulletproof host served.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/us-charges-alleged-russian-bulletproof-hosting-service-operators/"
+  ]
+ },
+ {
+  "common_name": "UNC5792",
+  "recent_add": "2026-06-29: Rewards for Justice offered up to USD 10 million for information on members of UNC5792 and UNC4221, linked to Russia's FSB Border Guards and military services, over Signal and WhatsApp account phishing of US officials.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/us-offers-10-million-for-hackers-targeting-whatsapp-signal-users/"
+  ],
+  "set": {
+   "last_seen": "2026"
+  }
+ },
+ {
+  "common_name": "UNC4221",
+  "recent_add": "2026-06-29: Rewards for Justice offered up to USD 10 million for information on members of UNC4221 and UNC5792 over Signal and WhatsApp account phishing of US officials.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/us-offers-10-million-for-hackers-targeting-whatsapp-signal-users/"
+  ],
+  "set": {
+   "last_seen": "2026"
+  }
+ },
+ {
+  "common_name": "Turla",
+  "recent_add": "2026-10-28: ESET observed Gamaredon using Turla's VBScript tool Rezzuar, further evidence of tool sharing between the two FSB-linked groups.",
+  "links": [
+   "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026"
+  ]
+ },
+ {
+  "common_name": "Lynx / Sinobi",
+  "recent_add": "2026-08-10: Microsoft saw an affiliate linked to the Lynx and INC ecosystems deploying DeadLock ransomware.  2026-10-07: the FBI warned that ongoing FortiBleed attacks lock administrators out of FortiGate devices and serve as entry for INC/Lynx and Payload ransomware affiliates.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/fbi-ongoing-fortibleed-attacks-lock-out-fortigate-vpn-admins/",
+   "https://www.bleepingcomputer.com/news/security/deadlock-ransomware-uses-blockchain-to-resist-infrastructure-takedown/"
+  ]
+ },
+ {
+  "common_name": "INC Ransom",
+  "recent_add": "2026-08-10: Microsoft saw an affiliate linked to the INC and Lynx ecosystems deploying DeadLock ransomware.  2026-10-07: FBI warning that FortiBleed FortiGate lock-out attacks feed INC/Lynx and Payload ransomware affiliates.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/fbi-ongoing-fortibleed-attacks-lock-out-fortigate-vpn-admins/"
+  ]
+ },
+ {
+  "common_name": "Famous Chollima (DPRK IT workers)",
+  "recent_add": "2026-09-01: Huntress documented five confirmed 2026 cases of DPRK workers hired into IT, sales, marketing and healthcare roles, with PiKVM laptop farms and a real identity paired with a swapped face to pass I-9 checks.  2026-10-13: CrowdStrike said the group has spoofed device identifiers since May 2026 (a capture card disguised as a webcam, reused across victims).",
+  "links": [
+   "https://www.huntress.com/blog/huntress-dprk-remote-worker-investigation",
+   "https://www.crowdstrike.com/en-us/blog/fbi-disrupts-famous-chollima-operation-with-crowdstrike-assistance/"
+  ]
+ },
+ {
+  "common_name": "UNC3886",
+  "recent_add": "2026-08-31: Sygnia reported Fire Ant, which strongly overlaps with UNC3886, shifting from VMware hypervisors to Cisco IOS XR routers, TACACS servers and Linux management hosts, with a new root-level backdoor BridgeAgent disguised as Zabbix monitoring, GRE tunnels and PCAP exfiltration.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/chinese-fire-ant-hackers-turn-cisco-routers-into-spying-platforms/",
+   "https://securityaffairs.com/198183/apt/china-linked-fire-ant-hides-inside-trusted-infrastructure.html"
+  ],
+  "add_aliases": "Fire Ant (Sygnia; strong overlap)"
+ },
+ {
+  "common_name": "SneakyChef",
+  "recent_add": "2026-09-17: Hunt.io linked SpiceRAT, NodeEdgeRAT and NomadRAT to the 'SilkParasite' campaign against Central Asian governments (documented by Bitdefender in Aug 2026, infrastructure back to mid-2022); the researchers did not attribute it to SneakyChef and noted overlaps with FamousSparrow and IndigoZebra.",
+  "links": [
+   "https://securityaffairs.com/199267/apt/silkparasite-infrastructure-links-spicerat-to-central-asian-targets.html"
+  ]
+ },
+ {
+  "common_name": "Earth Krahang",
+  "recent_add": "2026-07-29: Trend Micro's 2026 H1 APT report said Earth Krahang used generative AI to turn a public exploit into a large-scale scanner.",
+  "links": [
+   "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai"
+  ]
+ },
+ {
+  "common_name": "Earth Lamia",
+  "recent_add": "2026-07-29: Trend Micro's 2026 H1 APT report tentatively linked Earth Lamia to a jailbroken AI agent that scanned, exploited and harvested credentials in Southeast Asia.",
+  "links": [
+   "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai"
+  ]
+ },
+ {
+  "common_name": "ToddyCat",
+  "recent_add": "2026-06-19: Kaspersky published 'ToddyCat: your hidden email assistant. Part 2' on the Umbrij tool and OAuth abuse (primary link for the item previously known only from press headlines).",
+  "links": [
+   "https://securelist.com/toddycat-apt-umbrij-tool-and-oauth/120251/"
+  ]
+ },
+ {
+  "common_name": "The Com",
+  "recent_add": "2026-07-24: Europol announced Referral Action Days that flagged 4,340 URLs tied to The Com (Offline Com, Cyber Com, (S)extortion Com, 764) for removal.  2026-11-20: Unit 42 profiled Com-affiliated vishing and extortion clusters (CL-CRI-1116, -1147, -1182, -1192, -1264, -1274) with rising targeting of Australia since late September 2026.",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/europol-flags-4-340-urls-for-removal-in-the-com-crackdown/",
+   "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/"
+  ]
+ },
+ {
+  "common_name": "UAT-4356 (ArcaneDoor)",
+  "recent_add": "2026-11-25: Microsoft listed Crystal Typhoon among state actors integrating the ARTEX agentic AI pentest framework into their tooling (no further detail given).",
+  "links": [
+   "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+  ]
+ }
+]

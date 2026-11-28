@@ -1,0 +1,245 @@
+[
+ {
+  "common_name": "SilentAir",
+  "field": "recent",
+  "old_text": "2026-11-16: Enea",
+  "new_text": "2026-11-11: Enea",
+  "reason": "Enea's SilentAir/LIMINAL PANDA research page is dated 11 November 2026 (key takeaways added 12 November), not 16 November.",
+  "certainty": "certain",
+  "source_url": "https://www.enea.com/insights/the-enemy-within-tracking-liminal-panda-and-silentair-through-mobile-networks/"
+ },
+ {
+  "common_name": "ToddyCat",
+  "field": "recent",
+  "old_text": "2026-06-19: Kaspersky",
+  "new_text": "2026-06-30: Kaspersky",
+  "reason": "Securelist's 'ToddyCat: your hidden email assistant. Part 2' (Umbrij) is dated 30 June 2026.",
+  "certainty": "certain",
+  "source_url": "https://securelist.com/toddycat-apt-umbrij-tool-and-oauth/120251/"
+ },
+ {
+  "common_name": "Operation Dragon Weave (unnamed actor)",
+  "field": "recent",
+  "old_text": "2026-06: Seqrite",
+  "new_text": "2026-05: Seqrite",
+  "reason": "The Seqrite Operation Dragon Weave blog is dated 29 May 2026.",
+  "certainty": "certain",
+  "source_url": "https://www.seqrite.com/blog/operation-dragon-weave-uncovering-a-china-linked-campaign-targeting-czech-republic-and-taiwan-using-azure-cloud-c2/"
+ },
+ {
+  "common_name": "APT5",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "NSA's December 2022 Citrix ADC advisory (cited in the row) formally attributes the CVE-2022-27518 exploitation to PRC state-sponsored APT5. Under the workbook rule a government attribution is Confirmed.",
+  "certainty": "certain",
+  "source_url": "https://media.defense.gov/2022/Dec/13/2003131586/-1/-1/0/CSA-APT5-CITRIXADC-V1.PDF"
+ },
+ {
+  "common_name": "Aquatic Panda",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "The DoJ March 2025 indictment charges eight i-Soon employees and two MPS officers for intrusions done for the MSS/MPS, and the FBI wanted page for them is the 'aquatic-panda-cyber-threat-actors' page. That is a formal government attribution, so the rating is Confirmed.",
+  "certainty": "likely",
+  "source_url": "https://www.justice.gov/opa/pr/justice-department-charges-12-chinese-contract-hackers-and-law-enforcement-officers-global"
+ },
+ {
+  "common_name": "Storm-0558",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "The US Cyber Safety Review Board report (cited in the row) is an official US government review that attributes the intrusion to a PRC-affiliated actor, Storm-0558. Under the workbook rule that is Confirmed, not High (and apart from that report, only Microsoft attributes it).",
+  "certainty": "likely",
+  "source_url": "https://www.cisa.gov/sites/default/files/2024-04/CSRB_Review_of_the_Summer_2023_MEO_Intrusion_Final_508c.pdf"
+ },
+ {
+  "common_name": "UNC5221",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "The DoJ March 2025 release on the Silk Typhoon/APT27 indictments (Yin Kecheng, Zhou Shuai) lists UTA0178 and 'UNC 5221' among the aliases of the charged actors. That could make this Confirmed, but Google says UNC5221 is not the same cluster as Silk Typhoon. The owner should decide.",
+  "certainty": "unsure",
+  "source_url": "https://www.justice.gov/opa/pr/justice-department-charges-12-chinese-contract-hackers-and-law-enforcement-officers-global"
+ },
+ {
+  "common_name": "APT12",
+  "field": "secureworks",
+  "old_text": "",
+  "new_text": "BRONZE GLOBE",
+  "reason": "Secureworks' profile name for APT12/Numbered Panda/IXESHE is BRONZE GLOBE. Microsoft's naming table lists TG-2754 under Mulberry Typhoon (APT5), not under Hexagon Typhoon (APT12), so 'TG-2754' is the wrong name for this column.",
+  "certainty": "likely",
+  "source_url": "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+ },
+ {
+  "common_name": "Tropic Trooper",
+  "field": "kaspersky",
+  "old_text": "",
+  "new_text": "Tropic Trooper",
+  "reason": "Kaspersky reports this actor as Tropic Trooper (for example its 2024 Middle East report) and only mentions KeyBoy as an alias. KeyBoy is a Rapid7-era malware/actor name, not Kaspersky's own name.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Jewelbug",
+  "field": "unit42",
+  "old_text": "",
+  "new_text": "TGR-STA-0049",
+  "reason": "Unit 42's November 2026 report tracks the group as TGR-STA-0049 (aka REF7707, Earth Alux, Ink Dragon). CL-STA-0049 is the earlier cluster label it replaced.",
+  "certainty": "likely",
+  "source_url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/"
+ },
+ {
+  "common_name": "Jewelbug",
+  "field": "other_names",
+  "old_text": "TGR-STA-0049 (Unit 42), ",
+  "new_text": "CL-STA-0049 (Unit 42, earlier cluster label), ",
+  "reason": "Moving the current Unit 42 name into the unit42 column (see the unit42 correction) and keeping the old label as an alias.",
+  "certainty": "likely",
+  "source_url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/"
+ },
+ {
+  "common_name": "UNC3569",
+  "field": "crowdstrike",
+  "old_text": "",
+  "new_text": "LOCKSMITH PANDA",
+  "reason": "CrowdStrike's LOCKSMITH PANDA adversary profile lists UNC3569 as its only community identifier, so the CrowdStrike name belongs on this row.",
+  "certainty": "certain",
+  "source_url": "https://www.crowdstrike.com/adversaries/locksmith-panda"
+ },
+ {
+  "common_name": "Locksmith Panda",
+  "field": "summary",
+  "old_text": "",
+  "new_text": "DELETE-CANDIDATE: duplicate of the UNC3569 row. CrowdStrike's own profile equates LOCKSMITH PANDA with UNC3569, and this row already carries mandiant=UNC3569; merge into UNC3569 (CrowdStrike targeting detail: Taiwan/Indonesia technology, gaming, energy, telecom, Hong Kong activists, since June 2023).",
+  "reason": "Two rows in the workbook describe the same actor: CrowdStrike lists UNC3569 as the equivalent identifier, and 'find UNC3569' returns both rows.",
+  "certainty": "unsure",
+  "source_url": "https://www.crowdstrike.com/adversaries/locksmith-panda"
+ },
+ {
+  "common_name": "Evasive Panda",
+  "field": "crowdstrike",
+  "old_text": "",
+  "new_text": "",
+  "reason": "No CrowdStrike source for 'Evasive Panda' was found. The name is used by ESET (and since 2025 by Kaspersky); MITRE G1034 and Malpedia list only Daggerfly, Evasive Panda and BRONZE HIGHLAND and do not tie it to CrowdStrike. The CrowdStrike column may be a misplaced ESET name.",
+  "certainty": "unsure",
+  "source_url": "https://attack.mitre.org/groups/G1034/"
+ },
+ {
+  "common_name": "IceFog",
+  "field": "mandiant",
+  "old_text": "",
+  "new_text": "",
+  "reason": "TEMP.Trident is also filed as Mandiant's name on the RedFoxtrot row. The same Mandiant designator cannot be the primary name for two different rows. Mandiant's 2019 research said Icefog was shared among several groups, so which actor TEMP.Trident means needs checking. Neither could be settled this session (the Recorded Future RedFoxtrot page returned 404).",
+  "certainty": "unsure",
+  "source_url": ""
+ },
+ {
+  "common_name": "Grayling",
+  "field": "recent",
+  "old_text": "2023-01: Vietnam publicly identified",
+  "new_text": "2023-01 (date as given by the secondary source; implausible): Vietnam publicly identified",
+  "reason": "The AIIA article does give January 2023, but Symantec only named Grayling in October 2023 (activity February-May 2023), so a Vietnamese list naming 'Grayling' in January 2023 is anachronistic. Either the date or the group name in the secondary source is wrong, and the primary notice is not located.",
+  "certainty": "unsure",
+  "source_url": "https://www.internationalaffairs.org.au/australianoutlook/vietnams-securitisation-of-cybersecurity-under-growing-chinese-cyber-threats/"
+ },
+ {
+  "common_name": "GopherWhisper",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: ESET only; ESET itself rates the China alignment as a belief from UTC+8 timing and locale metadata. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": "https://www.eset.com/blog/en/research/gopherwhisper-burrow-full-malware"
+ },
+ {
+  "common_name": "SlippyNunchucks",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: ESET is the only vendor that names or attributes it. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": "https://www.eset.com/blog/en/research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/"
+ },
+ {
+  "common_name": "CL-STA-1238",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: Unit 42 is the only source (moderate-confidence China-nexus); the Security Affairs link only repeats it. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/"
+ },
+ {
+  "common_name": "Earth Ammit",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: Trend Micro is the only vendor attributing it, and it gives no definitive attribution. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "IronHusky",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: Kaspersky is the only vendor tracking it under this name; both links are Securelist. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "PlushDaemon",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: ESET is the only vendor; both links are ESET. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "UAT-5918",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: Cisco Talos is the only vendor; the Malpedia link only indexes it. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "UNC6201",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: Google/Mandiant is the only vendor ('suspected PRC-nexus'); the Dell link is the patch notice. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6201-exploiting-dell-recoverpoint-zero-day"
+ },
+ {
+  "common_name": "Twisted Panda",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: Check Point is the only vendor; the one link is Check Point's. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Worok",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: ESET is the only vendor; the one link is ESET's. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Velvet Ant",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Low",
+  "reason": "Single-vendor attribution: Sygnia is the only vendor attributing it (MITRE and the press repeat Sygnia, and Cisco only disclosed the CVE); the overlaps field says Sygnia could not tie it to a known group. Under the workbook rule (Low = single vendor), Medium is not supported.",
+  "certainty": "likely",
+  "source_url": ""
+ }
+]

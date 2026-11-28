@@ -1,0 +1,27 @@
+[
+ {
+  "common_name": "APT-C-01 (Poison Vine / GreenSpot)",
+  "recent_add": "2025-05-20 and 2025-05-27: Guangzhou Tianhe police notices blamed a Taiwan-linked group for an attack on a local technology company. 2025-06-05: Guangzhou police offered CNY 10,000 rewards for 20 named alleged ICEFCOM personnel, and a report by China's National Computer Virus Emergency Response Center and 360 named five groups it attributes to ICEFCOM: APT-C-01, APT-C-62, APT-C-64 (360's designation for Anonymous 64), APT-C-65 and APT-C-67; it says APT-C-01 extended phishing to maritime-related units in coastal areas after the PLA's Joint Sword drills began in 2024-05. Taiwan's defence ministry and ICEFCOM rejected the claims. (Dates verified against Global Times / People's Daily coverage; this replaces the earlier 'from memory' note.)",
+  "add_aliases": "APT-C-64 (360 designation for the Anonymous 64 persona, 匿名者64), 毒云藤",
+  "links": [
+   "https://www.globaltimes.cn/page/202506/1335457.shtml",
+   "https://en.people.cn/n3/2025/0605/c90000-20323713.html",
+   "https://therecord.media/china-taiwan-hacks-identify-cyber"
+  ]
+ },
+ {
+  "common_name": "DarkHotel",
+  "recent_add": "2025-06 and 2025-11: QiAnXin reports (APT-Q-14 ClickOnce; Operation South Star) describe its Northeast Asia clusters APT-Q-12 (Pseudo Hunter), APT-Q-14 (ClickOnce) and APT-Q-15 as all belonging to DarkHotel and credit them with nearly 20 zero-days against Chinese software, mostly aimed at North Korean individuals in northeast China and their Chinese contacts. Single-vendor (Chinese) claim.",
+  "links": [
+   "https://ti.qianxin.com/blog/articles/apt-q-14-group-combines-0day-and-clickonce-technology-to-carry-out-espionage-activities-en",
+   "https://ti.qianxin.com/blog/articles/operation-south-star-en/"
+  ]
+ },
+ {
+  "common_name": "CoralRaider",
+  "recent_add": "2024-11: Cisco Talos, reporting the Vietnamese-speaking PXA Stealer actor, noted that actor in the Telegram group where CoralRaider operates but could not determine whether it belongs to CoralRaider or is a separate group (see PXA Stealer operators (Lone None)).",
+  "links": [
+   "https://blog.talosintelligence.com/new-pxa-stealer/"
+  ]
+ }
+]

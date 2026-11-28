@@ -1,0 +1,965 @@
+
+### Others:1
+col1: Other Actors
+HEADER (sheet row 2): Common Name | Other Name 1 | Other Name 2 | Other Name 3 | Other Name 4 | Other Name 5 | Other Name 6 | Other Name 7 | MITRE ATT&CK | Operation 1 | Operation 2 | Operation 3 | Toolset / Malware | Targets | Origin | Comment | Link 1 | Link 2 | Link 3 | Link 4 | Link 5 | Link 6 | Link 7 | Link 8 | Link 9 | Link 10 | Link 11 | Link 12 | Link 13 | Link 14 | Link 15 | Link 16 | Link 17 | Link 18 | Link 19 | Link 20 | Link 21 | Link 22 | Link 23
+
+### Others:3
+Common Name: Corsair Jackal
+Other Name 1: Tunisian Cyber Army
+Targets: Tunisia
+Link 1: https://www.crowdstrike.com/blog/regional-conflict-and-cyber-blowback/
+
+### Others:4
+Common Name: The Mask
+Other Name 1: Careto
+Comment: Spanish Speaking Country
+Link 1: https://securelist.com/blog/research/58254/the-caretomask-apt-frequently-asked-questions/
+
+### Others:5
+Common Name: El Machete
+Other Name 1: Machete
+Other Name 2: Ragua
+MITRE ATT&CK: G0095
+Targets: This threat actor targets military, government entities, and telecommunications providers, primarily in Latin America, for the purpose of espionage.
+Link 1: https://securelist.com/blog/research/66108/el-machete/
+Link 2: https://www.cylance.com/en_us/blog/el-machete-malware-attacks-cut-through-latam.html
+Link 3: https://www.welivesecurity.com/2019/08/05/sharpening-machete-cyberespionage/
+Link 4: https://blog.360totalsecurity.com/en/apt-c-43-steals-venezuelan-military-secrets-to-provide-intelligence-support-for-the-reactionaries-hpreact-campaign/
+Link 5: https://research.checkpoint.com/2022/state-sponsored-attack-groups-capitalise-on-russia-ukraine-war-for-cyber-espionage/
+
+### Others:6
+Common Name: Patchwork
+Other Name 1: Dropping Elephant
+Other Name 2: Chinastrats
+Other Name 3: Capricorn Organisation
+Other Name 4: APT-C-09,Maha Grass
+Other Name 5: Viceroy Tiger
+Other Name 6: Mahaboo
+Other Name 7: Neon, Confucius
+MITRE ATT&CK: G0040
+Operation 1: Hangover
+Operation 2: Monsoon
+Toolset / Malware: Unknown Logger Public, TINYTYPHON, BADNEWS, AutoIt backdoor
+Targets: global, including targets in the US, Europe, and the Middle East, many of the target countries are in the area surrounding the Indian subcontinent
+Origin: offshore APT organization from South Asia
+Comment: Overlaps with BITTER (group)
+Link 1: http://normanshark.com/wp-content/uploads/2013/08/NS-Unveiling-an-Indian-Cyberattack-Infrastructure_FINAL_Web.pdf
+Link 2: https://www.cymmetria.com/patchwork-targeted-attack/
+Link 3: https://blogs.forcepoint.com/security-labs/monsoon-analysis-apt-campaign
+Link 4: https://securelist.com/the-dropping-elephant-actor/75328/
+Link 5: http://blog.trendmicro.com/trendlabs-security-intelligence/untangling-the-patchwork-cyberespionage-group/
+Link 6: http://www.sohu.com/a/211497788_764248
+Link 7: https://ti.360.net/blog/articles/analysis-of-apt-c-09-target-china/
+Link 8: https://mp.weixin.qq.com/s/AfGrEi-ViJxHEEDtSLvQSg
+Link 9: https://blog.trendmicro.com/trendlabs-security-intelligence/deciphering-confucius-cyberespionage-operations/
+Link 10: https://blog.trendmicro.com/trendlabs-security-intelligence/the-urpage-connection-to-bahamut-confucius-and-patchwork/
+Link 11: https://blog.trendmicro.com/trendlabs-security-intelligence/confucius-update-new-tools-and-techniques-further-connections-with-patchwork/
+Link 12: https://ti.qianxin.com/blog/articles/coronavirus-analysis-of-global-outbreak-related-cyber-attacks/
+Link 13: https://unit42.paloaltonetworks.com/updated-backconfig-malware-targeting-government-and-military-organizations/
+Link 14: https://paper.seebug.org/2074/
+
+### Others:7
+Common Name: Hellsing APT
+Targets: Naikon
+Origin: Asia
+Link 1: https://securelist.com/the-chronicles-of-the-hellsing-apt-the-empire-strikes-back/69567/
+Link 2: https://www.kaspersky.com/blog/deny-the-hellsing-apt-by-default/3851/
+
+### Others:8
+Common Name: Wild Neutron
+Other Name 1: WildNeutron
+Other Name 2: Jripbot
+Other Name 3: Morpho
+Other Name 4: Deceptikons
+Operation 2: Sphinx Moth
+Targets: Jiripbot, Hesperbot
+Link 1: https://securelist.com/blog/research/71275/wild-neutron-economic-espionage-threat-actor-returns-with-new-tricks/
+Link 2: https://securelist.com/apt-trends-report-q2-2020/97937/
+Link 3: https://cyware.com/news/new-hacker-for-hire-threat-actor-unearthed-by-security-researchers-e59eba70/?web_view=true
+
+### Others:9
+Common Name: Sykipot
+MITRE ATT&CK: S0018
+Link 1: https://www.sans.org/reading-room/whitepapers/malicious/detailed-analysis-sykipot-smartcard-proxy-variant-33919
+
+### Others:10
+Common Name: Platinum
+Other Name 1: TwoForOne
+Other Name 2: DeadlyKiss
+MITRE ATT&CK: G0068
+Toolset / Malware: Hotpatching techniques, CVE-2015-2545
+Targets: primarily targets governmental organizations, defense institutes, intelligence agencies, and telecommunication providers in South and Southeast Asia
+Origin: South East Asia
+Link 1: https://download.microsoft.com/download/2/2/5/225BFE3E-E1DE-4F5B-A77B-71200928D209/Platinum%20feature%20article%20-%20Targeted%20attacks%20in%20South%20and%20Southeast%20Asia%20April%202016.pdf
+Link 2: https://www.microsoft.com/security/blog/2017/06/07/platinum-continues-to-evolve-find-ways-to-maintain-invisibility/?source=mmpc
+Link 3: https://securelist.com/platinum-is-back/91135/
+Link 4: https://blog.telsy.com/deadlykiss-malware/
+
+### Others:11
+Common Name: Danti
+Link 1: https://securelist.com/analysis/publications/74828/cve-2015-2545-overview-of-current-threats/
+
+### Others:12
+Common Name: SVCMONDR
+Link 1: https://securelist.com/analysis/publications/74828/cve-2015-2545-overview-of-current-threats/
+
+### Others:13
+Common Name: Transparent Tribe
+Other Name 1: Mythic Leopard
+Other Name 2: ProjectM
+Other Name 3: APT36 / APT-36
+Other Name 4: Temp.Lapis
+Other Name 5: Copper Fieldstone
+Other Name 6: Green Havildar
+Other Name 7: APT-C-56
+MITRE ATT&CK: G0134
+Operation 1: Operation C-Major
+Toolset / Malware: Crimson RAT, Limepad
+Targets: Government of India diplomatic and military
+Origin: Vietnam or Pakistan
+Comment: possible link to Gorgon Group
+Link 1: https://www.proofpoint.com/sites/default/files/proofpoint-operation-transparent-tribe-threat-insight-en.pdf
+Link 2: https://www.fireeye.com/blog/threat-research/2016/06/apt_group_sends_spea.html
+Link 3: https://blog.360totalsecurity.com/en/cyber-suspicious-cloud-behind-the-peace-treaty-transparent-tribe-reveals-cyber-attacks-in-afghanistan/
+Link 4: https://ti.qianxin.com/blog/articles/analysis-of-apt-attack-activities-in-neighboring-countries-and-regions/
+Link 5: https://www.crowdstrike.com/blog/adversary-of-the-month-for-may/
+Link 6: https://unit42.paloaltonetworks.com/unit42-projectm-link-found-between-pakistani-actor-and-operation-transparent-tribe/
+Link 7: https://www.trendmicro.com/en_us/research/16/c/indian-military-personnel-targeted-by-information-theft-campaign.html
+Link 8: https://blog.malwarebytes.com/threat-analysis/2020/03/apt36-jumps-on-the-coronavirus-bandwagon-delivers-crimson-rat/
+Link 9: https://cybleinc.com/2020/10/12/transparent-tribe-apt-targets-indian-military/
+Link 10: https://cybleinc.com/2021/04/30/transparent-tribe-operating-with-a-new-variant-of-crimson-rat/
+Link 11: https://blog.talosintelligence.com/2021/05/transparent-tribe-infra-and-targeting.html
+Link 12: https://www.trendmicro.com/en_us/research/22/a/investigating-apt36-or-earth-karkaddans-attack-chain-and-malware.html
+Link 13: https://lab52.io/blog/new-transparentribe-operation-targeting-india-with-weaponized-covid-19-lure-documents/
+Link 14: https://blog.talosintelligence.com/2022/02/whats-with-shared-vba-code.html
+Link 15: https://blog.talosintelligence.com/2022/03/transparent-tribe-new-campaign.html
+Link 16: https://blog.talosintelligence.com/2022/07/transparent-tribe-targets-education.html
+Link 17: https://www.zscaler.com/blogs/security-research/apt-36-uses-new-ttps-and-new-tools-target-indian-governmental-organizations
+Link 18: https://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247491361&idx=1&sn=244adf7e3491d79b163c627a92cc9218
+Link 19: https://mp.weixin.qq.com/s?__biz=MzUyMjk4NzExMA==&mid=2247491963&idx=1&sn=7926f96c1319a8179770e7fc09bb1fee
+Link 20: https://www.welivesecurity.com/2023/03/07/love-scam-espionage-transparent-tribe-lures-indian-pakistani-officials/
+Link 21: https://www.zscaler.com/blogs/security-research/peek-apt36-s-updated-arsenal
+Link 22: https://www.sentinelone.com/labs/capratube-transparent-tribes-caprarat-mimics-youtube-to-hijack-android-phones/
+Link 23: https://www.seqrite.com/blog/pakistani-apts-escalate-attacks-on-indian-gov-seqrite-labs-unveils-threats-and-connections/
+col40: https://blogs.blackberry.com/en/2024/05/transparent-tribe-targets-indian-government-defense-and-aerospace-sectors
+
+### Others:14
+Common Name: APT32
+Other Name 1: Ocean Lotus,OceanLotus Group,OceanLotus,APT-32,POND LOACH,TIN WOODLAWN, BISMUTH, ATK17
+Other Name 2: APT-C-00,Saaiwc Group, APT-LY-100, APT-C-00
+Other Name 3: SeaLotus
+Other Name 4: SectorF01
+Other Name 5: CyberOne Security, CyberOne Technologies, Hành Tinh Company Limited, Planet,Diacauso
+Other Name 6: OCEAN BUFFALO
+Other Name 7: Dark Pink,Canvas Cyclone
+MITRE ATT&CK: G0050
+Operation 1: Cobalt Kitty
+Toolset / Malware: Unique suitem,OTS, Microsoft ActiveMime file attachments, KerrDown, CobaltStrike, SOUNDBITE, Denis, RotaJakiro,KamiKakaBot
+Targets: This threat actor targets organizations of interest to the Vietnamese government for espionage purposes. Victims have included human rights organizations, research institutes and maritime construction firms in China, and media organizations. Heavily targeting the automotive sector since 2018.
+Origin: Vietnam
+Link 1: https://www.fireeye.com/blog/threat-research/2017/05/cyber-espionage-apt32.html
+Link 2: https://www.cybereason.com/labs-operation-cobalt-kitty-a-large-scale-apt-in-asia-carried-out-by-the-oceanlotus-group/
+Link 3: https://www.scmagazineuk.com/ocean-lotus-groupapt-32-identified-as-vietnamese-apt-group/article/663565/
+Link 4: https://www.brighttalk.com/webcast/10703/261205
+Link 5: https://www.volexity.com/blog/2017/11/06/oceanlotus-blossoms-mass-digital-surveillance-and-exploitation-of-asean-nations-the-media-human-rights-and-civil-society/
+Link 6: https://www.welivesecurity.com/2018/03/13/oceanlotus-ships-new-backdoor/
+Link 7: https://s.tencent.com/research/report/471.html
+Link 8: https://unit42.paloaltonetworks.com/tracking-oceanlotus-new-downloader-kerrdown/
+Link 9: https://blog.cystack.net/word-based-malware-attack/
+Link 10: https://threatvector.cylance.com/en_us/home/report-oceanlotus-apt-group-leveraging-steganography.html
+Link 11: https://blog.malwarebytes.com/threat-analysis/2019/04/funky-malware-format-found-in-ocean-lotus-sample/
+Link 12: https://community.rsa.com/community/products/netwitness/blog/2018/01/30/apt32-continues-asean-targeting
+Link 13: https://ti.qianxin.com/blog/articles/english-version-of-new-approaches-utilized-by-oceanLotus-to-target-vietnamese-environmentalist/
+Link 14: https://threatrecon.nshc.net/2019/07/25/growth-of-sectorf01-groups-cyber-espionage-activities/
+Link 15: https://blog.malwarebytes.com/malwarebytes-news/2020/10/kraken-attack-abuses-wer-service/
+Link 16: https://www.volexity.com/blog/2020/11/06/oceanlotus-extending-cyber-espionage-operations-through-fake-websites/
+Link 17: https://www.recordedfuture.com/apt32-malware-campaign/
+Link 18: https://www.microsoft.com/security/blog/2020/11/30/threat-actor-leverages-coin-miner-techniques-to-stay-under-the-radar-heres-how-to-spot-them/
+Link 19: https://www.trendmicro.com/en_us/research/20/k/new-macos-backdoor-connected-to-oceanlotus-surfaces.html
+Link 20: https://about.fb.com/news/2020/12/taking-action-against-hackers-in-bangladesh-and-vietnam/
+Link 21: https://blog.netlab.360.com/rotajakiro_linux_version_of_oceanlotus/
+Link 22: https://www.group-ib.com/blog/dark-pink-episode-2/
+Link 23: https://thehackernews.com/2023/03/kamikakabot-malware-used-in-latest-dark.html
+
+### Others:15
+Common Name: BlackOasis
+MITRE ATT&CK: G0063
+Toolset / Malware: CVE-2015-5119 – June 2015, CVE-2016-0984 – June 2015, CVE-2016-4117 – May 2016, CVE-2017-8759 – Sept 2017, CVE-2017-11292 – Oct 2017, FinSpy Malware
+Targets: Russia, Iraq, Afghanistan, Nigeria, Libya, Jordan, Tunisia, Saudi Arabia, Iran, Netherlands, Bahrain, United Kingdom and Angola
+Link 1: https://securelist.com/blackoasis-apt-and-new-targeted-attacks-leveraging-zero-day-exploit/82732/
+
+### Others:16
+Common Name: NEODYMIUM
+MITRE ATT&CK: G0055
+Link 1: https://blogs.technet.microsoft.com/mmpc/2016/12/14/twin-zero-day-attacks-promethium-and-neodymium-target-individuals-in-europe/
+
+### Others:17
+Common Name: PROMETHIUM
+Other Name 1: APT-C-41
+Other Name 2: StrongPity
+MITRE ATT&CK: G0056
+Toolset / Malware: Imminent RAT, Quasar RAT, APKs
+Origin: Possibly Turkey
+Link 1: https://securelist.com/on-the-strongpity-waterhole-attacks-targeting-italian-and-belgian-encryption-users/76147/
+Link 2: https://blogs.technet.microsoft.com/mmpc/2016/12/14/twin-zero-day-attacks-promethium-and-neodymium-target-individuals-in-europe/
+Link 3: https://www.welivesecurity.com/2017/12/08/strongpity-like-spyware-replaces-finfisher/
+Link 4: https://citizenlab.ca/2018/03/bad-traffic-sandvines-packetlogic-devices-deploy-government-spyware-turkey-syria/
+Link 5: https://threatvector.cylance.com/en_us/home/whack-a-mole-the-impact-of-threat-intelligence-on-adversaries.html
+Link 6: https://www.alienvault.com/blogs/labs-research/newly-identified-strongpity-operations
+Link 7: https://blog.talosintelligence.com/2020/06/promethium-extends-with-strongpity3.html
+Link 8: https://www.bitdefender.com/files/News/CaseStudies/study/353/Bitdefender-Whitepaper-StrongPity-APT.pdf
+Link 9: https://blog.talosintelligence.com/2020/06/promethium-extends-with-strongpity3.html
+Link 10: https://cybleinc.com/2020/12/31/strongpity-apt-extends-global-reach-with-new-infrastructure/
+Link 11: https://www.welivesecurity.com/2023/01/10/strongpity-espionage-campaign-targeting-android-users/
+Link 12: https://www.trendmicro.com/en_us/research/21/g/strongpity-apt-group-deploys-android-malware-for-the-first-time.html
+
+### Others:18
+Common Name: Andromeda Spider
+Link 1: https://www.rsaconference.com/writable/presentations/file_upload/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries_final.pdf
+
+### Others:19
+Common Name: Bamboo Spider
+Toolset / Malware: Developed Panda Zeus
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf page 19
+
+### Others:20
+Common Name: Boson Spider
+Toolset / Malware: CoreBot
+Comment: Criminal
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+Link 2: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report_BosonSpider.pdf
+
+### Others:21
+Common Name: Cobalt Spider
+Other Name 1: Magecart Group 4
+Targets: Point of Sale
+Comment: Criminal, linked to Cobalt
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf
+Link 2: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-september-cobalt-spider/
+Link 3: https://blog.malwarebytes.com/threat-analysis/2019/10/magecart-group-4:-a-link-with-cobalt-group/
+
+### Others:22
+Common Name: Dextorous Spider
+Targets: Retail
+Link 1: https://www.rsaconference.com/writable/presentations/file_upload/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries_final.pdf
+
+### Others:23
+Common Name: Dungeon Spider
+Comment: Criminal
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf
+Link 2: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-october-dungeon-spider/
+
+### Others:24
+Common Name: Grim Spider
+Other Name 1: TEMP.MixMaster
+MITRE ATT&CK: G0102
+Operation 2: Onslow, North Carolina water
+Operation 3: Dataresolution.net (MSP for multiple US newpapers)
+Toolset / Malware: Ryuk, Trickbot
+Comment: Criminal / Currently refers to Ryuk deployments following TrickBot infections, Indeterminate overlap with Indrik Spider, Mummy Spider and Wizard Spider
+Link 1: https://www.crowdstrike.com/blog/big-game-hunting-with-ryuk-another-lucrative-targeted-ransomware/
+Link 2: https://www.fireeye.com/blog/threat-research/2019/01/a-nasty-trick-from-credential-theft-malware-to-business-disruption.html
+Link 3: https://research.checkpoint.com/ryuk-ransomware-targeted-campaign-break/
+Link 4: https://blog.kryptoslogic.com/malware/2019/01/10/dprk-emotet.html
+Link 5: https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/ryuk-ransomware-attack-rush-to-attribution-misses-the-point/
+Link 6: https://securingtomorrow.mcafee.com/other-blogs/mcafee-labs/ryuk-exploring-the-human-connection/
+Link 7: https://www.onwasa.com/DocumentCenter/View/3701/Scan-from-2018-10-15-08_08_13-A
+Link 8: https://krebsonsecurity.com/2019/01/cloud-hosting-provider-dataresolution-net-battling-christmas-eve-ransomware-attack/
+
+### Others:25
+Common Name: Hound Spider
+Comment: Criminal
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+
+### Others:26
+Common Name: Indrik Spider
+Other Name 1: TA505
+Other Name 2: SectorJ04
+Other Name 3: Evil Corp
+Other Name 4: GOLD TAHOE
+MITRE ATT&CK: G0092
+Toolset / Malware: Dridex, FlawedAmmyy, Remote Manipulator System, WastedLocker, Cl0p
+Targets: Financial institutions, Retail
+Origin: Russia
+Comment: Criminal, cooperates with Lazarus group, Indeterminate overlap with Grim Spider, Mummy Spider and Wizard Spider
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+Link 2: https://www.crowdstrike.com/blog/big-game-hunting-the-evolution-of-indrik-spider-from-dridex-wire-fraud-to-bitpaymer-targeted-ransomware/
+Link 3: https://ti.360.net/blog/articles/excel-4.0-macro-utilized-by-ta505-to-target-financial-institutions-recently-en/
+Link 4: https://www.proofpoint.com/us/threat-insight/post/threat-actor-profile-ta505-dridex-globeimposter
+Link 5: https://www.proofpoint.com/us/threat-insight/post/servhelper-and-flawedgrace-new-malware-introduced-ta505
+Link 6: https://www.proofpoint.com/us/threat-insight/post/ta505-abusing-settingcontent-ms-within-pdf-files-distribute-flawedammyy-rat
+Link 7: https://www.proofpoint.com/us/threat-insight/post/ta505-shifts-times
+Link 8: https://www.proofpoint.com/us/threat-insight/post/ta505-targets-us-retail-industry-personalized-attachments
+Link 9: https://seguranca-informatica.pt/flawedammyy-leveraging-undetected-xlm-macros-as-an-infection-vehicle/
+Link 10: https://e.cyberint.com/hubfs/CyberInt_Cybercriminals%20go%20after%20USA%20retailers_Report.pdf
+Link 11: https://www.cybereason.com/blog/threat-actor-ta505-targets-financial-enterprises-using-lolbins-and-a-new-backdoor-malware
+Link 12: https://blog.yoroi.company/research/the-stealthy-email-stealer-in-the-ta505-arsenal/
+Link 13: =HYPERLINK("https://e.cyberint.com/hubfs/Report%20Legit%20Remote%20Access%20Tools%20Turn%20Into%20Threat%20Actors%20Tools/CyberInt_Legit%20Remote%20Access%20Tools%20Turn%20Into%20Threat%20Actors'%20Tools_Report.pdf","https://blog.cyberint.com/threat-group-ta505-phishing-hijacks-remote-access-tools")
+Link 14: https://blog.yoroi.company/research/ta505-is-expanding-its-operations/
+Link 15: https://blog.trendmicro.com/trendlabs-security-intelligence/shifting-tactics-breaking-down-ta505-groups-use-of-html-rats-and-other-techniques-in-latest-campaigns/
+Link 16: https://www.proofpoint.com/us/threat-insight/post/ta505-begins-summer-campaigns-new-pet-malware-downloader-andromut-uae-south
+Link 17: https://blog.trendmicro.com/trendlabs-security-intelligence/latest-spam-campaigns-from-ta505-now-using-new-malware-tools-gelup-and-flowerpippi/
+Link 18: https://threatrecon.nshc.net/2019/08/29/sectorj04-groups-increased-activity-in-2019/
+Link 19: https://blog.prevailion.com/2020/01/ta-505-global-ransomware-criminals.html
+Link 20: https://www.group-ib.com/media/silence_ta505_attacks_in_europe/
+Link 21: https://www.telekom.com/en/blog/group/article/eager-beaver-a-short-overview-of-the-restless-threat-actor-ta505-609546
+Link 22: https://blog.truesec.com/2021/05/05/are-the-notorious-cyber-criminals-evil-corp-actually-russian-spies/
+Link 23: https://www.hhs.gov/sites/default/files/evil-corp-threat-profile.pdf
+col40: https://www.prodaft.com/m/reports/TeslaGun_TLPWHITE.pdf
+col41: https://outpost24.com/sites/default/files/2022-10/Outpost24_Gracewrapper_Report_2022.pdf?_hsmi=229071559&_hsenc=p2ANqtz-8LbwN6mbVB-7DS8oiDgKye4vn0bjQ9bnubYFk5LhtP8RYUJzqu8J3_Sfva-PJ1sQdARqp_eGOFzM_Wrl80GS1ujNlEap9T2hkmJQkq2u5TN2cMBTA
+col42: http://www.microsoft.com/en-us/security/blog/2022/10/27/raspberry-robin-worm-part-of-larger-ecosystem-facilitating-pre-ransomware-activity/
+
+### Others:27
+Common Name: Lunar Spider
+Toolset / Malware: IcedID (BokBot)
+Targets: Financial Crime
+Comment: Cooperation with Wizard Spider
+Link 1: https://www.crowdstrike.com/blog/wizard-spider-lunar-spider-shared-proxy-module/
+Link 2: https://www.crowdstrike.com/blog/bokbots-man-in-the-browser-overview/
+
+### Others:28
+Common Name: Magnetic Spider
+Targets: Financial Crime
+Origin: Russia
+Comment: Russia based "financial-crime motivated actor" - Crowdstike 2014 Global TIR pg 57
+Link 1: http://go.crowdstrike.com/rs/281-OBQ-266/images/ReportGlobalThreatIntelligence.pdf
+
+### Others:29
+Common Name: Mimic Spider
+Comment: Criminal
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+
+### Others:30
+Common Name: Monty Spider
+Comment: Criminal
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf page 19
+
+### Others:31
+Common Name: Mummy Spider
+Other Name 1: TA542
+Other Name 2: Mealybug
+Toolset / Malware: Emotet
+Comment: Criminal, Indeterminate overlap with Grim Spider, Indrik Spider and Wizard Spider
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf
+Link 2: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-february-mummy-spider/
+Link 3: https://crowdstrike.lookbookhq.com/web-global-threat-report-2019/crowdstrike-2019-gtr
+Link 4: https://www.proofpoint.com/us/threat-insight/post/threat-actor-profile-ta542-banker-malware-distribution-service
+
+### Others:32
+Common Name: Overlord Spider
+Targets: Entertainment and healthcare sector
+Comment: Criminal / Data Extortion
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf page 7
+
+### Others:33
+Common Name: Pinchy Spider
+Toolset / Malware: GandCrab
+Comment: Criminal
+Link 1: https://www.crowdstrike.com/blog/pinchy-spider-adopts-big-game-hunting/
+
+### Others:34
+Common Name: Pizzo Spider
+Comment: Criminal
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+
+### Others:35
+Common Name: Shark Spider
+Comment: Criminal
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+
+### Others:36
+Common Name: Singing Spider
+Targets: Commercial, Fiancial
+Comment: Criminal
+Link 1: https://www.rsaconference.com/writable/presentations/file_upload/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries_final.pdf
+
+### Others:37
+Common Name: Skeleton Spider
+Other Name 1: FIN6
+Other Name 2: ITG08
+Other Name 3: Magecart Group 6
+Toolset / Malware: FrameworkPoS, Vawtrak/Neverquest, Ransomware
+Comment: Criminal
+Link 1: https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf
+Link 2: https://www.fireeye.com/blog/threat-research/2016/04/follow_the_money.html
+Link 3: https://www2.fireeye.com/rs/848-DID-242/images/rpt-fin6.pdf
+Link 4: https://webcache.googleusercontent.com/search?q=cache:wMkxJorBEKIJ:https://securityintelligence.com/x-force-iris-identifies-fin6-activity-on-pos-networks/+&cd=1&hl=en&ct=clnk&gl=uk&client=firefox-b
+Link 5: https://exchange.xforce.ibmcloud.com/collection/FIN6-Financial-Crime-Actor-f55930eb9f4438efe9101a618d6a8703
+Link 6: https://www.proofpoint.com/us/search/site?search_text=TA530&language=en
+Link 7: https://www.fireeye.com/blog/threat-research/2019/04/pick-six-intercepting-a-fin6-intrusion.html
+Link 8: https://securityintelligence.com/posts/more_eggs-anyone-threat-actor-itg08-strikes-again/
+Link 9: https://blog.trendmicro.com/trendlabs-security-intelligence/fin6-compromised-e-commerce-platform-via-magecart-to-inject-credit-card-skimmers-into-thousands-of-online-shops/
+
+### Others:38
+Common Name: Static Spider
+Comment: Criminal
+Link 1: =HYPERLINK("https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf","https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15")
+
+### Others:39
+Common Name: Union Spider
+Targets: Manufacturing
+Comment: Criminal
+Link 1: https://www.rsaconference.com/writable/presentations/file_upload/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries_final.pdf
+
+### Others:40
+Common Name: Wicked Spider
+Comment: Criminal
+Link 1: =HYPERLINK("https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf","https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15")
+Link 2: https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-july-wicked-spider/
+
+### Others:41
+Common Name: Wizard Spider
+Other Name 1: ITG23
+MITRE ATT&CK: G0102
+Toolset / Malware: TrickBot, Ryuk
+Comment: Criminal, Indeterminate overlap with Grim Spider, Indirk Spider and Mummy Spider
+Link 1: =HYPERLINK("https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf","https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf page 19")
+Link 2: =HYPERLINK("https://crowdstrike.lookbookhq.com/web-global-threat-report-2019/crowdstrike-2019-gtr","https://crowdstrike.lookbookhq.com/web-global-threat-report-2019/crowdstrike-2019-gtr page 52")
+Link 3: https://www.crowdstrike.com/blog/wizard-spider-lunar-spider-shared-proxy-module/
+Link 4: https://www.crowdstrike.com/blog/wizard-spider-adds-new-feature-to-ryuk-ransomware/
+Link 5: https://www.crowdstrike.com/blog/wizard-spider-adversary-update/
+Link 6: https://securityintelligence.com/posts/trickbot-gang-doubles-down-enterprise-infection/
+Link 7: https://www.prodaft.com/m/reports/WizardSpider_TLPWHITE_v.1.4.pdf
+
+### Others:42
+Common Name: Wold Spider
+Comment: Criminal
+Link 1: =HYPERLINK("https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf","https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15")
+
+### Others:43
+Common Name: Zombie Spider
+Other Name 1: Pytor Levashov
+Other Name 2: Kelihos
+Comment: Criminal
+Link 1: =HYPERLINK("https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15; https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf","https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15; https://go.crowdstrike.com/rs/281-OBQ-266/images/Report2018GlobalThreatReport.pdf page 18")
+Link 2: https://www.crowdstrike.com/blog/inside-the-takedown-of-zombie-spider-and-the-kelihos-botnet/
+
+### Others:44
+Common Name: Curious Jackal
+Comment: Activist
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+
+### Others:45
+Common Name: Extreme Jackal
+Other Name 1: Gaza Hackers Team
+Other Name 2: Aluminum Saratoga
+Other Name 3: Molerats
+Comment: Activist
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+Link 2: https://docs.rapid7.com/insightidr/molerats/
+
+### Others:46
+Common Name: Gekko Jackal
+Comment: Activist
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+
+### Others:47
+Common Name: Shifty Jackal
+Comment: Activist
+Link 1: https://www.sig-switzerland.ch/wp-content/uploads/2016/03/SIGS_SOC_Forum_Sep2017_CrowdStrike_On_the_Hunt_for_Pandas_Kittens_and_Bears.pdf see slide 15
+
+### Others:48
+Common Name: Mythic Leopard
+Origin: Pakistan
+Link 1: https://www.crowdstrike.com/blog/adversary-of-the-month-for-may/
+
+### Others:49
+Common Name: GravityRAT
+Targets: India
+Origin: Pakistan
+Link 1: https://blog.talosintelligence.com/2018/04/gravityrat-two-year-evolution-of-apt.html
+Link 2: https://www.cyberscoop.com/gravityrat-cisco-talos-india-pakistan/
+
+### Others:50
+Common Name: SilverTerrier
+MITRE ATT&CK: G0083
+Toolset / Malware: Predator Pain, Pony, KeyBase, ISpySoftware, ISR Stealer, Agent Tesla, LokiBot, Zeus and Atmos, NetWire, DarkComet and NanoCore
+Origin: Nigeria
+Comment: Criminal
+Link 1: https://www.paloaltonetworks.com/resources/whitepapers/unit42-silverterrier-rise-of-nigerian-business-email-compromise.html
+Link 2: https://unit42.paloaltonetworks.com/silverterrier-covid-19-themed-business-email-compromise/
+
+### Others:51
+Common Name: InvisiMole
+Targets: Russia, Ukraine
+Link 1: https://www.welivesecurity.com/2018/06/07/invisimole-equipped-spyware-undercover/
+Link 2: https://www.welivesecurity.com/2020/06/18/digging-up-invisimole-hidden-arsenal/
+
+### Others:52
+Common Name: SideWinder
+Other Name 1: T-APT-04
+Other Name 2: Rattlesnake
+Toolset / Malware: SideWinder.AntiBot.Script
+Targets: Military, Govenment, Pakistan, "South Asian countries"
+Origin: India
+Comment: Origins believed to be traced back to 2012
+Link 1: https://s.tencent.com/research/report/479.html
+Link 2: https://medium.com/@Sebdraven/apt-sidewinder-tricks-powershell-anti-forensics-and-execution-side-loading-5bc1a7e7c84c
+Link 3: https://www.anomali.com/blog/analyzing-digital-quartermasters-in-asia-do-chinese-and-indian-apts-have-a-shared-supply-chain
+Link 4: https://blog.trendmicro.com/trendlabs-security-intelligence/first-active-attack-exploiting-cve-2019-2215-found-on-google-play-linked-to-sidewinder-apt-group/
+Link 5: http://www.deependresearch.org/2021/03/renewed-sidewinder-activity-in-south.html
+Link 6: https://research.checkpoint.com/2022/state-sponsored-attack-groups-capitalise-on-russia-ukraine-war-for-cyber-espionage/
+Link 7: https://cluster25.io/wp-content/uploads/2021/09/a_rattlesnake_in_the_navy.pdf
+Link 8: https://blog.group-ib.com/sidewinder-antibot
+Link 9: https://www.zscaler.com/blogs/security-research/warhawk-new-backdoor-arsenal-sidewinder-apt-group-0
+Link 10: https://www.group-ib.com/media-center/press-releases/sidewinder-apt-report/
+
+### Others:53
+Common Name: Blackgear
+Other Name 1: Topgear
+Other Name 2: Comnie
+Toolset / Malware: Protux, Eliriks
+Targets: Japan, Taiwan, South Korea
+Comment: Dates back to 2008
+Link 1: http://blog.trendmicro.com/trendlabs-security-intelligence/blackgear-espionage-campaign-evolves-adds-japan-target-list/
+Link 2: https://blog.trendmicro.com/trendlabs-security-intelligence/blackgear-cyberespionage-campaign-resurfaces-abuses-social-media-for-cc-communication/
+Link 3: https://www.crowdstrike.com/resources/reports/2019-crowdstrike-global-threat-report/
+
+### Others:54
+Common Name: Gorgon Group
+Other Name 1: Subaat
+Other Name 2: Aggah
+Toolset / Malware: NanoCoreRAT, QuasarRAT, NJRAT, RevengeRat
+Targets: Government organizations in the United Kingdom, Spain, Russia, the United States and MSMEs in India.
+Origin: Pakistan
+Link 1: https://researchcenter.paloaltonetworks.com/2018/08/unit42-gorgon-group-slithering-nation-state-cybercrime/
+Link 2: https://unit42.paloaltonetworks.com/aggah-campaign-bit-ly-blogspot-and-pastebin-used-for-c2-in-large-scale-campaign/
+Link 3: https://blog.yoroi.company/research/the-evolution-of-aggah-from-roma225-to-the-rg-campaign/
+Link 4: https://blog.360totalsecurity.com/en/fishing-activities-in-kenya-and-india-by-suspected-gorgon-hacking-organization/
+Link 5: https://blog.prevailion.com/2019/10/mastermana-botnet.html
+Link 6: https://blog.prevailion.com/2020/02/the-triune-threat-mastermana-returns.html
+Link 7: https://medium.com/@paul.k.burbage/aggah-not-exactly-apt-5e51aaff95f5
+Link 8: https://blog.360totalsecurity.com/en/gorgon-uses-covid-19-outbreak-to-launch-cyber-attacks-on-canada-and-other-regions/
+Link 9: https://yoroi.company/research/cyber-criminal-espionage-operation-insists-on-italian-manufacturing/
+Link 10: https://threatresearch.ext.hp.com/aggah-campaigns-latest-tactics-victimology-powerpoint-dropper-and-cryptocurrency-stealer/
+Link 11: https://www.anomali.com/blog/aggah-using-compromised-websites-to-target-businesses-across-asia-including-taiwan-manufacturing-industry
+Link 12: https://yoroi.company/research/serverless-infostealer-delivered-in-est-european-countries/
+
+### Others:55
+Common Name: Donot Team
+Other Name 1: APT-C-35
+Other Name 2: APTC35
+Other Name 3: SectorE02
+Operation 1: Lucky Elephant
+Toolset / Malware: EHDevel, yty
+Targets: Government officials, Pakistan, Kashmir
+Comment: Possible links to Hangover
+Link 1: https://ti.360.net/blog/articles/pakistan-targeted-apt-campaign/
+Link 2: https://www.reuters.com/article/us-india-cyber-threat/exclusive-india-and-pakistan-hit-by-spy-malware-cybersecurity-firm-idUSKCN1B80Y2
+Link 3: https://labs.bitdefender.com/wp-content/uploads/downloads/ehdevel-the-story-of-a-continuously-improving-advanced-threat-creation-toolkit/
+Link 4: https://asert.arbornetworks.com/donot-team-leverages-new-modular-malware-framework-south-asia/
+Link 5: https://ti.360.net/blog/articles/latest-activity-of-apt-c-35/
+Link 6: https://github.com/aptnotes/data/files/679036/Snake.In.The.Grass.-.Python-based.Malware.Used.For.Targeted.Attacks.-.BLUE.COAT.LABS.pdf
+Link 7: https://ti.360.net/blog/articles/donot-group-is-targeting-pakistani-businessman-working-in-china/
+Link 8: https://www.netscout.com/blog/asert/lucky-elephant-campaign-masquerading
+Link 9: https://threatrecon.nshc.net/2019/08/02/sectore02-updates-yty-framework-in-new-targeted-campaign-against-pakistan-government/
+Link 10: http://blog.ptsecurity.com/2019/11/studying-donot-team.html
+Link 11: https://blogs.360.cn/post/APT-C-35_target_at_armed_forces_in_Pakistan.html
+Link 12: https://cybleinc.com/2021/04/21/donot-team-apt-group-is-back-to-using-old-malicious-patterns/
+Link 13: https://www.amnesty.org/en/wp-content/uploads/2021/10/AFR5747562021ENGLISH.pdf
+Link 14: https://www.welivesecurity.com/2022/01/18/donot-go-do-not-respawn/
+Link 15: https://blog.morphisec.com/apt-c-35-new-windows-framework-revealed
+Link 16: https://www.cyfirma.com/outofband/donot-apt-elevates-its-tactics-by-deploying-malicious-android-apps-on-google-play-store/
+Link 17: https://cyble.com/blog/donot-apt-expands-its-arsenal-to-spy-on-victims-voip-calls/
+
+### Others:56
+Common Name: Nomadic Octopus
+Other Name 1: DustSquad
+Operation 1: Paperbug Operation
+Targets: Central Asian users and diplomatic entities
+Comment: Russian-speaking
+Link 1: https://securelist.com/octopus-infested-seas-of-central-asia/88200/
+Link 2: https://www.prodaft.com/m/reports/PAPERBUG_TLPWHITE-1.pdf
+
+### Others:57
+Common Name: Anunak
+Other Name 1: Carbanak
+Other Name 2: Carbanak Group
+Other Name 3: Carbon Spider
+MITRE ATT&CK: G0008
+Operation 1: Odinaff
+Toolset / Malware: Mimikatz, MBR Eraser, SoftPerfect Network Scanner, SSHd with BackDoor, Ammy Admin, CVE-2012-2539 and CVE-2012-0158, Netscan, PsExec, Backdoor Batel, Bateleur JScript Backdoor, Cobalt Strike, Sekur, Agent ORM, VB Flash, JS FLash, Bateleur
+Targets: Banks of Russia and payment system
+Origin: Ukraine
+Comment: Overlaps with FIN7
+Link 1: https://securelist.com/files/2015/02/Carbanak_APT_eng.pdf
+Link 2: http://2014.zeronights.ru/assets/files/slides/ivanovb-zeronights.pdf
+Link 3: https://www.symantec.com/connect/blogs/odinaff-new-trojan-used-high-level-financial-attacks
+Link 4: https://www.crowdstrike.com/blog/arrests-put-new-focus-on-carbon-spider-adversary-group/
+
+### Others:58
+Common Name: TA505              (merged w/Indrik Spider)
+Other Name 1: Evil Corp
+Other Name 2: Indrik Spider
+MITRE ATT&CK: G0092
+Toolset / Malware: WastedLocker
+Link 1: https://blog.fox-it.com/2020/06/23/wastedlocker-a-new-ransomware-variant-developed-by-the-evil-corp-group/
+Link 2: https://www.telekom.com/en/blog/group/article/eager-beaver-a-short-overview-of-the-restless-threat-actor-ta505-609546
+Link 3: https://www.prodaft.com/m/reports/TeslaGun_TLPWHITE.pdf
+
+### Others:59
+Common Name: TA544
+Other Name 1: Narwhal Spider
+Toolset / Malware: URLZone, Ursnif, Panda Banker, Nymaim, Chthonic, Smoke Loader
+Targets: Online banking, Italy, Poland, Germany, Spain, Japan
+Link 1: https://www.proofpoint.com/us/threat-insight/post/threat-actor-profile-ta544-targets-geographies-italy-japan-range-malware
+
+### Others:60
+Common Name: TA551
+Other Name 1: Shathak,Shatak
+Other Name 2: GOLD CABIN
+Other Name 3: UNC2420
+Other Name 4: DEV-0365
+Other Name 5: ATK236
+Other Name 6: Monster Libra
+Other Name 7: Hive0106
+MITRE ATT&CK: G0127
+Toolset / Malware: Valak, IcedID
+Link 1: https://unit42.paloaltonetworks.com/ta551-shathak-icedid/
+Link 2: https://redcanary.com/threat-detection-report/threats/ta551/
+Link 3: https://www.proofpoint.com/us/blog/security-briefs/ta551-uses-sliver-red-team-tool-new-activity
+
+### Others:61
+Common Name: TA555
+Toolset / Malware: AdvisorsBot, PoshAdvisor,
+Targets: hotel employees, restaurant workers, recruiters for telecom
+Comment: Criminal
+Link 1: https://www.proofpoint.com/us/threat-insight/post/new-modular-downloaders-fingerprint-systems-part-2-advisorsbot
+
+### Others:62
+Common Name: Blind Eagle
+Other Name 1: APT-C-36
+Toolset / Malware: Imminent RAT
+Targets: Colombian government institutions
+Origin: South America
+Link 1: https://ti.360.net/blog/articles/apt-c-36-continuous-attacks-targeting-colombian-government-institutions-and-corporations-en/
+Link 2: https://redskyalliance.org/xindustry/apt-c-36-blind-eagle-and-colombia
+Link 3: https://lab52.io/blog/apt-c-36-new-anti-detection-tricks/
+Link 4: https://research.checkpoint.com/2023/blindeagle-targeting-ecuador-with-sharpened-tools/
+Link 5: https://blogs.blackberry.com/en/2023/02/blind-eagle-apt-c-36-targets-colombia
+Link 6: https://lab52.io/blog/dll-side-loading-through-iobit-against-colombia/
+
+### Others:63
+Common Name: Bitter
+Other Name 1: APT-C-08
+Other Name 2: Manling Flower (Manlinghua)
+Toolset / Malware: BitterRAT, ArtraDownloader, SlideRAT
+Targets: Pakistan, Saudi Arabia, PRC
+Origin: offshore APT organization from South Asia
+Comment: ArtraDownloader: earliest timestamp Feb 2015
+Link 1: https://ti.360.net/blog/articles/analysis-of-targeted-attack-against-pakistan-by-exploiting-inpage-vulnerability-and-related-apt-groups-english/
+Link 2: https://unit42.paloaltonetworks.com/multiple-artradownloader-variants-used-by-bitter-to-target-pakistan/
+Link 3: https://cert.360.cn/report/detail?id=137867e159331b7a968aa45050502d13
+Link 4: https://www.anomali.com/blog/suspected-bitter-apt-continues-targeting-government-of-china-and-chinese-organizations#When:19:24:00Z
+Link 5: https://meltx0r.github.io/tech/2019/09/06/bitter-apt-not-so-sweet.html
+Link 6: https://meltx0r.github.io/tech/2019/09/09/bitter-apt-not-so-sweet-pt2.html
+Link 7: http://blogs.360.cn/post/analysis_of_APT_C_08.html
+Link 8: https://labs.bitdefender.com/2020/06/bitterapt-revisited-the-untold-evolution-of-an-android-espionage-tool/
+Link 9: https://securelist.com/zero-day-vulnerability-in-desktop-window-manager-cve-2021-28310-used-in-the-wild/101898/
+Link 10: https://www.forbes.com/sites/thomasbrewster/2021/09/17/exodus-american-tech-helped-india-spy-on-china/
+Link 11: https://www.secuinfra.com/en/techtalk/whatever-floats-your-boat-bitter-apt-continues-to-target-bangladesh/
+Link 12: https://blog.cyble.com/2022/08/09/bitter-apt-group-using-dracarys-android-spyware/
+Link 13: https://mp-weixin-qq-com.translate.goog/s/7Q2nulqLsofjSftbWQt2kA?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US&_x_tr_pto=wapp
+Link 14: https://www.intezer.com/blog/research/phishing-campaign-targets-nuclear-energy-industry/
+Link 15: https://lab52.io/blog/apt-c-36-from-njrat-to-apt-c-36/
+Link 16: https://paper.seebug.org/2075/
+
+### Others:64
+Common Name: Bahamut
+Other Name 1: URPAGE
+Other Name 2: EHDEVEL
+Other Name 3: WINDSHIFT
+Other Name 4: The White Company
+MITRE ATT&CK: G0112
+Operation 1: InPage zero-day
+Operation 2: Malicious MDM
+Targets: Middle Eastern human rights activists
+Origin: offshore APT organization from South Asia
+Comment: Possibly linked to WindShift, Patchwork, Dropping Elephant, possibly commercial/mercenary
+Link 1: https://www.bellingcat.com/news/mena/2017/06/12/bahamut-pursuing-cyber-espionage-actor-middle-east/
+Link 2: https://www.bellingcat.com/resources/case-studies/2017/10/27/bahamut-revisited-cyber-espionage-middle-east-south-asia/
+Link 3: https://blog.trendmicro.com/trendlabs-security-intelligence/the-urpage-connection-to-bahamut-confucius-and-patchwork/
+Link 4: https://blog.talosintelligence.com/2018/07/Mobile-Malware-Campaign-uses-Malicious-MDM.html
+Link 5: https://blog.talosintelligence.com/2018/07/Mobile-Malware-Campaign-uses-Malicious-MDM-Part2.html
+Link 6: https://blogs.blackberry.com/en/2020/10/blackberry-uncovers-massive-hack-for-hire-group-targeting-governments-businesses-human-rights-groups-and-influential-individuals
+Link 7: https://www.blackberry.com/us/en/pdfviewer?file=/content/dam/blackberry-com/asset/enterprise/pdf/direct/report-spark-bahamut.pdf
+Link 8: https://www.anomali.com/blog/bahamut-possibly-responsible-for-multi-stage-infection-chain-campaign
+Link 9: https://blog.cyble.com/2021/08/10/bahamut-threat-group-targeting-users-through-phishing-campaign/
+Link 10: https://www.welivesecurity.com/2022/11/23/bahamut-cybermercenary-group-targets-android-users-fake-vpn-apps/
+Link 11: https://www.cyfirma.com/outofband/apt-bahamut-attacks-indian-intelligence-operative-using-android-malware/
+
+### Others:65
+Common Name: WindShift
+MITRE ATT&CK: G0112
+Toolset / Malware: WindTail, WindTape
+Targets: Gulf Cooperation Council
+Origin: offshore APT organization from South Asia
+Comment: Possibly linked to Bahamut, Patchwork, Dropping Elephant
+Link 1: https://gsec.hitb.org/materials/sg2018/D1%20COMMSEC%20-%20In%20the%20Trails%20of%20WINDSHIFT%20APT%20-%20Taha%20Karim.pdf
+Link 2: https://objective-see.com/blog/blog_0x38.html
+Link 3: https://unit42.paloaltonetworks.com/shifting-in-the-wind-windshift-attacks-target-middle-eastern-governments/
+Link 4: https://digitasecurity.com/blog/2018/12/20/windtail/
+
+### Others:66
+Common Name: EmpireMonkey
+Other Name 1: CobaltGoblin
+Operation 1: Bank of Valletta
+Comment: Criminal, overlap with FIN7 & Carbanak
+Link 1: https://www.timesofmalta.com/articles/view/20190225/local/how-bov-hackers-got-away-with-13-million.702800
+Link 2: http://blog.morphisec.com/new-global-attack-on-point-of-sale-systems
+Link 3: https://securelist.com/fin7-5-the-infamous-cybercrime-rig-fin7-continues-its-activities/90703/
+
+### Others:67
+Common Name: Pacha Group
+Link 1: https://www.intezer.com/blog-pacha-group-deploying-undetected-cryptojacking-campaigns/
+Link 2: https://www.intezer.com/blog-technical-analysis-pacha-group/
+
+### Others:68
+Common Name: DNSpionage
+Targets: Lebanon, UAE
+Link 1: https://blog.talosintelligence.com/2018/11/dnspionage-campaign-targets-middle-east.html
+Link 2: https://twitter.com/_CPResearch_/status/1103525899515973632
+Link 3: https://blog-cert.opmd.fr/dnspionage-weird-apt32-stuff/
+Link 4: https://blog-cert.opmd.fr/dnspionage-retour-factuel-sur-les-attaques-annoncees-dans-differents-medias/
+Link 5: https://blog.talosintelligence.com/2019/04/dnspionage-brings-out-karkoff.html
+
+### Others:69
+Common Name: PLATINUM
+Other Name 1: TwoForOne
+Other Name 2: DeadlyKiss
+MITRE ATT&CK: G0068
+Operation 1: Hellsing
+Toolset / Malware: Hotpatching techniques, CVE-2015-2545, AMT Feature FW evasion
+Targets: primarily targets governmental organizations, defense institutes, intelligence agencies, and telecommunication providers in South and Southeast Asia
+Origin: Singapore
+Link 1: https://blogs.technet.microsoft.com/mmpc/2016/04/26/digging-deep-for-platinum/
+Link 2: https://threatpost.com/platinum-apt-first-to-abuse-intel-chip-management-feature/126166/
+Link 3: https://securelist.com/69567/the-chronicles-of-the-hellsing-apt-the-empire-strikes-back/
+Link 4: http://download.microsoft.com/download/2/2/5/225BFE3E-E1DE-4F5B-A77B-71200928D209/Platinum%20feature%20article%20-%20Targeted%20attacks%20in%20South%20and%20Southeast%20Asia%20April%202016.pdf
+Link 5: https://securelist.com/analysis/publications/69567/the-chronicles-of-the-hellsing-apt-the-empire-strikes-back/
+Link 6: http://arstechnica.com/security/2015/04/elite-cyber-crime-group-strikes-back-after-attack-by-rival-apt-gang/
+Link 7: https://www.microsoft.com/security/blog/2017/06/07/platinum-continues-to-evolve-find-ways-to-maintain-invisibility/?source=mmpc
+Link 8: https://blog.telsy.com/deadlykiss-malware/
+Link 9: https://securelist.com/titanium-the-platinum-group-strikes-again/
+
+### Others:70
+Common Name: GreyEnergy Group
+Toolset / Malware: Maldoc, GreyEnergy Dropper, GreyEnergy Min/FELIXROOT
+Targets: Industries: Energy (in Ukraine & Eastern Europe)
+Link 1: https://www.welivesecurity.com/wp-content/uploads/2018/10/ESET_GreyEnergy.pdf
+Link 2: https://www.nozominetworks.com/resources/research-paper/greyenergy-dissecting-the-malware-from-maldoc-to-backdoor-2/
+Link 3: https://github.com/NozomiNetworks/greyenergy-unpacker
+Link 4: https://www.fireeye.com/blog/threat-research/2018/07/microsoft-office-vulnerabilities-used-to-distribute-felixroot-backdoor.html
+
+### Others:71
+Common Name: TA516
+Other Name 1: SmokingDro
+Toolset / Malware: Remocs
+
+### Others:72
+Common Name: TA564
+Other Name 1: Captain Cha
+Targets: Delivered Nymaim to Poland and Danabot to Canada
+Link 1: https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/information-management-technology/information-security/global_threat_landscape_-_bc_security_day.pdf
+
+### Others:73
+Common Name: TA543
+Other Name 1: Sagrid
+Link 1: https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/information-management-technology/information-security/global_threat_landscape_-_bc_security_day.pdf
+
+### Others:74
+Common Name: TA545
+Other Name 1: AirCanada
+Link 1: https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/information-management-technology/information-security/global_threat_landscape_-_bc_security_day.pdf
+
+### Others:75
+Common Name: TA2101
+Toolset / Malware: Maze ransomware
+Comment: Criminal, Cyfirma asserts link to APT29
+Link 1: https://www.proofpoint.com/us/threat-insight/post/ta2101-plays-government-imposter-distribute-malware-german-italian-and-us
+Link 2: https://securityintelligence.com/news/ta2101-threat-actor-targeted-german-italian-and-us-organizations-with-maze-ransomware/
+Link 3: https://www.cyfirma.com/maze-ransomware-group-declared-successful-exploits-of-many-organizations-and-released-massive-data-on-public-site-in-one-day/
+
+### Others:76
+Common Name: Evilnum
+Other Name 7: Decepticons
+Comment: Criminal
+Link 1: https://unit42.paloaltonetworks.com/cardinal-rat-sins-again-targets-israeli-fin-tech-firms/
+Link 2: https://blog.prevailion.com/2020/05/phantom-in-command-shell5.html
+Link 3: https://www.welivesecurity.com/2020/07/09/more-evil-deep-look-evilnum-toolset/
+Link 4: https://www.brighttalk.com/webcast/15591/424426/new-threats-in-a-changing-world-apt-trends-in-q2-2020
+Link 5: https://www.rewterz.com/rewterz-news/rewterz-threat-alert-evilnum-apt-group-targeting-financial-sector-2
+Link 6: https://www.zscaler.com/blogs/security-research/return-evilnum-apt-updated-ttps-and-new-targets
+
+### Others:77
+Common Name: Golden Chickens
+Comment: Malware-as-a-service
+Link 1: https://quointelligence.eu/2018/11/golden-chickens-uncovering-a-malware-as-a-service-maas-provider-and-two-new-threat-actors-using/
+Link 2: https://quointelligence.eu/2020/01/the-chicken-keeps-laying-new-eggs-uncovering-new-gc-maas-tools-used-by-top-tier-threat-actors/
+
+### Others:78
+Common Name: IamtheKing
+Other Name 1: Powerpool
+Toolset / Malware: SLOTHFULMEDIA
+Comment: active since 2017
+Link 1: https://us-cert.cisa.gov/ncas/analysis-reports/ar20-275a
+Link 2: https://twitter.com/craiu/status/1311920398259367942
+
+### Others:79
+Common Name: UNC1945
+Other Name 1: LightBasin
+Other Name 2: DecisiveArchitect
+Toolset / Malware: Evilsun, Slapstick, Lemonstick, Logbleach, Oksolo, Openshackle, Pupyrat, Steelcorgi, Tinyshell, QEMU, PingPong
+Targets: Telecom
+Comment: Criminal
+Link 1: https://www.fireeye.com/blog/threat-research/2020/11/live-off-the-land-an-overview-of-unc1945.html
+Link 2: https://www.fireeye.com/blog/threat-research/2020/11/critical-buffer-overflow-vulnerability-in-solaris-can-allow-remote-takeover.html
+Link 3: https://yoroi.company/research/shadows-from-the-past-threaten-italian-enterprises/
+Link 4: https://www.crowdstrike.com/blog/an-analysis-of-lightbasin-telecommunications-attacks/
+Link 5: https://www.crowdstrike.com/blog/how-to-hunt-for-decisivearchitect-and-justforfun-implant/
+
+### Others:80
+Common Name: APT-C-44
+Other Name 1: Fox Group
+Origin: North Africa
+Link 1: https://blogs.360.cn/post/APT-C-44.html
+
+### Others:81
+Common Name: DarkHotel
+Other Name 1: Tardigrade Spider
+Other Name 2: Luder
+Other Name 3: Karba
+Other Name 4: Tapaoux
+Other Name 5: Nemim
+Other Name 6: Dubnium (Microsoft)
+Other Name 7: APT-C-06, SHADOW CRANE, T-APT-02, SIG25 (NSA),
+MITRE ATT&CK: G0012
+Operation 1: Daybreak?
+Operation 2: Fallout Team
+Operation 3: WizardOpium
+Toolset / Malware: Inexsmar, Higaisa, Win32.Karba, Win32.Pioneer, CVE-2015-8651, Asruex,  CVE-2012-0158, CVE-2010-2883, CVE-2016-4171 and CVE-2018-817
+Targets: Japan, Taiwan, China, Russia, South Korea, North Korea Government, Utilities, High-Tech, Automotive
+Origin: Information on Chinese forum indicating group may have targeted CVE-2015-8651, most likely a South Korean actor
+Link 1: https://securelist.com/blog/research/66779/the-darkhotel-apt/
+Link 2: http://drops.wooyun.org/tips/11726
+Link 3: https://labs.bitdefender.com/wp-content/uploads/downloads/inexsmar-an-unusual-darkhotel-campaign/
+Link 4: http://www.wired.com/2014/11/darkhotel-malware/
+Link 5: https://securelist.com/operation-daybreak/75100/
+Link 6: https://www.forcepoint.com/sites/default/files/resources/files/report_jaku_analysis_of_botnet_campaign_en_0.pdf
+Link 7: https://research.checkpoint.com/silivaccine-a-look-inside-north-koreas-anti-virus/
+Link 8: https://github.com/aptnotes/data/issues/56
+Link 9: https://blogs.jpcert.or.jp/en/2016/06/asruex-malware-infecting-through-shortcut-files.html
+Link 10: https://blog.trendmicro.com/trendlabs-security-intelligence/asruex-backdoor-variant-infects-word-documents-and-pdfs-through-old-ms-office-and-adobe-vulnerabilities/
+Link 11: https://blog.trendmicro.com/trendlabs-security-intelligence/asruex-backdoor-variant-infects-word-documents-and-pdfs-through-old-ms-office-and-adobe-vulnerabilities/
+Link 12: https://securelist.com/chrome-0-day-exploit-cve-2019-13720-used-in-operation-wizardopium/94866/
+Link 13: https://translate.google.com/translate?hl=&sl=zh-CN&tl=en&u=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FW87E6_v9YCnsmQWDd7NOHw&sandbox=1
+Link 14: https://s.tencent.com/research/report/836.html
+Link 15: https://s.tencent.com/research/report/1000.html
+Link 16: https://blog.malwarebytes.com/threat-analysis/2020/06/higaisa/
+Link 17: https://www.anomali.com/blog/covid-19-themes-are-being-utilized-by-threat-actors-of-varying-sophistication
+Link 18: https://blog.malwarebytes.com/threat-analysis/2020/06/higaisa/
+Link 19: https://blog.prevailion.com/2020/06/the-gh0st-remains-same8.html
+Link 20: https://www.zscaler.com/blogs/research/return-higaisa-apt
+Link 21: https://www.cfr.org/blog/questioning-chinas-politicization-cyber-intelligence-during-pandemic
+Link 22: https://www.trellix.com/en-us/about/newsroom/stories/threat-labs/suspected-darkhotel-apt-activity-update.html
+Link 23: https://insight-jp.nttsecurity.com/post/102hojk/operation-restylink-apt-campaign-targeting-japanese-companies
+col40: https://cyble.com/blog/higaisa-apt-resurfaces-via-phishing-website-targeting-chinese-users/
+col42: https://security.macnica.co.jp/blog/2022/05/iso.html
+
+### Others:82
+Common Name: UNC1151
+Other Name 1: Ghostwriter
+Other Name 2: TA445
+Other Name 7: UAC-0057
+Operation 1: Operation Ghostwriter
+Origin: Belarus
+Link 1: https://www.fireeye.com/content/dam/fireeye-www/blog/pdfs/unc1151-ghostwriter-update-report.pdf
+Link 2: https://www.prevailion.com/diving-deep-into-unc1151s-infrastructure-ghostwriter-and-beyond/
+Link 3: https://www.mandiant.com/resources/unc1151-linked-to-belarus-government
+Link 4: https://cert.gov.ua/article/37626
+Link 5: https://blog.google/threat-analysis-group/update-threat-landscape-ukraine/
+Link 6: https://www.duskrise.com/2022/03/08/ghostwriter-unc1151-adopts-microbackdoor-variants-in-cyber-operations-against-ukraine/
+Link 7: https://go.recordedfuture.com/hubfs/reports/cta-2022-0318.pdf
+Link 8: https://nsfocusglobal.com/novel-browser-in-the-browser-bitb-technique-used-by-threat-actor-unc-1151-for-phishing-attacks/
+Link 9: https://www.gov.pl/web/special-services/russian-cyberattacks
+Link 10: https://www.proofpoint.com/us/blog/threat-insight/asylum-ambuscade-state-actor-uses-compromised-private-ukrainian-military-emails
+Link 11: https://cert.gov.ua/article/4905718
+Link 12: https://cloud.google.com/blog/topics/threat-intelligence/espionage-group-unc1151-likely-conducts-ghostwriter-influence-activity
+Link 13: https://cyble.com/blog/unc1151-strikes-again-unveiling-their-tactics-against-ukraines-ministry-of-defence/
+
+### Others:83
+Common Name: ModifiedElephant
+Targets: Activists, human rights defenders, journalists, academics, and law professionals in India
+Origin: "ModifiedElephant activity aligns sharply with Indian state interests"
+Link 1: https://www.sentinelone.com/labs/modifiedelephant-apt-and-a-decade-of-fabricating-evidence/#report
+Link 2: https://assets.sentinelone.com/sentinellabs-apt/modified-elephant-apt?lb-mode=overlay
+
+### Others:84
+Common Name: STIBNITE
+Toolset / Malware: PoetRAT
+Link 1: https://blog.talosintelligence.com/2020/10/poetrat-update.html
+Link 2: https://www.dragos.com/blog/how-adversaries-use-spear-phishing-to-target-engineering-staff/
+
+### Others:85
+Common Name: Scattered Spider
+Other Name 1: UNC3944
+Other Name 2: Roasted 0ktapus
+Toolset / Malware: Linpeas
+Link 1: https://www.crowdstrike.com/blog/analysis-of-intrusion-campaign-targeting-telecom-and-bpo-companies/
+Link 2: https://www.crowdstrike.com/blog/scattered-spider-attempts-to-avoid-detection-with-bring-your-own-vulnerable-driver-tactic/
+
+### Others:92
+Common Name: SideCopy
+MITRE ATT&CK: G1008 <https://attack.mitre.org/groups/G1008/>
+Origin: Pakistan
+Comment: Partial overlaps with Transparent Tribe / name intended to cause confusion with Indian actor SideWinder
+Link 1: https://www.seqrite.com/documents/en/white-papers/Seqrite-WhitePaper-Operation-SideCopy.pdf
+Link 2: https://s3.amazonaws.com/talos-intelligence-site/production/document_files/files/000/095/591/original/062521_SideCopy_%281%29.pdf?1625657388
+Link 3: https://about.fb.com/news/2021/11/taking-action-against-hackers-in-pakistan-and-syria/
+Link 4: https://www.malwarebytes.com/blog/threat-intelligence/2021/12/sidecopy-apt-connecting-lures-to-victims-payloads-to-infrastructure
+Link 5: https://threatmon.io/apt-sidecopy-targeting-indian-government-entities/
+
+### Others:93
+Common Name: Cyber Partisans
+Other Name 1: кіберпартызаны
+Other Name 2: киберпартизаны
+Other Name 3: Cyber-Partisans
+Other Name 4: cpartisans
+Other Name 5: Кібер-Партызаны
+Targets: Cyber Partisans is a decentralized anonymous activist/hacktivist collective that emerged in Belarus in September 2020. The group is known for its cyber attacks against the authoritarian Belarusian government and is part of the broader Belarusian opposition movement. Comprising around 15 IT workers living abroad, the group is not formed by professional hackers, with only 3 or 4 members performing hacks while others analyze the obtained data.
+
+The group's primary objective is to stop violence and repression by the Belarusian government and restore democratic principles and rule of law. They have carried out various cyber attacks, including hacking sensitive databases, obtaining personal information about top government officials, and disrupting Belarusian involvement in the Russian invasion of Ukraine by targeting railroad supply lines.
+
+Belarusian authorities have declared Cyber Partisans an extremist group and a terrorist organization. The group has garnered praise from the Belarusian opposition and experts, who acknowledge its importance in potentially holding the Lukashenko regime accountable in the future.
+Origin: Belarus
+Link 1: https://cyberscoop.com/belarus-cyber-upstart-or-russian-staging-ground/
+Link 5: https://euroradio.fm/en/belarusian-cyber-partisans-hack-important-state-database
+Link 6: https://securelist.com/reassessing-cyberwarfare-lessons-learned-in-2022/108328/
+
+### Others:94
+Common Name: theMx0nday
+Other Name 1: mx0nday
+Other Name 2: Monday Group
+Targets: Hacktivist group "theMx0nday" has been conducting DDoS attacks against Ukrainian entities and defacing Ukrainian education websites in support of Russia. The group is based in Brazil and operates through a Swedish ISP, Njalla. Their motivation for supporting Russia's invasion of Ukraine is currently unknown.
+Origin: Brazil
+
+### Others:95
+Common Name: KNOTWEED
+Other Name 1: Denim Tsunami
+Other Name 2: DSIRF
+Toolset / Malware: Chisel,mimikatz,SharpHound3,Curl,Ping Castle,SharpOxidResolver,Grouper2,Rubeus,PharpPrinter,Internal Monologue,SCShell,SpoolSample,Inveigh,Seatbelt,StandIn,Lockless,SharpExec,Subzero,Jumplump
+Targets: KNOTWEED is an advanced persistent threat (APT) group that has been active since at least 2017. The group is believed to be based in Austria and is thought to be associated with the Austrian government or a private security firm. KNOTWEED has been observed targeting a wide range of organizations, including governments, businesses, and research institutions. The group has been known to use a variety of methods to gain access to victim systems, including spear phishing, watering hole attacks, and zero-day exploits. Once KNOTWEED has gained access to a system, the group can then steal data, install malware, or disrupt operations.
+
+In July 2022, Microsoft published a report that detailed KNOTWEED's operations. The report found that the group had used a variety of zero-day exploits to target victims. Microsoft also found that KNOTWEED had been using a custom backdoor called "PIPEDREAM" to maintain access to victim systems.
+
+KNOTWEED is a serious threat to organizations around the world. The group's use of zero-day exploits and custom malware makes it difficult to defend against. Organizations should be aware of the threat posed by KNOTWEED and take steps to protect their systems.
+Origin: Austria
+Link 1: https://www.microsoft.com/en-us/security/blog/2022/07/27/untangling-knotweed-european-private-sector-offensive-actor-using-0-day-exploits/
+
+### Others:96
+Common Name: Stealth Mango and Tangelo
+Other Name 1: Stealth Mango
+Other Name 2: Stealth Mango & Tangelo
+Toolset / Malware: Stealth Mango
+Origin: Pakistan
+Link 1: https://www.lookout.com/documents/reports/lookout-stealth-mango-srr-us.pdf

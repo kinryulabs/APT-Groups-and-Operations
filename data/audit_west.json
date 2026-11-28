@@ -1,0 +1,164 @@
+[
+ {
+  "common_name": "TrueL IT",
+  "field": "country",
+  "old_text": "",
+  "new_text": "Spain",
+  "reason": "Meta's February 2024 report lists TrueL IT as a Spanish firm, a subsidiary and exploit developer of Barcelona-based Variston, not an Italian one.",
+  "certainty": "certain",
+  "source_url": "https://cyberscoop.com/meta-details-actions-against-eight-spyware-firms/"
+ },
+ {
+  "common_name": "TrueL IT",
+  "field": "summary",
+  "old_text": "Italian surveillance-for-hire firm",
+  "new_text": "Spanish surveillance-for-hire firm (a Variston subsidiary)",
+  "reason": "Meta and CyberScoop describe TrueL IT as a Spanish subsidiary of Variston; the row calls it Italian.",
+  "certainty": "certain",
+  "source_url": "https://cyberscoop.com/meta-details-actions-against-eight-spyware-firms/"
+ },
+ {
+  "common_name": "Intellexa (Predator)",
+  "field": "microsoft",
+  "old_text": "",
+  "new_text": "",
+  "reason": "Microsoft's naming table lists Night Tsunami as an Israel-origin actor (DEV-0336) and does not map it to Intellexa/Cytrox. The workbook also puts Night Tsunami on the NSO Group row, so the same Microsoft name sits on two different vendors.",
+  "certainty": "likely",
+  "source_url": "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming"
+ },
+ {
+  "common_name": "Intellexa (Predator)",
+  "field": "recent",
+  "old_text": " Late 2025: US Treasury reportedly lifted sanctions on three Intellexa-linked individuals.",
+  "new_text": "",
+  "reason": "None of the row's links supports this. The Record's December 2025 article describes sanctions being added in 2023-2024 and nothing being removed. Owner should check this before keeping it.",
+  "certainty": "unsure",
+  "source_url": "https://therecord.media/intellexa-predator-spyware-continues-despite-sanctions"
+ },
+ {
+  "common_name": "Operation Triangulation",
+  "field": "summary",
+  "old_text": "; Kaspersky states it does not attribute, so the entry is recorded as Unattributed rather than under the United States as the original sheet implied.",
+  "new_text": "; Kaspersky states it does not attribute.",
+  "reason": "Internal contradiction: the summary says the entry is recorded as Unattributed and then says it is filed under the United States. The country field is United States.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "Operation Triangulation",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "Under the sheet's symmetric rule, a formal attribution by any government is Confirmed. Russia's FSB (2023) and China's CNCERT (2025) both formally attributed this campaign to the NSA. The disputes (Kaspersky does not attribute, Apple denies) are already noted in the sponsor field.",
+  "certainty": "likely",
+  "source_url": "https://securityaffairs.com/146954/intelligence/fsb-blames-us-intel-operation-triangulation.html?amp=1"
+ },
+ {
+  "common_name": "Equation Group",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "Under the symmetric rule this should be Confirmed. China's MSS (2025-10) and Harbin police, who issued a bounty for three named alleged TAO members (2025-04), formally attributed operations to NSA TAO, which this row maps to Equation/APT-C-40.",
+  "certainty": "likely",
+  "source_url": "https://theregister.com/2025/04/15/china_nsa_winter_games"
+ },
+ {
+  "common_name": "Equation Group",
+  "field": "other_names",
+  "old_text": "Housefly, ",
+  "new_text": "",
+  "reason": "Housefly is Symantec's name for Equation, so it belongs in the symantec column (moved there by the next correction).",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Equation Group",
+  "field": "symantec",
+  "old_text": "",
+  "new_text": "Housefly",
+  "reason": "Housefly is Symantec's designation for this actor. The row has it in other_names and leaves the symantec column empty.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "GOSSIPGIRL",
+  "field": "other_names",
+  "old_text": ", Flowershop",
+  "new_text": "",
+  "reason": "Flowershop is a distinct cluster inside the GOSSIPGIRL umbrella, not an alias of it, and the workbook has its own Flowershop row (Israel). Listing it as an alias creates a duplicate alias mapping.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "FinFisher",
+  "field": "other_names",
+  "old_text": "Vilicius Holding GmbH (parent, Elaman GmbH",
+  "new_text": "Vilicius Holding GmbH (parent), Elaman GmbH",
+  "reason": "Garbled text: an unclosed parenthesis merges two entities into one alias.",
+  "certainty": "certain",
+  "source_url": ""
+ },
+ {
+  "common_name": "RCS Lab",
+  "field": "last_seen",
+  "old_text": "",
+  "new_text": "2024",
+  "reason": "Meta's February 2024 adversarial threat report named and disrupted RCS Labs (a Cy4Gate subsidiary) alongside seven other firms. Other rows in this batch that rely on the same report use last_seen 2024.",
+  "certainty": "likely",
+  "source_url": "https://cyberscoop.com/meta-details-actions-against-eight-spyware-firms/"
+ },
+ {
+  "common_name": "RCS Lab",
+  "field": "status",
+  "old_text": "",
+  "new_text": "Active",
+  "reason": "Public reporting in 2024 (Meta's February 2024 disruption of RCS Labs and Cy4Gate) makes this Active under the spec, not Dormant.",
+  "certainty": "likely",
+  "source_url": "https://cyberscoop.com/meta-details-actions-against-eight-spyware-firms/"
+ },
+ {
+  "common_name": "Slingshot",
+  "field": "tools",
+  "old_text": ", SsCB, ffproxy, NeedleWatch, Sfc2, Minisling, Spork downloader",
+  "new_text": "",
+  "reason": "Kaspersky's Slingshot post names Cahnadr/NDriver, GollumApp, KPWS and ipv4.dll, but none of SsCB, ffproxy, NeedleWatch, Sfc2, Minisling or Spork. They may come from the full PDF; that could not be checked.",
+  "certainty": "unsure",
+  "source_url": "https://securelist.com/apt-slingshot/84312/"
+ },
+ {
+  "common_name": "Slingshot",
+  "field": "target_regions",
+  "old_text": ", Mauritius",
+  "new_text": "",
+  "reason": " Kaspersky's post lists 11 victim countries (Kenya, Yemen, Afghanistan, Libya, Congo, Jordan, Turkey, Iraq, Sudan, Somalia, Tanzania). Mauritius and the UAE are not among them.",
+  "certainty": "unsure",
+  "source_url": "https://securelist.com/apt-slingshot/84312/"
+ },
+ {
+  "common_name": "Slingshot",
+  "field": "target_regions",
+  "old_text": ", United Arab Emirates",
+  "new_text": "",
+  "reason": "Kaspersky's post does not list the UAE among Slingshot victim countries.",
+  "certainty": "unsure",
+  "source_url": "https://securelist.com/apt-slingshot/84312/"
+ },
+ {
+  "common_name": "Animal Farm",
+  "field": "eset",
+  "old_text": "",
+  "new_text": "",
+  "reason": "ESET published on Casper ('After Babar and Bunny, another espionage cartoon') but did not use 'Animal Farm', which is Kaspersky's name. The ESET column appears to have copied the Kaspersky name.",
+  "certainty": "likely",
+  "source_url": ""
+ },
+ {
+  "common_name": "Regin",
+  "field": "confidence",
+  "old_text": "",
+  "new_text": "Confirmed",
+  "reason": "In 2018 the Belgian federal prosecutor's investigation of the Belgacom intrusion concluded the UK (GCHQ) was responsible. That is a formal government finding, which makes this Confirmed under the symmetric rule. Not re-fetched this session.",
+  "certainty": "unsure",
+  "source_url": ""
+ }
+]

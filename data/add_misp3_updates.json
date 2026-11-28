@@ -1,0 +1,105 @@
+[
+ {
+  "common_name": "Aquatic Panda",
+  "add_aliases": "Operation FishMedley (ESET campaign name)",
+  "links": [
+   "https://www.welivesecurity.com/en/eset-research/operation-fishmedley/"
+  ]
+ },
+ {
+  "common_name": "Storm-0539",
+  "add_aliases": "Jingle Thief (Unit 42 campaign), CL-CRI-1032 (Unit 42; moderate-confidence overlap)",
+  "recent_add": "2025-10: Unit 42 documented the 'Jingle Thief' cloud-based gift card fraud campaign (CL-CRI-1032), assessed with moderate confidence to overlap with Atlas Lion / Storm-0539.",
+  "links": [
+   "https://unit42.paloaltonetworks.com/cloud-based-gift-card-fraud-campaign/"
+  ]
+ },
+ {
+  "common_name": "APT41",
+  "add_aliases": "Operation ShadowHammer (2019 ASUS Live Update supply-chain campaign)",
+  "links": [
+   "https://securelist.com/operation-shadowhammer/89992/"
+  ]
+ },
+ {
+  "common_name": "Lazarus Group",
+  "add_aliases": "Operation Sharpshooter (McAfee campaign, 2018)",
+  "links": [
+   "https://www.bleepingcomputer.com/news/security/op-sharpshooter-connected-to-north-koreas-lazarus-group/"
+  ]
+ },
+ {
+  "common_name": "GALLIUM",
+  "add_aliases": "Operation Soft Cell"
+ },
+ {
+  "common_name": "Chimera",
+  "add_aliases": "Red Charon (PwC)"
+ },
+ {
+  "common_name": "Scattered Spider",
+  "add_aliases": "SHADOW-AETHER-015 (Trend Micro)",
+  "set": {
+   "trendmicro": "SHADOW-AETHER-015"
+  },
+  "links": [
+   "https://www.trendmicro.com/en_us/research/26/a/shadow-aether-015-earth-preta-mitre.html"
+  ]
+ },
+ {
+  "common_name": "APT1",
+  "add_aliases": "Siesta (2014 campaign; FireEye: APT1 or a group using its tools)",
+  "links": [
+   "https://www.fireeye.com/blog/threat-research/2014/03/a-detailed-examination-of-the-siesta-campaign.html"
+  ]
+ },
+ {
+  "common_name": "Mustang Panda",
+  "add_aliases": "SmugX (Check Point campaign, 2023)",
+  "links": [
+   "https://research.checkpoint.com/2023/chinese-threat-actors-targeting-europe-in-smugx-campaign/"
+  ]
+ },
+ {
+  "common_name": "Operation ForumTroll",
+  "add_aliases": "Team46 (Positive Technologies), TaxOff (Positive Technologies)",
+  "recent_add": "2025: Positive Technologies assessed that TaxOff and Team46 are the same group and tied it to the Chrome zero-day CVE-2025-2783 used in Operation ForumTroll, plus the Trinper backdoor and a Yandex Browser flaw (CVE-2024-6473).",
+  "links": [
+   "https://global.ptsecurity.com/analytics/pt-esc-threat-intelligence/team46-and-taxoff-two-sides-of-the-same-coin",
+   "https://global.ptsecurity.com/en/research/pt-esc-threat-intelligence/taxoff-um-you-ve-got-a-backdoor/"
+  ]
+ },
+ {
+  "common_name": "Shamoon (Cutting Sword of Justice)",
+  "add_aliases": "TERBIUM (Microsoft legacy name for the 2016 Shamoon 2 actors)",
+  "links": [
+   "https://blogs.technet.microsoft.com/mmpc/2016/12/09/windows-10-protection-detection-and-response-against-recent-attacks/"
+  ]
+ },
+ {
+  "common_name": "Lotus Blossom",
+  "add_aliases": "Thrip, ATK78"
+ },
+ {
+  "common_name": "APT29",
+  "add_aliases": "UAC-0215 (CERT-UA, Oct 2024 rogue RDP file campaign)",
+  "links": [
+   "https://cert.gov.ua/article/6281076"
+  ]
+ },
+ {
+  "common_name": "UNC3569",
+  "add_aliases": "UNC5266 (Mandiant; partial overlap, moderate confidence)",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/ivanti-post-exploitation-lateral-movement"
+  ]
+ },
+ {
+  "common_name": "Storm-0940",
+  "add_aliases": "UNC7228 (GTIG; overlapping activity, not stated to be identical)",
+  "recent_add": "2026-10-31: Google GTIG reported UNC7228, a campaign using the agentic offensive framework ARTEX (also tracked by Wiz Research, active since at least August 2026) against enterprise software, industrial automation, semiconductor and telecom entities in the US and Europe, and said it overlaps with activity Microsoft tracks as Storm-0940.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/"
+  ]
+ }
+]

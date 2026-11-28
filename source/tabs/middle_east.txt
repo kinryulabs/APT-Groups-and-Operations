@@ -1,0 +1,241 @@
+
+### Middle East:1
+col1: Middle East
+HEADER (sheet row 2): Common Name | Other Name 1 | Other Name 2 | Other Name 3 | Other Name 4 | Operation 1 | Operation 2 | Operation 3 | Origin | Toolset / Malware | Targets | Modus Operandi | Comment | Link 1 | Link 2 | Link 3 | Link 4 | Link 5 | Link 6 | Link 7 | Link 8 | Link 9 | Link 10 | Link 11 | Link 12 | Link 13 | Link 14 | Link 15 | Link 16 | Link 17 | Link 18
+
+### Middle East:3
+Common Name: Molerats
+Other Name 1: Gaza cyber gang
+Other Name 2: Gaza Hacker Team
+Other Name 3: ALUMINUM SARATOGA
+Other Name 4: G0021 <https://attack.mitre.org/groups/G0021/>
+Operation 1: Molerats
+Operation 2: DustySky
+Operation 3: TopHat
+Origin: Gaza
+Toolset / Malware: Poison Ivy, DustySky, NeD Worm, Scote, Don’t Kill My Cat (DKMC), RTFs Exploiting CVE-2017-0199
+Targets: Israel, Palestine, Egypt, Saudi Arabia, United Arab Emirates, Turkey, USA. (Targeted sectors include governmental and diplomatic institutions, including embassies; companies from the aerospace and defence Industries; financial institutions; journalists; software developers.
+)
+Modus Operandi: targeted emails with malware. fake website with malicipretending to be a legitimate iOS management software, and linking to it in an online freelancing marketplace.
+Link 1: https://www.fireeye.com/blog/threat-research/2013/08/operation-molerats-middle-east-cyber-attacks-using-poison-ivy.html
+Link 2: http://www.clearskysec.com/dustysky/
+Link 3: https://securelist.com/blog/research/72283/gaza-cybergang-wheres-your-ir-team
+Link 4: http://pwc.blogs.com/cyber_security_updates/2015/04/attacks-against-israeli-palestinian-interests.html
+Link 5: https://github.com/kbandla/APTnotes/raw/master/2012/Cyberattack_against_Israeli_and_Palestinian_targets.pdf
+Link 6: http://pwc.blogs.com/cyber_security_updates/2016/11/molerats-theres-more-to-the-naked-eye.html
+Link 7: http://www.clearskysec.com/molerats-iec/
+Link 8: https://securelist.com/gaza-cybergang-updated-2017-activity
+Link 9: https://researchcenter.paloaltonetworks.com/2018/01/unit42-the-tophat-campaign-attacks-within-the-middle-east-region-using-popular-third-party-services/
+Link 10: https://cybersecurity.att.com/blogs/labs-research/alien-labs-2019-analysis-of-threat-groups-molerats-and-apt-c-37
+Link 11: https://www.cybereason.com/blog/new-cyber-espionage-campaigns-targeting-palestinians-part-one
+Link 12: https://www.cybereason.com/blog/new-cyber-espionage-campaigns-targeting-palestinians-part-2-the-discovery-of-the-new-mysterious-pierogi-backdoor
+Link 13: https://unit42.paloaltonetworks.com/molerats-delivers-spark-backdoor/
+Link 14: https://www.proofpoint.com/us/blog/threat-insight/new-ta402-molerats-malware-targets-governments-middle-east
+Link 15: https://www.proofpoint.com/us/blog/threat-insight/ugg-boots-4-sale-tale-palestinian-aligned-espionage
+Link 16: https://www.zscaler.com/blogs/security-research/new-espionage-attack-molerats-apt-targeting-users-middle-east
+
+### Middle East:4
+Common Name: AridViper
+Other Name 1: Desert Falcon
+Other Name 2: APT-C-23
+Other Name 3: Two-tailed Scorpion
+Other Name 4: APT_C_23
+Operation 1: Bearded Barbie
+Origin: Gaza
+Targets: Egypt, Palestine, Israel, Jordan, UAE,
+Israeli-based organizations in the government, transport/infrastructure, military, and academia. One organization based in Kuwait is also as one of Arid Viper’s victims.
+Modus Operandi: spear phishing
+Comment: Related: Operation Advtravel
+Link 1: http://www.trendmicro.com/cloud-content/us/pdfs/security-intelligence/white-papers/wp-operation-arid-viper.pdf
+Link 2: http://securityaffairs.co/wordpress/33785/cyber-crime/arid-viper-israel-sex-video.html
+Link 3: https://securelist.com/blog/research/68817/the-desert-falcons-targeted-attacks/
+Link 4: https://ti.360.com/upload/report/file/APTSWXLVJ8fnjoxck.pdf
+Link 5: https://blog.lookout.com/blog/2017/02/16/viperrat-mobile-apt/
+Link 6: https://securelist.com/blog/incidents/77562/breaking-the-weakest-link-of-the-strongest-chain/
+Link 7: https://www.proofpoint.com/us/threat-insight/post/Operation-Arid-Viper-Slithers-Back-Into-View
+Link 8: https://www.ci-project.org/blog/2017/3/4/arid-viper
+Link 9: http://blog.talosintelligence.com/2017/06/palestine-delphi.html
+Link 10: https://www.threatconnect.com/blog/kasperagent-malware-campaign/
+Link 11: https://blog.trendmicro.com/trendlabs-security-intelligence/new-gnatspy-mobile-malware-family-discovered/
+Link 12: https://research.checkpoint.com/2020/hamas-android-malware-on-idf-soldiers-this-is-how-it-happened/
+Link 13: https://unit42.paloaltonetworks.com/pymicropsia/
+Link 14: https://blog.cyble.com/2021/09/15/apt-c-23-using-new-variant-of-android-spyware-to-target-users-in-the-middle-east/
+
+### Middle East:5
+Common Name: Volatile Cedar
+Other Name 1: Lebanese Cedar
+Origin: Lebanon
+Toolset / Malware: Explosive, Caterpillar 2
+Targets: USA, Canada, UK, Turkey, Lebanon and Israel. Nation-state/political-group interests
+Modus Operandi: The modus operandi for this attacker group initially targets publicly facing web servers, with both automatic and manual vulnerability discovery. Once in control of a server, the attackers further penetrate the targeted internal network via various means, including manual online hacking as well as an automated USB infection mechanism.
+Comment: The main threat is sensitive data theft and cyber espionage
+Link 1: http://www.checkpoint.com/downloads/volatile-cedar-technical-report.pdf
+Link 2: http://blog.checkpoint.com/2015/03/31/volatilecedar/
+Link 3: https://securelist.com/sinkholing-volatile-cedar-dga-infrastructure/69421/
+Link 4: https://www.clearskysec.com/cedar/
+Link 5: https://securelist.com/defttorero-tactics-techniques-and-procedures/107610/
+
+### Middle East:6
+Common Name: Syrian Electronic Army (SEA)
+Other Name 1: Deadeye Jackal
+Origin: Syria
+Toolset / Malware: SeANux: Sea Shell (Basic Web Shell), Executer Webshell
+Targets: Commercial, Financial, Media, Social Networking
+Link 1: http://www.crowdstrike.com/blog/dns-lifeblood-your-domain/
+Link 2: https://www.rsaconference.com/writable/presentations/file_upload/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries_final.pdf
+Link 3: http://blogs.360.cn/post/Syrian_Electronic_Army.html
+
+### Middle East:7
+Common Name: Cyber Caliphate Army (CCA)
+Other Name 1: United Cyber Caliphate (UCC)
+Other Name 2: Islamic State Hacking Division
+Origin: Syria/Irak (Islamic State)
+Comment: Pro-ISIS
+Link 1: https://ent.siteintelgroup.com/index.php?option=com_customproperties&view=search&task=tag&bind_to_category=content:37&tagId=697
+Link 2: https://en.wikipedia.org/wiki/Islamic_State_Hacking_Division
+
+### Middle East:8
+Common Name: Ghost Jackal
+Other Name 1: AnonGhost
+Targets: Commercial, Energy, Financial
+Link 1: https://www.rsaconference.com/writable/presentations/file_upload/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries_final.pdf
+
+### Middle East:9
+Common Name: Corsair Jackal
+Other Name 1: Tunisian Cyber Army
+Targets: Commercial, Technology, Financial, Energy
+Link 1: https://www.rsaconference.com/writable/presentations/file_upload/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries_final.pdf
+
+### Middle East:10
+Common Name: Extreme Jackal
+Other Name 1: Gaza Hackers Team
+Origin: Gaza
+Targets: Military, Government
+Link 1: https://www.rsaconference.com/writable/presentations/file_upload/anf-t07b-the-art-of-attribution-identifying-and-pursuing-your-cyber-adversaries_final.pdf
+
+### Middle East:11
+Common Name: Electric Powder
+Operation 1: Electric Powder
+Toolset / Malware: Downloader, keyloger
+Targets: Israel Electric Company
+Modus Operandi: spreading malware via fake Facebook profiles and pages, breached websites, self-hosted and cloud based websites
+Link 1: http://www.clearskysec.com/iec/
+Link 2: https://www.riskiq.com/blog/analyst/powering-threat-investigations/
+
+### Middle East:12
+Common Name: APT-C-23
+Operation 1: Operation Bearded Barbie
+Origin: Gaza
+Toolset / Malware: KASPERAGENT and MICROPSIA, Desert Scorpion
+Link 1: http://researchcenter.paloaltonetworks.com/2017/04/unit42-targeted-attacks-middle-east-using-kasperagent-micropsia/
+Link 2: https://blog.lookout.com/frozencell-mobile-threat
+Link 3: https://ti.360.net/blog/uploads/2017/09/22/f41a337e10e992f17986af386a62c7ad.pdf
+Link 4: https://blog.lookout.com/desert-scorpion-google-play
+Link 5: https://www.cyberscoop.com/hamas-spyware-desert-scorpion-apt-c-23-google-play-lookout/
+Link 6: https://www.cadosecurity.com/post/threat-group-uses-voice-changing-software-in-espionage-attempt
+Link 7: https://www.cybereason.com/blog/operation-bearded-barbie-apt-c-23-campaign-targeting-israeli-officials
+
+### Middle East:13
+Common Name: APT-C-27
+Other Name 1: Golden Rat
+Other Name 2: Goldmouse
+Link 1: https://www.anquanke.com/post/id/94072
+Link 2: https://securityaffairs.co/wordpress/74670/malware/apt-c-27-syria-espionage.html
+Link 3: https://blog.360totalsecurity.com/en/the-sample-analysis-of-apt-c-27s-recent-attack/
+Link 4: https://ti.360.net/blog/articles/apt-c-27-(goldmouse):-suspected-target-attack-against-the-middle-east-with-winrar-exploit-en/
+
+### Middle East:14
+Common Name: Dark Caracal
+Origin: Lebanon
+Toolset / Malware: Pallas 
+Bandook 
+CrossRAT 
+Infected Documents
+Link 1: https://info.lookout.com/rs/051-ESQ-475/images/Lookout_Dark-Caracal_srr_20180118_us_v.1.0.pdf
+
+### Middle East:15
+Common Name: Tempting Cedar
+Origin: Lebanon
+Targets: people in Eastern European and Middle Eastern countries
+Link 1: https://blog.avast.com/avast-tracks-down-tempting-cedar-spyware
+
+### Middle East:16
+Common Name: ?
+Operation 1: Big Bang
+Toolset / Malware: MICROPSIA
+Targets: Palestinian authorities
+Link 1: https://blog.talosintelligence.com/2017/06/palestine-delphi.html
+Link 2: https://research.checkpoint.com/apt-attack-middle-east-big-bang/
+
+### Middle East:17
+Common Name: Sandcat
+Toolset / Malware: CHAINSHOT, FinFisher/FinSpy, CVE-2018-8589
+Link 1: https://securelist.com/zero-day-in-windows-kernel-transaction-manager-cve-2018-8611/89253/
+
+### Middle East:18
+Common Name: Group WITRE
+Other Name 1: WIRTE
+Targets: people from the Palestinian authority and UAE
+Modus Operandi: 1. Rar file with a geo-political name in Arabic, usually conerns the Palestinian Authority and Gaza 
+2. VBS/SCR with the same name.
+3. Decoy Doc contains copied content that was published by media outlet (modified content)
+4. Backdoor
+Link 1: https://blog.talosintelligence.com/2018/02/targeted-attacks-in-middle-east.html
+Link 2: https://www.securityartwork.es/2019/01/18/grupo-wirte-atacando-a-oriente-medio/
+Link 3: https://twitter.com/ClearskySec/status/1085160222233112577
+Link 4: https://twitter.com/ItsReallyNick/status/1033413803470467072
+Link 5: https://twitter.com/jeFF0Falltrades/status/1085247772582912003
+Link 6: https://www.securityartwork.es/2019/01/25/wirte-group-attacking-the-middle-east/
+Link 7: https://lab52.io/blog/wirte-group-attacking-the-middle-east/
+Link 8: https://securelist.com/wirtes-campaign-in-the-middle-east-living-off-the-land-since-at-least-2019/105044/
+
+### Middle East:19
+Common Name: ZooPark
+Other Name 1: APT-C-38
+Other Name 2: Saber Lion
+Targets: Egypt, Jordan, Morocco, Lebanon, Iran, Iraqi Kurdistan
+Modus Operandi: Android malware, Windows malware
+Link 1: https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/05/24122414/ZooPark_for_public_final_edited.pdf
+Link 2: http://blogs.360.cn/post/analysis-of-APT-C-38.html
+
+### Middle East:20
+Common Name: APT-C-37
+Other Name 1: Pat Bear
+Other Name 2: Racquet Bear
+Targets: DroidJack, SpyNote, SSLove, NJRAT, H-Worm
+Link 1: http://blogs.360.cn/post/analysis-of-apt-c-37.html
+Link 2: https://github.com/StrangerealIntel/CyberThreatIntel/blob/master/Unknown/APT-C-37/26-08-19/APT-C-37%20analysis.md
+Link 3: https://cybersecurity.att.com/blogs/labs-research/alien-labs-2019-analysis-of-threat-groups-molerats-and-apt-c-37
+
+### Middle East:22
+Common Name: POLONIUM
+Origin: Lebanon-based Iranian Ministry of Intelligence and Security (MOIS) proxy
+Targets: Israeli critical manufacturing, information technology, transportation systems, defense industrial base, government agencies and services, food and agriculture, financial services, healthcare and public health
+Link 1: https://www.microsoft.com/security/blog/2022/06/02/exposing-polonium-activity-and-infrastructure-targeting-israeli-organizations/
+Link 2: https://www.welivesecurity.com/2022/10/11/polonium-targets-israel-creepy-malware/
+
+### Middle East:23
+Common Name: BackdoorDiplomacy
+Other Name 1: Quarian
+
+### Middle East:24
+Common Name: Gallmaker
+Link 1: https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/gallmaker-attack-group
+
+### Middle East:25
+Common Name: TurkHackTeam
+Other Name 1: Turk Hack Team
+Origin: Turkey
+Link 1: https://malpedia.caad.fkie.fraunhofer.de/actor/turkhackteam
+
+### Middle East:26
+Common Name: Aslan Neferler Tim
+Other Name 1: Lion Soldiers Team
+Other Name 2: Phantom Turk
+Origin: Turkey
+
+### Middle East:27
+Common Name: Ayyıldız Tim
+Other Name 1: Crescent and Star
+Other Name 2: THUNDERBOLT JACKAL
+Origin: Turkey

@@ -1,0 +1,48 @@
+
+### Israel:1
+col1: Israel
+HEADER (sheet row 2): Common Name | Other Name 1 | Other Name 2 | Other Name 3 | NSA | Operation 1 | Operation 2 | Toolset / Malware | Targets | Modus Operandi | Comment | Link 1 | Link 2 | Link 3 | Link 4 | Link 5
+
+### Israel:3
+Common Name: Unit 8200
+Operation 1: Olympic Games / Stuxnet
+Toolset / Malware: Stuxnet
+Targets: Directed at Iranian nuclear facilities
+Modus Operandi: Stuxnet is typically introduced to the target environment via an infected USB flash drive.
+Link 1: http://www.langner.com/en/wp-content/uploads/2013/11/To-kill-a-centrifuge.pdf
+Link 2: https://archive.org/details/Stuxnet
+
+### Israel:4
+Common Name: Unit 8200
+Other Name 1: Duqu Group
+NSA: SIG35
+Operation 1: Duqu 2.0
+Toolset / Malware: Duqu
+Targets: A threat actor, using a tool dubbed Duqu 2.0, targeted individuals and companies linked to the P5+1 (the five permanent member states of the UN Security Council, plus Germany), which was conducting negotiations on Iran's nuclear program.
+Link 1: https://securelist.com/blog/research/70504/the-mystery-of-duqu-2-0-a-sophisticated-cyberespionage-actor-returns/
+Link 2: https://securelist.com/files/2015/06/The_Mystery_of_Duqu_2_0_a_sophisticated_cyberespionage_actor_returns.pdf
+Link 3: http://www.wsj.com/articles/spy-virus-linked-to-israel-targeted-hotels-used-for-iran-nuclear-talks-1433937601
+Link 4: https://blog.crysys.hu/2018/03/territorial-dispute-nsas-perspective-on-apt-landscape/
+
+### Israel:5
+Common Name: SunFlower
+Other Name 1: MoonFlower
+Other Name 2: Cheshire Cat
+Other Name 3: Flowershop
+NSA: SIG17 / SIG18
+Comment: Might be related to Duqu, Stuxnet
+and might attributed to Israel.
+Link 1: https://blog.crysys.hu/2018/03/territorial-dispute-nsas-perspective-on-apt-landscape/
+Link 2: https://malware-research.org/prepare-father-of-stuxnet-news-are-coming/
+Link 3: https://github.com/Yara-Rules/rules/blob/master/malware/APT_CheshireCat.yar
+Link 4: https://blog.crysys.hu/2018/03/territorial-dispute-nsas-perspective-on-apt-landscape/
+
+### Israel:6
+Common Name: Team Jorge
+Link 1: https://forbiddenstories.org/story-killers/team-jorge-disinformation/
+
+### Israel:7
+Common Name: WeRedEvils
+Other Name 1: RedEvils
+Link 1: https://malpedia.caad.fkie.fraunhofer.de/actor/weredevils
+Link 2: https://www.jpost.com/israel-news/article-770599

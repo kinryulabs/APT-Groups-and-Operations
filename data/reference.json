@@ -1,0 +1,1469 @@
+{
+ "sources": [
+  {
+   "name": "APTnotes - GitHub repo (kbandla)",
+   "url": "https://github.com/kbandla/APTnotes",
+   "what": "Original APTnotes repository of public APT reports; superseded by aptnotes/data",
+   "status": "live"
+  },
+  {
+   "name": "APTnotes data (current repo)",
+   "url": "https://github.com/aptnotes/data",
+   "what": "Maintained index (CSV/JSON) of public APT reports by year",
+   "status": "live"
+  },
+  {
+   "name": "APTnotes - website",
+   "url": "https://aptnotes.malwareconfig.com/",
+   "what": "Searchable web archive of APTnotes reports",
+   "status": "live"
+  },
+  {
+   "name": "Targeted Cyberattacks Logbook (Kaspersky)",
+   "url": "https://apt.securelist.com/",
+   "what": "Kaspersky timeline of APT campaigns it has documented",
+   "status": "live"
+  },
+  {
+   "name": "Cyber Campaigns",
+   "url": "http://www.cybercampaigns.net/",
+   "what": "Old campaign tracker; still resolves but not updated for years",
+   "status": "live"
+  },
+  {
+   "name": "(Slides) Cyphort - Cyber Espionage Nation-State APT Attacks on the Rise",
+   "url": "https://www.slideshare.net/Cyphort/cyber-espionage-nation-stateaptattacksontherise",
+   "what": "Historic slide deck from the original sheet; SlideShare now sits behind a bot challenge, content not verified",
+   "status": "live"
+  },
+  {
+   "name": "(Slides) CrowdCasts Monthly: You Have an Adversary Problem",
+   "url": "https://www.slideshare.net/CrowdStrike/crowd-casts-monthly-you-have-an-adversary-problem",
+   "what": "Historic CrowdStrike slide deck from the original sheet; SlideShare bot challenge, content not verified",
+   "status": "live"
+  },
+  {
+   "name": "CrowdStrike Blog",
+   "url": "https://www.crowdstrike.com/en-us/blog/",
+   "what": "CrowdStrike research blog (http://www.crowdstrike.com/blog/ redirects here)",
+   "status": "moved"
+  },
+  {
+   "name": "Securelist (Kaspersky)",
+   "url": "https://securelist.com/",
+   "what": "Kaspersky GReAT research blog and quarterly APT trend reports",
+   "status": "live"
+  },
+  {
+   "name": "CFR Cyber Operations Tracker",
+   "url": "https://www.cfr.org/cyber-operations/",
+   "what": "Council on Foreign Relations database of state-sponsored cyber operations since 2005 (old /interactive/cyber-operations URL redirects here)",
+   "status": "moved"
+  },
+  {
+   "name": "Symantec ISTR Healthcare 2017 (PDF)",
+   "url": "https://www.symantec.com/content/dam/symantec/docs/reports/istr-healthcare-2017-en.pdf",
+   "what": "Original sheet link; redirects to docs.broadcom.com and returns 404",
+   "status": "dead"
+  },
+  {
+   "name": "FireEye Threat Actors (APT groups)",
+   "url": "https://cloud.google.com/security/resources/insights/apt-groups",
+   "what": "Mandiant/Google APT group list; the fireeye.com/current-threats/apt-groups.html link now lands on a generic Mandiant page, this is the current location",
+   "status": "moved"
+  },
+  {
+   "name": "MITRE ATT&CK Groups",
+   "url": "https://attack.mitre.org/groups/",
+   "what": "ATT&CK group catalogue with G-IDs, aliases and technique mappings (old /wiki/Groups URL is a 404)",
+   "status": "moved"
+  },
+  {
+   "name": "MITRE ATT&CK Software",
+   "url": "https://attack.mitre.org/software/",
+   "what": "ATT&CK malware and tool catalogue with S-IDs and aliases",
+   "status": "live"
+  },
+  {
+   "name": "APT_CyberCriminal_Campagin_Collections (CyberMonitor)",
+   "url": "https://github.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections",
+   "what": "GitHub archive of APT and cybercrime campaign reports by year",
+   "status": "live"
+  },
+  {
+   "name": "Dragos Threat Groups (ICS specialists)",
+   "url": "https://www.dragos.com/threat-groups",
+   "what": "Dragos ICS/OT threat group profiles (dragos.com/adversaries.html no longer resolves)",
+   "status": "moved"
+  },
+  {
+   "name": "ClearSky Raw Threat Intel",
+   "url": "https://docs.google.com/document/u/1/d/e/2PACX-1vR2TWm68bLidO3e2X0wTCqs0609vo5RXB85f6VL_Zm79wtTK59xADKh6MG0G7hSBZi8cPOiQVWAIie0/pub",
+   "what": "Published Google Doc of raw ClearSky threat-intel notes; still served, age of content not checked",
+   "status": "live"
+  },
+  {
+   "name": "MISP Galaxy - threat-actor cluster",
+   "url": "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json",
+   "what": "Community-maintained JSON of threat actors with synonyms, country and references (1,132 entries when fetched 2026-11-27)",
+   "status": "live"
+  },
+  {
+   "name": "ETDA Threat Group Cards (formerly ThaiCERT)",
+   "url": "https://apt.etda.or.th/cgi-bin/listgroups.cgi",
+   "what": "Threat Actor Encyclopedia: per-group cards with aliases, operations, tools (the original sheet listed this URL twice, as ETDA and as Threat Group Cards)",
+   "status": "live"
+  },
+  {
+   "name": "Malpedia actors",
+   "url": "https://malpedia.caad.fkie.fraunhofer.de/actors",
+   "what": "Fraunhofer FKIE actor index (powered by MISP galaxy) linked to malware families",
+   "status": "live"
+  },
+  {
+   "name": "Malpedia families",
+   "url": "https://malpedia.caad.fkie.fraunhofer.de/families",
+   "what": "Malware family encyclopedia with aliases, YARA and references",
+   "status": "live"
+  },
+  {
+   "name": "Microsoft threat actor naming",
+   "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
+   "what": "Authoritative Microsoft weather-name taxonomy and full alias table (184 actors, updated 2026-11); the unified-secops-platform URL redirects here",
+   "status": "live"
+  },
+  {
+   "name": "Microsoft threat actor mapping (JSON)",
+   "url": "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json",
+   "what": "Machine-readable version of the Microsoft naming table (184 entries when fetched 2026-11-27)",
+   "status": "live"
+  },
+  {
+   "name": "Microsoft: new threat actor naming taxonomy (2023)",
+   "url": "https://www.microsoft.com/en-us/security/blog/2023/04/18/microsoft-shifts-to-a-new-threat-actor-naming-taxonomy/",
+   "what": "Announcement of the element-to-weather rename",
+   "status": "live"
+  },
+  {
+   "name": "Microsoft + CrowdStrike naming collaboration (2025)",
+   "url": "https://www.microsoft.com/en-us/security/blog/2025/06/02/announcing-a-new-strategic-collaboration-to-bring-clarity-to-threat-actor-naming/",
+   "what": "June 2025 joint deconfliction initiative announcement",
+   "status": "live"
+  },
+  {
+   "name": "CrowdStrike + Microsoft deconfliction post (2025)",
+   "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-microsoft-unite-to-deconflict-cyber-threat-attribution/",
+   "what": "CrowdStrike side of the June 2025 alias-mapping initiative",
+   "status": "live"
+  },
+  {
+   "name": "CrowdStrike Adversary Universe",
+   "url": "https://www.crowdstrike.com/en-us/adversaries/",
+   "what": "CrowdStrike adversary profiles with community identifiers",
+   "status": "live"
+  },
+  {
+   "name": "CrowdStrike Global Threat Report",
+   "url": "https://www.crowdstrike.com/en-us/global-threat-report/",
+   "what": "Annual report introducing newly named adversaries (2026 edition current)",
+   "status": "live"
+  },
+  {
+   "name": "Google Threat Intelligence: updated naming system (2026)",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/",
+   "what": "July 2026 GTIG two-word naming system (CASTLE/RELIC/ION/NEPTUNE/COMET) with old-to-new table",
+   "status": "live"
+  },
+  {
+   "name": "Unit 42 threat actor groups",
+   "url": "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/",
+   "what": "Palo Alto Unit 42 list of tracked groups by constellation with aliases",
+   "status": "live"
+  },
+  {
+   "name": "Unit 42 naming update (2022)",
+   "url": "https://unit42.paloaltonetworks.com/unit-42-threat-group-naming-update/",
+   "what": "Constellation naming decoder",
+   "status": "live"
+  },
+  {
+   "name": "Unit 42 Attribution Framework",
+   "url": "https://unit42.paloaltonetworks.com/unit-42-attribution-framework/",
+   "what": "How Unit 42 promotes activity clusters to named groups",
+   "status": "live"
+  },
+  {
+   "name": "Sophos / Secureworks CTU threat profiles",
+   "url": "https://www.sophos.com/en-us/threat-profiles",
+   "what": "CTU threat group profiles (BRONZE/IRON/COBALT/NICKEL/GOLD...); secureworks.com/research/threat-profiles redirects here. Redirect confirmed and page read via WebFetch; direct scripted check timed out",
+   "status": "moved"
+  },
+  {
+   "name": "CISA nation-state threats",
+   "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories/nation-state-cyber-actors",
+   "what": "CISA hub for advisories grouped by nation-state (China, Russia, North Korea, Iran)",
+   "status": "live"
+  },
+  {
+   "name": "EuRepoC",
+   "url": "https://eurepoc.eu/",
+   "what": "European Repository of Cyber Incidents: coded incident database with attribution and legal assessment",
+   "status": "live"
+  },
+  {
+   "name": "ORKL",
+   "url": "https://orkl.eu/",
+   "what": "Searchable library of CTI reports and threat actor entries",
+   "status": "live"
+  },
+  {
+   "name": "SOCRadar threat actor database",
+   "url": "https://socradar.io/free-tools/threat-actor",
+   "what": "Free vendor database of threat actor profiles (socradar.io/labs/threat-actor redirects here)",
+   "status": "live"
+  },
+  {
+   "name": "Anthropic threat intelligence report (Sept 2026)",
+   "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
+   "what": "Source of GTG-##### cluster names for AI-misuse actors",
+   "status": "live"
+  },
+  {
+   "name": "CERT-UA",
+   "url": "https://cert.gov.ua/",
+   "what": "Ukrainian CERT advisories, source of UAC-#### designators",
+   "status": "live"
+  },
+  {
+   "name": "ESET Research",
+   "url": "https://www.eset.com/blog/en/research/",
+   "what": "ESET research blog and APT activity reports (welivesecurity.com research redirects here)",
+   "status": "moved"
+  },
+  {
+   "name": "Proofpoint Threat Insight",
+   "url": "https://www.proofpoint.com/us/blog/threat-insight",
+   "what": "Proofpoint research blog (TA numbers)",
+   "status": "live"
+  },
+  {
+   "name": "Recorded Future Insikt Group",
+   "url": "https://www.recordedfuture.com/research/insikt-group",
+   "what": "Insikt Group research (Red/Blue/TAG names)",
+   "status": "live"
+  },
+  {
+   "name": "Trend Micro Research",
+   "url": "https://www.trendmicro.com/en_us/research.html",
+   "what": "Trend Micro research (Earth/Water/Void names)",
+   "status": "live"
+  },
+  {
+   "name": "Cisco Talos blog",
+   "url": "https://blog.talosintelligence.com/",
+   "what": "Talos research (UAT clusters); blocks scripted fetches (HTTP 403), not machine-verified",
+   "status": "live"
+  },
+  {
+   "name": "vx-underground APT collection",
+   "url": "https://vx-underground.org/",
+   "what": "Large archive of APT papers and samples by year (APT collection section); site sits behind a bot challenge (HTTP 403 to scripts), so only the site root is given and it was not machine-verified",
+   "status": "live"
+  }
+ ],
+ "malware": [
+  {
+   "names": [
+    "Gh0st RAT",
+    "Moudoor",
+    "Mydoor",
+    "Piano Gh0st",
+    "Zegost"
+   ],
+   "family": "Gh0st RAT",
+   "used_by": "Many China-nexus groups (source code public since 2008); also cybercrime",
+   "comment": "Open-source Chinese RAT with countless forks.",
+   "links": [
+    "https://cysinfo.com/hunting-and-decrypting-communications-of-gh0st-rat-in-memory/",
+    "https://unit42.paloaltonetworks.com/musical-chairs-multi-year-campaign-involving-new-variant-of-gh0st-malware/",
+    "https://sentinelone.com/blogs/the-curious-case-of-gh0st-malware/",
+    "https://attack.mitre.org/software/S0032/"
+   ]
+  },
+  {
+   "names": [
+    "Poison Ivy",
+    "PoisonIvy",
+    "Darkmoon",
+    "PIVY",
+    "Breut"
+   ],
+   "family": "Poison Ivy",
+   "used_by": "Many China-nexus groups historically (APT1, menuPass, Nitro, admin@338) and others",
+   "comment": "Public RAT. Original FireEye report link is dead.",
+   "links": [
+    "https://attack.mitre.org/software/S0012/"
+   ]
+  },
+  {
+   "names": [
+    "Hydraq",
+    "9002 RAT",
+    "McRAT",
+    "Naid",
+    "Aurora",
+    "Roarur",
+    "BKDR_MDMBOT",
+    "Troj/Agent-XAL"
+   ],
+   "family": "Hydraq / 9002",
+   "used_by": "Elderwood / Operation Aurora actors, APT17 and other China-nexus groups",
+   "comment": "Used in Operation Aurora (2009).",
+   "links": [
+    "http://cybercampaigns.net/wp-content/uploads/2013/05/Hydraq.pdf",
+    "https://cysinfo.com/hunting-apt-rat-9002-in-memory-using-volatility-plugin/",
+    "https://attack.mitre.org/software/S0203/"
+   ]
+  },
+  {
+   "names": [
+    "Hikit",
+    "Matrix RAT",
+    "Gaolmay"
+   ],
+   "family": "Hikit",
+   "used_by": "Axiom / APT17",
+   "comment": "Late-stage persistence rootkit.",
+   "links": [
+    "https://attack.mitre.org/software/S0009/"
+   ]
+  },
+  {
+   "names": [
+    "ZxShell",
+    "Sensode",
+    "Sensocode"
+   ],
+   "family": "ZxShell",
+   "used_by": "Axiom (Group 72), APT41, other China-nexus groups",
+   "comment": "",
+   "links": [
+    "https://pastebin.com/jCaLHvkM",
+    "https://blogs.cisco.com/security/talos/opening-zxshell",
+    "https://attack.mitre.org/software/S0412/"
+   ]
+  },
+  {
+   "names": [
+    "DeputyDog",
+    "Fexel"
+   ],
+   "family": "",
+   "used_by": "APT17 (DeputyDog)",
+   "comment": "",
+   "links": []
+  },
+  {
+   "names": [
+    "PlugX",
+    "Korplug",
+    "Sogu",
+    "Kaba",
+    "TVT",
+    "Thoper",
+    "Destroy RAT"
+   ],
+   "family": "PlugX",
+   "used_by": "Mustang Panda, APT41, APT27, APT10 and most China-nexus groups",
+   "comment": "Often uses DLL side-loading. The original sheet spelled 'Destory RAT' and had two 'Name 6' columns (TVT, Kaba).",
+   "links": [
+    "https://blogs.cisco.com/security/talos/threat-spotlight-group-72",
+    "https://www.circl.lu/pub/tr-24/",
+    "https://attack.mitre.org/software/S0013/",
+    "https://malpedia.caad.fkie.fraunhofer.de/details/win.plugx"
+   ]
+  },
+  {
+   "names": [
+    "BACKSPACE",
+    "Lecna",
+    "BARYS"
+   ],
+   "family": "",
+   "used_by": "APT30 / Naikon",
+   "comment": "",
+   "links": []
+  },
+  {
+   "names": [
+    "Regin",
+    "Prax",
+    "WarriorPride",
+    "QWERTY"
+   ],
+   "family": "Regin",
+   "used_by": "Five Eyes (attributed in reporting to NSA/GCHQ)",
+   "comment": "Original comment 'FEYES malware' = Five Eyes; original sheet spelled the keylogger plugin 'QUERTY'.",
+   "links": [
+    "https://attack.mitre.org/software/S0019/"
+   ]
+  },
+  {
+   "names": [
+    "HttpBrowser",
+    "TokenControl"
+   ],
+   "family": "",
+   "used_by": "APT27 / Emissary Panda",
+   "comment": "",
+   "links": []
+  },
+  {
+   "names": [
+    "NetTraveler",
+    "TravNet",
+    "RedStar",
+    "Netfile"
+   ],
+   "family": "NetTraveler",
+   "used_by": "NetTraveler group (China-nexus)",
+   "comment": "",
+   "links": [
+    "https://attack.mitre.org/software/S0033/"
+   ]
+  },
+  {
+   "names": [
+    "Icefog",
+    "Fucobha"
+   ],
+   "family": "Icefog",
+   "used_by": "Icefog / Dagger Panda (China-nexus)",
+   "comment": "",
+   "links": [
+    "https://web.archive.org/web/20160825001253/http://www.kaspersky.com/about/news/virus/2013/Kaspersky_Lab_exposes_Icefog_a_new_cyber-espionage_campaign_focusing_on_supply_chain_attacks",
+    "https://securelist.com/the-icefog-apt-a-tale-of-cloak-and-three-daggers/57331/"
+   ]
+  },
+  {
+   "names": [
+    "HTran",
+    "HUC Packet Transmit Tool",
+    "CTran",
+    "ONHAT (similar)",
+    "Xdoor"
+   ],
+   "family": "HTran",
+   "used_by": "Many China-nexus groups; also seen with others",
+   "comment": "Chinese connection-bouncing / tunnelling tool. Original Secureworks link now redirects to the Sophos home page.",
+   "links": [
+    "https://attack.mitre.org/software/S0040/"
+   ]
+  },
+  {
+   "names": [
+    "Agent.BTZ",
+    "SillyFDC",
+    "ComRAT (successor)"
+   ],
+   "family": "Agent.BTZ",
+   "used_by": "Turla",
+   "comment": "USB worm behind the 2008 US military network infection.",
+   "links": [
+    "http://cybercampaigns.net/wp-content/uploads/2013/05/Agent-BTZ.pdf",
+    "https://attack.mitre.org/software/S0092/"
+   ]
+  },
+  {
+   "names": [
+    "Comfoo"
+   ],
+   "family": "Comfoo",
+   "used_by": "APT1 / Comment Crew-related (per Secureworks)",
+   "comment": "Original comment: RSA incident, Red October. The Secureworks research link now redirects to sophos.com (redirect target given; Sophos pages time out for scripted checks).",
+   "links": [
+    "https://www.sophos.com/en-us/research/secrets-of-the-comfoo-masters"
+   ]
+  },
+  {
+   "names": [
+    "DNSChanger",
+    "RSPlug"
+   ],
+   "family": "Zlob",
+   "used_by": "Rove Digital (cybercrime)",
+   "comment": "Not APT tooling. The original row carried a Comfoo link by mistake; dropped.",
+   "links": []
+  },
+  {
+   "names": [
+    "IEXPLORE RAT",
+    "Sharky RAT",
+    "Briba"
+   ],
+   "family": "",
+   "used_by": "China-nexus actors targeting Tibetan and human-rights groups",
+   "comment": "The original row also listed Comfoo as an alias.",
+   "links": [
+    "https://citizenlab.ca/research/citizen-lab-technical-brief-iexpl0re-rat/",
+    "https://www.sophos.com/en-us/research/secrets-of-the-comfoo-masters",
+    "https://www.broadcom.com/support/security-center/detected-writeup?docid=2012-051515-2843-99&tabid=2"
+   ]
+  },
+  {
+   "names": [
+    "LSB"
+   ],
+   "family": "",
+   "used_by": "",
+   "comment": "Least-significant-bit steganography technique, not a malware family; kept from the original sheet.",
+   "links": [
+    "https://github.com/RobinDavid/LSB-Steganography"
+   ]
+  },
+  {
+   "names": [
+    "LStudio",
+    "Emissary",
+    "Elise"
+   ],
+   "family": "Elise",
+   "used_by": "Lotus Blossom / Lotus Panda",
+   "comment": "",
+   "links": [
+    "https://unit42.paloaltonetworks.com/attack-on-french-diplomat-linked-to-operation-lotus-blossom/"
+   ]
+  },
+  {
+   "names": [
+    "MNKit",
+    "WingD",
+    "Tran Duy Linh"
+   ],
+   "family": "",
+   "used_by": "Scarlet Mimic and other China-nexus actors",
+   "comment": "Exploit document builders.",
+   "links": [
+    "https://unit42.paloaltonetworks.com/scarlet-mimic-years-long-espionage-targets-minority-activists/"
+   ]
+  },
+  {
+   "names": [
+    "Derusbi",
+    "PHOTO",
+    "Shyape",
+    "Sakula (variant)",
+    "Mivast"
+   ],
+   "family": "Derusbi",
+   "used_by": "Deep Panda, APT17, Winnti-related China-nexus groups",
+   "comment": "Chinese backdoor with Windows and Linux variants. Original RSA Conference PDF links are dead.",
+   "links": [
+    "https://attack.mitre.org/software/S0021/"
+   ]
+  },
+  {
+   "names": [
+    "Wipbot",
+    "Epic",
+    "Tavdig",
+    "WorldCupSec",
+    "TadjMakhal"
+   ],
+   "family": "Epic",
+   "used_by": "Turla",
+   "comment": "First-stage backdoor.",
+   "links": [
+    "https://attack.mitre.org/software/S0091/"
+   ]
+  },
+  {
+   "names": [
+    "Carbon",
+    "Snake",
+    "Uroburos",
+    "Cobra",
+    "Turla rootkit"
+   ],
+   "family": "Snake / Uroburos",
+   "used_by": "Turla (FSB Center 16)",
+   "comment": "The original sheet had separate 'Carbon Rootkit / Snake Rootkit / Cobra' and 'Turla / Uroburos' rows; merged. Snake network disrupted by the FBI in May 2023 (Operation MEDUSA).",
+   "links": [
+    "https://attack.mitre.org/software/S0022/"
+   ]
+  },
+  {
+   "names": [
+    "Winnti",
+    "HIGHNOON",
+    "Rbdoor",
+    "Derusbi (overlap)"
+   ],
+   "family": "Winnti",
+   "used_by": "Winnti umbrella / APT41 and related China-nexus groups",
+   "comment": "P2P backdoor; driver loaded into memory. Windows and Linux variants.",
+   "links": [
+    "https://securelist.com/?s=winnti",
+    "https://attack.mitre.org/software/S0141/",
+    "https://attack.mitre.org/software/S0430/"
+   ]
+  },
+  {
+   "names": [
+    "WCE",
+    "Windows Credentials Editor",
+    "AceHash"
+   ],
+   "family": "",
+   "used_by": "Many actors",
+   "comment": "Password dumper, pass-the-hash.",
+   "links": [
+    "https://www.ampliasecurity.com/research/windows-credentials-editor/"
+   ]
+  },
+  {
+   "names": [
+    "Mimikatz",
+    "Powerkatz"
+   ],
+   "family": "Mimikatz",
+   "used_by": "Nearly all actors",
+   "comment": "Password dumper, PTH, DCSync, Skeleton Key, Golden/Silver tickets.",
+   "links": [
+    "https://github.com/gentilkiwi/mimikatz",
+    "https://attack.mitre.org/software/S0002/"
+   ]
+  },
+  {
+   "names": [
+    "HDRoot",
+    "HDD Rootkit"
+   ],
+   "family": "",
+   "used_by": "Winnti / Axiom",
+   "comment": "Bootkit.",
+   "links": [
+    "http://williamshowalter.com/a-universal-windows-bootkit/"
+   ]
+  },
+  {
+   "names": [
+    "OrcaRAT",
+    "Leouncia"
+   ],
+   "family": "",
+   "used_by": "APT5-related (Leouncia); found alongside Comfoo",
+   "comment": "Original PwC blog link is dead.",
+   "links": [
+    "https://github.com/kbandla/APTnotes/blob/master/2014/LeoUncia_OrcaRat.pdf"
+   ]
+  },
+  {
+   "names": [
+    "Etumbot",
+    "Exploz",
+    "IXESHE (related)"
+   ],
+   "family": "",
+   "used_by": "APT12 / Numbered Panda",
+   "comment": "Original Arbor Networks link no longer resolves.",
+   "links": [
+    "https://cysinfo.com/sx-2nd-meetup-reversing-and-decrypting-the-communications-of-apt-malware/"
+   ]
+  },
+  {
+   "names": [
+    "xcmd"
+   ],
+   "family": "",
+   "used_by": "Deep Panda / OPM and Anthem intruders",
+   "comment": "PsExec-like remote execution tool used in the OPM and Anthem breaches.",
+   "links": []
+  },
+  {
+   "names": [
+    "njRAT",
+    "Bladabindi",
+    "Njw0rm",
+    "LV"
+   ],
+   "family": "njRAT",
+   "used_by": "Commodity RAT; widely used by Middle East actors and cybercrime",
+   "comment": "",
+   "links": [
+    "https://attack.mitre.org/software/S0385/"
+   ]
+  },
+  {
+   "names": [
+    "X-Agent",
+    "CHOPSTICK",
+    "Fysbis (Linux)",
+    "Backdoor.SofacyX",
+    "SPLM",
+    "webhp"
+   ],
+   "family": "X-Agent",
+   "used_by": "APT28",
+   "comment": "Modular backdoor with Windows, Linux, macOS, iOS and Android variants.",
+   "links": [
+    "https://www.eset.com/blog/en/research/lifting-lid-sednit-closer-look-software-uses/",
+    "https://attack.mitre.org/software/S0023/"
+   ]
+  },
+  {
+   "names": [
+    "Adwind RAT",
+    "jRAT",
+    "Frutas",
+    "jFrutas",
+    "AlienSpy",
+    "Unrecom",
+    "Sockrat",
+    "jSocket",
+    "jBifrost RAT"
+   ],
+   "family": "Adwind",
+   "used_by": "Commodity malware-as-a-service; many actors",
+   "comment": "Original sheet had two 'Name 6' columns (Sockrat, jSocket).",
+   "links": [
+    "https://t.co/x0jmdEp45w",
+    "https://attack.mitre.org/software/S0283/"
+   ]
+  },
+  {
+   "names": [
+    "Jiripbot",
+    "Flacher"
+   ],
+   "family": "",
+   "used_by": "Wild Neutron / Morpho / Butterfly",
+   "comment": "",
+   "links": []
+  },
+  {
+   "names": [
+    "Quasar RAT",
+    "xRAT"
+   ],
+   "family": "QuasarRAT",
+   "used_by": "Open source; APT10, Patchwork, Gorgon Group and many others",
+   "comment": "",
+   "links": [
+    "https://github.com/quasar/Quasar/tree/v1.2.0.0",
+    "https://attack.mitre.org/software/S0262/"
+   ]
+  },
+  {
+   "names": [
+    "Mtool",
+    "MultiTool"
+   ],
+   "family": "",
+   "used_by": "China-nexus groups",
+   "comment": "Reconnaissance tool.",
+   "links": []
+  },
+  {
+   "names": [
+    "FALLCHILL",
+    "Manuscrypt",
+    "NukeSped (overlap)"
+   ],
+   "family": "Manuscrypt",
+   "used_by": "Lazarus Group, BlueNoroff",
+   "comment": "Backdoor; Manuscrypt remained in use through 2024 (Kaspersky tied it to the Lazarus Chrome zero-day/DeTankZone campaign).",
+   "links": [
+    "https://securelist.com/apt-trends-report-q2-2017/79332/",
+    "https://attack.mitre.org/software/S0181/"
+   ]
+  },
+  {
+   "names": [
+    "Infy",
+    "Infy M",
+    "Foudre (successor)"
+   ],
+   "family": "Infy",
+   "used_by": "Infy / Prince of Persia (Iran)",
+   "comment": "",
+   "links": [
+    "https://unit42.paloaltonetworks.com/prince-of-persia-infy-malware-active-in-decade-of-targeted-attacks/"
+   ]
+  },
+  {
+   "names": [
+    "DustySky",
+    "NeD Worm"
+   ],
+   "family": "DustySky",
+   "used_by": "Molerats / Gaza Cybergang",
+   "comment": "",
+   "links": [
+    "https://www.clearskysec.com/dustysky/",
+    "https://attack.mitre.org/software/S0062/"
+   ]
+  },
+  {
+   "names": [
+    "Exforel"
+   ],
+   "family": "",
+   "used_by": "Unknown China-origin actor (SIG30 in the NSA Territorial Dispute list)",
+   "comment": "",
+   "links": [
+    "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=VirTool:WinNT/Exforel.A",
+    "https://blog.crysys.hu/2018/03/territorial-dispute-nsas-perspective-on-apt-landscape/"
+   ]
+  },
+  {
+   "names": [
+    "LoJax"
+   ],
+   "family": "LoJax",
+   "used_by": "APT28",
+   "comment": "First UEFI rootkit found in the wild (2018).",
+   "links": [
+    "https://attack.mitre.org/software/S0397/"
+   ]
+  },
+  {
+   "names": [
+    "ROKRAT",
+    "DOGCALL"
+   ],
+   "family": "ROKRAT",
+   "used_by": "APT37 / ScarCruft",
+   "comment": "Cloud-based RAT.",
+   "links": [
+    "https://blog.talosintelligence.com/2018/01/korea-in-crosshairs.html",
+    "http://v3lo.tistory.com/24",
+    "https://attack.mitre.org/software/S0240/"
+   ]
+  },
+  {
+   "names": [
+    "Ryuk",
+    "Hermes (predecessor)"
+   ],
+   "family": "Ryuk",
+   "used_by": "Wizard Spider / GRIM SPIDER (cybercrime)",
+   "comment": "Ryuk is based on Hermes; early North Korea attribution was wrong. McAfee links from the original sheet are dead.",
+   "links": [
+    "https://research.checkpoint.com/ryuk-ransomware-targeted-campaign-break/",
+    "https://www.kryptoslogic.com/blog/2019/01/north-korean-apt-and-recent-ryuk-ransomware-attacks/",
+    "https://www.crowdstrike.com/en-us/blog/big-game-hunting-with-ryuk-another-lucrative-targeted-ransomware/",
+    "https://attack.mitre.org/software/S0446/"
+   ]
+  },
+  {
+   "names": [
+    "XTunnel",
+    "X-Tunnel",
+    "Shunnael",
+    "XAPS"
+   ],
+   "family": "XTunnel",
+   "used_by": "APT28",
+   "comment": "VPN-like network tunnelling tool used in the 2016 DNC compromise. The original sheet's comment for this row actually described X-Agent.",
+   "links": [
+    "https://attack.mitre.org/software/S0117/"
+   ]
+  },
+  {
+   "names": [
+    "Flame",
+    "Flamer",
+    "sKyWIper"
+   ],
+   "family": "Flame",
+   "used_by": "Equation-related / GOSSIPGIRL supra threat actor (attributed in press to US and Israel)",
+   "comment": "",
+   "links": [
+    "https://medium.com/chronicle-blog/who-is-gossipgirl-3b4170f846c0",
+    "https://attack.mitre.org/software/S0143/"
+   ]
+  },
+  {
+   "names": [
+    "Zebrocy",
+    "Zekapab"
+   ],
+   "family": "Zebrocy",
+   "used_by": "APT28",
+   "comment": "Multi-language family of downloaders, droppers and backdoors (Delphi, AutoIt, C++, C#, Go...).",
+   "links": [
+    "https://attack.mitre.org/software/S0251/"
+   ]
+  },
+  {
+   "names": [
+    "Seduploader",
+    "JHUHUGIT",
+    "JKEYSKW",
+    "SofacyCarberp",
+    "Sednit",
+    "GAMEFISH"
+   ],
+   "family": "JHUHUGIT",
+   "used_by": "APT28",
+   "comment": "First-stage reconnaissance downloader based on Carberp code; can fetch X-Agent.",
+   "links": [
+    "https://attack.mitre.org/software/S0044/"
+   ]
+  },
+  {
+   "names": [
+    "Sofacy",
+    "SOURFACE",
+    "CORESHELL (successor)"
+   ],
+   "family": "",
+   "used_by": "APT28",
+   "comment": "First-stage downloader that retrieves a second-stage backdoor from C2.",
+   "links": []
+  },
+  {
+   "names": [
+    "BlackEnergy",
+    "BE",
+    "BlackEnergy2",
+    "BE2",
+    "BlackEnergy3"
+   ],
+   "family": "BlackEnergy",
+   "used_by": "Sandworm; BE1/BE2 also used by criminals",
+   "comment": "The original sheet had separate BlackEnergy and BlackEnergy2 rows; merged.",
+   "links": [
+    "https://attack.mitre.org/software/S0089/"
+   ]
+  },
+  {
+   "names": [
+    "GreyEnergy",
+    "GreyEnergy mini",
+    "FELIXROOT"
+   ],
+   "family": "GreyEnergy",
+   "used_by": "GreyEnergy (Sandworm successor/sub-cluster)",
+   "comment": "",
+   "links": [
+    "https://attack.mitre.org/software/S0342/",
+    "https://attack.mitre.org/software/S0267/"
+   ]
+  },
+  {
+   "names": [
+    "Industroyer",
+    "CrashOverride",
+    "Industroyer2"
+   ],
+   "family": "Industroyer",
+   "used_by": "Sandworm",
+   "comment": "Modular ICS malware for electrical substations (Ukraine grid 2016); Industroyer2 used in April 2022.",
+   "links": [
+    "https://attack.mitre.org/software/S0604/",
+    "https://attack.mitre.org/software/S1072/"
+   ]
+  },
+  {
+   "names": [
+    "NotPetya",
+    "GoldenEye",
+    "ExPetr",
+    "Nyetya",
+    "Diskcoder.C",
+    "PetrWrap"
+   ],
+   "family": "NotPetya",
+   "used_by": "Sandworm",
+   "comment": "Wiper disguised as ransomware, June 2017.",
+   "links": [
+    "https://attack.mitre.org/software/S0368/"
+   ]
+  },
+  {
+   "names": [
+    "ShadowPad",
+    "POISONPLUG.SHADOW"
+   ],
+   "family": "ShadowPad",
+   "used_by": "APT41 and, since ~2019, many China-nexus groups (Tonto Team, RedEcho, Earth Lusca, Space Pirates...)",
+   "comment": "Privately shared modular backdoor, successor to PlugX; first seen in the 2017 NetSarang supply-chain attack. In 2025 Trend Micro reported ShadowPad intrusions ending in ransomware.",
+   "links": [
+    "https://attack.mitre.org/software/S0596/",
+    "https://malpedia.caad.fkie.fraunhofer.de/details/win.shadowpad",
+    "https://www.trendmicro.com/en_us/research/25/b/updated-shadowpad-malware-leads-to-ransomware-deployment.html"
+   ]
+  },
+  {
+   "names": [
+    "BRICKSTORM"
+   ],
+   "family": "BRICKSTORM",
+   "used_by": "UNC5221 and related China-nexus clusters",
+   "comment": "Go (later Rust) backdoor for vCenter/ESXi and network appliances; Google reported average dwell time over a year (Sept 2025); CISA/NSA malware analysis report AR25-338A (Dec 2025).",
+   "links": [
+    "https://cloud.google.com/blog/topics/threat-intelligence/brickstorm-espionage-campaign",
+    "https://www.cisa.gov/news-events/analysis-reports/ar25-338a",
+    "https://attack.mitre.org/software/S9015/"
+   ]
+  },
+  {
+   "names": [
+    "SparrowDoor"
+   ],
+   "family": "SparrowDoor",
+   "used_by": "FamousSparrow (overlaps Salt Typhoon / GhostEmperor per Microsoft)",
+   "comment": "ESET documented two new versions in 2025.",
+   "links": [
+    "https://www.eset.com/blog/en/research/you-will-always-remember-this-as-the-day-you-finally-caught-famoussparrow/",
+    "https://malpedia.caad.fkie.fraunhofer.de/details/win.sparrow_door"
+   ]
+  },
+  {
+   "names": [
+    "Demodex"
+   ],
+   "family": "Demodex",
+   "used_by": "GhostEmperor / Salt Typhoon",
+   "comment": "Windows kernel-mode rootkit.",
+   "links": [
+    "https://securelist.com/ghostemperor-from-proxylogon-to-kernel-mode/104407/",
+    "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a"
+   ]
+  },
+  {
+   "names": [
+    "KV-botnet",
+    "KV cluster",
+    "JDY cluster"
+   ],
+   "family": "KV-botnet",
+   "used_by": "Volt Typhoon",
+   "comment": "Covert relay network of end-of-life SOHO routers (Cisco RV320/325, Netgear ProSAFE, DrayTek); disrupted by a court-authorised FBI operation in January 2024.",
+   "links": [
+    "https://www.lumen.com/blog/en-us/kv-botnet-investigation",
+    "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+   ]
+  },
+  {
+   "names": [
+    "GoldMax",
+    "SUNSHUTTLE"
+   ],
+   "family": "GoldMax",
+   "used_by": "APT29 / Midnight Blizzard",
+   "comment": "Go second-stage backdoor found during the SolarWinds investigation.",
+   "links": [
+    "https://attack.mitre.org/software/S0588/",
+    "https://www.microsoft.com/en-us/security/blog/2021/03/04/goldmax-goldfinder-sibot-analyzing-nobelium-malware/"
+   ]
+  },
+  {
+   "names": [
+    "SUNBURST",
+    "Solorigate",
+    "TEARDROP",
+    "Raindrop"
+   ],
+   "family": "SUNBURST",
+   "used_by": "APT29 / Midnight Blizzard",
+   "comment": "SolarWinds Orion supply-chain backdoor (2020) and its follow-on loaders.",
+   "links": [
+    "https://attack.mitre.org/software/S0559/",
+    "https://attack.mitre.org/software/S0560/",
+    "https://attack.mitre.org/software/S0565/"
+   ]
+  },
+  {
+   "names": [
+    "WINELOADER",
+    "ROOTSAW (dropper)",
+    "GRAPELOADER (2025 successor loader)"
+   ],
+   "family": "WINELOADER",
+   "used_by": "APT29 / Midnight Blizzard",
+   "comment": "Modular backdoor delivered with wine-tasting lures to diplomats and German political parties (2024).",
+   "links": [
+    "https://cloud.google.com/blog/topics/threat-intelligence/apt29-wineloader-german-political-parties",
+    "https://malpedia.caad.fkie.fraunhofer.de/details/win.wineloader"
+   ]
+  },
+  {
+   "names": [
+    "HeadLace",
+    "HEADLACE"
+   ],
+   "family": "HeadLace",
+   "used_by": "APT28 / Forest Blizzard (ITG05, BlueDelta)",
+   "comment": "Multi-stage backdoor/dropper used in 2023-2024 phishing against Europe.",
+   "links": [
+    "https://malpedia.caad.fkie.fraunhofer.de/details/win.headlace"
+   ]
+  },
+  {
+   "names": [
+    "Kapeka",
+    "KnuckleTouch"
+   ],
+   "family": "Kapeka",
+   "used_by": "Sandworm / Seashell Blizzard",
+   "comment": "Backdoor used in Eastern Europe since mid-2022; overlaps with GreyEnergy and Prestige.",
+   "links": [
+    "https://www.withsecure.com/en/resources-hub/w-labs/kapeka/",
+    "https://attack.mitre.org/software/S1190/"
+   ]
+  },
+  {
+   "names": [
+    "AcidRain",
+    "AcidPour"
+   ],
+   "family": "AcidRain",
+   "used_by": "Sandworm",
+   "comment": "ELF wipers: AcidRain bricked Viasat KA-SAT modems on 24 Feb 2022; AcidPour (2024) targets x86 Linux and UBI/DM devices.",
+   "links": [
+    "https://attack.mitre.org/software/S1125/",
+    "https://attack.mitre.org/software/S1167/"
+   ]
+  },
+  {
+   "names": [
+    "Kazuar"
+   ],
+   "family": "Kazuar",
+   "used_by": "Turla / Secret Blizzard",
+   "comment": "Multi-platform .NET backdoor; code overlap with SUNBURST noted by Kaspersky in 2021.",
+   "links": [
+    "https://attack.mitre.org/software/S0265/"
+   ]
+  },
+  {
+   "names": [
+    "BeaverTail"
+   ],
+   "family": "BeaverTail",
+   "used_by": "Famous Chollima / Contagious Interview (North Korea)",
+   "comment": "JavaScript (and C++/Qt) stealer-downloader delivered through fake job interviews and npm packages.",
+   "links": [
+    "https://attack.mitre.org/software/S1246/",
+    "https://unit42.paloaltonetworks.com/north-korean-threat-actors-lure-tech-job-seekers-as-fake-recruiters/"
+   ]
+  },
+  {
+   "names": [
+    "InvisibleFerret"
+   ],
+   "family": "InvisibleFerret",
+   "used_by": "Famous Chollima / Contagious Interview (North Korea)",
+   "comment": "Python backdoor dropped by BeaverTail.",
+   "links": [
+    "https://attack.mitre.org/software/S1245/",
+    "https://unit42.paloaltonetworks.com/north-korean-threat-actors-lure-tech-job-seekers-as-fake-recruiters/"
+   ]
+  },
+  {
+   "names": [
+    "OtterCookie"
+   ],
+   "family": "OtterCookie",
+   "used_by": "Famous Chollima / Contagious Interview (North Korea)",
+   "comment": "JavaScript backdoor first reported by NTT Security in late 2024 (tracked there as WaterPlum).",
+   "links": [
+    "https://jp.security.ntt/insights_resources/tech_blog/en-waterplum-ottercookie/"
+   ]
+  },
+  {
+   "names": [
+    "Tickler"
+   ],
+   "family": "Tickler",
+   "used_by": "Peach Sandstorm / APT33",
+   "comment": "Custom multi-stage backdoor using Azure infrastructure for C2 (2024).",
+   "links": [
+    "https://www.microsoft.com/en-us/security/blog/2024/08/28/peach-sandstorm-deploys-new-custom-tickler-malware-in-long-running-intelligence-gathering-operations/"
+   ]
+  },
+  {
+   "names": [
+    "BugSleep",
+    "MuddyRot"
+   ],
+   "family": "BugSleep",
+   "used_by": "MuddyWater / Mango Sandstorm",
+   "comment": "Custom backdoor replacing the group's usual RMM tools, mainly against Israel (July 2024).",
+   "links": [
+    "https://research.checkpoint.com/2024/new-bugsleep-backdoor-deployed-in-recent-muddywater-campaigns/",
+    "https://malpedia.caad.fkie.fraunhofer.de/details/win.bugsleep"
+   ]
+  },
+  {
+   "names": [
+    "IOCONTROL",
+    "IOControl",
+    "OrpaCrab"
+   ],
+   "family": "IOCONTROL",
+   "used_by": "CyberAv3ngers (IRGC-CEC)",
+   "comment": "Linux backdoor for IoT/OT devices (fuel management systems, PLCs, routers, cameras) in Israel and the US.",
+   "links": [
+    "https://claroty.com/team82/research/inside-a-new-ot-iot-cyber-weapon-iocontrol",
+    "https://attack.mitre.org/software/S9046/"
+   ]
+  },
+  {
+   "names": [
+    "ElizaRAT",
+    "ApoloStealer (payload)"
+   ],
+   "family": "ElizaRAT",
+   "used_by": "Transparent Tribe / APT36",
+   "comment": "Windows RAT using Slack, Telegram and Google Drive for C2 against Indian targets.",
+   "links": [
+    "https://research.checkpoint.com/2024/the-evolution-of-transparent-tribes-new-malware/"
+   ]
+  },
+  {
+   "names": [
+    "StealerBot"
+   ],
+   "family": "StealerBot",
+   "used_by": "SideWinder",
+   "comment": "Modular in-memory post-exploitation espionage toolkit (2024).",
+   "links": [
+    "https://securelist.com/sidewinder-apt/114089/"
+   ]
+  },
+  {
+   "names": [
+    "Pegasus",
+    "Chrysaor (Android)"
+   ],
+   "family": "Pegasus",
+   "used_by": "NSO Group customers (Microsoft: Night Tsunami)",
+   "comment": "Commercial zero-click mobile spyware.",
+   "links": [
+    "https://attack.mitre.org/software/S0289/",
+    "https://attack.mitre.org/software/S0316/"
+   ]
+  },
+  {
+   "names": [
+    "Predator",
+    "Alien (loader)"
+   ],
+   "family": "Predator",
+   "used_by": "Intellexa / Cytrox customers",
+   "comment": "Commercial mobile spyware; Intellexa entities sanctioned by the US Treasury in 2024.",
+   "links": [
+    "https://citizenlab.ca/research/pegasus-vs-predator-dissidents-doubly-infected-iphone-reveals-cytrox-mercenary-spyware/"
+   ]
+  },
+  {
+   "names": [
+    "Graphite"
+   ],
+   "family": "Graphite",
+   "used_by": "Paragon Solutions customers",
+   "comment": "Commercial mobile spyware; first forensic confirmation on iOS by Citizen Lab in June 2025.",
+   "links": [
+    "https://citizenlab.ca/research/first-forensic-confirmation-of-paragons-ios-mercenary-spyware-finds-journalists-targeted/"
+   ]
+  },
+  {
+   "names": [
+    "KEYPLUG",
+    "KEYPLUG.LINUX",
+    "DUSTPAN (dropper)"
+   ],
+   "family": "KEYPLUG",
+   "used_by": "APT41",
+   "comment": "Modular C++ backdoor with Windows and Linux variants.",
+   "links": [
+    "https://attack.mitre.org/software/S1051/",
+    "https://attack.mitre.org/software/S1158/"
+   ]
+  },
+  {
+   "names": [
+    "TONESHELL",
+    "PUBLOAD",
+    "CLAIMLOADER"
+   ],
+   "family": "TONESHELL",
+   "used_by": "Mustang Panda / Earth Preta",
+   "comment": "Current Mustang Panda backdoor and stagers, side-loaded alongside or instead of PlugX.",
+   "links": [
+    "https://attack.mitre.org/software/S1239/",
+    "https://attack.mitre.org/software/S1228/",
+    "https://attack.mitre.org/software/S1236/"
+   ]
+  },
+  {
+   "names": [
+    "MgBot",
+    "Nightdoor",
+    "MacMa"
+   ],
+   "family": "MgBot",
+   "used_by": "Daggerfly / Evasive Panda",
+   "comment": "Modular framework and backdoors, often delivered through hijacked software updates.",
+   "links": [
+    "https://attack.mitre.org/software/S1146/",
+    "https://attack.mitre.org/software/S1147/"
+   ]
+  },
+  {
+   "names": [
+    "LODEINFO",
+    "NOOPDOOR",
+    "HiddenFace",
+    "ANEL",
+    "UPPERCUT",
+    "ANELLDR"
+   ],
+   "family": "MirrorFace toolset",
+   "used_by": "MirrorFace / Earth Kasha (APT10 umbrella)",
+   "comment": "Backdoors used against Japan and, since 2024, Europe (Operation AkaiRyu).",
+   "links": [
+    "https://attack.mitre.org/software/S9020/",
+    "https://attack.mitre.org/software/S9023/",
+    "https://attack.mitre.org/software/S0275/",
+    "https://attack.mitre.org/software/S9027/"
+   ]
+  },
+  {
+   "names": [
+    "SPAWN family",
+    "SPAWNANT",
+    "SPAWNMOLE",
+    "SPAWNSNAIL",
+    "SPAWNCHIMERA",
+    "ZIPLINE"
+   ],
+   "family": "SPAWN",
+   "used_by": "UNC5221 / UNC5325 / UNC5337 (China-nexus)",
+   "comment": "Ivanti Connect Secure implants deployed through 2024-2025 zero-days.",
+   "links": [
+    "https://attack.mitre.org/software/S9024/",
+    "https://attack.mitre.org/software/S1114/"
+   ]
+  },
+  {
+   "names": [
+    "LightSpy"
+   ],
+   "family": "LightSpy",
+   "used_by": "China-nexus (linked to APT41 by several vendors)",
+   "comment": "Modular iOS/Android/macOS surveillance framework.",
+   "links": [
+    "https://attack.mitre.org/software/S1185/"
+   ]
+  },
+  {
+   "names": [
+    "Sagerunex"
+   ],
+   "family": "Sagerunex",
+   "used_by": "Lotus Blossom",
+   "comment": "Backdoor variants using Dropbox, X and Zimbra for C2.",
+   "links": [
+    "https://attack.mitre.org/software/S1210/"
+   ]
+  },
+  {
+   "names": [
+    "INCONTROLLER",
+    "PIPEDREAM"
+   ],
+   "family": "INCONTROLLER",
+   "used_by": "CHERNOVITE (Dragos); state-sponsored, unattributed",
+   "comment": "Modular ICS attack framework for Schneider and Omron PLCs and OPC UA (2022).",
+   "links": [
+    "https://attack.mitre.org/software/S1045/"
+   ]
+  },
+  {
+   "names": [
+    "FrostyGoop",
+    "BUSTLEBERM"
+   ],
+   "family": "FrostyGoop",
+   "used_by": "Unattributed (Russia-linked suspected)",
+   "comment": "Modbus TCP ICS malware used against a Lviv heating utility in January 2024.",
+   "links": [
+    "https://attack.mitre.org/software/S1165/"
+   ]
+  },
+  {
+   "names": [
+    "Fuxnet"
+   ],
+   "family": "Fuxnet",
+   "used_by": "Blackjack (pro-Ukraine, linked to Ukrainian intelligence)",
+   "comment": "ICS malware used against Moscow utility sensor infrastructure (2024).",
+   "links": [
+    "https://attack.mitre.org/software/S1157/"
+   ]
+  },
+  {
+   "names": [
+    "Cobalt Strike",
+    "Beacon"
+   ],
+   "family": "Cobalt Strike",
+   "used_by": "Almost every actor (cracked copies)",
+   "comment": "Commercial red-team framework.",
+   "links": [
+    "https://attack.mitre.org/software/S0154/"
+   ]
+  },
+  {
+   "names": [
+    "Sliver"
+   ],
+   "family": "Sliver",
+   "used_by": "APT29, many eCrime and state actors",
+   "comment": "Open-source Go C2 framework, common Cobalt Strike replacement.",
+   "links": [
+    "https://attack.mitre.org/software/S0633/"
+   ]
+  },
+  {
+   "names": [
+    "Brute Ratel C4",
+    "BRc4"
+   ],
+   "family": "Brute Ratel",
+   "used_by": "APT29, Black Basta affiliates and others",
+   "comment": "Commercial red-team framework built for EDR evasion.",
+   "links": [
+    "https://attack.mitre.org/software/S1063/"
+   ]
+  },
+  {
+   "names": [
+    "Lumma Stealer",
+    "LummaC2"
+   ],
+   "family": "Lumma",
+   "used_by": "Storm-2477 (developer); many eCrime affiliates",
+   "comment": "Infostealer MaaS; infrastructure disrupted by Microsoft and law enforcement in May 2025.",
+   "links": [
+    "https://attack.mitre.org/software/S1213/"
+   ]
+  },
+  {
+   "names": [
+    "PipeMagic"
+   ],
+   "family": "PipeMagic",
+   "used_by": "Storm-2460 (RansomEXX-linked)",
+   "comment": "Modular backdoor used with the CVE-2025-29824 CLFS zero-day.",
+   "links": [
+    "https://malpedia.caad.fkie.fraunhofer.de/details/win.pipemagic"
+   ]
+  }
+ ]
+}
