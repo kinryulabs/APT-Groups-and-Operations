@@ -1,10 +1,10 @@
 # APT Groups and Operations V2
 
-Nation-state APT groups and their campaigns, correlated across vendor names. One row per group: aliases, country,
-sponsor, operations, tools, sources.
+A reference for nation-state APT groups and their campaigns. It maps the names different vendors use for the same
+group, and records each group's country, sponsor, operations, tools and sources.
 
-Rebuild of Florian Roth's [APT Groups and Operations](https://apt.threattracking.com) sheet. Maintained by Kinryu
-Labs, updated every two weeks.
+It is a rebuild of Florian Roth's [APT Groups and Operations](https://apt.threattracking.com) sheet, maintained by
+Kinryu Labs and updated every two weeks.
 
 **[Open the sheet](https://docs.google.com/spreadsheets/d/1zdtEE5aSoYZaEHVqmhwVpBo_MUDh-wZ15QC_brWqcr4/)** ·
 [Excel](APT_Groups_and_Operations_V2.xlsx) · [JSON](export/actors.json) · [Changelog](CHANGELOG.md)
