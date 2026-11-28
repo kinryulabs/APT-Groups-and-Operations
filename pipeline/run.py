@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Fortnightly refresh pipeline for the APT workbook.
 
-Stages (each can be run alone: `run.py sync plan research gate publish notify`, default = all):
+Stages (each can be run alone: `run.py sync plan research gate publish github notify`, default = all):
   sync      refresh reference catalogues under source/ (MITRE ATT&CK STIX, MISP threat-actor galaxy)
   plan      deterministic work list -> work/plan.json (state-focused: catalogue gaps, stale rows, lint)
   research  headless Claude Code run with pipeline/research_prompt.md, capped by APT_BUDGET_USD
   gate      validate new files, rebuild, refuse to continue on any regression; write changelog
   publish   copy the xlsx to APT_OUT_DIR; replace the Google Sheet in place if credentials are configured
+  github    commit the refreshed data and workbook to the public repository (APT_GIT_REMOTE), with a deploy key
   notify    one Telegram line via tg-notify if TG_TOKEN/TG_CHAT are set
 
 Fails closed: if the gate fails, this cycle's add_<stamp>*.json files are moved to work/rejected/ and the
@@ -173,6 +174,42 @@ def publish():
     save_state(last_ok=TODAY, last_result=f"published {TODAY}")
 
 
+def github():
+    """Mirror this run's result to the public repository. The clone under APT_GIT_DIR is only ever written by this
+    stage: it is reset to the remote, the app's files are copied over it, and one commit is pushed."""
+    remote = os.environ.get("APT_GIT_REMOTE")
+    if not remote:
+        log("APT_GIT_REMOTE not set: GitHub push skipped"); return
+    repo = Path(os.environ.get("APT_GIT_DIR", ROOT.parent / "repo"))
+    env = dict(os.environ)
+    key = os.environ.get("APT_GIT_KEY")
+    if key:
+        env["GIT_SSH_COMMAND"] = f"ssh -i {key} -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+    def git(*a, cwd=repo):
+        p = subprocess.run(["git", *a], cwd=cwd, env=env, text=True, capture_output=True)
+        if p.returncode:
+            raise RuntimeError(f"git {a[0]}: {(p.stderr or p.stdout).strip()[-300:]}")
+        return p.stdout
+    try:
+        if not (repo / ".git").exists():
+            git("clone", "--quiet", remote, str(repo), cwd=ROOT.parent)
+        else:
+            git("fetch", "--quiet", "origin"); git("reset", "--quiet", "--hard", "origin/main")
+        skip = shutil.ignore_patterns(".venv", ".git", "__pycache__", "build", "work", "mitre", "misp", "*.pyc")
+        shutil.copytree(ROOT, repo, dirs_exist_ok=True, ignore=skip)
+        (repo / "export").mkdir(exist_ok=True)
+        shutil.copy2(BUILD / "actors.json", repo / "export" / "actors.json")
+        git("add", "-A")
+        if not git("status", "--porcelain").strip():
+            log("GitHub: nothing changed"); return
+        git("-c", "user.name=Kinryu Labs pipeline", "-c", "user.email=kinryulabs@users.noreply.github.com",
+            "commit", "--quiet", "-m", f"Refresh {TODAY}: {len(snapshot())} actors")
+        git("push", "--quiet", "origin", "HEAD:main")
+        log("GitHub: pushed", git("rev-parse", "--short", "HEAD").strip())
+    except Exception as e:                       # the sheet is already published; a failed mirror must not fail the run
+        log("GitHub push failed:", str(e)[:300])
+
+
 def google_session():
     """OAuth user token (preferred, from pipeline/google_login.py) or a service-account file."""
     from google.auth.transport.requests import AuthorizedSession
@@ -237,7 +274,7 @@ def notify(text=None):
         log("notify failed:", type(e).__name__)
 
 
-STAGES = dict(sync=sync, plan=plan, research=research, gate=gate, publish=publish, notify=notify)
+STAGES = dict(sync=sync, plan=plan, research=research, gate=gate, publish=publish, github=github, notify=notify)
 if __name__ == "__main__":
     todo = sys.argv[1:] or list(STAGES)
     for st in todo:

@@ -1,0 +1,26 @@
+[
+  {
+    "common_name": "Cellebrite",
+    "recent_add": "2026-01-22: Citizen Lab's report 'From Protest to Peril' (Report No. 190) described seven Jordanian civil-society cases from late 2023 to mid-2025 in which it has high confidence that four analysed devices underwent Cellebrite extraction; it cites court records for use in prosecutions under Jordan's 2023 Cybercrime Law and calls Cellebrite's replies vague and unsubstantiated. For one device it could not determine how the phone was unlocked. 2026-02-17: Citizen Lab reported signs that Cellebrite was used on the seized phone of Kenyan activist Boniface Mwangi on or around 2025-07-20/21 while in police custody (application name associated with high confidence with Cellebrite extraction); the page includes no Cellebrite response.",
+    "set": {"last_seen": "2026"},
+    "links": [
+      "https://citizenlab.ca/2026/01/from-protest-to-peril-cellebrite-used-against-jordanian-civil-society/",
+      "https://citizenlab.ca/research/cellebrite-used-on-kenyan-activist-and-politician-boniface-mwangi/"
+    ]
+  },
+  {
+    "common_name": "CloudSorcerer",
+    "recent_add": "2024-07: Kaspersky reported CloudSorcerer, a backdoor using public cloud services and GitHub for command and control against Russian government entities, and judged it a distinct actor from CloudWizard because the code is entirely different. 2024-08: Kaspersky's EastWind report described a modified CloudSorcerer variant downloaded from that campaign's C2 servers; Kaspersky described the EastWind activity as likely China-nexus and did not tie it to a specific group.",
+    "links": ["https://www.kaspersky.com/about/press-releases/kaspersky-identifies-new-apt-group-targeting-russian-government-entities", "https://securityaffairs.com/166924/apt/eastwind-campaign-targets-russian-organizations.html"]
+  },
+  {
+    "common_name": "Hellhounds",
+    "recent_add": "2024-06: The Hacker News, summarising Positive Technologies, reported a Windows version of Decoy Dog whose decrypted payload is nearly identical to the Linux build, and at least 48 confirmed victims in Russia by Q2 2024; in at least two incidents initial access came through a contractor's compromised SSH credentials.",
+    "links": ["https://thehackernews.com/2024/06/russian-power-companies-it-firms-and.html"]
+  },
+  {
+    "common_name": "RCS Lab",
+    "recent_add": "2024-02-14: CyberScoop reported that Meta's Q4 2023 adversarial threat report listed Cy4Gate and its subsidiary RCS Labs among eight spyware firms Meta acted against.",
+    "links": ["https://cyberscoop.com/meta-details-actions-against-eight-spyware-firms/"]
+  }
+]

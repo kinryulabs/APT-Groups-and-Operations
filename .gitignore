@@ -7,3 +7,4 @@ source/misp/
 # secrets never live here; config is /etc/apt-sheet/env
 *.env
 *sa*.json.key
+work/

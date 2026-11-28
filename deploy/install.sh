@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# Install or update the APT-sheet fortnightly pipeline on clanker. Idempotent; run as `potato`.
+# Install or update the APT-sheet fortnightly pipeline on the server. Idempotent; run as `potato`.
 # It calls sudo (passwordless here), so read it first.
 #
 # What it does: creates the svc-apt system user, copies this checkout to /srv/apt-sheet/app, builds a venv,
@@ -26,6 +26,7 @@ sudo install -d -o root -g root -m 0755 "$BASE/bin"
 step "application files"
 sudo rsync -a --delete --chown="$SVC:$SVC" \
     --exclude '.venv/' --exclude '__pycache__/' --exclude '.git/' --exclude 'work/state.json' --exclude 'work/rejected/' \
+    --filter 'P data/add_20*' --filter 'P CHANGELOG.md' --filter 'P work/run_notes.md' \
     "$REPO_DIR/" "$BASE/app/"
 
 step "python environment"

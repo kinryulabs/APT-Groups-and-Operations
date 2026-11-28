@@ -295,70 +295,87 @@ def main():
 
     # README
     ws = rws = wb.create_sheet(sheet_title("README", used))
-    ws.column_dimensions["A"].width = 26; ws.column_dimensions["B"].width = 120
-    readme = [
-        ("APT Groups and Operations V2", None),
-        ("Updated", TODAY),
-        ("What this is", "A lookup table for threat actor names. Vendors call the same group different things. This sheet lines the names up, "
-                         "says who the group is believed to work for, and keeps a short note on what it did recently.\n"
-                         "It picks up where Florian Roth's 'APT Groups and Operations' sheet (https://apt.threattracking.com) left off. "
-                         "Kinryu Labs rebuilt it in November 2026 and refreshes it every two weeks."),
-        ("Finding a group", "Open the Index tab and press Ctrl+F. Every name and alias is on one line there. Click the group name to jump to its row."),
-        ("Tabs", "One tab per country, biggest first. A group sits under the country it is attributed to, not the country it attacks.\n"
-                 "After the countries come four more:\n"
-                 "Unattributed - espionage groups nobody has placed.\n"
-                 "Offensive vendors - zero-day and spyware companies. The list is xorl's; the last column points to our row where we have one.\n"
-                 "Hacktivists and eCrime - not what this sheet is about, kept so the names still resolve.\n"
-                 "Tabs starting with an underscore are reference tables: naming schemes, Microsoft's old and new names, malware families, sources."),
-        ("Reading a row", "Left to right: who it is and how sure anyone is, a short summary, what happened lately (newest first), each vendor's name "
-                          "for it, then tools, operations, targets and sources.\n"
-                          "Rows are a fixed height. Click a cell to read the whole thing."),
-        ("Confidence", "This column grades how well the link to a country is corroborated. It does not grade how likely the link is to be true.\n"
-                       "Confirmed (government) - a government has formally named the group: indictment, sanctions, advisory, official report or wanted notice. "
-                       "Any government counts. A Chinese or Russian attribution is treated like an American one, and the row says who made it. "
-                       "It means formally accused, not proven.\n"
-                       "High (several sources) - several vendors got there independently.\n"
-                       "Medium (partly corroborated) - a second source supports part of it.\n"
-                       "Low (single source) - one vendor or one report, or the link is disputed. Plenty of these are sound: "
-                       "a cluster only Microsoft or Google tracks sits here until someone else reports on it. Read the sponsor cell for who made the call.\n"
-                       "Not attributed - nobody has tied the activity to a country.\n"
-                       "One grade covers the whole row. A Confirmed group can still carry a single incident that only one vendor pins on it, and the Latest cell says so where that applies."),
-        ("Status", "Active - reported on since 2024.\n"
-                   "Dormant - quiet since about 2021-2023.\n"
-                   "Historic - older than that, or disbanded.\n"
-                   "Merged - now tracked under another row."),
-        ("Dates", "'Last seen' is the group's most recent reported activity. 'Row last updated' is when we last changed the row. Sort by it to see what is new."),
-        ("Caveats", "Attribution is hard and vendors disagree. Two names in one row means the clusters overlap, not that they are the same thing.\n"
-                    "Some rows are thin: a name in a vendor's catalogue and little else.\n"
-                    "Some source links are dead, mostly old FireEye and Kaspersky URLs inherited from the original.\n"
-                    "Coverage follows what vendors publish, so it is deepest for China, Russia, Iran and North Korea."),
-        ("License", "CC BY 4.0, same as the original. https://creativecommons.org/licenses/by/4.0/"),
-        ("Original sheet", "https://docs.google.com/spreadsheets/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/"),
-        ("", None),
-        ("Contributors", None),
+    ws.column_dimensions["A"].width = 24; ws.column_dimensions["B"].width = 118
+    n_active = sum(1 for a in actors if a["status"] == "Active")
+    readme = [  # (topic, comment, url) - laid out like the original sheet's README: short topics, short comments
+        ("APT Groups and Operations V2", None, None),
+        ("Topic", "Comment", None),
+        ("Motive", "Security vendors use different names for the same threat actors. This sheet maps the names to each other, "
+                   "says who is believed to be behind each group and notes what it did recently.\n"
+                   "V2 of the 'APT Groups and Operations' sheet, rebuilt and kept current by Kinryu Labs.", None),
+        ("Search", "Use the Index tab. Ctrl+F / Command+F finds any name or alias; click the group name to jump to its row.", None),
+        ("Hints", "- Each country has its own tab, biggest first\n"
+                  "- A group is listed under the country it is attributed to, not the one it attacks\n"
+                  "- 'Unattributed' is used for groups with no attribution\n"
+                  "- 'Offensive vendors' lists zero-day and spyware companies (source: xorl)\n"
+                  "- 'Hacktivists' and 'eCrime' are kept for name lookups; the focus is state-sponsored actors\n"
+                  "- Tabs starting with '_' are reference tables\n"
+                  "- Rows have a fixed height, click a cell to read all of it\n"
+                  "- 'Curation notes' says how V2 changed a row of the original sheet", None),
+        ("Confidence", "How well the attribution is corroborated, not how likely it is to be true\n"
+                       "- Confirmed: named by a government (indictment, sanctions, advisory, official report). "
+                       "Any government counts and the row says which. Accused, not proven\n"
+                       "- High: several vendors, independently\n"
+                       "- Medium: partly corroborated\n"
+                       "- Low: single source, or disputed\n"
+                       "- Not attributed: no country established", None),
+        ("Status", "- Active: reported on since 2024\n"
+                   "- Dormant: quiet since 2021-2023\n"
+                   "- Historic: older, or disbanded\n"
+                   "- Merged: tracked under another row", None),
+        ("Disclaimer", "Attribution is a very complex issue. This list maps together the findings of different vendors and is not a reliable source "
+                       "on its own. Vendors disagree, and groups change their toolsets or share them with other groups. "
+                       "Information published here may be wrong or quickly outdated. Check the linked sources.", None),
+        ("Known Issues", "- Two names in one row mean the clusters overlap, not that they are identical\n"
+                         "- Umbrella terms (Lazarus, Winnti) have their own rows next to their sub-groups\n"
+                         "- Some rows are thin: a vendor name and little else\n"
+                         "- Items marked '(unverified)' could not be checked against a source\n"
+                         "- Some links are dead, mostly old FireEye and Kaspersky URLs from the original\n"
+                         "- Coverage is deepest for China, Russia, Iran and North Korea", None),
+        ("Updates", f"Every two weeks. Last update: {TODAY}. 'Row last updated' shows when a row last changed.", None),
+        ("Content", f"{len(actors)} actors ({n_active} active), {len(order)} countries", None),
+        ("First Release", "2015-12-26 (original sheet), 2026-11 (V2)", None),
+        ("License", "CC Creative Commons - Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/", None),
+        ("Original sheet", "https://docs.google.com/spreadsheets/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/",
+         "https://docs.google.com/spreadsheets/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/"),
+    ]
+    for i, (k, v, url) in enumerate(readme, start=1):
+        a = ws.cell(i, 1, k or None); a.font = TITLE_FONT if i == 1 else Font(bold=True, size=10)
+        a.alignment = Alignment(vertical="top")
+        if v:
+            b = ws.cell(i, 2, v); b.font = LINK_FONT if url else BODY_FONT; b.alignment = Alignment(vertical="top", wrap_text=True)
+            if url:
+                b.hyperlink = url
+            if i == 2:
+                a.fill = b.fill = HDR_FILL; a.font = b.font = HDR_FONT
+    r0 = len(readme) + 2
+    ws.cell(r0, 1, "All tabs").font = Font(bold=True, size=11)
+    for j, h in enumerate(["Tab", "What is in it"], start=1):
+        c = ws.cell(r0 + 1, j, h); c.fill = HDR_FILL; c.font = HDR_FONT
+    def count(rows):
+        return f"{len(rows)} actor{'s' if len(rows) != 1 else ''}, {sum(1 for a in rows if a['status'] == 'Active')} active"
+    tab_rows = ([("Index", f"All {len(actors)} actors and every alias, one line each")]
+                + [(c, count(by_country[c])) for c in order]
+                + [("Unattributed", count(unattr)),
+                   ("Offensive vendors", "Zero-day and spyware companies"),
+                   ("Hacktivists", count(hackt)), ("eCrime", count(ecrime))])
+    tab_cells = []
+    for i, (name, what) in enumerate(tab_rows, start=r0 + 2):
+        ws.cell(i, 1, name).font = LINK_FONT
+        tab_cells.append((i, name))
+        ws.cell(i, 2, what).font = BODY_FONT
+    c0 = r0 + 2 + len(tab_rows) + 1
+    ws.cell(c0, 1, "Contributors").font = Font(bold=True, size=11)
+    for k, (who, names) in enumerate([
         ("V2", "Kinryu Labs"),
         ("Original sheet", "Florian Roth (@cyb3rops), Pasquale Stirparo (@pstirparo), David Bizeul (@davidbizeul), Brian Bell, Ziv Chang (@Gasgas4Ggyy), "
                            "Joel Esler (@joelesler), Kristopher Bleich (@kc0iqx_bleich), Maite Moreno (@mmorenog), Monnappa K A (@monnappa22), "
                            "J. Capmany (@theweeZ), Paul Hutchinson (@AllAboutAPT), Boris Ivanov (@BlackCaesar1973), Andre Gironda (@andregironda), "
                            "Devon Ackerman (@aboutdfir), Carlos Fragoso (@cfragoso), Eyal Sela (@eyalsela), Florian Egloff (@egflo), "
                            "Ohad Zaidenberg (@ohad_mz), Gary Warner (@GarWarner), Efi Pecani (@Excited_Efi), and everyone who left comments on cells."),
-    ]
-    for i, (k, v) in enumerate(readme, start=1):
-        a = ws.cell(i, 1, k); a.font = TITLE_FONT if i == 1 else Font(bold=True, size=11 if k == "Contributors" else 10)
-        a.alignment = Alignment(vertical="top")
-        if v:
-            b = ws.cell(i, 2, v); b.font = BODY_FONT; b.alignment = Alignment(vertical="top", wrap_text=True)
-    r0 = len(readme) + 2
-    ws.cell(r0, 1, "Tabs").font = Font(bold=True, size=11)
-    for j, h in enumerate(["Tab", "Actors (active)"], start=1):
-        c = ws.cell(r0 + 1, j, h); c.fill = HDR_FILL; c.font = HDR_FONT
-    tab_rows = [(c, by_country[c]) for c in order] + [("Unattributed", unattr), ("Hacktivists", hackt), ("eCrime", ecrime)]
-    tab_cells = []
-    for i, (name, rows) in enumerate(tab_rows, start=r0 + 2):
-        ws.cell(i, 1, name).font = LINK_FONT
-        tab_cells.append((i, name))
-        act = sum(1 for a in rows if a["status"] == "Active")
-        c = ws.cell(i, 2, f"{len(rows)} ({act} active)"); c.font = BODY_FONT
+    ], start=c0 + 1):
+        ws.cell(k, 1, who).font = Font(bold=True, size=10); ws.cell(k, 1).alignment = Alignment(vertical="top")
+        c = ws.cell(k, 2, names); c.font = BODY_FONT; c.alignment = Alignment(vertical="top", wrap_text=True)
 
     # Index
     idx = sorted(actors, key=lambda a: a["common_name"].lower())
@@ -454,6 +471,9 @@ def main():
         print(f"vendor inventory: {len(vrows)} companies, {matched} matched to a row")
 
     out = ROOT / "APT_Groups_and_Operations_V2.xlsx"
+    for i, name in tab_cells:                    # again, for tabs created after the first pass (Offensive vendors)
+        if name in wb.sheetnames and not rws.cell(i, 1).hyperlink:
+            rws.cell(i, 1).hyperlink = Hyperlink(ref=rws.cell(i, 1).coordinate, location=f"'{name}'!A1")
     wb.save(out)
     # snapshot of the merged data for the harness (scripts/apt.py)
     bdir = ROOT / "build"; bdir.mkdir(exist_ok=True)
