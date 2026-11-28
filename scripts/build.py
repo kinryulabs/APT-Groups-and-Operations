@@ -332,6 +332,7 @@ def main():
                          "- Items marked '(unverified)' could not be checked against a source\n"
                          "- Some links are dead, mostly old FireEye and Kaspersky URLs from the original\n"
                          "- Coverage is deepest for China, Russia, Iran and North Korea", None),
+        ("Support", "Corrections and additions: contact@kinryu.sh. Send the row name, what is wrong and a link that supports the fix.", None),
         ("Updates", f"Every two weeks. Last update: {TODAY}. 'Row last updated' shows when a row last changed.", None),
         ("Content", f"{len(actors)} actors ({n_active} active), {len(order)} countries", None),
         ("First Release", "2015-12-26 (original sheet), 2026-11 (V2)", None),

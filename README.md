@@ -80,8 +80,8 @@ python3 -m venv .venv && .venv/bin/pip install openpyxl
 
 ## Corrections
 
-Open an issue with the row name, what is wrong and a link that supports the fix. Reports in languages other than
-English are welcome.
+Email contact@kinryu.sh with the row name, what is wrong and a link that supports the fix. Reports in languages other
+than English are welcome.
 
 ## License
 
