@@ -1,10 +1,10 @@
 # APT Groups and Operations V2
 
-One group, ten vendor names. This sheet tells you which names are the same actor, who is thought to be behind it,
-and what it has been up to lately.
+Nation-state APT groups and their campaigns, correlated across vendor names. One row per group: aliases, country,
+sponsor, operations, tools, sources.
 
-It is a rebuild of Florian Roth's [APT Groups and Operations](https://apt.threattracking.com) sheet, maintained by
-Kinryu Labs and refreshed every two weeks.
+Rebuild of Florian Roth's [APT Groups and Operations](https://apt.threattracking.com) sheet. Maintained by Kinryu
+Labs, updated every two weeks.
 
 **[Open the sheet](https://docs.google.com/spreadsheets/d/1zdtEE5aSoYZaEHVqmhwVpBo_MUDh-wZ15QC_brWqcr4/)** ·
 [Excel](APT_Groups_and_Operations_V2.xlsx) · [JSON](export/actors.json) · [Changelog](CHANGELOG.md)
