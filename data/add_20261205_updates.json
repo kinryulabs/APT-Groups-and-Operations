@@ -48,7 +48,7 @@
   },
   {
     "common_name": "CloudSorcerer",
-    "recent_add": "2026-05-06: Cisco Talos published its UAT-8302 research. Talos calls UAT-8302 a China-nexus APT and lists CloudSorcerer (v3) among the custom malware it deploys, alongside NetDraft; it says, with high confidence, that the group is tasked with long-term access to government and related entities and has targeted government bodies in South America and south-eastern Europe since late 2024. Talos says shared malware indicates a close operating relationship between UAT-8302 and other previously disclosed clusters; the page I fetched did not say that UAT-8302 and the original CloudSorcerer operators are the same actor.",
+    "recent_add": "2026-05-06: Cisco Talos published its UAT-8302 research. Talos calls UAT-8302 a China-nexus APT and lists CloudSorcerer (v3) among the custom malware it deploys, alongside NetDraft; it says, with high confidence, that the group is tasked with long-term access to government and related entities and has targeted government bodies in South America and south-eastern Europe since late 2024. Talos says shared malware indicates a close operating relationship between UAT-8302 and other previously disclosed clusters; Talos does not say that UAT-8302 and the original CloudSorcerer operators are the same actor.",
     "links": ["https://securityonline.info/uat-8302-china-apt-espionage-netdraft-cloudsorcerer-talos/", "https://blog.talosintelligence.com/uat-8302"]
   },
   {
@@ -68,7 +68,7 @@
   },
   {
     "common_name": "BrazenBamboo",
-    "recent_add": "2026-08: per press coverage of an Arctic Wolf Black Hat USA talk, LightSpy spyware was seen in more than 13 countries, with at least 117 servers and router targeting; Arctic Wolf described it as a commercial platform run by one operator and said development was traced to a small private software company in Shenzhen. The full technical report was not yet published at the time of coverage, and the page I could read was secondary.",
+    "recent_add": "2026-08: per press coverage of an Arctic Wolf Black Hat USA talk, LightSpy spyware was seen in more than 13 countries, with at least 117 servers and router targeting; Arctic Wolf described it as a commercial platform run by one operator and said development was traced to a small private software company in Shenzhen. The full technical report was not yet published at the time of coverage; the figures here come from press coverage of the talk.",
     "links": ["https://www.esecurityplanet.com/cybersecurity/news-lightspy-router-spyware/"]
   },
   {

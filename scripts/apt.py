@@ -121,6 +121,10 @@ def cmd_validate(ar):
             rows = json.loads(p.read_text())
         except Exception as e:
             print(f"{p.name}: DOES NOT PARSE: {e}"); bad += 1; continue
+        for r in rows:                        # cells state facts, not the researcher's process (SPEC, Analyst rules)
+            m = re.search(r"[^.]{0,60}\b(?:the (?:page|report|post) I\b|I (?:could|did|fetched|read|found|was|cannot|have)\b|this (?:session|pass)\b)[^.]{0,40}", json.dumps(r, ensure_ascii=False))
+            if m:
+                print(f"   PROBLEM {r.get('common_name')}: process wording in a cell: ...{m.group(0)}..."); bad += 1
         if p.stem.endswith("_updates"):
             names = {a["common_name"].lower() for a in ix.rows}
             miss = [u.get("common_name") for u in rows if str(u.get("common_name", "")).lower() not in names]
