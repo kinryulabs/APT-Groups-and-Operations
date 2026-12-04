@@ -297,12 +297,46 @@ def cmd_plan(ar):
     rank = {"Confirmed": 0, "High": 1, "Medium": 2, "Low": 3}
     ck = WORK / "checked.json"                 # name -> date the pipeline last researched it; rotates the lists
     seen = json.loads(ck.read_text()) if ck.exists() else {}
+    recent_cut = (__import__("datetime").date.today() - __import__("datetime").timedelta(days=180)).isoformat()
+    cands = [m for m in cands if seen.get("new:" + m["name"], "") < recent_cut]      # decided in the last six months: not again yet
     cands.sort(key=lambda m: seen.get("new:" + m["name"], ""))
     refresh = sorted([a for a in S if a["status"] == "Active"], key=lambda a: (seen.get(a["common_name"], ""), latest(a), rank.get(a["confidence"], 4)))
-    fix = [a for a in S if not a["links"] or (a["status"] == "Active" and not a["recent"]) or (a["status"] == "Active" and a["last_seen"][:4] < "2024")]
+    import fixups as _fx
+    # which side reports on an actor in its own language: the bloc it attacks (see pipeline/research_prompt.md, step 1)
+    LANGS = {"China": "Chinese-language reporting is unlikely; try Japanese, Korean, Traditional Chinese (Taiwan)",
+             "North Korea": "Korean, Japanese", "Russia": "Ukrainian, Polish", "Belarus": "Ukrainian, Polish",
+             "Iran": "Hebrew, Arabic", "United States": "Chinese, Russian", "Taiwan": "Chinese", "India": "Chinese, Urdu",
+             "Ukraine": "Russian", "Israel": "Persian, Arabic", "Pakistan": "Hindi", "South Korea": "Korean", "Vietnam": "Chinese",
+             "Unattributed": "Russian (many target Russia)"}
+    def names(a):
+        v = [a[k] for k in ("microsoft", "crowdstrike", "mandiant", "gtig", "unit42", "secureworks", "proofpoint", "kaspersky", "eset",
+                            "symantec", "trendmicro", "recordedfuture", "talos") if a.get(k)]
+        return ", ".join(v + [x.strip() for x in a["other_names"].split(",")[:6] if x.strip()])[:400]
+    def problem(a):
+        act = a["sponsor"] + a["summary"] + a["recent"]
+        if not a["links"]:
+            return "no link: find and fetch a source for this row"
+        if a["status"] == "Active" and not a["recent"]:
+            return "Active but no dated recent item"
+        if a["status"] == "Active" and a["last_seen"][:4] < "2024":
+            return "status / last_seen inconsistent"
+        if a["status"] in ("Dormant", "Historic") and a["last_seen"][:4] >= "2024":
+            return "not Active but last_seen is 2024 or later: confirm the status from a source"
+        if a["actor_type"].startswith("State") and not a["sponsor"]:
+            return "no sponsor: name the claimant and what it says, or 'Not publicly identified'"
+        if a["actor_type"] not in ("eCrime", "Hacktivist") and a["confidence"] in ("High", "Medium") and re.search(r"indict|sanction|Rewards for Justice|wanted notice|formally attribut", act, re.I):
+            return "a government action is mentioned but confidence is not Confirmed: check whether the action names this actor"
+        if a["confidence"] == "High" and _fx._evidence(a) <= 1 and not _fx._GOV.search(act):
+            return "High confidence resting on one source: add a second independent source or lower it under the SPEC rule"
+        if re.search(r"\bassessed\b", a["sponsor"], re.I) and not re.search(r"\b(per|by|according to|says?|said|states?|names?d?|attribut\w+)\b|\(", a["sponsor"], re.I):
+            return "sponsor says 'assessed' without naming who assessed it"
+        return ""
+    fix = sorted([a for a in A if a["actor_type"] != "eCrime" and a["actor_type"] != "Hacktivist" and problem(a)],
+                 key=lambda a: (seen.get("fix:" + a["common_name"], ""), a["common_name"]))
     plan = {"new_candidates": cands[:ar.new],
-            "refresh": [dict(common_name=a["common_name"], country=a["country"], latest=a["recent"][-300:]) for a in refresh[:ar.refresh]],
-            "fix": [dict(common_name=a["common_name"], country=a["country"], problem="no link" if not a["links"] else "status / latest inconsistent") for a in fix[:ar.fix]]}
+            "refresh": [dict(common_name=a["common_name"], country=a["country"], names=names(a), languages=LANGS.get(a["country"], ""),
+                             latest=a["recent"][-300:]) for a in refresh[:ar.refresh]],
+            "fix": [dict(common_name=a["common_name"], country=a["country"], problem=problem(a)) for a in fix[:ar.fix]]}
     out = Path(ar.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(plan, ensure_ascii=False, indent=1))
     print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {len(fix)} fix")

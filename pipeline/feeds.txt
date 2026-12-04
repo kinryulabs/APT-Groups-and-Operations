@@ -1,0 +1,30 @@
+# name | language | feed URL        (one per line; a feed that fails is logged and skipped)
+Google Threat Intelligence | en | https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v
+Microsoft Security | en | https://www.microsoft.com/en-us/security/blog/feed/
+Unit 42 | en | https://unit42.paloaltonetworks.com/feed/
+Cisco Talos | en | https://blog.talosintelligence.com/rss/
+ESET WeLiveSecurity | en | https://www.welivesecurity.com/en/rss/feed/
+Kaspersky Securelist | en | https://securelist.com/feed/
+Check Point Research | en | https://research.checkpoint.com/feed/
+Trend Micro Research | en | http://feeds.trendmicro.com/TrendMicroResearch
+Sophos | en | https://news.sophos.com/en-us/category/threat-research/feed/
+Recorded Future | en | https://www.recordedfuture.com/feed
+Proofpoint | en | https://www.proofpoint.com/us/rss.xml
+SentinelLabs | en | https://www.sentinelone.com/labs/feed/
+Symantec | en | https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml?tags=Threat%20Intelligence
+Volexity | en | https://www.volexity.com/blog/feed/
+CrowdStrike | en | https://www.crowdstrike.com/en-us/blog/feed
+Elastic Security Labs | en | https://www.elastic.co/security-labs/rss/feed.xml
+Zscaler ThreatLabz | en | https://www.zscaler.com/blogs/feeds/security-research
+Group-IB | en | https://www.group-ib.com/feed/blogfeed/
+Seqrite | en | https://www.seqrite.com/blog/feed/
+Sekoia | en | https://blog.sekoia.io/feed/
+Citizen Lab | en | https://citizenlab.ca/feed/
+Amnesty Security Lab | en | https://securitylab.amnesty.org/feed/
+CISA advisories | en | https://www.cisa.gov/cybersecurity-advisories/all.xml
+NCSC-UK | en | https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
+CERT-UA | uk | https://cert.gov.ua/api/articles/rss
+JPCERT/CC Eyes | en | https://blogs.jpcert.or.jp/en/atom.xml
+AhnLab ASEC | en | https://asec.ahnlab.com/en/feed/
+Genians | ko | https://www.genians.co.kr/blog/rss.xml
+Securelist RU | ru | https://securelist.ru/feed/
