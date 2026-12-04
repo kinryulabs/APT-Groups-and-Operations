@@ -93,7 +93,7 @@ you noticed that someone else should own.
 - Updates to existing rows go in a second file `<your path minus .json>_updates.json`: an
   array of `{"common_name": "<exactly as in existing_names.txt>", "recent_add": "2026-MM: ...",
   "set": {"<key>": "<value>"}, "add_aliases": "a, b", "links": ["..."]}` (all but
-  common_name optional). Use `set` only for blank vendor columns or a wrong status/last_seen.
+  common_name optional). `set` replaces the cell. Use it for a vendor column, status, last_seen, or to correct a long cell; for a long cell give the whole corrected text and keep its earlier dated items (a `set` that cuts a cell by more than 30% is refused). To only add a newer item use `recent_add`. A link in an update is kept even when the row already has eight.
 - Web search works but is rate-limited and shared: stay under about 35 searches, prefer
   fetching vendor pages / MITRE / Malpedia / government releases directly. Do not read the
   49 MB file in `source/mitre/` with the Read tool; query it with a small python script

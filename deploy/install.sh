@@ -25,7 +25,7 @@ sudo install -d -o root -g root -m 0755 "$BASE/bin"
 
 step "application files"
 sudo rsync -a --delete --chown="$SVC:$SVC" \
-    --exclude '.venv/' --exclude '__pycache__/' --exclude '.git/' --exclude 'work/state.json' --exclude 'work/rejected/' \
+    --exclude '.venv/' --exclude '__pycache__/' --exclude '.git/' --exclude 'work/state.json' --exclude 'work/rejected/' --exclude 'work/checked.json' --exclude 'work/baseline_*.json' \
     --filter 'P data/add_20*' --filter 'P CHANGELOG.md' --filter 'P work/run_notes.md' \
     "$REPO_DIR/" "$BASE/app/"
 

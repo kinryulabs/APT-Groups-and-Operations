@@ -38,10 +38,71 @@
   },
   {
     "common_name": "UNC5221",
+    "recent_add": "2026-10-16: GTIG reported that the suspected PRC-nexus espionage actor ARMORY CASTLE (formerly UNC5221) exploited the BeyondTrust Remote Support zero-day CVE-2026-102764 from late August 2026, using the SAWFLY webshell and the BARECLAW tunneller; GTIG says the PRC-nexus label is an assessment and names no government. 2026-11-20: GTIG reported the same actor moved from the compromised appliance to internal vCenter and ESXi hosts in early September 2026 using CVE-2026-123890 (disclosed by VMware 2026-11-19) with tools BONESAW, BEARBONES, SLIMSAVAGE, CAGEMATCH and the Slack-C2 backdoor LAZYBONES, and extracted Windows AD files (NTDS, SYSTEM, SECURITY) from guest VMs; GTIG says it has evidence the actor knew of the flaw before the related CVE-2026-59309 was disclosed on 2026-07-29.",
     "links": ["https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere"]
   },
   {
     "common_name": "COLDRIVER",
+    "recent_add": "2026-11-18: GTIG (tracking it as COLD RELIC, formerly COLDRIVER / UNC4057) described two intrusions at US organisations, in late 2025 and 2026: stolen Super Admin credentials and MFA push fatigue, persistence through passkeys, backup codes and rogue MFA devices, Google Workspace Customer Takeout exports, and follow-on phishing from impersonated employee accounts over an encrypted messaging app. GTIG calls the group Russian state-sponsored and says the US Department of Justice has assessed that it operates within the FSB.",
     "links": ["https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise"]
+  },
+  {
+    "common_name": "CloudSorcerer",
+    "recent_add": "2026-05-06: Cisco Talos published its UAT-8302 research. Talos calls UAT-8302 a China-nexus APT and lists CloudSorcerer (v3) among the custom malware it deploys, alongside NetDraft; it says, with high confidence, that the group is tasked with long-term access to government and related entities and has targeted government bodies in South America and south-eastern Europe since late 2024. Talos says shared malware indicates a close operating relationship between UAT-8302 and other previously disclosed clusters; the page I fetched did not say that UAT-8302 and the original CloudSorcerer operators are the same actor.",
+    "links": ["https://securityonline.info/uat-8302-china-apt-espionage-netdraft-cloudsorcerer-talos/", "https://blog.talosintelligence.com/uat-8302"]
+  },
+  {
+    "common_name": "Outrider Tiger",
+    "recent_add": "2026-03-02: Arctic Wolf Labs published 'SloppyLemming Deploys BurrowShell and Rust-Based RAT to Target Pakistan and Bangladesh'. It assessed with moderate confidence that a January 2025 - January 2026 campaign was SloppyLemming's, citing 112 Cloudflare Workers domains registered in that period (eight times the 13 in Cloudflare's September 2024 report), against government and critical-infrastructure targets in Pakistan and Bangladesh (Sri Lankan defence secondary). Arctic Wolf calls the actor India-nexus / suspected India-aligned and states that nexus statements are analytical judgments, not legal fact.",
+    "links": ["https://arcticwolf.com/?p=129755"]
+  },
+  {
+    "common_name": "APT33",
+    "recent_add": "2026-05-06: Anomali reported that between 4 and 6 May 2026 its collection ingested five new samples it links to APT33, including a netcat-based Linux backdoor, an HTML lure aimed at financial services and government and a JAR aimed at commercial and technology sectors, which it called consistent with APT33's GitHub-distributed fake-resume campaigns. The post publishes no hashes; the attribution is Anomali's alone.",
+    "links": ["https://www.anomali.com/blog/the-calm-before-the-storm-irans-cyber-forces-are-pre-positioning-while-diplomats-talk"]
+  },
+  {
+    "common_name": "BIA (NoviSpy operators)",
+    "recent_add": "2026-09-02: SHARE Foundation reported at least 14 people in Serbia (students, activists, an MP and a local councillor) targeted with spyware since the start of 2026 and, after forensic analysis, two infections with a new NoviSpy version, one on the phone of a student movement member confiscated during police questioning; Amnesty's Security Lab and Citizen Lab independently confirmed the findings (Citizen Lab found Pegasus on one student's phone). SHARE's page does not itself name BIA or the police for the new infections; the BIA link rests on Amnesty's December 2024 report. Press coverage reported the Serbian government and BIA rejecting the findings.",
+    "links": ["https://sharefoundation.info/en/?p=5267", "https://www.internazionale.it/ultime-notizie-reuters/2026/09/03/more-than-a-dozen-serbians-targeted-with-mercenary-spyware-digital-rights-group-finds"]
+  },
+  {
+    "common_name": "BrazenBamboo",
+    "recent_add": "2026-08: per press coverage of an Arctic Wolf Black Hat USA talk, LightSpy spyware was seen in more than 13 countries, with at least 117 servers and router targeting; Arctic Wolf described it as a commercial platform run by one operator and said development was traced to a small private software company in Shenzhen. The full technical report was not yet published at the time of coverage, and the page I could read was secondary.",
+    "links": ["https://www.esecurityplanet.com/cybersecurity/news-lightspy-router-spyware/"]
+  },
+  {
+    "common_name": "Mustang Panda",
+    "recent_add": "2025-08-26: GTIG attributed a March 2025 campaign against diplomats in Southeast Asia and other entities globally to UNC6384, a PRC-nexus group it believes is associated with TEMP.Hex (Mustang Panda), based on similarities in tooling, TTPs, targeting and C2 infrastructure overlaps; the campaign used the signed STATICPLUGIN downloader, the CANONSTAGER DLL launcher and the SOGU.SEC (PlugX) backdoor, and GTIG assessed it likely supported PRC strategic interests.",
+    "links": ["https://cloud.google.com/blog/topics/threat-intelligence/prc-nexus-espionage-targets-diplomats/"]
+  },
+  {
+    "common_name": "BugDrop",
+    "add_aliases": "Operation BugDrop",
+    "recent_add": "2017-02: the CFR Cyber Operations Tracker lists Operation BugDrop, reported by CyberX, as reconnaissance against oil and gas critical-infrastructure entities primarily in Ukraine using the BugDrop malware to record audio from microphones; it lists the suspected state sponsor as the Russian Federation and the suspected victims as Ukraine, Russia, Saudi Arabia and Austria.",
+    "links": ["https://www.cfr.org/cyber-operations/operation-bugdrop"]
+  },
+  {
+    "common_name": "Impersonating Panda",
+    "set": {
+      "summary": "CrowdStrike lists Impersonating Panda as an inactive, state-sponsored adversary with origin China (East Asia). Its profile describes an April 2012 intrusion at a US-based financial services firm, via a spearphishing email with a malicious executable disguised as a PDF; the profile's objective and community-identifier fields are blank. No other vendor reporting was found.",
+      "target_regions": "United States",
+      "first_seen": "2012",
+      "last_seen": "2012"
+    },
+    "recent_add": "2012-04: per CrowdStrike's adversary profile (status inactive), a US-based financial services firm was targeted by a spearphishing email carrying a malicious executable disguised as a PDF; opening it dropped malicious files plus benign content meant to make the email look legitimate.",
+    "links": ["https://www.crowdstrike.com/en-us/adversaries/impersonating-panda/"]
+  },
+  {
+    "common_name": "Evanescent Bat",
+    "set": {
+      "summary": "Name given in the original sheet as tracked by CrowdStrike. The only descriptive source found is a 2019 academic paper (arXiv 1904.12896), which uses Evanescent Bat for a mid-2013 intrusion into a large European IT company in which many Linux servers were compromised, using a memory-only implant that infected the Procedure Linkage Table of running processes; it cites Georg Wicherski's SyScan 2014 talk. The paper names no sponsor or country, and no CrowdStrike page was found.",
+      "target_sectors": "IT services",
+      "target_regions": "Europe",
+      "first_seen": "2013",
+      "last_seen": "2013"
+    },
+    "recent_add": "2013-06: per arXiv 1904.12896 (citing Georg Wicherski's SyScan 2014 talk), Evanescent Bat was an intrusion into a large European IT company in mid-2013 that compromised many Linux servers; the adversary injected a memory-only implant that scrubbed local variables with gcc plugins, and the intrusion went undetected until the operators mistakenly revealed their presence.",
+    "links": ["https://ar5iv.labs.arxiv.org/html/1904.12896"]
   }
 ]

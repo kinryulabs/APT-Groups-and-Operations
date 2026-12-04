@@ -36,6 +36,48 @@ def _add_links(t, links):
             t["links"].append(l)
 
 
+UPDATE_MAX_LINKS = 12
+_KEEP_HOST = re.compile(r"attack\.mitre\.org|\.gov$|\.gov\.|\.mil$|\.go\.[a-z]{2}$|\.gouv\.|europa\.eu|ncsc\.|cert\.")
+
+
+def _host(l):
+    return re.sub(r"^www\.", "", l.split("/")[2].lower()) if l.count("/") >= 2 else l
+
+
+def _add_links_evict(t, links, log):
+    """A fortnightly update's link must not be lost because the row already has MAX_LINKS: such rows may grow to
+    UPDATE_MAX_LINKS. Only past that does a new link take the place of an older one, by preference one whose site
+    the row cites twice; MITRE, government sites and links added in this call are never the one removed."""
+    new = []
+    for l in links:
+        if l in t["links"]:
+            continue
+        if len(t["links"]) >= UPDATE_MAX_LINKS:
+            hosts = [_host(x) for x in t["links"]]
+            cand = [i for i, x in enumerate(t["links"]) if x not in new and not _KEEP_HOST.search(_host(x))]
+            if not cand:
+                log.append(f"UPDATE link not added (row full): {t['common_name']}: {l}"); continue
+            dup = [i for i in cand if hosts.count(hosts[i]) > 1]
+            i = (dup or cand)[-1]
+            log.append(f"link cap: {t['common_name']}: {t['links'][i]} gave way to {l}")
+            del t["links"][i]
+        t["links"].append(l); new.append(l)
+
+
+LONG_KEYS = ("summary", "recent", "tools", "operations", "target_sectors", "target_regions", "ttps", "overlaps", "notes")
+
+
+def set_problem(a, k, v):
+    """Why an update's `set` of field k to v is refused, or '' if it is fine. Shared with `apt.py validate`."""
+    if k not in a or k in ("common_name", "links", "orig_ref", "country", "updated", "_file") or not isinstance(v, str):
+        return "not a settable field"
+    if k in LONG_KEYS and a[k] and len(v.strip()) < 0.7 * len(a[k]):
+        return "would cut the existing cell by more than 30%; give the whole corrected cell, earlier dated items included"
+    if k not in LONG_KEYS and k not in ("sponsor", "other_names") and len(v) > 80:
+        return "value too long for this column"
+    return ""
+
+
 def _append(t, key, text, sep=" "):
     if text and text not in t[key]:
         t[key] = (t[key].rstrip() + sep + text).strip() if t[key] else text
@@ -211,11 +253,30 @@ def apply_updates(actors, log, data_dir):
     """Round-2 researcher updates: data/add_*_updates.json."""
     import json
     ok = bad = 0
-    for p in sorted(data_dir.glob("add_*_updates.json")):
+    _cyc = lambda q: bool(re.fullmatch(r"add_20\d{6}_updates", q.stem))     # written by the fortnightly pipeline
+    for p in sorted(data_dir.glob("add_*_updates.json"), key=lambda q: (_cyc(q), q.name)):    # those last, in date order
+        cycle = _cyc(p)
         for u in json.loads(p.read_text()):
             a = _find(actors, str(u.get("common_name", "")).strip()) or FOLDED.get(str(u.get("common_name", "")).strip().lower())
             if not a:
                 bad += 1; log.append(f"UPDATE no row: {p.stem}: {u.get('common_name')}"); continue
+            def _set(keys):
+                for k, v in (u.get("set") or {}).items():
+                    if not keys(k):
+                        continue
+                    if cycle:                              # pipeline files: `set` replaces the cell (see data/SPEC.md)
+                        why = set_problem(a, k, v)
+                        if why:
+                            log.append(f"UPDATE set ignored: {a['common_name']} / {k}: {why}")
+                        else:
+                            a[k] = " ".join(v.split())
+                    elif k in a and k not in ("common_name", "links", "orig_ref", "country") and isinstance(v, str):
+                        # the reviewed round-2 files keep the rule they were written under: fill blanks, else alias
+                        if k in ("status", "last_seen", "first_seen", "confidence") or not a[k]:
+                            a[k] = v.strip()
+                        elif v.strip().lower() not in a[k].lower():
+                            _add_alias(a, v.strip())
+            _set(lambda k: cycle and k == "recent")        # a corrected cell first, so recent_add lands after it
             txt = " ".join(str(u.get("recent_add", "")).split())
             if txt:
                 _append(a, "recent", txt)
@@ -223,15 +284,11 @@ def apply_updates(actors, log, data_dir):
                     a["last_seen"] = "2026"
                     if a["status"] in ("Dormant", "Historic", ""):
                         a["status"] = "Active"
-            for k, v in (u.get("set") or {}).items():
-                if k in a and k not in ("common_name", "links", "orig_ref", "country") and isinstance(v, str):
-                    if k in ("status", "last_seen", "first_seen", "confidence") or not a[k]:
-                        a[k] = v.strip()
-                    elif v.strip().lower() not in a[k].lower():
-                        _add_alias(a, v.strip())
+            _set(lambda k: not (cycle and k == "recent"))
             for x in str(u.get("add_aliases", "")).split(","):
                 if x.strip(): _add_alias(a, x.strip())
-            _add_links(a, [l for l in (u.get("links") or []) if isinstance(l, str) and l.startswith("http")])
+            (lambda t, ls: _add_links_evict(t, ls, log) if cycle else _add_links(t, ls))(
+                a, [l for l in (u.get("links") or []) if isinstance(l, str) and l.startswith("http")])
             ok += 1
     log.append(f"researcher updates applied: {ok}, unmatched: {bad}")
 

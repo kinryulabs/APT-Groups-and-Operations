@@ -128,6 +128,14 @@ def cmd_validate(ar):
             print(f"{p.name}: {len(rows)} updates, {len(miss)} unmatched names, {nolink} without link")
             for m in miss:
                 print("   UNMATCHED", m, "| candidates:", [a["common_name"] for a in ix.hit([m or ""])][:3])
+            import fixups as _fx
+            byname = {a["common_name"].lower(): a for a in ix.rows}
+            for u in rows:
+                a = byname.get(str(u.get("common_name", "")).lower())
+                for k, v in ((u.get("set") or {}).items() if a else ()):
+                    why = _fx.set_problem(a, k, v)
+                    if why:
+                        print(f"   PROBLEM {u['common_name']}: set {k}: {why}"); bad += 1
             bad += len(miss); continue
         seen, probs, dups = {}, [], []
         for i, r in enumerate(rows):
@@ -283,7 +291,10 @@ def cmd_plan(ar):
         d = re.findall(r"(20\d\d)-(\d\d)", a["recent"])
         return max(d) if d else ("0", "0")
     rank = {"Confirmed": 0, "High": 1, "Medium": 2, "Low": 3}
-    refresh = sorted([a for a in S if a["status"] == "Active"], key=lambda a: (latest(a), rank.get(a["confidence"], 4)))
+    ck = WORK / "checked.json"                 # name -> date the pipeline last researched it; rotates the lists
+    seen = json.loads(ck.read_text()) if ck.exists() else {}
+    cands.sort(key=lambda m: seen.get("new:" + m["name"], ""))
+    refresh = sorted([a for a in S if a["status"] == "Active"], key=lambda a: (seen.get(a["common_name"], ""), latest(a), rank.get(a["confidence"], 4)))
     fix = [a for a in S if not a["links"] or (a["status"] == "Active" and not a["recent"]) or (a["status"] == "Active" and a["last_seen"][:4] < "2024")]
     plan = {"new_candidates": cands[:ar.new],
             "refresh": [dict(common_name=a["common_name"], country=a["country"], latest=a["recent"][-300:]) for a in refresh[:ar.refresh]],

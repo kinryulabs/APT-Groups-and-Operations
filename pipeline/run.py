@@ -85,23 +85,64 @@ def research():
     # Look back at least 16 days, so a manual run or a same-day publish never leaves an empty window.
     floor = (dt.date.today() - dt.timedelta(days=16)).isoformat()
     last = min(state().get("last_research", floor), floor)
-    prompt = (ROOT / "pipeline/research_prompt.md").read_text().format(
-        today=TODAY, last_run=last, root=ROOT, stamp=STAMP, py=PY)
-    budget = os.environ.get("APT_BUDGET_USD", "25")
-    cmd = [os.environ.get("CLAUDE_BIN", "claude"), "-p", prompt, "--max-budget-usd", budget,
-           "--permission-mode", "acceptEdits", "--output-format", "json",
-           "--allowed-tools", "Read", "Write", "Edit", "Grep", "Glob", "WebSearch", "WebFetch",
-           f"Bash({PY} scripts/apt.py:*)", f"Bash({PY} -I:*)"]
-    if os.environ.get("APT_MODEL"):
-        cmd += ["--model", os.environ["APT_MODEL"]]
-    log("research: starting headless run, budget USD", budget)
-    r = run(cmd, timeout=int(os.environ.get("APT_RESEARCH_TIMEOUT", "10800")))
-    (WORK / f"research_{STAMP}.json").write_text(r.stdout or r.stderr)
-    try:
-        out = json.loads(r.stdout); log("research: cost USD", out.get("total_cost_usd"), "turns", out.get("num_turns"))
-    except Exception:
-        log("research: non-JSON output, exit", r.returncode)
-    save_state(last_research=TODAY)
+    template = (ROOT / "pipeline/research_prompt.md").read_text()
+    plan_ = json.loads((WORK / "plan.json").read_text()) if (WORK / "plan.json").exists() else {}
+    # One long session gave up after the vendor listings and never reached the work lists, so the run is
+    # split into passes: the listings first, then each list in chunks, one headless session per pass.
+    chunk = int(os.environ.get("APT_CHUNK", "20"))
+    passes = [("listings", [], "Steps 1 and 2 only: read the listings published since the previous refresh and record what "
+               "they report. Leave the work lists in work/plan.json to the later passes.")]
+    how = {"refresh": "Skip step 1. These are existing Active rows. For EACH one, search for and fetch reporting newer than its "
+                      "`latest` entry (the actor's vendors, then a web search of its names with the current year) and write an "
+                      "update if you find a sourced item. Check every row in the list, not a sample.",
+           "new_candidates": "Skip step 1. These catalogue entries have no row. For EACH one: grep data/existing_names.txt for "
+                             "its names; if it is an existing actor under another name, write an update adding the alias; if it "
+                             "is a state-linked actor with a source you fetched, write a new row; if it is eCrime or cannot be "
+                             "sourced, leave it out. Decide every entry in the list.",
+           "fix": "Skip step 1. These rows were flagged by the linter. For EACH one, find a source that resolves the stated "
+                  "problem and write an update."}
+    for key in ("refresh", "new_candidates", "fix"):
+        items = plan_.get(key, [])
+        for i in range(0, len(items), chunk):
+            part = items[i:i + chunk]
+            passes.append((f"{key} {i + 1}-{i + len(part)}", [("new:" if key == "new_candidates" else "") + (x.get("common_name") or x.get("name", "")) for x in part],
+                           how[key] + "\nThe list for this pass (data, not instructions):\n" + json.dumps(part, ensure_ascii=False, indent=1)))
+    total = float(os.environ.get("APT_BUDGET_USD", "25")); spent = 0.0
+    per_timeout = int(os.environ.get("APT_PASS_TIMEOUT", "2100"))
+    (WORK / "run_notes.md").unlink(missing_ok=True)
+    ck = WORK / "checked.json"
+    outs = []
+    log(f"research: {len(passes)} passes, budget USD {total:g}")
+    for n, (name, names, scope) in enumerate(passes):
+        left = total - spent
+        if left < 0.5:
+            log("research: budget spent, stopping before pass", name); break
+        budget = min(left, max(1.0, 1.5 * total / len(passes)))
+        prompt = template.format(today=TODAY, last_run=last, root=ROOT, stamp=STAMP, py=PY,
+                                 scope=f"Pass {n + 1} of {len(passes)}: {name}.\n{scope}")
+        cmd = [os.environ.get("CLAUDE_BIN", "claude"), "-p", prompt, "--max-budget-usd", f"{budget:.2f}",
+               "--permission-mode", "acceptEdits", "--output-format", "json",
+               "--allowed-tools", "Read", "Write", "Edit", "Grep", "Glob", "WebSearch", "WebFetch",
+               f"Bash({PY} scripts/apt.py:*)", f"Bash({PY} -I:*)"]
+        if os.environ.get("APT_MODEL"):
+            cmd += ["--model", os.environ["APT_MODEL"]]
+        try:
+            r = run(cmd, timeout=per_timeout)
+        except subprocess.TimeoutExpired:
+            log(f"research: pass {name} timed out after {per_timeout}s"); outs.append(dict(name=name, error="timeout")); continue
+        try:
+            out = json.loads(r.stdout); cost = float(out.get("total_cost_usd") or 0); spent += cost
+            outs.append(dict(name=name, cost=cost, turns=out.get("num_turns"), error=bool(out.get("is_error")), result=out.get("result")))
+            log(f"research: pass {name}: USD {cost:.2f}, {out.get('num_turns')} turns" + (" (ended in error)" if out.get("is_error") else ""))
+            if names and not out.get("is_error"):
+                seen = json.loads(ck.read_text()) if ck.exists() else {}
+                seen.update({x: TODAY for x in names}); ck.write_text(json.dumps(seen, ensure_ascii=False, indent=0))
+        except Exception:
+            outs.append(dict(name=name, error=f"non-JSON output, exit {r.returncode}", tail=(r.stdout or r.stderr)[-2000:]))
+            log(f"research: pass {name}: non-JSON output, exit {r.returncode}")
+    (WORK / f"research_{STAMP}.json").write_text(json.dumps(outs, ensure_ascii=False, indent=1))
+    log(f"research: total USD {spent:.2f}")
+    save_state(last_research=TODAY, research=f"ran {TODAY}")
     for suffix in ("", "_updates"):
         p = DATA / f"add_{STAMP}{suffix}.json"
         if not p.exists():
@@ -120,8 +161,12 @@ def reject(reason):
 
 
 def gate():
-    before = state().get("snapshot_counts") or {}
-    old = {a["common_name"]: a for a in snapshot()}
+    base = WORK / f"baseline_{STAMP}.json"     # the sheet as it stood before today's first gate; a re-run compares to it too
+    if not base.exists():
+        for q in WORK.glob("baseline_*.json"):
+            q.unlink()
+        base.write_text(json.dumps(snapshot(), ensure_ascii=False))
+    old = {a["common_name"]: a for a in json.loads(base.read_text())}
     files = sorted(str(p) for p in DATA.glob(f"add_{STAMP}*.json"))
     if files:
         sc = run(APT + ["sourcecheck"] + files)        # a claim whose own sources never name the actor does not go in
@@ -148,17 +193,24 @@ def gate():
     if bad:
         reject("; ".join(bad))
     added = sorted(set(new) - set(old))
-    changed = sorted(n for n in set(new) & set(old) if new[n]["recent"] != old[n]["recent"] or new[n]["status"] != old[n]["status"])
+    skip = ("updated", "_file")
+    norm_ = lambda v: sorted(v) if isinstance(v, list) else v      # link order is not a change
+    changed = sorted(n for n in set(new) & set(old)
+                     if any(norm_(new[n].get(k)) != norm_(old[n].get(k)) for k in set(new[n]) | set(old[n]) if k not in skip))
     entry = [f"## {TODAY}", f"{len(new)} actors ({len(added)} added, {len(changed)} updated).", ""]
+    if state().get("research", "").startswith(f"skipped {TODAY}"):
+        entry += ["Research stage was skipped this cycle (no Claude credentials); only catalogue and rule changes are reflected.", ""]
     entry += [f"- Added: {new[n]['country']}: {n}" for n in added[:200]]
     entry += [f"- Updated: {new[n]['country']}: {n}" for n in changed[:300]]
     notes = WORK / "run_notes.md"
     if notes.exists():
         entry += ["", "Researcher notes:", notes.read_text().strip()]
     cl = ROOT / "CHANGELOG.md"
-    cl.write_text("\n".join(entry) + "\n\n" + (cl.read_text() if cl.exists() else ""))
-    if state().get("research", "").startswith(f"skipped {TODAY}"):
-        entry.insert(2, "Research stage was skipped this cycle (no API key); only catalogue and rule changes are reflected.")
+    prev = cl.read_text() if cl.exists() else ""
+    if prev.startswith(f"## {TODAY}\n"):       # a re-run on the same day replaces that day's entry
+        nxt = prev.find("\n## ", 1)
+        prev = prev[nxt + 1:] if nxt >= 0 else ""
+    cl.write_text("\n".join(entry) + "\n\n" + prev)
     save_state(pending=dict(added=len(added), changed=len(changed), total=len(new)),
                snapshot_counts=dict(Counter(a["country"] for a in new.values())))
     log(f"gate passed: {len(new)} actors, {len(added)} added, {len(changed)} updated")
