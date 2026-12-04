@@ -11,13 +11,27 @@ Kinryu Labs and updated every two weeks.
 
 ## How to use it
 
-Go to the Index tab, press Ctrl+F, type any name. Click the result to open the row.
+The Index tab has one line for every name and alias, A to Z. Press Ctrl+F, type any name, and click it to open
+the group's row. The Index also says which vendor uses the name.
 
-- One tab per country. Groups sit under the country they work for, not the one they attack.
-- `Unattributed`: nobody knows whose they are.
-- `Offensive vendors`: zero-day and spyware companies, from [xorl's list](https://xorl.wordpress.com/offensive-security-private-companies-inventory/).
-- `Private sector`: spyware vendors, hack-for-hire firms and exploit brokers, with their home country.
+- One tab per country. A group sits under the country it is attributed to, not the one it attacks.
+- `Unattributed`: no country established.
+- `Offensive vendors`: [xorl's inventory](https://xorl.wordpress.com/offensive-security-private-companies-inventory/) of zero-day and spyware companies: name, country, status.
+- `Private sector`: full rows for the spyware vendors, hack-for-hire firms and exploit brokers with public reporting.
 - `Hacktivists` and `eCrime`: there for name lookups. The focus is state actors.
+
+## Columns
+
+Every actor tab has the same columns, in four blocks. The header colour changes with the block.
+
+| Block | Columns |
+|---|---|
+| Who | Common name, type, sponsor or unit, attribution confidence, status, first seen, last seen |
+| What | Summary, latest news, target sectors, target regions, tools, modus operandi, operations, overlaps |
+| Names | One column per vendor (Microsoft, CrowdStrike, Mandiant, Google GTIG, Unit 42, Secureworks, Proofpoint, Kaspersky, ESET, Symantec, Trend Micro, Recorded Future, Talos), other names, MITRE ATT&CK group |
+| Reference | Curation notes, source links, date the row last changed, row in the original sheet |
+
+Rows have a fixed height. Click a cell to read all of it.
 
 ## Confidence
 
@@ -27,6 +41,9 @@ It says how many sources back the attribution, not whether it is true.
 - **High**: several vendors agree.
 - **Medium**: partly backed up.
 - **Low**: one source, or disputed.
+- **Not attributed**: no country established.
+
+Status: `Active` means reported on since 2024, `Dormant` 2021-2023, `Historic` older or disbanded.
 
 ## Before you rely on it
 
@@ -40,7 +57,12 @@ lead, not a fact. Check the linked sources.
 https://raw.githubusercontent.com/kinryulabs/APT-Groups-and-Operations/main/export/actors.json
 ```
 
-To rebuild the workbook: `pip install openpyxl`, then `python scripts/apt.py build`.
+To rebuild the workbook:
+
+```
+python3 -m venv .venv && .venv/bin/pip install openpyxl
+.venv/bin/python scripts/apt.py build
+```
 
 ## Corrections
 
