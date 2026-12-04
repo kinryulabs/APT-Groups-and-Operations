@@ -10,6 +10,9 @@ Group=svc-apt
 WorkingDirectory=/srv/apt-sheet/app
 EnvironmentFile=/etc/apt-sheet/env
 Environment=HOME=/srv/apt-sheet
+# Fortnightly: only run in odd weeks counted from the Unix epoch (2026-12-11, 2026-12-25, ...).
+# A manual `systemctl start` in an off week is skipped too; use the systemd-run line in the docs for that.
+ExecCondition=/bin/sh -c 'test $$(( $$(date +%%s) / 604800 %% 2 )) -eq 1'
 ExecStart=/srv/apt-sheet/app/.venv/bin/python /srv/apt-sheet/app/pipeline/run.py
 TimeoutStartSec=5h
 NoNewPrivileges=yes
