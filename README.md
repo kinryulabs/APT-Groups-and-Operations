@@ -16,6 +16,7 @@ Go to the Index tab, press Ctrl+F, type any name. Click the result to open the r
 - One tab per country. Groups sit under the country they work for, not the one they attack.
 - `Unattributed`: nobody knows whose they are.
 - `Offensive vendors`: zero-day and spyware companies, from [xorl's list](https://xorl.wordpress.com/offensive-security-private-companies-inventory/).
+- `Private sector`: spyware vendors, hack-for-hire firms and exploit brokers, with their home country.
 - `Hacktivists` and `eCrime`: there for name lookups. The focus is state actors.
 
 ## Confidence

@@ -18,6 +18,7 @@ import datetime
 from openpyxl.worksheet.hyperlink import Hyperlink
 TODAY = datetime.date.today().isoformat()
 MAX_LINKS = 8
+PRIVATE = "Private-sector offensive actor"
 
 COLS = [  # (header, key, width, wrap) - identity first, then what an analyst reads, then names, then detail
     ("Common Name", "common_name", 26, True),
@@ -278,11 +279,13 @@ def main():
     dup = [n for n, c in Counter(a["common_name"].lower() for a in actors).items() if c > 1]
 
     # Focus is state-sponsored activity: country tabs hold state, contractor, state-aligned, state-linked
-    # persona, spyware-vendor and unknown-sponsor espionage rows. Criminal and independent hacktivist
+    # persona and unknown-sponsor espionage rows. Private-sector offensive actors (spyware vendors, hack-for-hire
+    # firms, exploit brokers) have their own tab: they sell to many states. Criminal and independent hacktivist
     # groups are kept, but in two tabs at the back.
     ecrime = [a for a in actors if a["actor_type"] == "eCrime"]
     hackt = [a for a in actors if a["actor_type"] == "Hacktivist"]
-    rest = [a for a in actors if a["actor_type"] not in ("eCrime", "Hacktivist")]
+    private = [a for a in actors if a["actor_type"] == PRIVATE]
+    rest = [a for a in actors if a["actor_type"] not in ("eCrime", "Hacktivist", PRIVATE)]
     by_country = defaultdict(list)
     for a in rest:
         by_country[a["country"]].append(a)
@@ -307,6 +310,7 @@ def main():
         ("Hints", "- Each country has its own tab, biggest first\n"
                   "- A group is listed under the country it is attributed to, not the one it attacks\n"
                   "- 'Unattributed' is used for groups with no attribution\n"
+                  "- 'Private sector' holds spyware vendors, hack-for-hire firms and exploit brokers, with their home country\n"
                   "- 'Offensive vendors' lists zero-day and spyware companies (source: xorl)\n"
                   "- 'Hacktivists' and 'eCrime' are kept for name lookups; the focus is state-sponsored actors\n"
                   "- Tabs starting with '_' are reference tables\n"
@@ -358,7 +362,7 @@ def main():
     tab_rows = ([("Index", f"All {len(actors)} actors and every alias, one line each")]
                 + [(c, count(by_country[c])) for c in order]
                 + [("Unattributed", count(unattr)),
-                   ("Offensive vendors", "Zero-day and spyware companies"),
+                   ("Offensive vendors", "Zero-day and spyware companies"), ("Private sector", count(private)),
                    ("Hacktivists", count(hackt)), ("eCrime", count(ecrime))])
     tab_cells = []
     for i, (name, what) in enumerate(tab_rows, start=r0 + 2):
@@ -380,7 +384,7 @@ def main():
 
     # Index
     idx = sorted(actors, key=lambda a: a["common_name"].lower())
-    tab_of = lambda a: "eCrime" if a["actor_type"] == "eCrime" else "Hacktivists" if a["actor_type"] == "Hacktivist" else a["country"]
+    tab_of = lambda a: {"eCrime": "eCrime", "Hacktivist": "Hacktivists", PRIVATE: "Private sector"}.get(a["actor_type"], a["country"])
     idx_rows = [[a["common_name"], all_names(a), tab_of(a), a["country"], a["actor_type"], CONF_LABEL[conf_of(a)], a["status"], a["last_seen"],
                  a["updated"], a["mitre_id"], a["sponsor"]] for a in idx]
     iws = simple_sheet(wb, "Index", f"Index - all {len(actors)} actors. Ctrl+F for any name, click the group to open its row.",
@@ -398,6 +402,8 @@ def main():
     for c in order:
         write_actor_sheet(wb, c, c, sorted(by_country[c], key=sk), used)
     write_actor_sheet(wb, "Unattributed", "Unattributed espionage actors (no credible country)", sorted(unattr, key=sk), used)
+    write_actor_sheet(wb, "Private sector", "Private-sector offensive actors: spyware vendors, hack-for-hire firms and exploit brokers, by home country",
+                      sorted(private, key=lambda a: (a["country"], sk(a))), used, lead_country=True)
     write_actor_sheet(wb, "Hacktivists", "Hacktivist groups with no established state link (not the focus of this sheet)", sorted(hackt, key=sk), used, lead_country=True)
     write_actor_sheet(wb, "eCrime", "eCrime and ransomware (financially motivated, not the focus of this sheet)", sorted(ecrime, key=sk), used, lead_country=True)
     # internal links: Index name -> its row; README tab list -> tab

@@ -515,7 +515,7 @@ def cmd_sourcecheck(ar):
 
 def cmd_stats(_):
     A = actors()
-    tab = Counter("eCrime" if a["actor_type"] == "eCrime" else "Hacktivists" if a["actor_type"] == "Hacktivist" else a["country"] for a in A)
+    tab = Counter({"eCrime": "eCrime", "Hacktivist": "Hacktivists", "Private-sector offensive actor": "Private sector"}.get(a["actor_type"], a["country"]) for a in A)
     print(len(A), "actors;", sum(1 for a in A if a["orig_ref"].strip().lower() == "new"), "new;", sum(len(a["links"]) for a in A), "links")
     print("tabs:", ", ".join(f"{k} {v}" for k, v in tab.most_common()))
     for k in ("actor_type", "status", "confidence"):
