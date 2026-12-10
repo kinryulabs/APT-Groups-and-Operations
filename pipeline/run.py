@@ -422,6 +422,22 @@ def google_publish():
     log("Google Sheet replaced in place:", f"https://docs.google.com/spreadsheets/d/{sheet}/")
 
 
+def _oneview_notify(text, lane, *flags):
+    """Hand a message to Oneview's relay. True = stored (exit 0) or possibly
+    stored (3): do not send a second copy. False: send it the direct way."""
+    import subprocess
+    exe = "/usr/local/bin/oneview"
+    if os.environ.get("ONEVIEW_NOTIFY_OFF") or not os.access(exe, os.X_OK):
+        return False
+    try:
+        return subprocess.run([exe, "notify", "--channel", os.environ.get("ONEVIEW_CHANNEL", "default"),
+                               "--lane", lane, "--timeout", "15s", *flags],
+                              input=text.encode("utf-8"), stdout=subprocess.DEVNULL,
+                              stderr=subprocess.DEVNULL, timeout=40).returncode in (0, 3)
+    except Exception:
+        return False
+
+
 def notify(text=None):
     tok, chat = os.environ.get("TG_TOKEN"), os.environ.get("TG_CHAT")
     if text is None:
@@ -430,6 +446,8 @@ def notify(text=None):
         sid = os.environ.get("APT_SHEET_ID") or state().get("sheet_id")
         if sid:
             text += f" https://docs.google.com/spreadsheets/d/{sid}/"
+    if _oneview_notify(text, "apt-sheet"):
+        log("notify (via oneview):", text); return
     if not (tok and chat):
         log("notify (no Telegram configured):", text); return
     try:
