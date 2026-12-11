@@ -6,6 +6,10 @@ try to prove each entry wrong against its own source, and to fix or remove what 
 right until the page says so.
 
 Files: `data/add_{stamp}.json` (new rows) and `data/add_{stamp}_updates.json` (updates to existing rows).
+If `data/add_{stamp}_forces.json` is listed below, it holds state cyber organisations (schema: data/SPEC.md, "Cyber forces").
+Check each the same way: the page names the unit and its parent, `mandate` is "Offensive declared" only where the
+government itself says so, and no threat group is tied to the unit unless the page names who made that attribution.
+Validate it with the same command.
 {scope}
 
 Read `data/SPEC.md` first (row schema, confidence rule, "Analyst rules" at the end).

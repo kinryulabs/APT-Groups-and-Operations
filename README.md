@@ -16,6 +16,8 @@ the group's row. The Index also says which vendor uses the name.
 
 - One tab per country. A group sits under the country it is attributed to, not the one it attacks.
 - `Unattributed`: no country established.
+- `Cyber forces`: each country's military and intelligence cyber organisations, with sources. A cyber force is not
+  an attribution: a country gets its own tab only when a source ties a group to it.
 - `Offensive vendors`: [xorl's inventory](https://xorl.wordpress.com/offensive-security-private-companies-inventory/) of zero-day and spyware companies: name, country, status.
 - `Private sector`: full rows for the spyware vendors, hack-for-hire firms and exploit brokers with public reporting.
 - `Hacktivists` and `eCrime`: there for name lookups. The focus is state actors.

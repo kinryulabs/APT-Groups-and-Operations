@@ -125,6 +125,16 @@ def cmd_validate(ar):
             m = re.search(r"[^.]{0,60}\b(?:the (?:page|report|post) I\b|I (?:could|did|fetched|read|found|was|cannot|have)\b|this (?:session|pass)\b)[^.]{0,40}", json.dumps(r, ensure_ascii=False))
             if m:
                 print(f"   PROBLEM {r.get('common_name')}: process wording in a cell: ...{m.group(0)}..."); bad += 1
+        if p.stem.endswith("_forces") or p.stem == "cyber_forces":       # state cyber forces: organisations, own schema
+            import forces as _fo
+            rows = rows.get("units", []) if isinstance(rows, dict) else rows
+            probs = [f"[{i}] {r.get('unit', '?') if isinstance(r, dict) else '?'}: {w}" for i, r in enumerate(rows) for w in _fo.check(r)]
+            keys = [_fo.key(r) for r in rows if isinstance(r, dict)]
+            probs += [f"duplicate inside file: {k[0]} / {k[1]}" for k in sorted(set(keys)) if keys.count(k) > 1]
+            print(f"{p.name}: {len(rows)} units, {len(probs)} problems")
+            for x in probs:
+                print("    PROBLEM", x)
+            bad += len(probs); continue
         if p.stem.endswith("_updates"):
             names = {a["common_name"].lower() for a in ix.rows}
             miss = [u.get("common_name") for u in rows if str(u.get("common_name", "")).lower() not in names]
@@ -333,13 +343,24 @@ def cmd_plan(ar):
         return ""
     fix = sorted([a for a in A if a["actor_type"] != "eCrime" and a["actor_type"] != "Hacktivist" and problem(a)],
                  key=lambda a: (seen.get("fix:" + a["common_name"], ""), a["common_name"]))
-    plan = {"new_candidates": cands[:ar.new],
+    # state cyber forces: re-check a few units each cycle (unverified first, then the longest unchecked), and look for a
+    # unit in the countries that have attributed groups but no force listed
+    import forces as _fo
+    F, _ = _fo.load(DATA)
+    fname = lambda u: f"{u['country']}: {u['unit']}"
+    fo = sorted(F, key=lambda u: (u["verified"], seen.get("force:" + fname(u), ""), fname(u)))
+    have = {u["country"] for u in F}
+    gap = sorted(c for c in {a["country"] for a in S} - have - {"Unattributed", "Palestine", "Multinational"} if "/" not in c and "(" not in c)
+    gap = [c for c in gap if seen.get("force:" + c + ": (no unit listed)", "") < recent_cut]
+    forces_list = ([dict(name=c + ": (no unit listed)", country=c, task="find this country's military or intelligence cyber organisation") for c in gap]
+                   + [dict(name=fname(u), country=u["country"], unit=u["unit"], verified=u["verified"], mandate=u["mandate"], summary=u["summary"], links=u["links"]) for u in fo])[:ar.forces]
+    plan = {"forces": forces_list, "new_candidates": cands[:ar.new],
             "refresh": [dict(common_name=a["common_name"], country=a["country"], names=names(a), languages=LANGS.get(a["country"], ""),
                              latest=a["recent"][-300:]) for a in refresh[:ar.refresh]],
             "fix": [dict(common_name=a["common_name"], country=a["country"], problem=problem(a)) for a in fix[:ar.fix]]}
     out = Path(ar.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(plan, ensure_ascii=False, indent=1))
-    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {len(fix)} fix")
+    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {len(fix)} fix, {len(forces_list)} of {len(F) + len(gap)} cyber forces")
 
 
 def cmd_lint(_):
@@ -524,6 +545,8 @@ def cmd_sourcecheck(ar):
             return None
     for f in ar.files:
         p = Path(f); items = json.loads(p.read_text()); keep, drop, blind = [], [], 0
+        if p.stem.endswith("_forces"):                # a unit is checked like a row: its page must name it
+            items = [it if it.get("remove") else {**it, "common_name": it.get("unit", ""), "other_names": it.get("native_name", "")} for it in items]
         links = sorted({l for it in items for l in (it.get("links") or []) if isinstance(l, str)})
         with cf.ThreadPoolExecutor(6) as ex:
             pages = dict(zip(links, ex.map(page, links)))
@@ -540,6 +563,9 @@ def cmd_sourcecheck(ar):
                 keep.append(it)
             else:
                 drop.append(it)
+        if p.stem.endswith("_forces"):
+            strip = lambda it: {k: v for k, v in it.items() if k not in ("common_name", "other_names")}
+            keep, drop = [strip(it) for it in keep], [strip(it) for it in drop]
         if drop:
             WORK.mkdir(exist_ok=True)
             (WORK / f"dropped_{p.name}").write_text(json.dumps(drop, ensure_ascii=False, indent=1))
@@ -566,7 +592,7 @@ def main():
     p = sp.add_parser("gaps"); p.add_argument("source", choices=["mitre", "ms", "misp"]); p.add_argument("-v", "--verbose", action="store_true"); p.set_defaults(fn=cmd_gaps)
     p = sp.add_parser("batch"); p.add_argument("source", choices=["misp"]); p.add_argument("n", type=int); p.set_defaults(fn=cmd_batch)
     p = sp.add_parser("brief"); p.add_argument("batch"); p.add_argument("out"); p.add_argument("--budget", type=int, default=25); p.add_argument("--today", default="2026-11-27"); p.set_defaults(fn=cmd_brief)
-    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.set_defaults(fn=cmd_plan)
+    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--forces", type=int, default=8); p.set_defaults(fn=cmd_plan)
     sp.add_parser("lint").set_defaults(fn=cmd_lint)
     p = sp.add_parser("stale"); p.add_argument("--n", type=int, default=40); p.set_defaults(fn=cmd_stale)
     p = sp.add_parser("linkcheck"); p.add_argument("--n", type=int, default=150); p.add_argument("--seed", type=int, default=1); p.set_defaults(fn=cmd_linkcheck)

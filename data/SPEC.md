@@ -121,3 +121,28 @@ if the accused side or the discovering vendor disputes it. Do not downgrade a cl
 - `sponsor` names the claimant ("per Microsoft", "per the 2020 US indictment"). If nobody has named a unit, write
   "Not publicly identified".
 - An item you could not check against a source is either left out or marked "(unverified)" in those words.
+
+## Cyber forces (owner decision, 2026-12-05)
+
+The `Cyber forces` tab lists state cyber ORGANISATIONS: a military cyber command, service or branch, or an intelligence
+agency with a publicly documented cyber-operations mission. It exists so that a country with a cyber force but no
+publicly attributed group is still visible. It is not a list of threat groups, and having a force is never an
+attribution: a country gets a group row only when a source ties observed activity to it.
+
+Base file `data/cyber_forces.json`; a refresh cycle writes `data/add_<stamp>_forces.json`, a JSON array. An entry with
+the same `country` and `unit` as an existing one replaces it; `{"country", "unit", "remove": "<why>"}` drops one.
+
+| Key | Content |
+|---|---|
+| `country` | English name, spelled as the workbook's tabs spell it. |
+| `unit` | Current official English name. Renames and predecessors go in `summary`. |
+| `native_name` | Name in the local language or script, or "". |
+| `parent` | Ministry, armed service or agency it sits under. |
+| `kind` | `Military`, `Intelligence` or `Civilian agency`. |
+| `established` | Year, or "". |
+| `mandate` | `Offensive declared` only if the government itself says the unit conducts or may conduct offensive cyber operations; `Defensive (stated)`; otherwise `Not stated`. |
+| `summary` | One or two sentences: what it is and what is publicly stated about its role. A threat group may be mentioned only with who attributed it (a government or a named vendor). |
+| `links` | One to three URLs that were fetched and that name the unit. Official sites first. |
+| `verified` | `false` if no fetched page other than a list or encyclopedia supports the entry; the tab then marks it "(unverified)". |
+
+At most three units per country (five for the largest): the main military one, and the main intelligence one.

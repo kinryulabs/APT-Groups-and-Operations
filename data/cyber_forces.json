@@ -1,0 +1,1545 @@
+[
+ {
+  "country": "Albania",
+  "unit": "Military Cyber Security Unit",
+  "native_name": "",
+  "parent": "Ministry of Defence / Albanian Armed Forces",
+  "kind": "Military",
+  "established": "2024",
+  "mandate": "Defensive (stated)",
+  "summary": "Unit inaugurated at the Ministry of Defence on 14 January 2024 with United States support (reported as 8.4 million USD). It runs an operations centre monitoring armed forces networks around the clock and responding to cyberattacks on defence IT infrastructure.",
+  "links": [
+   "https://euronews.al/en/?p=64572",
+   "https://albaniandailynews.com/news/usd-8-4-million-military-cyber-security-unit-inaugurated"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Argentina",
+  "unit": "Joint Cyber Defense Command",
+  "native_name": "Comando Conjunto de Ciberdefensa (CCCD)",
+  "parent": "Joint Staff of the Armed Forces (Estado Mayor Conjunto), under the Joint Operations Command",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Joint command responsible for conducting and executing the cyber operations needed to protect the operations of the military instrument, and for protecting defence networks and assigned critical infrastructure; its official page cites Ministry of Defense Resolution 343/14. It supervises the cyber defense directorates of the three services and coordinates with the Ministry's Undersecretariat of Cyber Defense.",
+  "links": [
+   "https://www.argentina.gob.ar/historia-del-comando-conjunto-de-ciberdefensa/funcion-del-comando-conjunto-de-ciberdefensa",
+   "https://www.argentina.gob.ar/node/433391"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Armenia",
+  "unit": "Unit 1991",
+  "native_name": "",
+  "parent": "Ministry of Defence",
+  "kind": "Military",
+  "established": "2019",
+  "mandate": "Not stated",
+  "summary": "Announced on 30 September 2019 when the Defence Minister signed a memorandum with the FAST foundation and the High-Tech Cyber-security Center; Armenpress called it a cyber-security subdivision of the military, tasked with research projects and training servicemen in technical skills. Its current status was not confirmed.",
+  "links": [
+   "https://armenpress.am/en/article/989889"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Australia",
+  "unit": "Australian Signals Directorate",
+  "native_name": "",
+  "parent": "Australian Government",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Offensive declared",
+  "summary": "Australia's signals intelligence and cyber security agency. Its Director-General told Senate estimates in October 2023 that ASD had carried out 'tens' of offensive cyber activities over the previous year against overseas cybercriminal infrastructure under a standing authorisation; ASD also conducts offensive cyber operations in support of the ADF.",
+  "links": [
+   "https://www.itnews.com.au/news/asd-takes-cyber-offensive-to-tens-of-targets-in-the-last-year-601736",
+   "https://www.aspistrategist.org.au/adf-must-bolster-cyber-capabilities-to-maintain-combat-edge/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Australia",
+  "unit": "Cyber Command",
+  "native_name": "",
+  "parent": "Joint Capabilities Group, Australian Defence Force",
+  "kind": "Military",
+  "established": "2024",
+  "mandate": "Not stated",
+  "summary": "ADF command established within the Joint Capabilities Group and announced by the Department of Defence in August 2024. Its Cyber Forces Group took in the Joint Cyber Unit, Fleet Cyber Unit, 138 Signal Squadron, No. 462 Squadron and the 1st Joint Public Affairs Unit.",
+  "links": [
+   "https://www.janes.com/osint-insights/defence-news/defence/australia-establishes-cyber-command",
+   "https://www.defenceconnect.com.au/land/14582-cyber-command-established-under-joint-capabilities-group"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Austria",
+  "unit": "Cyber Forces (ICT & Cyber Directorate)",
+  "native_name": "Cyberkräfte (Direktion IKT und Cyber)",
+  "parent": "Austrian Armed Forces (Bundesheer), Federal Ministry of Defence",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "The Bundesheer describes its Cyber Forces as the military component for combat in the cyber domain, comprising the ICT, cyber and electronic-warfare branches and led by the ICT & Cyber Directorate. The official description focuses on protecting military networks and supporting the wider state; it does not describe offensive operations.",
+  "links": [
+   "https://www.bundesheer.at/en/the-forces/cyber-forces"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Azerbaijan",
+  "unit": "Cybersecurity Operations Center",
+  "native_name": "",
+  "parent": "Ministry of Defense",
+  "kind": "Military",
+  "established": "2022",
+  "mandate": "Defensive (stated)",
+  "summary": "Opened by the Ministry of Defense on 5 July 2022 to ensure cyber security through continuous monitoring and control of the information space of the Azerbaijani army.",
+  "links": [
+   "https://turan.az/en/politics/defense-ministry-opens-cybersecurity-center"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Belgium",
+  "unit": "Belgian Cyber Force",
+  "native_name": "Cybermacht / Force Cyber",
+  "parent": "Belgian Defence; the Cyber Command sits within the General Intelligence and Security Service (ADIV/SGRS)",
+  "kind": "Military",
+  "established": "2022",
+  "mandate": "Offensive declared",
+  "summary": "Launched as Cyber Command on 19 October 2022 as the planned fifth component of Belgian Defence; Belgian Defence now presents it as the Cyber Force (Cybermacht), and Wikipedia dates the renaming to 21 July 2025. At the launch the head of the military intelligence service ADIV told VRT that Defence also has the authority to carry out cyberattacks itself.",
+  "links": [
+   "https://www.mil.be/nl/over-defensie/cybermacht/",
+   "https://www.vrt.be/vrtnws/nl/2022/10/19/cybersecurity-defensie/",
+   "https://en.wikipedia.org/wiki/Belgian_Cyber_Force"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Brazil",
+  "unit": "Cyber Defense Command (ComDCiber)",
+  "native_name": "Comando de Defesa Cibernética (ComDCiber)",
+  "parent": "Ministry of Defense; structured within and coordinated by the Brazilian Army",
+  "kind": "Military",
+  "established": "2015",
+  "mandate": "Not stated",
+  "summary": "Permanently activated joint operational command staffed by Army, Navy and Air Force personnel, created in January 2015 and activated in 2016 as successor to the Army's Cyber Defense Center (2010); it is the central body of the Military Cyber Defense System. The Ministry of Defense's Military Cyber Defense Doctrine (MD31-M-07, 2nd ed., 2023) lists acting in cyberspace through offensive and defensive actions among the possibilities of cyber defense and defines offensive cyber operations.",
+  "links": [
+   "https://www.gov.br/defesa/pt-br/assuntos/estado-maior-conjunto-das-forcas-armadas/doutrina-militar/publicacoes-1/publicacoes/MD31M07DoutrinaMilitardeDefesaCiberntica2Edio2023.pdf",
+   "https://agenciagov.ebc.com.br/noticias/202410/ministro-da-defesa-defende-investimentos-em-ciberseguranca-201choje-lutamos-contra-adversarios-invisiveis201d"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Brunei",
+  "unit": "Cyber Defence Unit",
+  "native_name": "",
+  "parent": "Royal Brunei Armed Forces",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Royal Brunei Armed Forces unit described as newly established in April 2021, when the Sultan said it will guard against cyber threats with serious implications for national security and support Cyber Security Brunei. No exact founding date was found.",
+  "links": [
+   "https://thescoop.co/2021/04/02/hm-new-rbaf-cyber-defence-unit-to-protect-against-online-threats/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Bulgaria",
+  "unit": "Communications and Information Support and Cyber-Defence Command",
+  "native_name": "Командване за комуникационно-информационна поддръжка и киберотбрана",
+  "parent": "Bulgarian Armed Forces",
+  "kind": "Military",
+  "established": "2021",
+  "mandate": "Not stated",
+  "summary": "Command reported as formed on 1 September 2021 from the Stationary Communications and Information System, which had been directly subordinate to the Minister of Defence. Only a Wikipedia page could be read for this entry; official and press pages could not be retrieved.",
+  "links": [
+   "https://en.wikipedia.org/wiki/Bulgarian_Armed_Forces"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Canada",
+  "unit": "Canadian Armed Forces Cyber Command (CAFCYBERCOM)",
+  "native_name": "",
+  "parent": "Canadian Armed Forces / Department of National Defence",
+  "kind": "Military",
+  "established": "2024",
+  "mandate": "Offensive declared",
+  "summary": "Command announced on 26 September 2024 that consolidates Canadian Armed Forces cyber capabilities and leads all CAF cyber operations, joint electronic warfare and signals intelligence; subordinate elements include CFS Leitrim and the Canadian Forces Network Operations Centre. The government's announcement says the command works with the Communications Security Establishment on both offensive and defensive cyber operations.",
+  "links": [
+   "https://www.canada.ca/en/department-national-defence/news/2024/09/canadian-armed-forces-establishes-a-new-cyber-command.html",
+   "https://www.canada.ca/en/department-national-defence/corporate/organizational-structure/cafcybercom.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Canada",
+  "unit": "Communications Security Establishment (CSE)",
+  "native_name": "",
+  "parent": "Minister of National Defence",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Offensive declared",
+  "summary": "Canada's foreign signals intelligence and cyber agency. CSE states that its mandate authorizes it to conduct foreign cyber operations, both defensive and active, the latter to degrade foreign threats such as hostile intelligence agencies and state-sponsored hackers; operations require authorization by the Minister of National Defence.",
+  "links": [
+   "https://www.cse-cst.gc.ca/en/mission/cyber-operations",
+   "https://www.canada.ca/en/department-national-defence/news/2024/09/canadian-armed-forces-establishes-a-new-cyber-command.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "China",
+  "unit": "Ministry of State Security",
+  "native_name": "",
+  "parent": "Government of the People's Republic of China",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "China's civilian intelligence ministry. A joint advisory of 8 July 2024 by Australia's ASD, the US CISA, NSA and FBI, and agencies of the UK, Canada, New Zealand, Germany, South Korea and Japan assessed that the group APT40 conducts malicious cyber operations for the Ministry of State Security, and cited earlier reporting linking it to the Hainan State Security Department.",
+  "links": [
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-190a"
+  ],
+  "verified": true
+ },
+ {
+  "country": "China",
+  "unit": "People's Liberation Army Cyberspace Force",
+  "native_name": "网络空间部队",
+  "parent": "Central Military Commission",
+  "kind": "Military",
+  "established": "2024",
+  "mandate": "Defensive (stated)",
+  "summary": "Arm of the PLA created on 19 April 2024 when the Strategic Support Force was dissolved; it succeeds the SSF's Network Systems Department and reports directly to the Central Military Commission. The defence ministry spokesperson described its mission as reinforcing national cyber border defence and detecting and countering network intrusions; Jamestown Foundation and Defense News analysts state that it also holds the PLA's offensive cyber forces.",
+  "links": [
+   "https://www.defensenews.com/global/asia-pacific/2024/04/26/why-china-axed-the-strategic-support-force-and-reshuffled-the-military/",
+   "https://jamestown.org/the-cyberspace-force-a-bellwether-for-conflict/",
+   "https://jamestown.org/a-disturbance-in-the-force-the-reorganization-of-peoples-liberation-army-command-and-elimination-of-chinas-strategic-support-force/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "China",
+  "unit": "People's Liberation Army Information Support Force",
+  "native_name": "信息支援部队",
+  "parent": "Central Military Commission",
+  "kind": "Military",
+  "established": "2024",
+  "mandate": "Not stated",
+  "summary": "Arm of the PLA created on 19 April 2024 in the same reorganisation that dissolved the Strategic Support Force; it reports directly to the Central Military Commission. Analysts describe it as built on the former SSF Information Communication Base, responsible for network information systems and communications support and possibly for coordinating military network defence.",
+  "links": [
+   "https://jamestown.org/a-disturbance-in-the-force-the-reorganization-of-peoples-liberation-army-command-and-elimination-of-chinas-strategic-support-force/",
+   "https://www.defensenews.com/global/asia-pacific/2024/04/26/why-china-axed-the-strategic-support-force-and-reshuffled-the-military/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Colombia",
+  "unit": "Joint Cyber Command (CCOCI)",
+  "native_name": "Comando Conjunto Cibernético (CCOCI)",
+  "parent": "General Command of the Military Forces",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Joint cyber command of the General Command of the Military Forces. The General Command reported in 2021 that the CCOCI led the Ibero-American Cyber Defense Forum and its technical exercise, and its officers have chaired military cyber exercises on protection of critical national infrastructure.",
+  "links": [
+   "https://www.cgfm.mil.co/en/node/20615",
+   "https://www.cgfm.mil.co/en/multimedia/noticias/military-forces-conduct-cyber-exercise-protect-critical-national-structures-and"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Croatia",
+  "unit": "Cyberspace Command",
+  "native_name": "",
+  "parent": "General Staff of the Croatian Armed Forces",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Command of the General Staff described by the Ministry of Defence and the armed forces magazine as recently established in early 2020 (exact date not given in the sources). It led Croatia's participation in NATO's Cyber Coalition 2019 exercise and is described as key to developing national cyber defence capabilities.",
+  "links": [
+   "https://hrvatski-vojnik.hr/cyber-coalition-2019-strengthening-cyber-defence/",
+   "https://www.morh.hr/en/?p=124736"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Czechia",
+  "unit": "Cyber and Information Warfare Command",
+  "native_name": "",
+  "parent": "Czech Armed Forces (reports to the Joint Operations Command)",
+  "kind": "Military",
+  "established": "2019",
+  "mandate": "Not stated",
+  "summary": "Tactical-level command of the Czech Armed Forces with two subordinate units, the 91st Information Warfare Group and the 92nd Cyber Warfare Group. The cyber and information forces were set up on 1 July 2019; earlier English names include Cyber Forces and Information Operations Command.",
+  "links": [
+   "https://acr.mo.gov.cz/en/armed-forces/organisational-structure/cyb/cyber-forces-command-218593/",
+   "https://czdefence.com/article/fighting-for-the-enemys-will-and-the-support-of-its-own-population-the-cyber-forces-and-information-operations-group-in-olomouc"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Czechia",
+  "unit": "National Cyber Operations Centre (NCKO)",
+  "native_name": "Národní centrum kybernetických operací",
+  "parent": "Military Intelligence (Vojenské zpravodajství)",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Centre built within Military Intelligence, which is tasked with contributing to the cyber defence of the Czech Republic. Military Intelligence states that an amendment to Act No. 289/2005 on Military Intelligence anchors cyber defence in law and that it would be activated only against the most intensive attacks.",
+  "links": [
+   "https://vzcr.gov.cz/kyberneticka-obrana-46",
+   "https://vzcr.gov.cz/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Denmark",
+  "unit": "Danish Defence Intelligence Service (DDIS)",
+  "native_name": "Forsvarets Efterretningstjeneste (FE)",
+  "parent": "Ministry of Defence",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Offensive declared",
+  "summary": "Denmark's foreign and military intelligence service, which hosts the armed forces' military Computer Network Operations capability. In its 2017-2018 report the service states that it delivers both defensive and offensive cyber effects in support of the Danish armed forces.",
+  "links": [
+   "https://www.fe-ddis.dk/link/7f2b818cc0124c55bae301ebc4ec0841.aspx"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Ecuador",
+  "unit": "Cyber Defense Command (COCIBER)",
+  "native_name": "Comando de Ciberdefensa (COCIBER)",
+  "parent": "Armed Forces of Ecuador",
+  "kind": "Military",
+  "established": "2014",
+  "mandate": "Defensive (stated)",
+  "summary": "Armed forces cyber command; the UNIDIR Cyber Policy Portal dates it to 2014 and describes it as responsible for implementing the Armed Forces' strategic cyber defense capacity, identifying dangers to critical infrastructure and conducting defensive cyberspace operations. In 2025 the Armed Forces ran the COCIBER 2025 cyber-range exercise with US instructors.",
+  "links": [
+   "https://cyberdatabase.unidir.org/en/entity/midjyqw9smt",
+   "https://thedefensepost.com/2025/11/05/us-ecuador-cyber-defense-resecurity/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Estonia",
+  "unit": "Cyber Command",
+  "native_name": "",
+  "parent": "Estonian Defence Forces (directly subordinate to the Commander of the Defence Forces)",
+  "kind": "Military",
+  "established": "2018",
+  "mandate": "Not stated",
+  "summary": "Established on 1 August 2018. Per the Ministry of Defence it organises command support and cyber security in the ministry's area of government, information and cyber operations, and the ministry's information and communication technology.",
+  "links": [
+   "https://www.kaitseministeerium.ee/en/estonian-national-defence/structure-and-principles/cyber-security"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Estonia",
+  "unit": "Defence League Cyber Defence Unit",
+  "native_name": "",
+  "parent": "Estonian Defence League (Kaitseliit)",
+  "kind": "Military",
+  "established": "2011",
+  "mandate": "Defensive (stated)",
+  "summary": "Voluntary unit of the Defence League established in 2011, bringing together volunteer IT specialists to support cyber security.",
+  "links": [
+   "https://www.kaitseministeerium.ee/en/estonian-national-defence/structure-and-principles/cyber-security"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Ethiopia",
+  "unit": "Information Network Security Administration (INSA)",
+  "native_name": "",
+  "parent": "Office of the Prime Minister",
+  "kind": "Intelligence",
+  "established": "2006",
+  "mandate": "Defensive (stated)",
+  "summary": "National cybersecurity and signals intelligence agency, previously styled Information Network Security Agency. INSA states its mission as protecting the country's information and information infrastructure from attack, and it runs a National Cybersecurity Operations Center; its own site gives differing founding dates for its establishing regulation (No. 130), and Human Rights Watch reported in 2014 that it was involved in surveillance of private communications.",
+  "links": [
+   "https://insa.gov.et/",
+   "https://en.wikipedia.org/wiki/Information_Network_Security_Agency"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Finland",
+  "unit": "Cyber Division, Finnish Defence Forces C5 Agency",
+  "native_name": "Puolustusvoimien johtamisjärjestelmäkeskus",
+  "parent": "Finnish Defence Forces (Defence Command)",
+  "kind": "Military",
+  "established": "2015",
+  "mandate": "Not stated",
+  "summary": "According to a 2018 ICDS study, the Defence Forces' cyber defence functions sit in the Cyber Division founded in January 2015 within the C5 Agency, a subordinate agency of Defence Forces headquarters. No current official page could be retrieved, so the present structure is not confirmed.",
+  "links": [
+   "https://icds.ee/wp-content/uploads/2018/12/ICDS_Report_Preparing_for_Cyber_Conflict_Piret_Pernik_December_2018.pdf",
+   "https://yle.fi/a/74-20236281"
+  ],
+  "verified": false
+ },
+ {
+  "country": "France",
+  "unit": "Cyber Defence Command (COMCYBER)",
+  "native_name": "Commandement de la cyberdéfense",
+  "parent": "Chief of the Defence Staff (Chef d'état-major des armées), Ministry of the Armed Forces",
+  "kind": "Military",
+  "established": "2017",
+  "mandate": "Offensive declared",
+  "summary": "Joint command created in 2017 under the direct authority of the Chief of the Defence Staff, in charge of the Ministry of the Armed Forces' cyber defence. In January 2019 the Minister of the Armed Forces publicly presented a military doctrine for offensive cyber operations (lutte informatique offensive) alongside a defensive policy.",
+  "links": [
+   "https://warontherocks.com/2019/04/a-close-look-at-frances-new-military-cyber-strategy/",
+   "https://www.lawfaremedia.org/article/frances-new-offensive-cyber-doctrine"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Georgia",
+  "unit": "Cyber Security Bureau",
+  "native_name": "",
+  "parent": "Ministry of Defence (Legal Entity of Public Law)",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Legal entity of public law under the Ministry of Defence; the UNIDIR Cyber Policy Portal describes it as responsible for secure information and communication systems for the ministry's critical information systems, preventive and responsive measures against cyber attacks, and defence-sector information security policy.",
+  "links": [
+   "https://cyberdatabase.unidir.org/en/entity/f83p47f48ad"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Germany",
+  "unit": "Cyber and Information Domain Service (CIR)",
+  "native_name": "Cyber- und Informationsraum (CIR)",
+  "parent": "Bundeswehr (Federal Ministry of Defence)",
+  "kind": "Military",
+  "established": "2017",
+  "mandate": "Offensive declared",
+  "summary": "Established in 2017 as a Bundeswehr organisational area and, per the Bundeswehr, the fourth armed service (Teilstreitkraft) alongside Army, Air Force and Navy since April 2024. The Bundeswehr states that the capability to conduct cyber operations in foreign networks lies solely with its Cyber Operations Centre (Zentrum Cyber-Operationen) in Rheinbach, part of CIR.",
+  "links": [
+   "https://www.bundeswehr.de/de/organisation/cyber-und-informationsraum/aktuelles/faq-cir",
+   "https://www.bundeswehr.de/en/organization/the-cyber-and-information-domain-service",
+   "https://www.bundeswehr.de/de/organisation/cyber-und-informationsraum/kommando-und-organisation-cir/kommando-cyber-und-informationsraum/zentrum-cyber-operationen/cyber-operationen-in-der-bundeswehr"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Ghana",
+  "unit": "Directorate of Cyber and Electronic Warfare Operations",
+  "native_name": "",
+  "parent": "Ghana Armed Forces",
+  "kind": "Military",
+  "established": "2023",
+  "mandate": "Defensive (stated)",
+  "summary": "Directorate whose establishment the Ghana Armed Forces announced in late 2023 to protect the military from cyberattacks by expanding its ability to detect and shut down malicious activity in cyberspace. Whether it is fully operational could not be confirmed.",
+  "links": [
+   "https://www.thedefensepost.com/2023/11/15/ghana-armed-forces-cybersecurity/"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Greece",
+  "unit": "Directorate of Information Technology and Cyberspace (HNDGS)",
+  "native_name": "",
+  "parent": "Hellenic National Defence General Staff (GEETHA)",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "General Staff directorate whose new cyberspace building at the Ministry of National Defence was inaugurated by the Prime Minister and Defence Minister in June 2026; press reports describe 'Unit 1864' housed there as the armed forces' operational cyber unit. Earlier sources refer to a Cyber Defence Directorate of the General Staff; the relationship between the two names was not confirmed from an official page.",
+  "links": [
+   "https://en.protothema.gr/2026/06/23/a-digital-shield-against-hybrid-threats-greece-inaugurates-new-cyberspace-building-to-protect-critical-infrastructure/",
+   "https://www.tovima.com/politics/greece-to-open-cyber-defense-center-at-defense-ministry/amp/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Hungary",
+  "unit": "Cyberspace Operations Centre of the Military National Security Service",
+  "native_name": "",
+  "parent": "Military National Security Service (KNBSZ)",
+  "kind": "Intelligence",
+  "established": "2023",
+  "mandate": "Not stated",
+  "summary": "Cyberspace operations centre of Hungary's military intelligence service, opened in Budapest on 2 October 2023. The defence minister said military use of cyberspace required the service to concentrate its knowledge and capabilities at the centre.",
+  "links": [
+   "https://www.budapesttimes.hu/hungary/szalay-bobrovniczky-opens-cyberspace-centre-of-military-national-security-service/",
+   "https://www.xpatloop.com/channels/2023/10/new-cyberspace-centre-of-military-national-security-service-in-hungary.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Hungary",
+  "unit": "HDF Cyber and Information Operations Centre (HDF CIOC)",
+  "native_name": "",
+  "parent": "Hungarian Defence Forces",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Hungarian Defence Forces cyber unit based in Szentendre, named by the official defence portal in April 2023 in connection with a French cyber defence delegation visit. Its current relationship to the Military National Security Service's cyberspace operations centre is not described in the source.",
+  "links": [
+   "https://www.defence.hu/news/strengthening-french-hungarian-relationship-in-cyber-defence.html"
+  ],
+  "verified": false
+ },
+ {
+  "country": "India",
+  "unit": "Defence Cyber Agency (DCyA)",
+  "native_name": "",
+  "parent": "Ministry of Defence (tri-service agency)",
+  "kind": "Military",
+  "established": "2019",
+  "mandate": "Not stated",
+  "summary": "Tri-service agency created in 2019 (Carnegie: operational since 2021) that IISS describes as central to command and control of India's military cyber capabilities; Carnegie says it secures defence infrastructure and coordinates joint cyber operations of the armed forces. The Tribune reported that the declassified Joint Doctrine for Cyberspace Operations released by the Chief of Defence Staff in August 2025 integrates offensive and defensive cyber capabilities; the doctrine text does not assign that role to the agency by name in the sources read.",
+  "links": [
+   "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/cyber-power-report/cyber-capabilities-and-national-power---india.pdf",
+   "https://carnegieendowment.org/research/2025/09/mapping-indias-cybersecurity-administration-in-2025?lang=en",
+   "https://www.tribuneindia.com/news/india/cds-releases-declassified-joint-doctrines-on-cyberspace-amphibious-operations"
+  ],
+  "verified": true
+ },
+ {
+  "country": "India",
+  "unit": "National Technical Research Organisation (NTRO)",
+  "native_name": "",
+  "parent": "Prime Minister's Office (reports to the National Security Adviser)",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Technical-intelligence agency; Carnegie describes it as gathering intelligence, performing signal interception and engaging in cyber operations, and as housing the National Critical Information Infrastructure Protection Centre. IISS calls it the agency India relies on for core cyber-intelligence capability. Carnegie notes there is little public official articulation of its cyber operations.",
+  "links": [
+   "https://carnegieendowment.org/research/2025/09/mapping-indias-cybersecurity-administration-in-2025?lang=en",
+   "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/cyber-power-report/cyber-capabilities-and-national-power---india.pdf"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Indonesia",
+  "unit": "Indonesian National Armed Forces Cyber Unit",
+  "native_name": "Satuan Siber TNI",
+  "parent": "Indonesian National Armed Forces (TNI) Headquarters",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Cyber unit (Satsiber) of the Indonesian armed forces. In February 2025 the defence minister told parliament that the TNI has a cyber unit and not a separate cyber service branch; proposals for a fourth 'cyber force' branch (Angkatan Siber) have been discussed since 2023-2024 but no such branch has been reported as established.",
+  "links": [
+   "https://manado.antaranews.com/berita/274093/menhan-tni-miliki-satuan-siber-bukan-matra-siber",
+   "https://bali.antaranews.com/berita/326565/telaah-menimbang-angkatan-perang-siber-tni"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Iran",
+  "unit": "Cyber Defense Command",
+  "native_name": "قرارگاه دفاع سایبری",
+  "parent": "National Passive Defense Organization / armed forces",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "IISS lists it as part of the armed forces and under the National Passive Defense Organization, which is responsible for cyber civil defence and protection of critical infrastructure; IISS adds that it is also involved in offensive cyber operations. Separately, Iran's armed forces general staff stated in August 2020 that cyber threats would be reciprocated (reported by Radio Farda); that statement does not name this command.",
+  "links": [
+   "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/cyber-power-report/cyber-capabilities-and-national-power---iran.pdf",
+   "https://en.radiofarda.com/a/iran-armed-forces-to-reciprocate-cyber-threats-even-if-political-social-or-cultural-statement-says/30788329.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Iran",
+  "unit": "IRGC Cyber-Electronic Command (IRGC-CEC)",
+  "native_name": "",
+  "parent": "Islamic Revolutionary Guard Corps",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "IRGC cyber organisation, previously listed by the US Treasury as the IRGC Electronic Warfare and Cyber Defense Organization. On 2 February 2024 the US Treasury sanctioned six of its officials and described it as an Iranian government organisation responsible for a series of malicious cyber activities against critical infrastructure. IISS lists the IRGC Electronic Warfare and Cyber Defense Organization among IRGC cyber units.",
+  "links": [
+   "https://home.treasury.gov/news/press-releases/jy2072",
+   "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/cyber-power-report/cyber-capabilities-and-national-power---iran.pdf"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Iran",
+  "unit": "Ministry of Intelligence and Security (MOIS)",
+  "native_name": "",
+  "parent": "Government of Iran",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Civilian intelligence ministry; IISS describes it as Iran's primary signals-intelligence agency. The US Treasury sanctioned it in September 2022 for cyber-enabled activities, stating that it directs several networks of cyber threat actors, that MuddyWater is a subordinate element within MOIS and that APT39 is owned or controlled by MOIS.",
+  "links": [
+   "https://home.treasury.gov/news/press-releases/jy0941",
+   "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/cyber-power-report/cyber-capabilities-and-national-power---iran.pdf"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Iraq",
+  "unit": "Cybersecurity and Artificial Intelligence Directorate",
+  "native_name": "",
+  "parent": "Ministry of Defence",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Ministry of Defence directorate named in 2026 reporting: it sent a committee to review systems at the Air Force Command (May 2026) and issued a directive barring personnel from identifying military sites on digital platforms (November 2026). No founding date was found.",
+  "links": [
+   "https://shafaq.com/en/Security/Security-directive-restricts-sharing-of-Iraqi-military-locations",
+   "https://www.defaiya.com/news/Security/Security/2026/05/22/air-force-command-receives-a-special-committee-on-cybersecurity"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Ireland",
+  "unit": "Joint Cyber Defence Command (JCDC)",
+  "native_name": "",
+  "parent": "Defence Forces (Óglaigh na hÉireann)",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Defence Forces command led by a brigadier general; the Defence Forces list a Commander JCDC appointed with effect from 24 October 2025. The Irish Times reported in March 2025 that the Minister for Defence had begun the process of setting it up, with a planned strength of 300, and that the 2022 Commission on the Defence Forces envisaged 'offensive cyber operations for defensive purposes' among its tasks.",
+  "links": [
+   "https://www.military.ie/en/who-we-are/army/joint-cyber-defence-com-jcdc/",
+   "https://www.irishtimes.com/ireland/2025/03/31/process-begins-for-military-cyber-command-with-300-strong-force-planned-for-defensive-and-offensive-operations"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Israel",
+  "unit": "C4I and Cyber Defense Directorate",
+  "native_name": "",
+  "parent": "Israel Defense Forces, General Staff",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "General Staff directorate responsible for IDF communications and computing and for cyber defence of military systems; also known as the Computer Service Directorate. In 2017 the IDF dropped plans for a unified cyber command and kept defence in this directorate and signals intelligence in Unit 8200. A December 2025 reorganisation left five divisions including the Cyberspace Defense Division (established 2018), per the Times of Israel.",
+  "links": [
+   "https://www.timesofisrael.com/focusing-on-ai-and-electronic-warfare-idf-restructures-computer-service-directorate/",
+   "https://www.timesofisrael.com/army-beefs-up-cyber-defense-unit-as-it-gives-up-idea-of-unified-cyber-command/",
+   "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/cyber-power-report/cyber-capabilities-and-national-power---israel.pdf"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Israel",
+  "unit": "Unit 8200",
+  "native_name": "",
+  "parent": "Israel Defense Forces, Military Intelligence Directorate (Aman)",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Signals-intelligence unit and the largest unit of the Military Intelligence Directorate. IISS says it was entrusted with the IDF's offensive cyber capabilities in 2009 and that it is reportedly credited, with the US, with the Stuxnet malware; IISS also notes Israel has not publicly provided details of its offensive cyber capabilities.",
+  "links": [
+   "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/cyber-power-report/cyber-capabilities-and-national-power---israel.pdf",
+   "https://www.jpost.com/israel-news/defense-news/article-820689"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Italy",
+  "unit": "Network Operations Command (COR)",
+  "native_name": "Comando per le Operazioni in Rete",
+  "parent": "Defence General Staff (Stato Maggiore della Difesa)",
+  "kind": "Military",
+  "established": "2020",
+  "mandate": "Not stated",
+  "summary": "Joint command established in 2020 under the Defence General Staff to coordinate the cyber security and cyber defence of the armed forces and Ministry of Defence; it absorbed the Joint Command for Cyber Operations (CIOC, 2017) and the C4 Defence Command. The Istituto Affari Internazionali describes its Cyber Operations Cells as able to conduct offensive and defensive operations; no government statement on offensive use was retrieved.",
+  "links": [
+   "https://www.iai.it/sites/default/files/iai2112_en.pdf",
+   "https://en.wikipedia.org/wiki/Network_Operations_Command_(Italy)"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Japan",
+  "unit": "JSDF Cyber Defense Command",
+  "native_name": "",
+  "parent": "Ministry of Defense / Japan Self-Defense Forces",
+  "kind": "Military",
+  "established": "2022",
+  "mandate": "Defensive (stated)",
+  "summary": "Joint Self-Defense Forces cyber unit launched in March 2022 with about 540 personnel by reorganising cyber units of the Ground, Maritime and Air Self-Defense Forces. It is tasked with protecting the information and communications networks used by SDF units; the ministry has planned a large expansion of cyber personnel.",
+  "links": [
+   "https://www.stripes.com/theaters/asia_pacific/2022-03-22/japan-cyber-defense-command-5437491.html",
+   "https://asianews.network/japan-aims-to-boost-cyber-related-defense-personnel-to-20000-by-fy27"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Jordan",
+  "unit": "Jordanian Armed Forces Computer Emergency Response Team (JAF CERT)",
+  "native_name": "",
+  "parent": "Jordanian Armed Forces",
+  "kind": "Military",
+  "established": "2017",
+  "mandate": "Defensive (stated)",
+  "summary": "Computer Emergency Response Team established within the Jordanian Armed Forces under a NATO Science for Peace and Security project and inaugurated in Amman on 19 July 2017, to enhance Jordanian cyber defence capabilities and mitigate the impact of cyber attacks.",
+  "links": [
+   "https://www.nato.int/cps/en/natohq/news_146287.htm"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Kenya",
+  "unit": "Cyber Branch, Directorate of Military Intelligence",
+  "native_name": "",
+  "parent": "Kenya Defence Forces, Directorate of Military Intelligence",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Cyber element of Kenya Defence Forces military intelligence, named by the US Army in its account of a US Africa Command cyber workshop held at the Kenyan Military Intelligence Corps headquarters in Nairobi in April 2023. No official Kenyan description of its mandate was found.",
+  "links": [
+   "https://www.army.mil/article/266358/u_s_army_cyber_command_supports_first_workshop_with_kenya_defense_forces"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Kosovo",
+  "unit": "Cyber Defence Unit",
+  "native_name": "",
+  "parent": "Ministry of Defence",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Unit within the Ministry of Defence named in a June 2024 press report, which identifies its commander and links it to the State Training Centre for Cyber Security that began work on 12 March 2024. Formation date and formal mandate were not found.",
+  "links": [
+   "https://prishtinainsight.com/digital-defence-kosovos-newly-formed-center-aims-to-educate-public-officials-on-cyber-security/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Latvia",
+  "unit": "National Guard Cyber Defence Unit",
+  "native_name": "Zemessardzes Kiberaizsardzības vienība",
+  "parent": "National Guard (Zemessardze), National Armed Forces",
+  "kind": "Military",
+  "established": "2013",
+  "mandate": "Defensive (stated)",
+  "summary": "Volunteer-based unit created on 30 July 2013 to support the National Armed Forces and CERT.LV in crisis or threat situations and in handling IT security incidents. The Ministry of Defence now lists it as the Cyber Defence and Electromagnetic Warfare Battalion of the National Guard; the date of that rename was not found.",
+  "links": [
+   "https://www.mod.gov.lv/en/cybersecurity/cybersecurity-institutions",
+   "https://lvportals.lv/skaidrojumi/351335-kas-ir-zemessardzes-kiberaizsardzibas-vieniba-2023"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Lebanon",
+  "unit": "Lebanese Armed Forces Cybersecurity Department",
+  "native_name": "",
+  "parent": "Lebanese Armed Forces",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Army department described by the LAF chief spokesman in a December 2022 interview (US CENTCOM's Unipath magazine) as deterring attempts at disruption or breaches that target military and security information systems. No founding date was given.",
+  "links": [
+   "https://unipath-magazine.com/cybersecurity-the-lebanese-way"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Lithuania",
+  "unit": "Cyber Defence Command",
+  "native_name": "",
+  "parent": "Lithuanian Armed Forces",
+  "kind": "Military",
+  "established": "2025",
+  "mandate": "Not stated",
+  "summary": "Separate entity within the Lithuanian Armed Forces that began operating on 1 January 2025, after a July 2024 amendment to the armed forces structure law. It installs and manages strategic and tactical communications and information systems and executes cyber operations for the security of the national defence system.",
+  "links": [
+   "https://www.janes.com/osint-insights/defence-news/c4isr/lithuanian-armed-forces-opens-cyber-command"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Malaysia",
+  "unit": "Defence Cyber and Electromagnetic Division (BSEP)",
+  "native_name": "Bahagian Siber dan Elektromagnetik Pertahanan",
+  "parent": "Malaysian Armed Forces Headquarters",
+  "kind": "Military",
+  "established": "2020",
+  "mandate": "Not stated",
+  "summary": "Launched on 16 December 2020 as the transformation of the Communications and Electronic Defence Command (KOMLEK, formed 1993); described as the lead agency coordinating cyber and electromagnetic matters for the armed forces and the defence ministry. In November 2025 the deputy defence minister announced a dedicated Cyber and Electromagnetic Command to follow, and in September 2026 the armed forces chief said a Cyber Force is to become the fourth service by 2030.",
+  "links": [
+   "https://harakahdaily.net/2020/12/16/armed-forces-launch-bsep-to-counter-cyber-threats/",
+   "https://www.thestar.com.my/news/nation/2025/11/19/malaysia-to-set-up-cyber-and-electromagnetic-defence-command-in-december-says-adly",
+   "https://www.thestar.com.my/news/nation/2026/09/16/cyber-force-as-fourth-malaysian-military-service-by-2030-says-armed-forces-chief"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Mexico",
+  "unit": "Cyberspace Operations Center (SEDENA)",
+  "native_name": "Centro de Operaciones del Ciberespacio (C.O.C.)",
+  "parent": "Secretariat of National Defense (SEDENA), Estado Mayor de la Defensa Nacional",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Army and Air Force cyber centre. In 2015 SEDENA requested budget to build it for network monitoring, system protection and audit of networks and communications systems; in 2021 press coverage named the Centro de Operaciones del Ciberespacio of the Estado Mayor de la Defensa Nacional as co-author of a joint SEDENA-SEMAR cyberspace-security glossary.",
+  "links": [
+   "https://dplnews.com/mexico-estrategia-de-ciberseguridad-de-la-marina-va-al-grano-especialistas/",
+   "https://www.xataka.com.mx/legislacion-y-derechos/sedena-busca-construir-el-centro-de-operaciones-del-ciberespacio"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Mexico",
+  "unit": "Navy Cybersecurity Unit (UNICIBER)",
+  "native_name": "Unidad de Ciberseguridad (UNICIBER)",
+  "parent": "Secretariat of the Navy (SEMAR), Estado Mayor General de la Armada",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Cybersecurity unit of the Navy General Staff, responsible for the Navy's cybersecurity. The Navy's 2020-2024 institutional strategy also included a line of action to formalize a Navy Cyberspace Operations Center (CSIRT-MARINA).",
+  "links": [
+   "https://dplnews.com/mexico-estrategia-de-ciberseguridad-de-la-marina-va-al-grano-especialistas/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Moldova",
+  "unit": "Cyber Incident Response Center of the National Army (CRIC AN)",
+  "native_name": "",
+  "parent": "Ministry of Defence",
+  "kind": "Military",
+  "established": "2021",
+  "mandate": "Defensive (stated)",
+  "summary": "Incident response centre for National Army users, listed with an establishment date of 21 September 2021. A cyber incident response capability for the Moldovan armed forces was set up with support from the NATO Science for Peace and Security Programme and the NATO Communications and Information Agency.",
+  "links": [
+   "https://tf-csirt.org/trusted-introducer/directory/teams/cric-an-md",
+   "https://www.nato.int/cps/en/natohq/news_180758.htm"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Mongolia",
+  "unit": "Cyber Security Centre of the Mongolian Armed Forces",
+  "native_name": "",
+  "parent": "Ministry of Defence / General Staff of the Mongolian Armed Forces",
+  "kind": "Military",
+  "established": "2021",
+  "mandate": "Defensive (stated)",
+  "summary": "Cyber security centre with a cyber incident response capability serving the Ministry of Defence and the General Staff, built under a NATO Science for Peace and Security project (2017-2020) and inaugurated on 18 January 2021. Wikipedia also lists a 'Cyber Security Command' under the General Staff, but no official source for that name or its date was found.",
+  "links": [
+   "https://www.nato.int/cps/en/natohq/news_180697.htm",
+   "https://en.wikipedia.org/wiki/General_Staff_of_the_Mongolian_Armed_Forces"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Netherlands",
+  "unit": "Defence Cyber Command (DCC)",
+  "native_name": "Defensie Cyber Commando",
+  "parent": "Chief of Defence (Commandant der Strijdkrachten), Ministry of Defence",
+  "kind": "Military",
+  "established": "2014",
+  "mandate": "Offensive declared",
+  "summary": "Military cyber command that conducts operations in and via cyberspace on instructions of the Chief of Defence; created in 2014 within the Royal Netherlands Army and placed directly under the Chief of Defence in July 2018 (ICDS). The Ministry of Defence states that with cyber operations, carried out by the DCC, Defence can attack, disable or manipulate adversaries' digital systems.",
+  "links": [
+   "https://www.defensie.nl/onderwerpen/c/cyber/cyberoperaties",
+   "https://ministryofdefence.nl/organisation/central-staff/netherlands-chief-of-defence/defence-cyber-command",
+   "https://icds.ee/wp-content/uploads/2018/12/ICDS_Report_Preparing_for_Cyber_Conflict_Piret_Pernik_December_2018.pdf"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Netherlands",
+  "unit": "Joint Sigint Cyber Unit (JSCU)",
+  "native_name": "",
+  "parent": "General Intelligence and Security Service (AIVD) and Military Intelligence and Security Service (MIVD)",
+  "kind": "Intelligence",
+  "established": "2014",
+  "mandate": "Not stated",
+  "summary": "Joint unit of the civilian (AIVD) and military (MIVD) intelligence services, operational since June 2014, responsible for signals intelligence and for obtaining intelligence through cyber operations. Dates and task description are taken from Wikipedia; a Ministry of Defence magazine names the unit as a joint AIVD/MIVD body.",
+  "links": [
+   "https://en.wikipedia.org/wiki/Joint_Sigint_Cyber_Unit",
+   "https://magazines.defensie.nl/specials/2022/02/06_patricia-damen"
+  ],
+  "verified": false
+ },
+ {
+  "country": "New Zealand",
+  "unit": "Government Communications Security Bureau",
+  "native_name": "Te Tira Tiaki",
+  "parent": "New Zealand Government",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "New Zealand's lead agency for signals intelligence and, through its National Cyber Security Centre (established 2011), the lead operational agency for cyber security. Its 2025 annual report says the NCSC detects, disrupts and deters high-impact cyber threats and that the bureau supports NZDF efforts to counter threats to deployed personnel; no dedicated NZDF cyber command was found.",
+  "links": [
+   "https://www.gcsb.govt.nz/assets/GCSB-Annual-Reports/GCSB-Annual-Report-2025.pdf",
+   "https://www.defence.govt.nz/our-work/equip/capability-projects/cyber-security-and-support-capability/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Nigeria",
+  "unit": "Nigerian Army Cyber Warfare Command (NACWC)",
+  "native_name": "",
+  "parent": "Nigerian Army",
+  "kind": "Military",
+  "established": "2018",
+  "mandate": "Not stated",
+  "summary": "Army command inaugurated in October 2018 by the Chief of Army Staff, Lt.-Gen. Tukur Buratai, to protect Army data and networks against cyber attack and to counter terrorism online, including a Cyber Operations Centre for counter-narratives and cyber operations. A March 2026 Voice of Nigeria report gives 2020 as its year of establishment.",
+  "links": [
+   "https://newsexpressngr.com/news/62498/army-rolls-out-cyber-warfare-command-launches-app",
+   "https://nationaldailyng.com/nigerian-army-to-battle-cyber-attack-chief-of-army-staff/",
+   "https://von.gov.ng/nigerian-army-cyber-command-gains-strategic-recognition/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "North Korea",
+  "unit": "Reconnaissance General Bureau",
+  "native_name": "",
+  "parent": "Government of North Korea",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "North Korea's main intelligence agency. The US Treasury stated in September 2019 that the RGB is responsible for North Korea's malicious cyber activities and that the groups Lazarus Group, Bluenoroff and Andariel are controlled by it; a July 2024 advisory by the FBI, CISA, NSA, South Korea's NIS and the UK NCSC attributed the Andariel group to the RGB 3rd Bureau.",
+  "links": [
+   "https://home.treasury.gov/news/press-releases/sm774",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-207a"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Norway",
+  "unit": "Norwegian Armed Forces Cyber Defence",
+  "native_name": "Cyberforsvaret",
+  "parent": "Norwegian Armed Forces (Forsvaret)",
+  "kind": "Military",
+  "established": "2012",
+  "mandate": "Defensive (stated)",
+  "summary": "Armed forces branch that establishes, operates and protects the armed forces' ICT systems and communications infrastructure; its Cyber Security Centre leads defensive cyber operations. Established under its current name in September 2012, previously the Norwegian Defence Information Infrastructure (INI), according to Wikipedia.",
+  "links": [
+   "https://www.forsvaret.no/om-forsvaret/organisasjon/cyberforsvaret",
+   "https://en.wikipedia.org/wiki/Norwegian_Cyber_Defence_Force"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Norway",
+  "unit": "Norwegian Intelligence Service (NIS)",
+  "native_name": "Etterretningstjenesten",
+  "parent": "Chief of Defence, Norwegian Armed Forces",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Norway's civil and military foreign intelligence service. A 2018 ICDS study states that Cyberforsvaret conducts only defensive operations while offensive and ISR cyberspace operations are directed and controlled by the Intelligence Service; the service's own public page does not mention cyber operations.",
+  "links": [
+   "https://www.forsvaret.no/om-forsvaret/organisasjon/etterretningstjenesten",
+   "https://icds.ee/wp-content/uploads/2018/12/ICDS_Report_Preparing_for_Cyber_Conflict_Piret_Pernik_December_2018.pdf"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Oman",
+  "unit": "Cyber Defence Centre",
+  "native_name": "",
+  "parent": "Internal Security Service",
+  "kind": "Intelligence",
+  "established": "2020",
+  "mandate": "Defensive (stated)",
+  "summary": "Established by Royal Decree 64/2020 (June 2020), which states that the centre reports to the Internal Security Service. Omani press describes its role as protecting Oman's cyberspace; the Sultan visited it on 31 December 2025, hosted by the head of the Internal Security Service.",
+  "links": [
+   "https://www.omanobserver.om/hm-issues-royal-decree-to-establish-cyber-defence-centre/",
+   "https://timesofoman.com/article/166741-his-majesty-the-sultan-visits-cyber-defence-centre"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Pakistan",
+  "unit": "Army Cyber Command",
+  "native_name": "",
+  "parent": "Pakistan Army",
+  "kind": "Military",
+  "established": "2022",
+  "mandate": "Not stated",
+  "summary": "Described by ISPR as 'newly raised' when the Chief of Army Staff visited it on 5 August 2022; its two main components were named as the Cyber Division and the Army Center of Emerging Technologies. ISPR said it would progressively be linked to tri-services level and form part of national cyber initiatives.",
+  "links": [
+   "https://www.radio.gov.pk/05-08-2022/coas-visits-newly-raised-army-cyber-command",
+   "https://dunyanews.tv/en/Pakistan/662596-COAS-visits-newly-raised-Army-Cyber-Command"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Peru",
+  "unit": "Cyber Defense Operational Command (COCID)",
+  "native_name": "Comando Operacional de Ciberdefensa (COCID)",
+  "parent": "Joint Command of the Armed Forces (CCFFAA)",
+  "kind": "Military",
+  "established": "2020",
+  "mandate": "Defensive (stated)",
+  "summary": "Command activated by the Joint Command of the Armed Forces and inaugurated on 20 January 2020, with land, naval and air components. It operates under the Cyber Defense Law (Law 30999, 2019), which defines cyber defense as the military capability to act against threats or attacks in and through cyberspace; the law's regulation (D.S. 017-2024-PCM) governs military operations in and through cyberspace.",
+  "links": [
+   "https://ceeep.mil.pe/2024/01/04/ciberdefensa-los-desafios-del-mundo-virtual/?lang=en",
+   "https://gestion.pe/tecnologia/peru-busca-dominar-el-ciberespacio-autorizo-operaciones-militares-ciberseguridad-noticia/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Philippines",
+  "unit": "Armed Forces of the Philippines Cyber Command",
+  "native_name": "",
+  "parent": "Armed Forces of the Philippines",
+  "kind": "Military",
+  "established": "2024",
+  "mandate": "Defensive (stated)",
+  "summary": "AFP command for cyber defence; its commander stated in February 2026 that the military established the Cyber Command in 2024. The AFP spokesperson describes it as strengthening defensive capabilities and sharing threat intelligence with partner agencies.",
+  "links": [
+   "https://www.inquirer.net/?p=468032",
+   "https://www.philstar.com/headlines/2026/02/21/2509389/afp-strengthening-cyber-defenses"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Poland",
+  "unit": "Cyberspace Defence Forces Component Command (DKWOC)",
+  "native_name": "Dowództwo Komponentu Wojsk Obrony Cyberprzestrzeni",
+  "parent": "Polish Armed Forces / Ministry of National Defence",
+  "kind": "Military",
+  "established": "2022",
+  "mandate": "Offensive declared",
+  "summary": "Command of the Cyberspace Defence Forces (Wojska Obrony Cyberprzestrzeni), created on 8 February 2022 within the structures of the National Cyber Security Centre (NCBC). At the launch the defence minister said the force has defensive, reconnaissance and, if needed, offensive capabilities.",
+  "links": [
+   "https://www.gov.pl/web/obrona-narodowa/wojska-obrony-cyberprzestrzeni-rozpoczynaja-dzialalnosc",
+   "https://www.janes.com/osint-insights/defence-news/security/poland-launches-cyberspace-defence-forces"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Portugal",
+  "unit": "Cyber Defence Operations Command (COCiber)",
+  "native_name": "Comando de Operações de Ciberdefesa",
+  "parent": "Armed Forces General Staff (EMGFA)",
+  "kind": "Military",
+  "established": "2022",
+  "mandate": "Offensive declared",
+  "summary": "Command created by Decree-Law 19/2022 within the Armed Forces General Staff to plan, direct and execute operations in and through cyberspace in support of military objectives. The 2022 National Cyber Defence Strategy states that the Armed Forces carry out operations of an offensive and defensive nature in cyberspace and have exclusivity over offensive actions.",
+  "links": [
+   "https://www.defesa.gov.pt/pt/comunicacao/documentos/Lists/PDEFINTER_DocumentoLookupList/20221102_Estrategia-Nacional-Ciberdefesa_RCM.pdf"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Romania",
+  "unit": "Cyber Defence Command",
+  "native_name": "Comandamentul Apărării Cibernetice",
+  "parent": "Ministry of National Defence (Defence Staff)",
+  "kind": "Military",
+  "established": "2018",
+  "mandate": "Not stated",
+  "summary": "Military command that, per its official site, plans, organises, controls and conducts cyberspace operations and provides network management and IT services. Reported as established on 1 December 2018 under the Defence Staff; includes the military CERT (CERTMIL).",
+  "links": [
+   "https://cybercommand.ro/webroot/en/pages/structure",
+   "https://en.wikipedia.org/wiki/Romanian_Cyber_Defence_Command"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Russia",
+  "unit": "FSB Center 16 (military unit 71330)",
+  "native_name": "",
+  "parent": "Federal Security Service (FSB)",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "FSB centre named in joint government advisories. US and UK governments assess the intrusion set tracked as Berserk Bear (Energetic Bear, Dragonfly, Crouching Yeti) to be almost certainly Center 16; a 2023 advisory by US, UK, Canadian, Australian and New Zealand agencies attributes the Snake malware and the Turla toolset to a unit within Center 16.",
+  "links": [
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-110a",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-129a"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Russia",
+  "unit": "FSB Centre 18 (unit 64829)",
+  "native_name": "",
+  "parent": "Federal Security Service (FSB)",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "FSB centre named in joint government advisories. In December 2023 the UK NCSC with US, Australian, Canadian and New Zealand agencies assessed that the group tracked as Star Blizzard (formerly SEABORGIUM; also Callisto Group, COLDRIVER, TA446) is almost certainly subordinate to FSB Centre 18.",
+  "links": [
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-341a",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-110a"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Russia",
+  "unit": "Foreign Intelligence Service (SVR) cyber actors",
+  "native_name": "",
+  "parent": "Foreign Intelligence Service of the Russian Federation (SVR)",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "No SVR unit designation is given in the government sources. The UK NCSC, with US, Australian, Canadian and New Zealand agencies agreeing, assesses that the group tracked as APT29 (Midnight Blizzard, the Dukes, Cozy Bear) is almost certainly part of the SVR.",
+  "links": [
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-057a",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-110a"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Russia",
+  "unit": "GRU 85th Main Special Service Center (85th GTsSS), military unit 26165",
+  "native_name": "",
+  "parent": "Main Intelligence Directorate (GRU) of the General Staff of the Armed Forces",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Military intelligence unit named in joint government advisories. A May 2025 advisory by US, UK, German, Czech, Polish and other agencies attributes to it the activity tracked by the security community as APT28, Fancy Bear, Forest Blizzard and BlueDelta.",
+  "links": [
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-141a",
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-110a"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Russia",
+  "unit": "GRU Main Center for Special Technologies (GTsST), military unit 74455",
+  "native_name": "",
+  "parent": "Main Intelligence Directorate (GRU) of the General Staff of the Armed Forces",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Military intelligence unit named in a 2022 joint advisory by US, Australian, Canadian, New Zealand and UK cyber authorities, which describes it as the group tracked as Sandworm Team, Voodoo Bear, Telebots, Electrum and Iron Viking.",
+  "links": [
+   "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-110a"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Serbia",
+  "unit": "Information Security Centre",
+  "native_name": "",
+  "parent": "Telecommunications and Information Technology Directorate (J-6), Serbian Armed Forces General Staff",
+  "kind": "Military",
+  "established": "2025",
+  "mandate": "Defensive (stated)",
+  "summary": "Founded by a Minister of Defence decision of 10 September 2025 and officially began operations on 25 February 2026. It monitors security events in defence telecommunications and information systems, responds to incidents, analyses malware and sets information security and cyber defence measures.",
+  "links": [
+   "https://www.vs.rs/en/units/serbian-armed-forces/general-staff/telecommunications-and-information-technology-directoratej-6-/information-security-centre",
+   "https://www.mod.gov.rs/eng/23068/formiran-centar-za-informacionu-bezbednost"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Singapore",
+  "unit": "Digital and Intelligence Service",
+  "native_name": "",
+  "parent": "Singapore Armed Forces / Ministry of Defence",
+  "kind": "Military",
+  "established": "2022",
+  "mandate": "Defensive (stated)",
+  "summary": "Fourth service of the Singapore Armed Forces, inaugurated on 28 October 2022, consolidating the SAF's C4I, intelligence and cyber capabilities. The defence ministry states that it will 'defend and dominate in the digital domain' and that it anchors the ministry's and SAF's cyber defence.",
+  "links": [
+   "https://www.mindef.gov.sg/news-and-events/latest-releases/28oct22_fs"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Slovakia",
+  "unit": "Cyber Defence Centre of the Slovak Republic (CKO SR)",
+  "native_name": "",
+  "parent": "Military Intelligence (Vojenské spravodajstvo), Ministry of Defence",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Cyber defence centre of Slovak Military Intelligence, which also operates the military CSIRT (CSIRT.MIL.SK). The Ministry of Defence, which calls it the Defence Cyber Centre in English, reported that it led Slovakia's participation in the Locked Shields 2024 exercise.",
+  "links": [
+   "https://www.mod.gov.sk/53974-en/locked-shields-2024-spolupraca-je-nasa-ochrana/",
+   "https://vs.mosr.sk/cyber.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Slovenia",
+  "unit": "Communications and Information Systems Unit (Cyber Defence Centre)",
+  "native_name": "",
+  "parent": "Force Command, General Staff of the Slovenian Armed Forces",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Slovenian Armed Forces unit responsible for communications and information systems; its structure includes a Cyber Defence Centre and a Threat Exploration Centre, and its tasks include providing cyber defence (MilCERT).",
+  "links": [
+   "https://www.gov.si/en/state-authorities/bodies-within-ministries/general-staff-of-the-slovenian-armed-forces/about-general-staff-of-the-slovenian-armed-forces/force-command/communications-and-information-systems-unit"
+  ],
+  "verified": true
+ },
+ {
+  "country": "South Africa",
+  "unit": "SANDF Cyber Command",
+  "native_name": "",
+  "parent": "Defence Intelligence Division, South African National Defence Force",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Cyber command within SANDF Defence Intelligence, presented to Parliament as intended to protect national critical information infrastructure and the SANDF against malicious actors in cyberspace. A draft Cybersecurity Bill clause to establish it by statute and to maintain a cyber offensive and defensive capacity was noted in that presentation as omitted from the later version; 2025-2026 press analysis describes the command as small and under-resourced.",
+  "links": [
+   "https://pmg.org.za/files/200311CYBER.pdf",
+   "https://dailyfriend.co.za/2025/10/04/tried-turning-it-off-and-on-again/",
+   "https://www.itweb.co.za/article/sas-cyber-defences-exposed-as-global-threats-intensify/dgp45qaBbB5vX9l8"
+  ],
+  "verified": true
+ },
+ {
+  "country": "South Korea",
+  "unit": "Cyber Operations Command",
+  "native_name": "",
+  "parent": "Ministry of National Defense",
+  "kind": "Military",
+  "established": "2010",
+  "mandate": "Not stated",
+  "summary": "The ROK military's cyber command. Its predecessor cyber warfare command was launched in January 2010, when defence ministry officials said it would conduct both defensive and offensive cyber operations; it now operates under the name Cyber Operations Command. A 2026 Korea Herald report says its 1st Operations Group carries out the 'active defense' missions set out in the 2024 National Cybersecurity Strategy.",
+  "links": [
+   "https://www.koreaherald.com/article/10741006",
+   "https://www.koreatimes.co.kr/www/news/nation/2009/12/205_56502.html",
+   "https://www.koreatimes.co.kr/www/nation/2024/05/205_374044.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Spain",
+  "unit": "Joint Cyberspace Command (MCCE)",
+  "native_name": "Mando Conjunto del Ciberespacio",
+  "parent": "Defence Staff (Estado Mayor de la Defensa, EMAD)",
+  "kind": "Military",
+  "established": "2020",
+  "mandate": "Offensive declared",
+  "summary": "Joint command responsible for planning, directing and executing military cyberspace operations, created by Order DEF/710/2020 from the former Joint Cyber-Defence Command (MCCD, 2013) and the armed forces' CIS headquarters. The Defence Staff's description lists a Department of Defensive and Offensive Cyber Operations and a Cyberspace Operations Force providing deterrence and response capability.",
+  "links": [
+   "https://emad.defensa.gob.es/en/unidades/mcce/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Sri Lanka",
+  "unit": "12th Regiment, Sri Lanka Signal Corps (Cyber Security)",
+  "native_name": "",
+  "parent": "Sri Lanka Army, Sri Lanka Signal Corps",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Army signals regiment associated with the Army's cyber security function; a Ministry of Defence article describes the Army's Cyber Security Unit team as led by the Commanding Officer of 12 Sri Lanka Signal Corps. The '(Cyber Security)' designation appears in army.lk search listings and the Wikipedia list, but the army.lk pages could not be fetched.",
+  "links": [
+   "https://defence.lk/Article/view_article/27045",
+   "https://en.wikipedia.org/wiki/List_of_cyber_warfare_forces"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Sri Lanka",
+  "unit": "Ministry of Defence Cyber Operations Centre (MoD COC)",
+  "native_name": "",
+  "parent": "Ministry of Defence; hosted at Sri Lanka Air Force Headquarters, Colombo",
+  "kind": "Military",
+  "established": "2018",
+  "mandate": "Defensive (stated)",
+  "summary": "Opened by the Secretary to the Ministry of Defence at Air Force Headquarters on 26 February 2018, with a round-the-clock monitoring facility and cyber security analytical labs. The Air Force said cyber security experts from the three services would work there and that it was taking the lead in joint cyber security operations.",
+  "links": [
+   "https://www.airforce.lk/news.php?news=3502"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Sweden",
+  "unit": "National Defence Radio Establishment (FRA)",
+  "native_name": "Försvarets radioanstalt",
+  "parent": "Ministry of Defence",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Civilian signals-intelligence agency under the Ministry of Defence that conducts signals intelligence against foreign targets for the government, the Armed Forces and other agencies, and hosts the National Cyber Security Centre. The government description retrieved does not state an offensive role.",
+  "links": [
+   "https://www.regeringen.se/myndigheter-med-flera/forsvarets-radioanstalt-fra/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Sweden",
+  "unit": "Swedish Armed Forces IT Defence Unit (ITF)",
+  "native_name": "Försvarsmaktens cyberförsvar (IT-försvarsförbandet, ITF)",
+  "parent": "Swedish Armed Forces (Försvarsmakten)",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "SVT reported in 2019 that the Armed Forces' cyber capability sits mainly in the IT Defence Unit (ITF), tasked with defending the Armed Forces' information and command systems, and that the head of the Armed Forces' cyber defence section named building an offensive cyber capability as his most important task. The unit's current designation was not confirmed from an official page (recent recruitment notices use '1. Cyberförsvarsförbandet').",
+  "links": [
+   "https://www.svt.se/nyheter/inrikes/forsvarsmakten-rustar-for-cyberkrig-digitalt-slagfalt-ska-sta-klart-inom-ett-ar",
+   "https://www.svt.se/nyheter/inrikes/forsvarsmakten-kallar-in-it-soldater-till-varnplikt"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Switzerland",
+  "unit": "Cyber Command",
+  "native_name": "Kommando Cyber / Commandement Cyber / Comando Ciber",
+  "parent": "Swiss Armed Forces (Defence Group, DDPS)",
+  "kind": "Military",
+  "established": "2024",
+  "mandate": "Offensive declared",
+  "summary": "Armed forces command responsible for the cyber and electromagnetic domain and for mission-critical ICT, presented by the Swiss Armed Forces as new in January 2024. The Armed Forces state that it must be able to conduct its own actions in the cyber and electromagnetic domain, for example disrupting a potential adversary's communications infrastructure.",
+  "links": [
+   "https://www.vtg.admin.ch/de/wir-stellen-vor-das-kommando-cyber",
+   "https://www.vtg.admin.ch/de/kdo-cy"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Taiwan",
+  "unit": "Information, Communications and Electronic Force Command",
+  "native_name": "",
+  "parent": "Ministry of National Defense (General Staff)",
+  "kind": "Military",
+  "established": "2017",
+  "mandate": "Defensive (stated)",
+  "summary": "Command inaugurated on 29 June 2017 (initially reported in English as the Information and Electronic Warfare Command) that brought the armed forces' communications, cyber and electronic warfare units under one authority, placed under the direct command of the General Staff. The command states that the core objective of its cyberwarfare wing is to ensure cybersecurity; in March 2025 it rejected accusations by China's Ministry of State Security that its personnel had carried out cyberattacks.",
+  "links": [
+   "https://www.taipeitimes.com/News/taiwan/archives/2017/06/30/2003673594",
+   "https://www.taipeitimes.com/News/taiwan/archives/2025/03/18/2003833624",
+   "https://www.cfr.org/blog/taiwans-offensive-cyber-capabilities-and-ramifications-taiwan-china-conflict"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Thailand",
+  "unit": "Military Cyber Command",
+  "native_name": "",
+  "parent": "Royal Thai Armed Forces Headquarters",
+  "kind": "Military",
+  "established": "2024",
+  "mandate": "Not stated",
+  "summary": "In May 2024 the defence minister ordered the Royal Thai Armed Forces to set up a Cyber Command Centre, headed by a lieutenant general, by 1 October 2024; a July 2025 interview with its commander describes the unit as upgraded from the former military cyber centre to a military cyber command. That interview describes its doctrine as covering both defensive and offensive strategies; no formal government declaration was found.",
+  "links": [
+   "https://www.nationthailand.com/news/general/40038311",
+   "https://thedefensepost.com/2024/05/27/thailand-cyber-command-center/",
+   "https://en.moneyandbanking.co.th/2025/184621/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Turkey",
+  "unit": "National Intelligence Organization (MIT)",
+  "native_name": "",
+  "parent": "Presidency of the Republic of Turkey",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "National intelligence agency; its official site lists cyber intelligence and signals intelligence among its areas of activity and says it is enhancing cyber and space-based intelligence capabilities. No founding date for its cyber directorate could be confirmed from a fetched source.",
+  "links": [
+   "https://mit.gov.tr/basin-yansimasi-new-era-turkish-intelligence.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Turkey",
+  "unit": "Turkish Armed Forces Cyber Defence Command",
+  "native_name": "",
+  "parent": "General Staff of the Turkish Armed Forces",
+  "kind": "Military",
+  "established": "2012",
+  "mandate": "Defensive (stated)",
+  "summary": "Anadolu Agency reported the General Staff's announcement that a cyber defence command was set up in 2012 to protect its data against cyber attacks and to coordinate with national and NATO partners. The Defence Industry Agency (SSB) describes the SISAMER project as providing systems for the Turkish Armed Forces Cyber Defence Command to protect military information systems and respond to incidents.",
+  "links": [
+   "https://www.aa.com.tr/en/turkey/turkish-armys-new-cyber-defense-unit/283399",
+   "https://www.ssb.gov.tr/en/project/turkish-armed-forces-cyber-defence-center-sisamer-project"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Ukraine",
+  "unit": "Communications and Cybersecurity Troops",
+  "native_name": "",
+  "parent": "Armed Forces of Ukraine",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Separate branch of the Armed Forces responsible for communication and information systems and, per the Ministry of Defence, for defence against military aggression in cyberspace and conducting cyber operations. A bill (No. 12349) to create separate Cyber Forces passed first reading on 9 October 2025; as of a June 2026 report it had not been adopted in second reading.",
+  "links": [
+   "https://mod.gov.ua/en/about-us/communications-and-cyber-security-troops",
+   "https://www.ukrinform.net/rubric-polytics/4045484-parliament-approves-creation-of-ukraines-military-cyber-forces.html",
+   "https://militarnyi.com/en/news/ukraine-access-to-eu-cybersecurity-reserve/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Ukraine",
+  "unit": "Defence Intelligence of Ukraine (HUR) cyber specialists",
+  "native_name": "",
+  "parent": "Ministry of Defence of Ukraine",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Offensive declared",
+  "summary": "Military intelligence agency that has publicly claimed cyberattacks on Russian targets; in March 2024 HUR said its cyber specialists attacked Russian Ministry of Defence servers and obtained classified documents. The source does not name a specific cyber unit within HUR.",
+  "links": [
+   "https://kyivindependent.com/military-intelligence-claims-cyberattack-on-russian-defense-ministry-gave-access-to-classified-documents"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Ukraine",
+  "unit": "Security Service of Ukraine (SBU) cyber department",
+  "native_name": "",
+  "parent": "Security Service of Ukraine (SBU)",
+  "kind": "Intelligence",
+  "established": "2012",
+  "mandate": "Not stated",
+  "summary": "Cyber department of the SBU, reported as created in 2012 and headed in 2023 by Illia Vitiuk. In a 2023 interview Vitiuk said the SBU partially coordinates volunteer hacktivist activity and agreed that this is offensive cyber activity.",
+  "links": [
+   "https://www.opb.org/article/2023/09/06/meet-the-man-leading-the-front-line-effort-in-ukraine-s-cyber-war-with-russia/",
+   "https://therecord.media/illia-vitiuk-interview-ukraine-sbu-defend-forward"
+  ],
+  "verified": true
+ },
+ {
+  "country": "United Arab Emirates",
+  "unit": "Cyber Defence Directorate",
+  "native_name": "",
+  "parent": "Ministry of Defence",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Ministry of Defence directorate named in a July 2025 state news agency report on cooperation with the UAE Cyber Security Council; the report says it takes part in awareness sessions, cyber drills and events organised by the Council. No founding date or wider mandate is given.",
+  "links": [
+   "https://www.defaiya.com/news/Security/Security/2025/07/30/uae-cyber-security-council-ministry-of-defence-boost-strategic-collaboration"
+  ],
+  "verified": true
+ },
+ {
+  "country": "United Arab Emirates",
+  "unit": "Signals Intelligence Agency (SIA)",
+  "native_name": "",
+  "parent": "Government of the United Arab Emirates",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Signals-intelligence agency formerly called the National Electronic Security Authority (NESA). A Reuters investigation (January 2019) reported that NESA, 'now called the Signals Intelligence Agency', supplied targets to Project Raven, a hacking unit staffed by former US intelligence personnel, and quoted an internal memo calling Raven 'the offensive, operational division of NESA'. The UAE government has not confirmed this.",
+  "links": [
+   "https://www.geo.tv/amp/226791-inside-the-uaes-secret-hacking-team-of-american-mercenaries"
+  ],
+  "verified": true
+ },
+ {
+  "country": "United Kingdom",
+  "unit": "Cyber & Specialist Operations Command (CSOC)",
+  "native_name": "",
+  "parent": "Ministry of Defence",
+  "kind": "Military",
+  "established": "2025",
+  "mandate": "Defensive (stated)",
+  "summary": "Military command of the Ministry of Defence, formed on 1 September 2025 by reshaping Strategic Command, that unites Defence's cyber and specialist capabilities under a single command. The government describes its cyber specialists as defending UK critical networks, military assets and supply chains; the announcement does not describe offensive activity.",
+  "links": [
+   "https://www.gov.uk/government/news/cyber-specialist-operations-command-established-to-tackle-the-threats-of-today-and-tomorrow"
+  ],
+  "verified": true
+ },
+ {
+  "country": "United Kingdom",
+  "unit": "National Cyber Force (NCF)",
+  "native_name": "",
+  "parent": "Partnership of GCHQ, Ministry of Defence (including Dstl) and Secret Intelligence Service",
+  "kind": "Intelligence",
+  "established": "2020",
+  "mandate": "Offensive declared",
+  "summary": "Joint defence-intelligence organisation established in 2020 that brings GCHQ, the Ministry of Defence (including Dstl) and SIS under one command. The UK government states that it conducts offensive cyber effects operations to counter hostile actors.",
+  "links": [
+   "https://www.gov.uk/government/organisations/national-cyber-force",
+   "https://www.gov.uk/government/publications/responsible-cyber-power-in-practice/responsible-cyber-power-in-practice-html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "United States",
+  "unit": "CIA Center for Cyber Intelligence",
+  "native_name": "",
+  "parent": "Central Intelligence Agency",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "The CIA's organization page lists a Center for Cyber Intelligence among its mission centers, without describing its work. Separately, the CIA announced that a Directorate for Digital Innovation began operations on 1 October 2015 to accelerate the infusion of digital and cyber capabilities across the agency.",
+  "links": [
+   "https://www.cia.gov/about/organization/",
+   "https://www.cia.gov/stories/story/cia-achieves-key-milestone-in-agency-wide-modernization-initiative/"
+  ],
+  "verified": false
+ },
+ {
+  "country": "United States",
+  "unit": "Cyber National Mission Force (CNMF)",
+  "native_name": "",
+  "parent": "US Cyber Command",
+  "kind": "Military",
+  "established": "2014",
+  "mandate": "Not stated",
+  "summary": "Component of US Cyber Command created in 2014 and declared a subordinate unified command in December 2022. Reporting on the ceremony gives its mission as protecting the nation against cyber threats, including election defence, counter-ransomware work and hunt-forward operations conducted on partner networks at the invitation of host nations.",
+  "links": [
+   "https://defensescoop.com/2022/12/19/cyber-national-mission-force-declared-sub-unified-command/",
+   "https://www.everycrsreport.com/reports/IF10537.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "United States",
+  "unit": "National Security Agency / Central Security Service (NSA/CSS)",
+  "native_name": "",
+  "parent": "Department of Defense; member of the US Intelligence Community",
+  "kind": "Intelligence",
+  "established": "1952",
+  "mandate": "Not stated",
+  "summary": "Signals intelligence and cybersecurity agency formed in 1952. Its director also serves as Commander of US Cyber Command and Chief of the Central Security Service, and the agency is co-located with Cyber Command at Fort Meade, Maryland.",
+  "links": [
+   "https://www.everycrsreport.com/reports/IF10537.html",
+   "https://en.wikipedia.org/wiki/National_Security_Agency"
+  ],
+  "verified": true
+ },
+ {
+  "country": "United States",
+  "unit": "United States Cyber Command (USCYBERCOM)",
+  "native_name": "",
+  "parent": "Department of Defense (unified combatant command)",
+  "kind": "Military",
+  "established": "2009",
+  "mandate": "Offensive declared",
+  "summary": "Unified combatant command for military cyberspace operations, directed in 2009 as a sub-unified command under US Strategic Command and elevated to a unified combatant command in May 2018; its commander is also Director of the NSA. The Congressional Research Service defense primer states its mission is to direct, synchronize and coordinate cyberspace planning and operations, and that under Section 954 of the FY2012 NDAA the Department may conduct offensive operations in cyberspace when directed by the President.",
+  "links": [
+   "https://www.everycrsreport.com/reports/IF10537.html",
+   "https://en.wikipedia.org/wiki/United_States_Cyber_Command"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Venezuela",
+  "unit": "Joint Cyber Defense Directorate",
+  "native_name": "Dirección Conjunta de Ciberdefensa",
+  "parent": "Bolivarian National Armed Forces (FANB), Ministry of Defense",
+  "kind": "Military",
+  "established": "2015",
+  "mandate": "Defensive (stated)",
+  "summary": "Directorate created by the Ministry of Defense through Official Gazette No. 40,655 (reported May 2015) to be responsible for the country's cyber defense, replacing the FANB's earlier joint directorate for IT security. No current official description of its structure was found.",
+  "links": [
+   "https://globalvoices.org/2015/05/13/venezuela-creates-the-joint-%E2%80%8B%E2%80%8Bstaff-for-cyber-defense/"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Vietnam",
+  "unit": "Cyberspace Operations Command (Command 86)",
+  "native_name": "Bộ Tư lệnh Tác chiến không gian mạng",
+  "parent": "Ministry of National Defence",
+  "kind": "Military",
+  "established": "2017",
+  "mandate": "Defensive (stated)",
+  "summary": "Command under the Ministry of National Defence, set up by a 2017 prime ministerial decision and announced at a ceremony in Hanoi in January 2018; also known as Command 86. The government describes it as assisting the ministry in safeguarding national sovereignty in cyberspace and in military information technology.",
+  "links": [
+   "https://en.baochinhphu.vn/cyber-command-asked-to-safeguard-national-sovereignty-in-cyberspace-11131278.htm",
+   "https://vietnamnet.vn/en/commander-of-ministry-of-national-defenses-cyberspace-high-command-appointed-812531.html",
+   "https://news.tuoitre.vn/vietnam-establishes-cyberspace-command-center-10343498.htm"
+  ],
+  "verified": true
+ }
+]

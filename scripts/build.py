@@ -6,13 +6,13 @@ from collections import defaultdict, Counter
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
-import fixups
+import fixups, forces
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 ACTOR_FILES = ["china_a", "china_b", "china_new", "russia_cis", "korea_sea", "iran", "mena",
                "south_asia", "west_latam_africa", "ecrime", "unattributed"]
-ACTOR_FILES += sorted(p.stem for p in (Path(__file__).resolve().parent.parent / "data").glob("add_*.json") if not p.stem.endswith("_updates"))
+ACTOR_FILES += sorted(p.stem for p in (Path(__file__).resolve().parent.parent / "data").glob("add_*.json") if not p.stem.endswith(("_updates", "_forces")))
 ORIG_ACTOR_TABS = ["China", "Russia", "North Korea", "Iran", "Israel", "NATO", "Middle East", "Others", "Unknown"]
 import datetime
 from openpyxl.worksheet.hyperlink import Hyperlink
@@ -354,6 +354,8 @@ def main():
         ("Hints", "- Each country has its own tab, biggest first\n"
                   "- A group is listed under the country it is attributed to, not the one it attacks\n"
                   "- 'Unattributed' is used for groups with no attribution\n"
+                  "- 'Cyber forces' lists each country's military and intelligence cyber organisations. Having a cyber force is not "
+                  "an attribution: a country gets a tab only when a source ties a group to it\n"
                   "- 'Offensive vendors' is xorl's list of zero-day and spyware companies: name, country, status\n"
                   "- 'Private sector' has full rows for the spyware vendors, hack-for-hire firms and exploit brokers with public reporting\n"
                   "- 'Hacktivists' and 'eCrime' are kept for name lookups; the focus is state-sponsored actors\n"
@@ -408,7 +410,7 @@ def main():
         return f"{len(rows)} actor{'s' if len(rows) != 1 else ''}, {sum(1 for a in rows if a['status'] == 'Active')} active"
     tab_rows = ([("Index", f"Every name and alias of all {len(actors)} actors, one line per name, linked to the group's row")]
                 + [(c, count(by_country[c])) for c in order]
-                + [("Unattributed", count(unattr)),
+                + [("Unattributed", count(unattr)), ("Cyber forces", "Military and intelligence cyber organisations by country, with sources"),
                    ("Offensive vendors", "Zero-day and spyware companies (xorl's inventory)"), ("Private sector", count(private)),
                    ("Hacktivists", count(hackt)), ("eCrime", count(ecrime))])
     tab_cells = []
@@ -431,17 +433,23 @@ def main():
 
     # Index: one line per name, so a search for any alias lands on a link to the group's row
     tab_of = lambda a: {"eCrime": "eCrime", "Hacktivist": "Hacktivists", PRIVATE: "Private sector"}.get(a["actor_type"], a["country"])
-    idx = sorted(((n, by, a) for a in actors for n, by in index_names(a)),
+    funits, fproblems = forces.load(DATA)
+    problems += fproblems
+    # a unit is findable in the Index like a group; it opens its line in the Cyber forces tab
+    fidx = [dict(common_name=u["unit"], country=u["country"], actor_type="State cyber force (organisation)", status="", last_seen="",
+                 sponsor=u["parent"], _force=True, _names=[u["unit"]] + split_names(u["native_name"])) for u in funits]
+    idx = sorted([(n, by, a) for a in actors for n, by in index_names(a)] + [(n, "", f) for f in fidx for n in f["_names"]],
                  key=lambda x: (re.sub(r"^\W+", "", x[0]).lower(), x[2]["common_name"].lower()))
-    idx_rows = [[n, a["common_name"], by, tab_of(a), a["country"], a["actor_type"], CONF_LABEL[conf_of(a)], a["status"], a["last_seen"],
-                 a["sponsor"]] for n, by, a in idx]
-    iws = simple_sheet(wb, "Index", f"Index - {len(idx)} names for {len(actors)} actors. Ctrl+F for any name, click it to open the group's row.",
+    idx_rows = [[n, a["common_name"], by, "Cyber forces" if a.get("_force") else tab_of(a), a["country"], a["actor_type"],
+                 "" if a.get("_force") else CONF_LABEL[conf_of(a)], a["status"], a["last_seen"], a["sponsor"]] for n, by, a in idx]
+    iws = simple_sheet(wb, "Index", f"Index - {len(idx)} names for {len(actors)} actors and {len(funits)} state cyber forces. Ctrl+F for any name, click it to open the group's row.",
                        ["Name", "Group (row it opens)", "Name used by", "Tab", "Country", "Type", "Attribution confidence", "Status",
                         "Last seen", "Sponsor / Unit (assessed)"], idx_rows, [38, 30, 26, 16, 18, 22, 24, 10, 8, 60], used)
     for i, (n, by, a) in enumerate(idx, start=3):
         if a["status"] in STATUS_FILL:
             iws.cell(i, 8).fill = PatternFill("solid", fgColor=STATUS_FILL[a["status"]])
-        iws.cell(i, 7).fill = PatternFill("solid", fgColor=CONF_FILL[conf_of(a)])
+        if not a.get("_force"):
+            iws.cell(i, 7).fill = PatternFill("solid", fgColor=CONF_FILL[conf_of(a)])
         for j in range(1, 11):
             iws.cell(i, j).alignment = Alignment(vertical="top")
     iws.freeze_panes = "B3"
@@ -453,11 +461,41 @@ def main():
                       sorted(private, key=lambda a: (a["country"], sk(a))), used, lead_country=True)
     write_actor_sheet(wb, "Hacktivists", "Hacktivist groups with no established state link (not the focus of this sheet)", sorted(hackt, key=sk), used, lead_country=True)
     write_actor_sheet(wb, "eCrime", "eCrime and ransomware (financially motivated, not the focus of this sheet)", sorted(ecrime, key=sk), used, lead_country=True)
+    # Cyber forces: organisations, not groups. One line per unit, with what this workbook holds for the country.
+    state_rows = Counter(a["country"] for a in rest)
+    MAND_FILL = {"Offensive declared": "FECACA", "Defensive (stated)": "DBEAFE", "Not stated": "E5E7EB"}
+    def held(c):
+        n = state_rows.get(c, 0)
+        return f"{n} group{'s' if n != 1 else ''} in the {c} tab" if n else "No publicly attributed group"
+    nfl = max((len(u["links"]) for u in funits), default=0)
+    fpos = {}                                              # unit -> its row; kept apart from POS, a unit can share a group's name
+    fws = simple_sheet(wb, "Cyber forces", f"State cyber forces ({len(funits)} units, {len({u['country'] for u in funits})} countries) - military and "
+                       "intelligence organisations with a cyber mission. A unit listed here is not a threat group: see the last column.",
+                       ["Country", "Unit", "Native name", "Part of", "Kind", "Est.", "Offensive mandate", "What is publicly stated",
+                        "Groups attributed to this country"] + [f"Source {i + 1}" for i in range(nfl)],
+                       [[u["country"], u["unit"], u["native_name"], u["parent"], u["kind"], u["established"], u["mandate"],
+                         u["summary"] + ("" if u["verified"] else " (unverified)"), held(u["country"])] + [link_label(l) for l in u["links"]]
+                        for u in funits], [18, 38, 30, 34, 13, 6, 18, 80, 30] + [22] * nfl, used)
+    for i, u in enumerate(funits, start=3):
+        fws.cell(i, 2).font = Font(size=10, bold=True)
+        fws.cell(i, 7).fill = PatternFill("solid", fgColor=MAND_FILL[u["mandate"]])
+        if u["country"] in wb.sheetnames:
+            for j in (1, 9):
+                c = fws.cell(i, j); c.hyperlink = Hyperlink(ref=c.coordinate, location=f"'{u['country']}'!A1", display=str(c.value)); c.font = LINK_FONT
+        for n, l in enumerate(u["links"]):
+            c = fws.cell(i, 10 + n)
+            try:
+                c.hyperlink = l
+            except Exception:
+                pass
+            c.font = LINK_FONT; c.alignment = Alignment(vertical="top")
+        fpos[u["unit"]] = i
+    fws.freeze_panes = "C3"
     # internal links: Index name -> its row; README tab list -> tab
     for i, (n, by, a) in enumerate(idx, start=3):
-        if a["common_name"] in POS:
-            t, r = POS[a["common_name"]]
-            c = iws.cell(i, 1); c.hyperlink = Hyperlink(ref=c.coordinate, location=f"'{t}'!A{r}", display=str(c.value))
+        if a.get("_force") or a["common_name"] in POS:           # a unit's link lands on its name, column B of Cyber forces
+            t, r, col = (fws.title, fpos[a["common_name"]], "B") if a.get("_force") else POS[a["common_name"]] + ("A",)
+            c = iws.cell(i, 1); c.hyperlink = Hyperlink(ref=c.coordinate, location=f"'{t}'!{col}{r}", display=str(c.value))
             c.font = Font(size=10, bold=(n == a["common_name"]), color="1155CC", underline="single")
     for i, name in tab_cells:
         if name in wb.sheetnames:
@@ -524,6 +562,7 @@ def main():
                 vws.cell(i, 1).font = Font(size=10, bold=True)
         wb.move_sheet(vws, offset=wb.sheetnames.index("Unattributed") + 1 - wb.sheetnames.index(vws.title))
         print(f"vendor inventory: {len(vrows)} companies, {matched} matched to a row")
+    wb.move_sheet(fws, offset=wb.sheetnames.index("Unattributed") + 1 - wb.sheetnames.index(fws.title))
 
     out = ROOT / "APT_Groups_and_Operations_V2.xlsx"
     for i, name in tab_cells:                    # again, for tabs created after the first pass (Offensive vendors)
@@ -533,11 +572,14 @@ def main():
     # snapshot of the merged data for the harness (scripts/apt.py)
     bdir = ROOT / "build"; bdir.mkdir(exist_ok=True)
     (bdir / "actors.json").write_text(json.dumps(actors, ensure_ascii=False, indent=1))
+    (bdir / "forces.json").write_text(json.dumps(funits, ensure_ascii=False, indent=1))
     (DATA / "existing_names.txt").write_text("\n".join(sorted(
         (f"{a['common_name']} [{a['country']}; {a['actor_type']}] :: {all_names(a)}" for a in actors), key=str.lower)) + "\n")
 
     print(f"actors: {len(actors)}  (new: {sum(1 for a in actors if a['orig_ref'].strip().lower() == 'new')})")
     print(f"tabs: {len(wb.sheetnames)} -> {out}")
+    print(f"cyber forces: {len(funits)} units, {len({u['country'] for u in funits})} countries, "
+          f"{len({u['country'] for u in funits if not state_rows.get(u['country'])})} of them with no attributed group")
     print("per tab:", "; ".join(f"{n}: {r}" for n, r in tab_rows[1:]))
     print(f"coverage: {total - len(missing)}/{total} original rows claimed; missing {len(missing)}")
     for m in missing:

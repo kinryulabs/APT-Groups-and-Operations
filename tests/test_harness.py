@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "pipeline")]
-import fixups, feeds                                     # noqa: E402
+import fixups, feeds, forces                             # noqa: E402
 
 KEYS = ["common_name", "actor_type", "sponsor", "confidence", "status", "updated", "first_seen", "last_seen", "summary", "recent",
         "microsoft", "crowdstrike", "mandiant", "gtig", "unit42", "secureworks", "proofpoint", "kaspersky", "eset", "symantec",
@@ -80,6 +80,33 @@ def test_cycle_files_apply_after_the_older_ones_in_date_order():
 def test_unmatched_update_is_reported():
     log = updates({"add_20260101_updates.json": [dict(common_name="Nobody", recent_add="2026: x.")]}, [row("Alpha")])
     assert any("unmatched: 1" in l for l in log), log
+
+
+def force(**kw):
+    e = dict(country="Testland", unit="Cyber Command", native_name="", parent="Ministry of Defence", kind="Military", established="2019",
+             mandate="Not stated", summary="Joint command for cyber defence.", links=["https://mod.example/cyber"], verified=True)
+    e.update(kw); return e
+
+
+def test_forces_schema_rejects_what_would_mislead():
+    assert forces.check(force()) == []
+    assert forces.check(force(links=[])) and forces.check(force(kind="APT")) and forces.check(force(mandate="Offensive"))
+    assert forces.check(force(established="around 2019")) and forces.check(force(parent=""))
+    # a unit is not a threat group: naming one needs the claimant
+    assert forces.check(force(summary="Runs APT99 operations."))
+    assert forces.check(force(summary="Named by the US DoJ in a 2020 indictment of APT99 officers.")) == []
+
+
+def test_forces_cycle_file_replaces_adds_and_removes():
+    with tempfile.TemporaryDirectory() as d:
+        d = Path(d)
+        (d / "cyber_forces.json").write_text(json.dumps([force(), force(unit="Signals Agency", kind="Intelligence")]))
+        (d / "add_20260101_forces.json").write_text(json.dumps([
+            force(summary="Renamed Cyber Force in 2026."), force(country="Otherland"),
+            dict(country="Testland", unit="Signals Agency", remove="merged into Cyber Command"), force(unit="Broken", links="x")]))
+        units, problems = forces.load(d)
+    assert [(u["country"], u["unit"]) for u in units] == [("Otherland", "Cyber Command"), ("Testland", "Cyber Command")], units
+    assert units[1]["summary"].startswith("Renamed") and len(problems) == 1 and "Broken" in problems[0], problems
 
 
 def test_feed_parsing_rss_and_atom():

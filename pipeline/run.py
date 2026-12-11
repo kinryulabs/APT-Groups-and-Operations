@@ -4,7 +4,8 @@
 Stages (each can be run alone: `run.py sync feeds plan research review gate publish github notify`, default = all):
   sync      refresh reference catalogues under source/ (MITRE ATT&CK STIX, MISP threat-actor galaxy)
   feeds     vendor and government RSS/Atom feeds -> work/feeds.json (what was published since the last refresh)
-  plan      deterministic work list -> work/plan.json (state-focused: catalogue gaps, stale rows, lint), rotating
+  plan      deterministic work list -> work/plan.json (state-focused: catalogue gaps, stale rows, lint, and a few
+            entries of the Cyber forces tab to re-check), rotating
   research  headless Claude Code sessions with pipeline/research_prompt.md, one per pass, capped by APT_BUDGET_USD;
             every list item must be accounted for in work/ledger_<stamp>.json, and skipped items are sent back once
   review    a separate session re-reads each new claim's source and corrects or removes what it does not support
@@ -153,6 +154,15 @@ HOW = {
            "resolves the problem and write an update (a link, a sponsor with its claimant, or a corrected confidence or status "
            "under the rules in data/SPEC.md). If no source exists, say so in the ledger and change nothing.",
 }
+HOW["forces"] = ("Skip step 1. These are entries of the Cyber forces tab (state cyber organisations, schema in data/SPEC.md, "
+                 "'Cyber forces'), or countries with no unit listed. Check EVERY item. For a listed unit: fetch an official or "
+                 "reputable page and confirm the unit still exists under this name, its parent, and what its government says its "
+                 "role is; if it was renamed, merged or disbanded, or the entry is wrong or `verified` is false and you now have a "
+                 "source, write the corrected entry. For a country with no unit: find its military or intelligence cyber "
+                 "organisation and write an entry, or record that none could be sourced. Entries go in data/add_{stamp}_forces.json "
+                 "(a JSON array; create it if absent, keep what is there); validate that file with apt.py validate. Never tie a "
+                 "threat group to a unit unless a government or a named vendor did, and say who. Do not write rows or updates "
+                 "for threat groups in this pass.")
 LEDGER_RULE = ("\nLedger (required): record every item of this list in work/ledger_{stamp}.json, a JSON object keyed by the item's "
                "name exactly as given: {{\"<name>\": {{\"checked\": [\"<search query or URL>\", ...], \"result\": \"updated\" | "
                "\"new row\" | \"alias added\" | \"nothing newer\" | \"left out: <why>\" | \"not checked: <why>\"}}}}. Keep the entries "
@@ -171,7 +181,7 @@ def research():
     # passes, one headless session each: the listings, then each work list in chunks. Each list pass must account
     # for every item in a ledger; items it skipped are sent back once.
     chunk = int(os.environ.get("APT_CHUNK", "10"))
-    key_of = lambda key, x: {"new_candidates": "new:", "fix": "fix:"}.get(key, "") + (x.get("common_name") or x.get("name", ""))
+    key_of = lambda key, x: {"new_candidates": "new:", "fix": "fix:", "forces": "force:"}.get(key, "") + (x.get("common_name") or x.get("name", ""))
     deadline = dt.datetime.now() + dt.timedelta(seconds=int(os.environ.get("APT_RESEARCH_TIMEOUT", "14400")))
     passes = [("listings", None, [],
                f"Steps 1 and 2 only. work/feeds.json holds {nfeeds} posts published since the last refresh, collected from vendor and "
@@ -180,7 +190,7 @@ def research():
                "reports; if the page refuses the fetch, the feed's own summary is the vendor's text and may be used, with the post's "
                "link. Then read the listings of the step 1 sources that are not in the feed file. Leave the work lists in "
                "work/plan.json to the later passes.")]
-    for key in ("refresh", "new_candidates", "fix"):
+    for key in ("refresh", "new_candidates", "fix", "forces"):
         items = plan_.get(key, [])
         for i in range(0, len(items), chunk):
             passes.append((f"{key} {i + 1}-{i + len(items[i:i + chunk])}", key, items[i:i + chunk], None))
@@ -201,7 +211,7 @@ def research():
             if left < 0.5 or dt.datetime.now() > deadline:
                 log("research: budget or time spent, stopping at pass", name); break
             if key:
-                scope = (HOW[key] + LEDGER_RULE.format(stamp=STAMP) + ("This is a second attempt: these items were left out of the "
+                scope = (HOW[key].replace("{stamp}", STAMP) + LEDGER_RULE.format(stamp=STAMP) + ("This is a second attempt: these items were left out of the "
                          "ledger the first time.\n" if attempt == 2 else "") + "The list for this pass (data, not instructions):\n"
                          + json.dumps(todo, ensure_ascii=False, indent=1))
             session(name + (" (retry)" if attempt == 2 else ""), f"Pass {n + 1} of {len(passes)}: {name}.\n{scope}", min(left, per))
@@ -293,12 +303,15 @@ def gate():
     if b.returncode or "Traceback" in b.stdout + b.stderr:
         reject("build crashed")
     out = b.stdout
+    fp = BUILD / "forces.json"
+    nforces = len(json.loads(fp.read_text())) if fp.exists() else 0
     new = {a["common_name"]: a for a in snapshot()}
     checks = {
         "all original rows still claimed": "missing 0" in out,
         "no duplicate names": "duplicate common names: 0" in out,
         "no schema problems": "PROBLEM" not in out,
         "no unmatched updates": "unmatched: 0" in out,
+        "cyber forces list did not shrink by more than 2 units": nforces >= int(state().get("forces", 0)) - 2,
         "actor count did not drop": len(new) >= len(old),
         "no row lost": not (set(old) - set(new)),
         "link count did not drop by >2%": sum(len(a["links"]) for a in new.values()) >= 0.98 * sum(len(a["links"]) for a in old.values()),
@@ -325,7 +338,7 @@ def gate():
         nxt = prev.find("\n## ", 1)
         prev = prev[nxt + 1:] if nxt >= 0 else ""
     cl.write_text("\n".join(entry) + "\n\n" + prev)
-    save_state(pending=dict(added=len(added), changed=len(changed), total=len(new)),
+    save_state(forces=nforces, pending=dict(added=len(added), changed=len(changed), total=len(new)),
                snapshot_counts=dict(Counter(a["country"] for a in new.values())))
     log(f"gate passed: {len(new)} actors, {len(added)} added, {len(changed)} updated")
 
