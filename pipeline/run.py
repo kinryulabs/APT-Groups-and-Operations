@@ -94,7 +94,7 @@ def plan():
 
 
 CLAUDE_TOOLS = ["Read", "Write", "Edit", "Grep", "Glob", "WebSearch", "WebFetch"]
-SPENT = {"usd": 0.0}
+SPENT = {"usd": 0.0, "errors": 0, "ok": 0, "why": ""}      # errors = sessions in a row that ended in error
 
 
 def have_claude():
@@ -122,6 +122,11 @@ def session(name, scope, budget, template="research_prompt.md"):
         log(f"research: pass {name}: non-JSON output, exit {r.returncode}: {(r.stdout or r.stderr)[-200:]!r}"); return None
     SPENT["usd"] += cost
     log(f"research: pass {name}: USD {cost:.2f}, {out.get('num_turns')} turns" + (" (ended in error)" if out.get("is_error") else ""))
+    if out.get("is_error"):                # say why: a session that dies at once (auth, usage limit, network) looks like "nothing new"
+        SPENT["errors"] += 1; SPENT["why"] = " ".join(str(out.get("result") or out.get("subtype") or "no error text").split())[:200]
+        log(f"research: pass {name}: error was: {SPENT['why']}")
+    else:
+        SPENT["errors"] = 0; SPENT["ok"] += 1
     return out
 
 
@@ -202,9 +207,11 @@ def research():
         if q.name != f"ledger_{STAMP}.json":
             q.unlink()
     ck = WORK / "checked.json"
-    SPENT["usd"] = 0.0
+    SPENT.update(usd=0.0, errors=0, ok=0, why="")
     log(f"research: {len(passes)} passes, budget USD {total:g}")
     for n, (name, key, items, scope) in enumerate(passes):
+        if SPENT["errors"] >= 3:
+            log("research: three sessions in a row ended in error, stopping the stage"); break
         todo = items
         for attempt in (1, 2):
             left = total - reserve - SPENT["usd"]
@@ -233,7 +240,10 @@ def research():
     led = ledger()
     log(f"research: USD {SPENT['usd']:.2f} spent; ledger has {sum(1 for v in led.values() if done(v))} items worked, "
         f"{sum(1 for v in led.values() if not done(v))} not checked")
-    save_state(last_research=TODAY, research=f"ran {TODAY}", research_cost=round(SPENT["usd"], 2))
+    if SPENT["errors"] >= 3 and not SPENT["ok"]:      # nothing was researched: say so, and keep the look-back window open
+        save_state(research=f"failed {TODAY}: {SPENT['why']}", research_cost=round(SPENT["usd"], 2))
+    else:
+        save_state(last_research=TODAY, research=f"ran {TODAY}", research_cost=round(SPENT["usd"], 2))
     for suffix in ("", "_updates"):
         p = DATA / f"add_{STAMP}{suffix}.json"
         if not p.exists():
@@ -325,6 +335,9 @@ def gate():
     changed = sorted(n for n in set(new) & set(old)
                      if any(norm_(new[n].get(k)) != norm_(old[n].get(k)) for k in set(new[n]) | set(old[n]) if k not in skip))
     entry = [f"## {TODAY}", f"{len(new)} actors ({len(added)} added, {len(changed)} updated).", ""]
+    if state().get("research", "").startswith(f"failed {TODAY}"):
+        entry += ["Research stage FAILED this cycle (every session ended in error: " + state()["research"].split(": ", 1)[-1]
+                  + "); only catalogue and rule changes are reflected.", ""]
     if state().get("research", "").startswith(f"skipped {TODAY}"):
         entry += ["Research stage was skipped this cycle (no Claude credentials); only catalogue and rule changes are reflected.", ""]
     entry += [f"- Added: {new[n]['country']}: {n}" for n in added[:200]]
@@ -456,6 +469,8 @@ def notify(text=None):
     if text is None:
         p = state().get("pending", {})
         text = f"APT sheet refreshed {TODAY}: {p.get('total')} actors, {p.get('added')} added, {p.get('changed')} updated."
+        if state().get("research", "").startswith((f"failed {TODAY}", f"skipped {TODAY}")):
+            text += " RESEARCH DID NOT RUN (" + state()["research"][:120] + ")."
         sid = os.environ.get("APT_SHEET_ID") or state().get("sheet_id")
         if sid:
             text += f" https://docs.google.com/spreadsheets/d/{sid}/"

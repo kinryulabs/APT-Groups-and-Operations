@@ -1,0 +1,38 @@
+[
+  {
+    "country": "Russia",
+    "common_name": "Caspian Raven",
+    "actor_type": "State-aligned",
+    "sponsor": "Not publicly identified (Check Point assesses a Russian-speaking operator; a possible link to APT28 is only indirect, via overlap with TAG-110/UAC-0063, and is not a direct attribution)",
+    "confidence": "Low",
+    "status": "Active",
+    "first_seen": "2026",
+    "last_seen": "2026",
+    "mitre_id": "",
+    "microsoft": "",
+    "crowdstrike": "",
+    "mandiant": "",
+    "unit42": "",
+    "secureworks": "",
+    "proofpoint": "",
+    "kaspersky": "",
+    "eset": "",
+    "symantec": "",
+    "trendmicro": "",
+    "recordedfuture": "",
+    "talos": "",
+    "other_names": "",
+    "operations": "Caspian region espionage campaign, tracked by Check Point Research since April 2026 and first identified by it in October 2026",
+    "tools": "Malicious Word macros with Word startup-template persistence, PuTTY Plink reverse SSH tunnels, Cloudflare Tunnel (cloudflared), Omnispray password-spraying tool, Python mailbox downloader (download.py, NTLM pass-the-hash against Exchange)",
+    "target_sectors": "Government, energy, defense, aviation",
+    "target_regions": "Kazakhstan, Uzbekistan (primary); Armenia, Georgia, Azerbaijan, Turkiye; reconnaissance activity in Pakistan, Bangladesh, Bhutan; additional leads, possibly opportunistic, in India, Saudi Arabia, Poland, United States",
+    "ttps": "Phishing with malicious Word macros that persist via Word startup templates; password spraying against OWA and edge devices, including internet-facing Fortinet FortiGate firewalls and SSL VPNs, with the Omnispray tool; NTLM pass-the-hash mailbox downloads from compromised Exchange servers using stolen hashes; routes traffic through up to three VPS hops plus Starlink exit IPs.",
+    "overlaps": "Check Point found that the phishing document's persistence and response-checking techniques resemble Word templates that Recorded Future attributes to TAG-110, which overlaps with UAC-0063 (CERT-UA links UAC-0063 to APT28 with medium confidence). Check Point does not directly attribute Caspian Raven to APT28 and describes the link as indirect.",
+    "summary": "A cyberespionage cluster focused on government, energy, defense and aviation targets in the Caspian region, tracked by Check Point Research since April 2026 and first publicly profiled by it on 2026-12-09. Check Point assesses that the actor is likely a state-aligned espionage actor operated by a Russian-speaking actor in the UTC+3 time zone, but does not confirm a specific state sponsor or a direct link to APT28; some Starlink exit traffic routes through Bulgaria, so the operator's physical location is unconfirmed.",
+    "recent": "2026-12-09: Check Point Research published the first public profile of Caspian Raven, describing it as likely a state-aligned, Russian-speaking espionage actor; it noted CERT-UA's medium-confidence link of UAC-0063 to APT28 but did not itself attribute Caspian Raven to APT28. An IP camera in Kyiv was probed on 2026-08-26 from an IP later reused by Caspian Raven, though Check Point said this carries limited weight for attribution, and a Uzbek workstation was compromised on 2026-10-14.",
+    "links": [
+      "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    ],
+    "orig_ref": "new"
+  }
+]

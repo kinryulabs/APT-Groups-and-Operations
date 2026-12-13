@@ -147,6 +147,7 @@ Carberp gang [Russia / Ukraine; eCrime] :: Carberb
 Carderbee [China; Unknown] :: Carderbee
 CardinalLizard [China; Unknown] :: CardinalLizard
 Careto [Spain; State] :: Careto / The Mask, The Mask, Mask, Ugly Face
+Caspian Raven [Russia; State-aligned] :: 
 Cavern Manticore [Iran; State] :: 
 Cellebrite [Israel; Private-sector offensive actor] :: Cellebrite DI, Digital Clues (acquired company, per xorl), UFED
 CeranaKeeper [China; State-aligned] :: CeranaKeeper

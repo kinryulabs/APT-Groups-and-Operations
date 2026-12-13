@@ -1,0 +1,75 @@
+[
+ {
+  "country": "Belarus",
+  "unit": "Operations and Analysis Center under the President (OAC)",
+  "native_name": "Оперативно-аналитический центр при Президенте Республики Беларусь",
+  "parent": "Office of the President of Belarus",
+  "kind": "Civilian agency",
+  "established": "2008",
+  "mandate": "Defensive (stated)",
+  "summary": "Presidential agency formed on 21 April 2008 when a decree converted the former State Center for Information Security into the OAC; it regulates protection of state secrets and other legally protected information against technical leakage and unsanctioned access, and has worked to prevent DDoS attacks on state websites. No offensive cyber mandate is stated.",
+  "links": [
+   "https://en.wikipedia.org/wiki/Operations_and_Analysis_Center_under_the_President_of_the_Republic_of_Belarus"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Egypt",
+  "unit": "High Council for Cyber-Security (HCC)",
+  "native_name": "",
+  "parent": "Council of Ministers; headed by the Minister of Communications and Information Technology",
+  "kind": "Civilian agency",
+  "established": "2014",
+  "mandate": "Defensive (stated)",
+  "summary": "Civilian council decreed by then-Prime Minister Ibrahim Mahlab in December 2014, reporting to the Council of Ministers and headed by the Minister of Communications and Information Technology; its stated goal is to develop and update a national strategy to counter cyberthreats and to secure government agencies' infrastructure and networks. No Egyptian military cyber command with a publicly documented mandate was found.",
+  "links": [
+   "https://www.al-monitor.com/originals/2015/01/egypt-cyber-security-council-privacy.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Kazakhstan",
+  "unit": "Information and Cyber Security Service, National Security Committee (KNB)",
+  "native_name": "",
+  "parent": "National Security Committee (KNB)",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Service within Kazakhstan's National Security Committee (KNB) described on the KNB's own English-language page as ensuring protection of the country from internal and external threats to cyberspace. That page separately states a broader objective of building an integrated state system for managing information security across the national information and communications infrastructure; it does not describe offensive activity.",
+  "links": [
+   "https://en.wikipedia.org/wiki/Kazakh_National_Security_Committee",
+   "https://www.gov.kz/memleket/entities/knb/activities/250?lang=en"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Libya",
+  "unit": "National Information Security and Safety Authority (NISSA)",
+  "native_name": "",
+  "parent": "Prime Minister's Office / Council of Ministers",
+  "kind": "Civilian agency",
+  "established": "2013",
+  "mandate": "Defensive (stated)",
+  "summary": "National civilian authority created by Council of Ministers Decision No. 28 of 22 January 2013, upgrading the former Information Security and Safety Department of the Ministry of Communications. It leads the Libyan government's effort to protect the confidentiality, integrity, availability and resiliency of ICT infrastructure and to prevent, detect and respond to related risks, and hosts Libya-CERT; no military cyber command was found for Libya.",
+  "links": [
+   "https://en.wikipedia.org/wiki/National_Information_Security_and_Safety_Authority_(Libya)",
+   "https://cyberdatabase.unidir.org/en/entity/vtbr55mzxl"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Uzbekistan",
+  "unit": "Cyber Security Laboratory, Ministry of Defence",
+  "native_name": "",
+  "parent": "Ministry of Defence of Uzbekistan",
+  "kind": "Military",
+  "established": "2026",
+  "mandate": "Not stated",
+  "summary": "Unit announced on 7-8 May 2026 as part of a Ministry of Defence digitalisation plan approved by President Shavkat Mirziyoyev (as Supreme Commander-in-Chief), alongside a new General Directorate of Digital Technologies, a Department of Artificial Intelligence Technologies and a new Deputy Minister of Defence for Digital Policy; military districts are also to get deputy commanders for digitalisation, AI and cybersecurity. Neither report describes the laboratory's size or a specific offensive or defensive mandate.",
+  "links": [
+   "https://kun.uz/en/news/2026/05/07/uzbekistan-to-establish-ai-department-and-cybersecurity-lab-within-ministry-of-defense",
+   "https://securex.uz/en/news/the-ministry-of-defense-is-creating-a-main-directorate-of-digital-technologies-an-ai-department-a-cyber-security-laboratory-and-a-satellite-communications-center"
+  ],
+  "verified": true
+ }
+]

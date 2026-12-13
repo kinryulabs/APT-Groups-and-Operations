@@ -1,3 +1,218 @@
+## 2026-12-14
+943 actors (1 added, 18 updated).
+
+- Added: Russia: Caspian Raven
+- Updated: Palestine: Arid Viper
+- Updated: Unattributed: Bloody Wolf
+- Updated: Russia: COLDRIVER
+- Updated: Israel: Cellebrite
+- Updated: Unattributed: ChainedShark
+- Updated: Iran: CyberAv3ngers
+- Updated: Iran: Emennet Pasargad (Cotton Sandstorm)
+- Updated: China: Evasive Panda
+- Updated: Greece: Intellexa (Predator)
+- Updated: United States: L3Harris Trenchant
+- Updated: Israel: Paragon Solutions
+- Updated: India: Patchwork
+- Updated: Israel: Radiant Research Labs
+- Updated: Iran: Storm-2035
+- Updated: Russia: Turla
+- Updated: Russia: UAC-0184
+- Updated: China: UAT-7810
+- Updated: China: Vapor Panda
+
+Researcher notes:
+# Refresh 2026-12-14 run notes
+
+## Pass 1 (listings)
+- Went through all 160 work/feeds.json posts; most were generic AI/agentic-offensive-framework (ARTEX/Cairn),
+  patch-Tuesday/vuln, product or eCrime/ransomware items out of scope. Fetched and used ~20 state-sponsored items.
+- New row: Caspian Raven (Check Point, 2026-12-09) - Russia-nexus, Low confidence, link to APT28/UAC-0063 explicitly called indirect by the source.
+- Updates written for: Turla (ShadowWraith/FrostyMorph), COLDRIVER (Cold Relic cloud lateral-move, thin detail),
+  UAT-7810 (CJDoor), Patchwork (Group-IB exposed workspaces), Evasive Panda (StormBamboo Nepal flood lure, first SLIVER use),
+  CyberAv3ngers (Unit 42 TGR-STA-1128 timeline), Vapor Panda (CrowdStrike ARTEX/VAPOR PANDA campaign, ~290 orgs/60 countries).
+- Checked listings not in the feed: Cisco Talos, ESET, Kaspersky Securelist, Trend Micro, Volexity, CERT-UA (page did not
+  render for WebFetch - only "CERT-UA" text returned; searches found no clearly in-window UAC advisory). Securelist listing
+  surfaced "Operation ShadowCloud" (GitDoor/GraphDoor, dated 2026-11-17, before window) and a PhantomNet/HelloNet/CoughingDown
+  item (dated around 2026-12-03 per secondary coverage) that I could not fetch directly from securelist.com (SSL errors) -
+  left out of the sheet since attribution and date could not be confirmed on a page I actually fetched.
+- Could not verify / left out: Amnesty's Italy spyware case (Giorgia Linardi) names no vendor or attributor, so no row/update
+  fits; Seqrite's Azalea Agent campaign against Ukrainian government bodies is explicitly unattributed by Seqrite; AhnLab's
+  SoftwareOK supply-chain tampering has only a weak Chinese-language hint and no actor name. Brief 360/Qi An Xin and BI.ZONE
+  searches found nothing clearly dated in the 2026-11-28 to 2026-12-14 window.
+
+## Pass 2 (refresh 1-10)
+- Checked all 10 rows in the list (Yulong Flood, UNC5812, SLIME60, UTA0218, Solntsepek, Unfading Sea Haze, UAC-0184,
+  Prince of Persia/Infy, UAT-8837, TianWu); full detail in work/ledger_20261214.json.
+- Update written: UAC-0184/Hive0156 - a 2026-05-19 SOC Prime report (crediting Synaptic Security Blog) on an HTA/bitsadmin
+  chain abusing signed PassMark binaries (VSLauncher.exe sideloading input.dll), UDP multicast/TCP:31339 C2, no static
+  server found; added new tool names and bumped last_seen to 2026.
+- Nothing newer found for the other 9 rows despite 2-5 checks each, including the requested Japanese/Korean/Traditional
+  Chinese, Ukrainian/Polish, Russian and Hebrew/Arabic language searches - none surfaced new dated reporting past each
+  row's existing "latest" item.
+- Could not fetch directly (403/404, relied on search snippets or secondary pages instead): blog.talosintelligence.com/uat-8837,
+  malpedia SLIME60 actor page, socradar.io UAC-0184 OneDrive-sideload report, dev.ua Solntsepek article, teamt5.org posts listing.
+
+## Pass 3 (refresh 11-20)
+- Checked all 10 rows (RedKitten, APT-C-78, APT-C-70, APT-C-76, APT41, APT40, Intellexa (Predator), Operation Zero,
+  Lotus Blossom, APT15); full detail in work/ledger_20261214.json.
+- Update written: Intellexa (Predator) - the Predatorgate case's appeal (second-instance) hearing opened 2026-12-11 at
+  the Athens Court of Appeal; Tal Dilian testified that Greece's National Intelligence Service bought and was the
+  sole operator of Predator from mid-2020 to mid-2021, called former NIS chief Kontoleon's denial false, and said he
+  and his family faced unlawful pressure; per Protothema, no government or Kontoleon response was reported.
+- Nothing newer found for the other 9 rows despite 2-5 checks each, including the requested Hebrew/Arabic, Chinese,
+  Russian, Japanese, Korean, Traditional Chinese (Taiwan) searches.
+- Noted but not acted on (outside this pass's "newer than latest" scope, and belongs with a fix/taxonomy pass): the
+  APT41 row's other_names list includes Winnti/Winnti Group/Winnti Umbrella/TG-2633, but Microsoft's own
+  MicrosoftMapping.json files Winnti Group/TG-2633/TG-3279 under a separate current name, Leopard Typhoon, which
+  already has its own row in the sheet (existing_names.txt line 420) - the two rows' alias lists overlap and may
+  need reconciling.
+- Could not fetch directly: pub1-bjyt.s3.360.cn APT-C-78/APT-C-70/APT-C-76 PDF (360's 2025 global APT report;
+  WebFetch timed out), so relied on search-snippet quotes of it for those three China-unattributed/US rows.
+
+## Pass 4 (refresh 21-30)
+- Checked all 10 rows (UnsolicitedBooker, L3Harris Trenchant, Cellebrite, YoroTrooper, Cyber Toufan, Amaranth-Dragon,
+  TGR-STA-1030, TheWizards, UAT-9921, ChainedShark); full detail in work/ledger_20261214.json.
+- Updates written: L3Harris Trenchant - a May 2026 amended federal judgment ordered Peter Williams to pay $10M
+  restitution jointly to Trenchant/L3Harris (on top of the earlier $1.3M), after a sealed restitution hearing was
+  canceled. Cellebrite - a 2026-06-25 Citizen Lab report found forensic evidence that Russian authorities used
+  Cellebrite UFED tools on activist Andrey Pivovarov's phone in 2021, after Cellebrite said it had cut off Russia
+  in March 2021; Cellebrite called the use unauthorized. ChainedShark - NSFOCUS's June 2026 "2025 APT Annual
+  Landscape Report" listed it among groups showing AI-assisted attack traits, origin still unconfirmed (thin,
+  single search-snippet source; the PDF itself was too large to fetch directly).
+- Nothing newer found for the other 7 rows (UnsolicitedBooker, YoroTrooper, Cyber Toufan, Amaranth-Dragon,
+  TGR-STA-1030, TheWizards, UAT-9921) despite 2-4 checks each, including Hebrew/Arabic for Cyber Toufan and
+  Chinese/Russian for Trenchant - none surfaced reporting newer than each row's existing "latest" item.
+- Could not fetch directly (too large or blocked): nsfocusglobal.com's 2025 APT Annual Landscape Report PDF
+  (>10MB, relied on search-snippet quotes only).
+
+## Pass 5 (refresh 31-40)
+- Checked all 10 rows (Telemancon, SLIME86, Radiant Research Labs, Bloody Wolf, Emennet Pasargad (Cotton Sandstorm),
+  Arid Viper, Red Menshen, Lyceum (HEXANE), Storm-2035, Unit 8200); full detail in work/ledger_20261214.json.
+- Updates written: Radiant Research Labs (Euronews 2026-02-09 added founders' names/founding date); Bloody Wolf
+  (Kaspersky ICS CERT 2026-05-21 Q1 report - collateral victims in Kazakhstan/Turkey/Serbia/Belarus, STRRAT-to-
+  NetSupport shift); Emennet Pasargad (EU Council sanctioned it 2026-03-16 over the French subscriber-database
+  breach, 2024 Paris Olympics billboard disinfo, and a Swedish SMS-service breach); Arid Viper (Acronis TRU's
+  2026-03-06 report, campaign dated 2026-03-01, on a trojanized Israeli Red Alert app - link called tentative,
+  indicators "not unique to Arid Viper"); Storm-2035 (Sunday Times/UK Defence Journal, 2026-12-09, on a CIR-
+  assessed pro-independence network active through the May 2026 Holyrood election, later disrupted with the FBI).
+- Nothing newer found for Telemancon, SLIME86, Red Menshen, Lyceum (HEXANE) and Unit 8200 despite 2-5 checks each,
+  including the requested Russian, Japanese/Korean/Traditional-Chinese, and Hebrew/Arabic searches. For Red
+  Menshen specifically, an October 2026 Rapid7 BPFDoor/AVERAT report was fetched but explicitly leaves the actor
+  unattributed, so it was not added to this row.
+- Could not fetch directly: Trellix's "Iranian Cyber Capability 2026" page (403 Forbidden; relied on search
+  snippets, which placed it in the same March 2026 window as the row's existing latest item, so nothing added).
+
+## Pass 6 (refresh 41-50)
+- Checked all 10 rows (CL-STA-1087, UNK_SmudgedSerpent, PRISONBREAK, CL-UNK-1068, UAC-0255 (Cyber Serp), UNC6748,
+  UNC6353, NGC5081, Silk Typhoon, IT Army of Ukraine); full detail in work/ledger_20261214.json.
+- No updates written: every row's "recent"/"recent_add" text already matches the dated item given as this pass's
+  "latest" almost verbatim, and no search or fetched page (including the Google GTIG DarkSword primary source for
+  UNC6748/UNC6353, and the Lawfare Cyber Corps piece for IT Army of Ukraine) turned up anything dated later.
+- Language checks run as requested: Japanese (CL-STA-1087), Hebrew and Persian (UNK_SmudgedSerpent, PRISONBREAK),
+  Russian (UAC-0255, UNC6748, NGC5081), Ukrainian (UNC6353, IT Army), Traditional Chinese (Silk Typhoon) - none
+  surfaced reporting newer than each row's existing latest item.
+- Specifically checked and found still unresolved/unconfirmed: the March 2026 Iranian prayer-app (BadeSaba)
+  surrender-message hack under PRISONBREAK's row remains unclaimed and unattributed per all sources found (Miaan
+  Group researcher quoted as saying it is too early to draw conclusions); Xu Zewei's (Silk Typhoon) April 2026
+  detention-hearing outcome past the initial not-guilty plea could not be found in any source.
+
+## Pass 7 (refresh 51-60)
+- Checked all 10 rows (Charming Kitten/APT35, Paragon Solutions, SIO/Spyrtacus, GopherWhisper, SHADOW-EARTH-053,
+  Shedding Zmiy, Unicorn, UAC-0244, Citrine Sleet/AppleJeus, UNC5174); full detail in work/ledger_20261214.json.
+- Updates written: Paragon Solutions - a 2026-04-28 TechCrunch piece (citing Wired Italy) on Paragon not responding
+  to Italian prosecutors' formal information request made through the Israeli government about a year after the
+  Cancellato/Pellegrino hacking investigation opened, with the March 2026 forensic-confirmation status for each
+  journalist's phone. Citrine Sleet (AppleJeus) - CrowdStrike's 2026-05-14 Financial Services Threat Landscape
+  Report on GOLDEN CHOLLIMA's recruitment-lure targeting of Southeast Asian/Canadian fintech cloud environments,
+  plus the separate PRESSURE CHOLLIMA $1.46B supply-chain theft and the sector-wide $2.02B 2025 DPRK-nexus total
+  from the same report (distinct source/content from the row's existing May 2026 RemotePE item).
+- Nothing newer found for Charming Kitten (APT35), SIO (Spyrtacus), GopherWhisper, SHADOW-EARTH-053, Shedding
+  Zmiy, Unicorn, UAC-0244 and UNC5174 despite 2-5 checks each, including the requested Hebrew/Arabic, Japanese,
+  Korean, Traditional Chinese and Russian searches - none surfaced reporting dated later than each row's existing
+  "latest" item.
+- Could not fetch directly: content.iranintl.com's Charming Kitten "secret spy unit" article returned an empty
+  page to WebFetch, so the IAEA/Kashef leak claims could not be independently re-verified beyond the search-snippet
+  summary already reflected in the row; relied on secondary coverage (Security Affairs, CrowdStrike press release
+  page) for Citrine Sleet's RemotePE/GOLDEN CHOLLIMA items after the Fox-IT and CrowdStrike blog pages themselves
+  returned 403 errors.
+
+## Pass 8 (fix 1-8)
+- Checked all 8 flagged rows (BellTroX/Dark Basin, Blue Termite, InvisiMole, L3Harris Trenchant, OilAlpha,
+  Patchwork, Starry Addax, Zerodium); full detail in work/ledger_20261214.json. No changes written to
+  data/add_20261214.json or data/add_20261214_updates.json for this pass - every check confirmed the existing
+  confidence/status was already correct, so nothing qualified as a sourced update.
+- Confidence left unchanged (no government action names the actor): BellTroX - the 2015 NDCA indictment of Sumit
+  Gupta names only the unrelated ViSalus hacking scheme, not BellTroX/Dark Basin (confirmed via Wikipedia's Dark
+  Basin page). Blue Termite - no Japanese government statement names Blue Termite/Emdivi. InvisiMole - CERT-UA's
+  2022 advisory names the UAC-0035 cluster but does not attribute it to Russia or a named agency. L3Harris
+  Trenchant - neither the DOJ sentencing release nor the Treasury sanctions release on Operation Zero names
+  Trenchant/L3Harris (Treasury's own text says only "a U.S. company"). OilAlpha and Patchwork - no government
+  sanction/indictment/advisory names either group; all attribution is vendor-level.
+- Status left unchanged (confirmed by source): Starry Addax - no reporting beyond Talos's original April 2024
+  post found, Dormant stands. Zerodium - Wikipedia's infobox explicitly lists "Defunct: 2025," supporting the
+  existing Historic status.
+- Nothing from this pass was left unverifiable; each of the 8 items has a definite "left out" or "nothing newer"
+  result recorded in the ledger with its reasoning.
+
+## Pass 9 (forces 1-8: countries with no unit listed)
+- Checked all 8 countries (Belarus, Egypt, Kazakhstan, Libya, Mali, Syria, Uzbekistan, Yemen); wrote 5 new entries
+  to data/add_20261214_forces.json (validated, 0 problems): Belarus (Operational and Analysis Center under the
+  President, civilian, Wikipedia-only so verified:false), Egypt (Supreme Cybersecurity Council, civilian, per
+  Al-Monitor's 2015 report of PM Mahlab's December 2014 decree), Kazakhstan (KNB Information and Cyber Security
+  Service, Wikipedia + gov.kz, verified:false), Libya (NISSA, established by a 2013 Council of Ministers decision,
+  per UNIDIR's cyber policy database and Wikipedia), Uzbekistan (Ministry of Defence Cyber Security Laboratory,
+  announced May 2026 per kun.uz and securex.uz, verified:true).
+- Left out for lack of any sourceable military/intelligence/civilian cyber body: Mali (only a 2026-2030 national
+  cybersecurity strategy and a police cybercrime-law unit, not a defence/intelligence organisation), Syria (a
+  December 2025 RSIS analysis says the post-Assad government still needs to build a military cyber arm - none
+  exists yet), Yemen (no government cyber organisation found on either side; only vendor-tracked informal
+  pro-Houthi hacking activity).
+- Could not fetch official primary pages for several of these (president.gov.by and belarus.by for Belarus -
+  DNS/connection errors; escc.gov.eg and english.ahram.org.eg for Egypt - cert error/403); relied on Al-Monitor,
+  Wikipedia, gov.kz and UNIDIR's cyberdatabase instead, which is why three of the five new entries carry
+  verified:false.
+
+## Review pass (2026-12-14, against own source)
+Review: 10 ok, 14 corrected, 1 removed, 0 unverified
+- Caspian Raven: source gives no confidence tier for the state-aligned/Russian-speaking assessment and none at all
+  for tools/techniques; the entry had invented "moderate confidence"/"high confidence"/"low-to-medium confidence"
+  labels, which were removed; also dropped an unsupported "GRU" mention (the article never names GRU, only CERT-UA's
+  UAC-0063/APT28 link) and hedged the Kyiv IP-camera probe and "opportunistic targeting" claims to match the article.
+- Belarus OAC: unit name was "Operational and Analysis Center" - the actual name is "Operations and Analysis Center";
+  corrected, and dropped an unconfirmed "per Belarusian state media" attribution.
+- Egypt: entry named the unit "Supreme Cybersecurity Council (ESCC)" but the only cited source (Al-Monitor) names it
+  the "High Council for Cyber-Security (HCC)"; corrected the name and parent wording, removed an unsourced claim about
+  Armed Forces cybersecurity working groups, and set verified:true (Al-Monitor is a news article, not a list/encyclopedia).
+- Kazakhstan KNB cyber service: summary wrongly said the KNB's own page "does not name this service" when the page
+  does name and describe it; reworded, and set verified:true since gov.kz is the KNB's own primary page.
+- Turla: Microsoft's blog never says Ukraine is "the most-targeted region... overall," and never explicitly credits
+  GTIG with the "STOCKSTAY" name (only a hyperlinked URL suggests it); both reworded to the source's actual language.
+- UAT-7810: SHORTLEASH and LEASHTEST do not appear in the cited JPCERT/CC article and could not be verified
+  elsewhere, so both were dropped from the tools list.
+- Evasive Panda: Volexity's "high confidence" qualifier belongs to the VSHELL/NIMPLANT adoption claim, not to the
+  SLIVER first-use claim; moved it. The article credits "TrendAI," not "Trend Micro," for the RoxWrapper name.
+- CyberAv3ngers: Unit 42's report says one host (not two) remained active at publication; fixed the campaign start
+  date to February 2025 to match the source's own "18-month" framing; restored a dropped "likely" hedge.
+- UAC-0184: the input.dll/VSLauncher.exe sideloading was only inferred from the article's mitigation guidance, not
+  stated outright; reworded accordingly.
+- L3Harris Trenchant: removed the claim that Williams "continues serving his 87-month sentence" - not in the source,
+  which only mentions likely deportation after release.
+- Radiant Research Labs: the source says Radiant works "almost exclusively with democratic countries"; the entry
+  added an unsupported "Western-allied" qualifier, removed.
+- Bloody Wolf: Kaspersky assesses only Turkey, Serbia and Belarus as likely collateral damage, not Kazakhstan;
+  reworded so Kazakhstan isn't folded into that claim, and added Russia, which the source also lists as a victim.
+- Arid Viper: Acronis never calls the 2023 AnonGhost Red Alert campaign "unrelated" - it says the two share striking
+  similarities but different infrastructure; reworded to match.
+- Storm-2035: the entry merged two separate remarks by CIR's CEO into one quotation; split them to match the source.
+- Citrine Sleet (AppleJeus): removed. The update's content was entirely about GOLDEN CHOLLIMA and PRESSURE CHOLLIMA,
+  which CrowdStrike's own 2026 reporting now tracks as distinct adversaries split off from the LABYRINTH CHOLLIMA
+  lineage that maps to Citrine Sleet - the claims are not about this actor as the source defines it.
+- All other checked entries (Libya NISSA, Uzbekistan Cyber Security Laboratory, Intellexa (Predator), COLDRIVER,
+  Patchwork, Vapor Panda, Cellebrite, ChainedShark, Emennet Pasargad, Paragon Solutions) held up against their
+  sources without changes.
+- Re-ran `scripts/apt.py validate` on all three files after edits: 0 problems (1 row, 18 updates, 5 forces units).
+
 ## 2026-12-11
 942 actors (0 added, 0 updated).
 
