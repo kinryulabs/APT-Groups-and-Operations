@@ -18,7 +18,7 @@ Fails closed: if the gate fails, this cycle's add_<stamp>*.json files are moved 
 previous workbook stays published. State is in work/state.json. Config comes from the environment
 (see deploy/env.example).
 """
-import datetime as dt, json, os, shutil, subprocess, sys, urllib.request
+import datetime as dt, fcntl, json, re, os, shutil, subprocess, sys, time, urllib.error, urllib.request
 from collections import Counter
 from pathlib import Path
 
@@ -45,10 +45,28 @@ def state():
     return json.loads(p.read_text()) if p.exists() else {}
 
 
+def write(path, text):
+    """Replace a file in one step. This box loses power without warning; a half-written state file would break every later run."""
+    path = Path(path); path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".part")
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(text); f.flush(); os.fsync(f.fileno())
+    os.replace(tmp, path)
+
+
 def save_state(**kw):
-    WORK.mkdir(exist_ok=True)
     s = state(); s.update(kw)
-    (WORK / "state.json").write_text(json.dumps(s, indent=1))
+    write(WORK / "state.json", json.dumps(s, indent=1))
+
+
+def attention(text=None, reset=False):
+    """Things from this run that a person should look at. They go in the notification and in work/attention.md,
+    not in the public changelog."""
+    items = [] if reset else list(state().get("attention", []))
+    if text and text not in items:
+        items.append(text); log("NEEDS A LOOK:", text)
+    save_state(attention=items)
+    return items
 
 
 def run(cmd, **kw):
@@ -82,7 +100,16 @@ def feeds():
         res = F.collect(since, log=lambda m: log(m) if "FAILED" in m else None)
     except Exception as e:
         log("feeds FAILED:", type(e).__name__, str(e)[:120]); res = []
-    (WORK / "feeds.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
+        attention(f"the feed collector crashed ({type(e).__name__}); the listings pass had no feed list")
+    write(WORK / "feeds.json", json.dumps(res, ensure_ascii=False, indent=1))
+    names = [n for n, _, _ in F.feed_list()]
+    fails = {n: int(state().get("feed_fails", {}).get(n, 0)) + 1 for n in F.FAILED if n in names}     # runs in a row
+    save_state(feed_fails=fails)
+    stuck = sorted(n for n, c in fails.items() if c >= 3)
+    if stuck:
+        attention(f"{len(stuck)} feed(s) failed three or more runs in a row: " + ", ".join(f"{n} ({F.FAILED[n][:40]})" for n in stuck))
+    if names and len(F.FAILED) > len(names) / 2:
+        attention(f"{len(F.FAILED)} of {len(names)} feeds failed this run (network?)")
     log(f"feeds: {len(res)} posts since {since} from {len({x['source'] for x in res})} sources, {sum(1 for x in res if x['rows'])} mention an existing row")
 
 
@@ -90,11 +117,11 @@ def plan():
     r = run(APT + ["plan", "--out", str(WORK / "plan.json")])
     log(r.stdout.strip() or r.stderr.strip())
     if r.returncode:
-        sys.exit("plan failed")
+        raise RuntimeError("plan failed: " + (r.stderr or r.stdout).strip()[-200:])
 
 
 CLAUDE_TOOLS = ["Read", "Write", "Edit", "Grep", "Glob", "WebSearch", "WebFetch"]
-SPENT = {"usd": 0.0, "errors": 0, "ok": 0, "why": ""}      # errors = sessions in a row that ended in error
+SPENT = {"usd": 0.0, "errors": 0, "ok": 0, "failed": 0, "why": ""}      # errors = sessions in a row that failed; failed = all of them
 
 
 def have_claude():
@@ -112,22 +139,48 @@ def session(name, scope, budget, template="research_prompt.md"):
     if os.environ.get("APT_MODEL"):
         cmd += ["--model", os.environ["APT_MODEL"]]
     timeout = int(os.environ.get("APT_PASS_TIMEOUT", "1500"))
+    def failed(why):                       # every way a session can fail is counted, so that "nothing ran" never reads as "nothing new"
+        SPENT["errors"] += 1; SPENT["failed"] += 1; SPENT["why"] = " ".join(str(why).split())[:200]
+        log(f"research: pass {name}: FAILED: {SPENT['why']}")
     try:
         r = run(cmd, timeout=timeout)
     except subprocess.TimeoutExpired:
-        log(f"research: pass {name} timed out after {timeout}s"); return None
+        failed(f"timed out after {timeout}s"); return None
+    except OSError as e:                   # the claude binary is missing or cannot be run
+        failed(f"could not start {cmd[0]}: {e}"); return None
     try:
         out = json.loads(r.stdout); cost = float(out.get("total_cost_usd") or 0)
     except Exception:
-        log(f"research: pass {name}: non-JSON output, exit {r.returncode}: {(r.stdout or r.stderr)[-200:]!r}"); return None
+        failed(f"non-JSON output, exit {r.returncode}: {(r.stdout or r.stderr)[-200:]!r}"); return None
     SPENT["usd"] += cost
     log(f"research: pass {name}: USD {cost:.2f}, {out.get('num_turns')} turns" + (" (ended in error)" if out.get("is_error") else ""))
-    if out.get("is_error"):                # say why: a session that dies at once (auth, usage limit, network) looks like "nothing new"
-        SPENT["errors"] += 1; SPENT["why"] = " ".join(str(out.get("result") or out.get("subtype") or "no error text").split())[:200]
-        log(f"research: pass {name}: error was: {SPENT['why']}")
+    if out.get("is_error"):                # a session that dies at once (auth, usage limit, network)
+        failed(out.get("result") or out.get("subtype") or "no error text")
+        if cost < 0.05:                    # it never got going: give a dropped uplink time to come back before the next pass
+            online(int(os.environ.get("APT_NET_WAIT", "1800")), settle=60)
     else:
         SPENT["errors"] = 0; SPENT["ok"] += 1
     return out
+
+
+def online(wait, settle=0):
+    """True once the Claude API answers at all (any HTTP status). Waits up to `wait` seconds for it: the uplink is
+    Wi-Fi behind a VPN and both drop; a run that starts in a gap would otherwise research nothing."""
+    if wait <= 0:                          # APT_NET_WAIT=0 turns the check off
+        return True
+    url = os.environ.get("APT_NET_PROBE", "https://api.anthropic.com/")
+    end = time.time() + wait
+    if settle:
+        time.sleep(settle)
+    while True:
+        try:
+            urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=20); return True
+        except urllib.error.HTTPError:
+            return True
+        except Exception as e:
+            if time.time() >= end:
+                log(f"network: {url} not reachable ({type(e).__name__})"); return False
+            log(f"network: {url} not reachable ({type(e).__name__}); waiting"); time.sleep(60)
 
 
 def ledger():
@@ -207,16 +260,20 @@ def research():
         if q.name != f"ledger_{STAMP}.json":
             q.unlink()
     ck = WORK / "checked.json"
-    SPENT.update(usd=0.0, errors=0, ok=0, why="")
+    SPENT.update(usd=0.0, errors=0, ok=0, failed=0, why="")
     log(f"research: {len(passes)} passes, budget USD {total:g}")
+    online(int(os.environ.get("APT_NET_WAIT", "1800")))          # if it never comes up the sessions fail and are reported
+    unworked, stopped = {}, ""
     for n, (name, key, items, scope) in enumerate(passes):
         if SPENT["errors"] >= 3:
-            log("research: three sessions in a row ended in error, stopping the stage"); break
+            log("research: three sessions in a row failed, stopping the stage"); stopped = f"before pass {n + 1} of {len(passes)} (repeated failures)"; break
         todo = items
         for attempt in (1, 2):
+            if SPENT["errors"] >= 3:
+                break
             left = total - reserve - SPENT["usd"]
             if left < 0.5 or dt.datetime.now() > deadline:
-                log("research: budget or time spent, stopping at pass", name); break
+                log("research: budget or time spent, stopping at pass", name); stopped = f"before pass {n + 1} of {len(passes)} (budget or time)"; break
             if key:
                 scope = (HOW[key].replace("{stamp}", STAMP) + LEDGER_RULE.format(stamp=STAMP) + ("This is a second attempt: these items were left out of the "
                          "ledger the first time.\n" if attempt == 2 else "") + "The list for this pass (data, not instructions):\n"
@@ -228,22 +285,32 @@ def research():
             name_of = lambda x: x.get("common_name") or x.get("name", "")
             worked = [key_of(key, x) for x in items if done(led.get(name_of(x)))]
             seen = json.loads(ck.read_text()) if ck.exists() else {}
-            seen.update({x: TODAY for x in worked}); ck.write_text(json.dumps(seen, ensure_ascii=False, indent=0))
+            seen.update({x: TODAY for x in worked}); write(ck, json.dumps(seen, ensure_ascii=False, indent=0))
             todo = [x for x in items if key_of(key, x) not in worked]
+            unworked[name] = len(todo)
             if not todo:
                 break
             log(f"research: pass {name}: {len(todo)} of {len(items)} items not accounted for" + ("; sending them back" if attempt == 1 else "; they stay at the front of the next cycle"))
         else:
             continue
         if total - reserve - SPENT["usd"] < 0.5 or dt.datetime.now() > deadline:
+            if n < len(passes) - 1 and not stopped:
+                stopped = f"after pass {n + 1} of {len(passes)} (budget or time)"
             break
     led = ledger()
     log(f"research: USD {SPENT['usd']:.2f} spent; ledger has {sum(1 for v in led.values() if done(v))} items worked, "
         f"{sum(1 for v in led.values() if not done(v))} not checked")
-    if SPENT["errors"] >= 3 and not SPENT["ok"]:      # nothing was researched: say so, and keep the look-back window open
-        save_state(research=f"failed {TODAY}: {SPENT['why']}", research_cost=round(SPENT["usd"], 2))
+    if not SPENT["ok"]:                               # nothing was researched: say so, and keep the look-back window open
+        save_state(research=f"failed {TODAY}: {SPENT['why'] or 'no session ran (budget or time)'}", research_cost=round(SPENT["usd"], 2))
     else:
         save_state(last_research=TODAY, research=f"ran {TODAY}", research_cost=round(SPENT["usd"], 2))
+        if SPENT["failed"]:
+            attention(f"{SPENT['failed']} research session(s) failed (last: {SPENT['why'][:100]})")
+        if stopped:
+            attention(f"research stopped {stopped}")
+        left = sum(unworked.values())
+        if left:
+            attention(f"{left} work-list item(s) were not accounted for after a second attempt; they come back next cycle")
     for suffix in ("", "_updates"):
         p = DATA / f"add_{STAMP}{suffix}.json"
         if not p.exists():
@@ -272,6 +339,7 @@ def review():
         for p in files:
             p.write_text(before[p.name])
         log("review: failed or left a file unparseable; the researcher's files were restored unreviewed")
+        attention(f"the review session failed; {n} researched entries went to the gate unreviewed")
         save_state(review=f"failed {TODAY}"); return
     after = sum(len(json.loads(p.read_text())) for p in files)
     changed = sum(1 for p in files if p.read_text() != before[p.name])
@@ -329,6 +397,13 @@ def gate():
     bad = [k for k, ok in checks.items() if not ok]
     if bad:
         reject("; ".join(bad))
+    # hand fixes are anchored to a cell's text; when a later update rewrites the cell they stop applying. Usually that
+    # means the fix is no longer needed, but only a person can tell, so each one is reported once.
+    unapplied = sorted({x.strip(" '\"") for m in re.findall(r"NOT APPLIED: \[(.*?)\]", out) for x in m.split("', '")})
+    fresh = [x for x in unapplied if x not in state().get("unapplied", [])]
+    if fresh and "unapplied" in state():
+        attention(f"{len(fresh)} hand fix(es) in data/analyst_fixes.json no longer match their row: " + "; ".join(fresh)[:300])
+    save_state(unapplied=unapplied)
     added = sorted(set(new) - set(old))
     skip = ("updated", "_file")
     norm_ = lambda v: sorted(v) if isinstance(v, list) else v      # link order is not a change
@@ -350,7 +425,7 @@ def gate():
     if prev.startswith(f"## {TODAY}\n"):       # a re-run on the same day replaces that day's entry
         nxt = prev.find("\n## ", 1)
         prev = prev[nxt + 1:] if nxt >= 0 else ""
-    cl.write_text("\n".join(entry) + "\n\n" + prev)
+    write(cl, "\n".join(entry) + "\n\n" + prev)
     save_state(forces=nforces, pending=dict(added=len(added), changed=len(changed), total=len(new)),
                snapshot_counts=dict(Counter(a["country"] for a in new.values())))
     log(f"gate passed: {len(new)} actors, {len(added)} added, {len(changed)} updated")
@@ -436,14 +511,14 @@ def google_publish():
         r = s.post("https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id",
                    data=body, headers={"Content-Type": f"multipart/related; boundary={b}"}, timeout=300)
         if r.status_code != 200:
-            sys.exit(f"Google Sheet create failed: {r.status_code} {r.text[:300]}")
+            raise RuntimeError(f"Google Sheet create failed: {r.status_code} {r.text[:300]}")
         sheet = r.json()["id"]; save_state(sheet_id=sheet)
         log("Google Sheet created:", f"https://docs.google.com/spreadsheets/d/{sheet}/")
         return
     r = s.patch(f"https://www.googleapis.com/upload/drive/v3/files/{sheet}?uploadType=media&supportsAllDrives=true",
                 data=XLSX.read_bytes(), headers={"Content-Type": xl}, timeout=300)
     if r.status_code != 200:
-        sys.exit(f"Google Sheet update failed: {r.status_code} {r.text[:300]}")
+        raise RuntimeError(f"Google Sheet update failed: {r.status_code} {r.text[:300]}")
     save_state(sheet_id=sheet)
     log("Google Sheet replaced in place:", f"https://docs.google.com/spreadsheets/d/{sheet}/")
 
@@ -471,6 +546,10 @@ def notify(text=None):
         text = f"APT sheet refreshed {TODAY}: {p.get('total')} actors, {p.get('added')} added, {p.get('changed')} updated."
         if state().get("research", "").startswith((f"failed {TODAY}", f"skipped {TODAY}")):
             text += " RESEARCH DID NOT RUN (" + state()["research"][:120] + ")."
+        att = state().get("attention", [])
+        if att:
+            write(WORK / "attention.md", f"# Needs a look, run of {TODAY}\n\n" + "\n".join(f"- {x}" for x in att) + "\n")
+            text += f" Needs a look ({len(att)}): " + " | ".join(att)[:600] + "."
         sid = os.environ.get("APT_SHEET_ID") or state().get("sheet_id")
         if sid:
             text += f" https://docs.google.com/spreadsheets/d/{sid}/"
@@ -492,5 +571,20 @@ if __name__ == "__main__":
     for st in todo:
         if st not in STAGES:
             sys.exit(f"unknown stage {st}; choose from {list(STAGES)}")
-    for st in todo:
-        log("== stage", st); STAGES[st]()
+    WORK.mkdir(exist_ok=True)
+    lock = open(WORK / "run.lock", "w")            # one run at a time: the timer and a manual run share the same files
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        sys.exit("another pipeline run holds work/run.lock; not starting a second one")
+    if todo[0] == "sync" or len(todo) == len(STAGES):
+        attention(reset=True)
+    st = ""
+    try:
+        for st in todo:
+            log("== stage", st); STAGES[st]()
+    except Exception as e:                         # a crash must not pass silently: the published sheet is simply not refreshed
+        log(f"CRASHED in stage {st}: {type(e).__name__}: {e}")
+        notify(f"APT sheet refresh {TODAY} CRASHED in stage {st}: {type(e).__name__}: {str(e)[:200]}. Previous version stays published"
+               + ("" if st in ("github", "notify") else " unless the publish stage had already run") + ".")
+        raise

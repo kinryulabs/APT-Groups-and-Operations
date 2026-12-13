@@ -343,6 +343,16 @@ def cmd_plan(ar):
         return ""
     fix = sorted([a for a in A if a["actor_type"] != "eCrime" and a["actor_type"] != "Hacktivist" and problem(a)],
                  key=lambda a: (seen.get("fix:" + a["common_name"], ""), a["common_name"]))
+    # the work is state-focused, but a published row with no source at all is a defect whatever its type: a few of
+    # those eCrime / hacktivist rows are added each cycle, the longest unchecked first
+    bare = sorted([a for a in A if a["actor_type"] in ("eCrime", "Hacktivist") and not a["links"]],
+                  key=lambda a: (seen.get("fix:" + a["common_name"], ""), a["common_name"]))
+    # a flagged row that was looked at and left as it is (no source settles it) is not sent again for twelve weeks;
+    # before this the same handful of rows were re-researched every cycle
+    fix_cut = (__import__("datetime").date.today() - __import__("datetime").timedelta(days=84)).isoformat()
+    fix, bare = ([a for a in rows if seen.get("fix:" + a["common_name"], "") < fix_cut] for rows in (fix, bare))
+    nfix = len(fix) + len(bare)
+    fix = fix[:max(0, ar.fix - min(ar.unsourced, len(bare)))] + bare[:ar.unsourced]
     # state cyber forces: re-check a few units each cycle (unverified first, then the longest unchecked), and look for a
     # unit in the countries that have attributed groups but no force listed
     import forces as _fo
@@ -360,7 +370,7 @@ def cmd_plan(ar):
             "fix": [dict(common_name=a["common_name"], country=a["country"], problem=problem(a)) for a in fix[:ar.fix]]}
     out = Path(ar.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(plan, ensure_ascii=False, indent=1))
-    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {len(fix)} fix, {len(forces_list)} of {len(F) + len(gap)} cyber forces")
+    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {nfix} fix, {len(forces_list)} of {len(F) + len(gap)} cyber forces")
 
 
 def cmd_lint(_):
@@ -592,7 +602,7 @@ def main():
     p = sp.add_parser("gaps"); p.add_argument("source", choices=["mitre", "ms", "misp"]); p.add_argument("-v", "--verbose", action="store_true"); p.set_defaults(fn=cmd_gaps)
     p = sp.add_parser("batch"); p.add_argument("source", choices=["misp"]); p.add_argument("n", type=int); p.set_defaults(fn=cmd_batch)
     p = sp.add_parser("brief"); p.add_argument("batch"); p.add_argument("out"); p.add_argument("--budget", type=int, default=25); p.add_argument("--today", default="2026-11-27"); p.set_defaults(fn=cmd_brief)
-    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--forces", type=int, default=8); p.set_defaults(fn=cmd_plan)
+    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--forces", type=int, default=8); p.add_argument("--unsourced", type=int, default=6); p.set_defaults(fn=cmd_plan)
     sp.add_parser("lint").set_defaults(fn=cmd_lint)
     p = sp.add_parser("stale"); p.add_argument("--n", type=int, default=40); p.set_defaults(fn=cmd_stale)
     p = sp.add_parser("linkcheck"); p.add_argument("--n", type=int, default=150); p.add_argument("--seed", type=int, default=1); p.set_defaults(fn=cmd_linkcheck)

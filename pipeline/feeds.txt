@@ -6,13 +6,13 @@ Cisco Talos | en | https://blog.talosintelligence.com/rss/
 ESET WeLiveSecurity | en | https://www.welivesecurity.com/en/rss/feed/
 Kaspersky Securelist | en | https://securelist.com/feed/
 Check Point Research | en | https://research.checkpoint.com/feed/
-Trend Micro Research | en | http://feeds.trendmicro.com/TrendMicroResearch
+Trend Micro Research | en | https://feeds.feedburner.com/TrendMicroResearch
 Sophos | en | https://news.sophos.com/en-us/category/threat-research/feed/
 Recorded Future | en | https://www.recordedfuture.com/feed
 Proofpoint | en | https://www.proofpoint.com/us/rss.xml
 SentinelLabs | en | https://www.sentinelone.com/labs/feed/
 Symantec | en | https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml?tags=Threat%20Intelligence
-Volexity | en | https://www.volexity.com/blog/feed/
+Volexity | en | https://www.volexity.com/feed/
 CrowdStrike | en | https://www.crowdstrike.com/en-us/blog/feed
 Elastic Security Labs | en | https://www.elastic.co/security-labs/rss/feed.xml
 Zscaler ThreatLabz | en | https://www.zscaler.com/blogs/feeds/security-research

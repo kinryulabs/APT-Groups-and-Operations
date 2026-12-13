@@ -119,6 +119,95 @@ def test_feed_parsing_rss_and_atom():
     assert feeds.parse(atom) == [("T", "https://v.example/b", "2026-11-30", "S")], feeds.parse(atom)
 
 
+def pipeline(tmp, claude_script):
+    """The pipeline module with its work and data folders in a temp dir and a stand-in for the claude binary."""
+    import importlib.util, os, stat
+    tmp = Path(tmp); (tmp / "work").mkdir(); (tmp / "data").mkdir()
+    fake = tmp / "claude"; fake.write_text("#!/bin/sh\n" + claude_script + "\n"); fake.chmod(fake.stat().st_mode | stat.S_IXUSR)
+    os.environ.update(CLAUDE_BIN=str(fake), CLAUDE_CODE_OAUTH_TOKEN="test", APT_NET_WAIT="0", ONEVIEW_NOTIFY_OFF="1")
+    for k in ("TG_TOKEN", "TG_CHAT", "APT_SHEET_ID"):
+        os.environ.pop(k, None)
+    spec = importlib.util.spec_from_file_location("apt_run", ROOT / "pipeline/run.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    m.WORK, m.DATA = tmp / "work", tmp / "data"
+    m.log = lambda *a: m.LOG.append(" ".join(str(x) for x in a)); m.LOG = []
+    (m.WORK / "plan.json").write_text(json.dumps({"refresh": [{"common_name": f"Row {i}"} for i in range(40)]}))
+    return m
+
+
+def test_research_that_never_runs_is_reported_as_failed():
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, """echo '{"is_error": true, "result": "Credit balance is too low", "total_cost_usd": 0, "num_turns": 0}'""")
+        m.research()
+        s = m.state()
+        assert s["research"].startswith(f"failed {m.TODAY}: Credit balance is too low"), s
+        assert "last_research" not in s, "a failed run must not close the look-back window"
+        assert sum("FAILED" in x for x in m.LOG) == 3 and any("three sessions in a row failed" in x for x in m.LOG), m.LOG
+        m.save_state(pending=dict(total=1, added=0, changed=0))
+        m.notify()
+        assert any("RESEARCH DID NOT RUN" in x and "Credit balance" in x for x in m.LOG), m.LOG
+
+
+def test_missing_claude_binary_and_garbage_output_count_as_failures():
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, "echo not json")
+        m.research()
+        assert m.state()["research"].startswith(f"failed {m.TODAY}: non-JSON output"), m.state()
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, "")
+        import os
+        os.environ["CLAUDE_BIN"] = str(Path(d) / "no-such-binary")
+        m.research()
+        assert m.state()["research"].startswith(f"failed {m.TODAY}: could not start"), m.state()
+
+
+def test_partly_failed_research_asks_for_a_look():
+    with tempfile.TemporaryDirectory() as d:        # the listings pass works; every list pass then dies
+        m = pipeline(d, """case "$2" in *"Pass 1 of"*) echo '{"is_error": false, "total_cost_usd": 0.4, "num_turns": 9}';;
+          *) echo '{"is_error": true, "result": "API Error: Connection error", "total_cost_usd": 0}';; esac""")
+        m.research()
+        s = m.state()
+        assert s["research"] == f"ran {m.TODAY}" and s["last_research"] == m.TODAY, s
+        att = " | ".join(s["attention"])
+        assert "3 research session(s) failed" in att and "research stopped before pass" in att, att
+        m.save_state(pending=dict(total=1, added=0, changed=0))
+        m.notify()
+        assert any("Needs a look" in x for x in m.LOG) and (m.WORK / "attention.md").exists(), m.LOG
+
+
+def test_state_file_is_replaced_whole():
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, "")
+        m.save_state(a=1); m.save_state(b=2)
+        assert m.state() == {"a": 1, "b": 2} and not list(m.WORK.glob("*.part")), list(m.WORK.iterdir())
+
+
+def test_feed_fetch_retries_a_dropped_connection_but_not_a_refusal():
+    import urllib.error
+    calls, real, feeds.RETRY_WAIT = [], feeds.urllib.request.urlopen, 0
+    class Page:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def read(self, n): return b"<rss/>"
+    def flaky(req, timeout=0):
+        calls.append(1)
+        if len(calls) == 1:
+            raise urllib.error.URLError("Connection reset by peer")
+        return Page()
+    def refused(req, timeout=0):
+        calls.append(1); raise urllib.error.HTTPError("u", 403, "Forbidden", {}, None)
+    try:
+        feeds.urllib.request.urlopen = flaky
+        assert feeds.fetch("https://v.example/feed") == b"<rss/>" and len(calls) == 2, calls
+        calls.clear(); feeds.urllib.request.urlopen = refused
+        try:
+            feeds.fetch("https://v.example/feed"); raise AssertionError("a 403 must be raised")
+        except urllib.error.HTTPError:
+            assert len(calls) == 1, calls
+    finally:
+        feeds.urllib.request.urlopen = real
+
+
 if __name__ == "__main__":
     tests = [(n, f) for n, f in sorted(globals().items()) if n.startswith("test_") and callable(f)]
     failed = 0

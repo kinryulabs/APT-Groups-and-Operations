@@ -9,7 +9,7 @@ samples listings instead of reading them. This gives it a complete, dated list t
 `rows` names the existing rows a post mentions (by common name or alias), so the researcher knows where it belongs.
 Feeds are untrusted input: size-capped, parsed as data, never executed. A feed that fails is logged and skipped.
 """
-import datetime as dt, email.utils, html, json, re, sys, urllib.request
+import datetime as dt, email.utils, html, json, re, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -90,20 +90,40 @@ def name_index():
     return idx
 
 
-def collect(since, log=print):
-    idx = name_index()
-    pat = re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in sorted(idx, key=len, reverse=True)) + r")(?![\w-])", re.I) if idx else None
-    out, seen = [], set()
-    for name, lang, url in feed_list():
+FAILED = {}          # feed name -> why, for the feeds that gave nothing on the last collect()
+RETRY_WAIT = 8       # seconds before the one retry of a dropped connection
+
+
+def fetch(url):
+    """The feed's bytes. A dropped connection or a server error is tried once more (the uplink here drops for seconds
+    at a time); a refusal (HTTP 4xx) is not, and neither is an oversized feed."""
+    for attempt in (1, 2):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 raw = r.read(MAX_BYTES + 1)
             if len(raw) > MAX_BYTES:
                 raise ValueError("feed larger than the size cap")
-            items = parse(raw)
+            return raw
+        except ValueError:
+            raise
         except Exception as e:
-            log(f"feed FAILED {name}: {type(e).__name__}: {str(e)[:80]}"); continue
+            if attempt == 2 or 400 <= getattr(e, "code", 0) < 500:
+                raise
+            time.sleep(RETRY_WAIT)
+
+
+def collect(since, log=print):
+    FAILED.clear()
+    idx = name_index()
+    pat = re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in sorted(idx, key=len, reverse=True)) + r")(?![\w-])", re.I) if idx else None
+    out, seen = [], set()
+    for name, lang, url in feed_list():
+        try:
+            items = parse(fetch(url))
+        except Exception as e:
+            FAILED[name] = f"{type(e).__name__}: {str(e)[:80]}"
+            log(f"feed FAILED {name}: {FAILED[name]}"); continue
         kept = 0
         for title, link, date, body in items:
             if not link.startswith("http") or link in seen or not date or date < since:

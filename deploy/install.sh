@@ -24,10 +24,22 @@ sudo install -d -o "$SVC" -g "$SVC" -m 0750 "$BASE" "$BASE/app" "$BASE/out"
 sudo install -d -o root -g root -m 0755 "$BASE/bin"
 
 step "application files"
+# The service owns what the pipeline writes: its work/ folder, each cycle's data/add_20* files, the row dates and the
+# changelog. Those are never overwritten or deleted from here (a stale checkout once put back rows the review had
+# removed); they are only copied when the service does not have them yet. deploy/pull-data.sh brings them back
+# into the checkout.
+OWNED=(--exclude 'work/' --exclude 'data/add_20*' --exclude 'data/row_dates.json' --exclude 'CHANGELOG.md')
 sudo rsync -a --delete --chown="$SVC:$SVC" \
-    --exclude '.venv/' --exclude '__pycache__/' --exclude '.git/' --exclude 'work/state.json' --exclude 'work/rejected/' --exclude 'work/checked.json' --exclude 'work/baseline_*.json' \
-    --filter 'P data/add_20*' --filter 'P CHANGELOG.md' --filter 'P work/run_notes.md' \
+    --exclude '.venv/' --exclude '__pycache__/' --exclude '.git/' "${OWNED[@]}" \
     "$REPO_DIR/" "$BASE/app/"
+sudo rsync -a --ignore-existing --chown="$SVC:$SVC" \
+    --include 'data/' --include 'data/add_20*' --include 'data/row_dates.json' --include 'CHANGELOG.md' --exclude '*' \
+    "$REPO_DIR/" "$BASE/app/"
+for f in "$REPO_DIR"/data/add_20* "$REPO_DIR/data/row_dates.json" "$REPO_DIR/CHANGELOG.md"; do
+    [[ -e "$f" ]] || continue
+    rel="${f#"$REPO_DIR"/}"
+    sudo cmp -s "$f" "$BASE/app/$rel" || echo "  note: $rel differs from the service's copy; the service's copy was kept (deploy/pull-data.sh fetches it)"
+done
 
 step "python environment"
 [[ -x "$BASE/app/.venv/bin/python" ]] || sudo -u "$SVC" python3 -m venv "$BASE/app/.venv"
