@@ -90,6 +90,9 @@ def name_index():
     return idx
 
 
+ABOUT = re.compile(r"\bAPT|espionage|state[- ]sponsored|nation[- ]state|threat actor|intrusion|backdoor|malware|campaign|attribut|"
+                   r"sanction|indict|spyware|zero[- ]day|North Korea|China|Chinese|Russia|Iran|DPRK|\bPRC\b|\bGRU\b|\bFSB\b|\bMSS\b|"
+                   r"IRGC|hacktivis|phishing|ransomware|exploit|CVE-|advisory|wiper|botnet|stealer|implant|\bC2\b|supply chain", re.I)
 FAILED = {}          # feed name -> why, for the feeds that gave nothing on the last collect()
 RETRY_WAIT = 8       # seconds before the one retry of a dropped connection
 
@@ -130,7 +133,10 @@ def collect(since, log=print):
                 continue
             seen.add(link); kept += 1
             rows = sorted({idx[m.group(1).lower()] for m in pat.finditer(title + " " + body)}) if pat else []
-            out.append(dict(source=name, lang=lang, title=title[:300], link=link, date=date, summary=body[:1500], rows=rows[:12]))
+            # the research session reads this whole file, and re-reads it on every turn: a post that names a row or
+            # is plainly about threat activity keeps a summary, anything else (product news, how-tos) only its title
+            cut = 900 if rows else 500 if ABOUT.search(title + " " + body[:600]) else 0
+            out.append(dict(source=name, lang=lang, title=title[:300], link=link, date=date, summary=body[:cut], rows=rows[:12]))
         log(f"feed {name}: {kept} of {len(items)} since {since}")
     out.sort(key=lambda x: x["date"], reverse=True)
     return out

@@ -10,6 +10,8 @@
   apt.py brief BATCHFILE OUT.json   print a ready-to-send researcher brief for one batch
   apt.py plan                       state-focused work list for one refresh cycle (work/plan.json)
   apt.py lint                       quality report on the built data (what to improve next)
+  apt.py style [-v]                 wording report: over-long sentences, stacked brackets, stock adjectives
+                                    (`validate --style FILE` applies the same check to researcher output)
   apt.py stale [--n 40]             Active rows whose 'recent' has nothing from 2026: refresh queue
   apt.py linkcheck [--n 150]        HEAD/GET a random sample of source links, report dead ones
   apt.py search ENGINE QUERY...     best-effort scrape of sogou/weixin/bingcn/ddg/yandex/baidu; from this box's shared VPN
@@ -25,7 +27,7 @@ Data flow: data/<scope>.json (researched rows) + data/add_*.json (later rounds)
 Reference catalogues live under source/ (mitre/, misp/); they are untrusted downloads: read-only,
 parsed here as JSON, never executed. Run with the venv python (-I is fine).
 """
-import argparse, json, random, re, subprocess, sys
+import argparse, json, os, random, re, subprocess, sys
 sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 from collections import Counter
 from pathlib import Path
@@ -121,6 +123,15 @@ def cmd_validate(ar):
             rows = json.loads(p.read_text())
         except Exception as e:
             print(f"{p.name}: DOES NOT PARSE: {e}"); bad += 1; continue
+        import style as _st
+        if ar.style and isinstance(rows, list):                 # wording (SPEC, "Writing"): only when asked, so the gate stays about facts
+            for r in rows:
+                if not isinstance(r, dict):
+                    continue
+                cells = {k: r.get(k) for k in _st.FIELDS} | {"recent_add": r.get("recent_add")} | {f"set {k}": v for k, v in (r.get("set") or {}).items() if k in _st.FIELDS}
+                for k, v in cells.items():
+                    for kind, ex in (_st.problems(v) if isinstance(v, str) else []):
+                        print(f"   PROBLEM {r.get('common_name') or r.get('unit')}: wording, {k}: {kind}: {ex}"); bad += 1
         for r in rows:                        # cells state facts, not the researcher's process (SPEC, Analyst rules)
             m = re.search(r"[^.]{0,60}\b(?:the (?:page|report|post) I\b|I (?:could|did|fetched|read|found|was|cannot|have)\b|this (?:session|pass)\b)[^.]{0,40}", json.dumps(r, ensure_ascii=False))
             if m:
@@ -144,12 +155,29 @@ def cmd_validate(ar):
                 print("   UNMATCHED", m, "| candidates:", [a["common_name"] for a in ix.hit([m or ""])][:3])
             import fixups as _fx
             byname = {a["common_name"].lower(): a for a in ix.rows}
+            pruned = []
             for u in rows:
                 a = byname.get(str(u.get("common_name", "")).lower())
                 for k, v in ((u.get("set") or {}).items() if a else ()):
                     why = _fx.set_problem(a, k, v)
+                    if not why and "_style_" in p.name:         # a rewording: same facts, or it does not go in
+                        if set(u) - {"common_name", "set"}:
+                            why = "a rewording entry holds only common_name and set"
+                        elif k not in _st.FIELDS:
+                            why = "not a prose cell"
+                        else:
+                            diff = _st.same_facts(a[k], v, a["common_name"])
+                            why = diff and f"not a pure rewording ({diff})"
+                        if why and not ar.style:                # at the gate a bad rewording is dropped, never a reason to reject the cycle
+                            pruned.append((u, k, why)); why = ""
                     if why:
                         print(f"   PROBLEM {u['common_name']}: set {k}: {why}"); bad += 1
+            if pruned:
+                for u, k, why in pruned:
+                    u["set"].pop(k, None); print(f"   dropped rewording {u.get('common_name')} / {k}: {why}")
+                WORK.mkdir(exist_ok=True)
+                (WORK / f"dropped_{p.name}").write_text(json.dumps([[u.get("common_name"), k, why] for u, k, why in pruned], ensure_ascii=False, indent=1))
+                p.write_text(json.dumps([u for u in rows if u.get("set")], ensure_ascii=False, indent=1))
             bad += len(miss); continue
         seen, probs, dups = {}, [], []
         for i, r in enumerate(rows):
@@ -364,13 +392,19 @@ def cmd_plan(ar):
     gap = [c for c in gap if seen.get("force:" + c + ": (no unit listed)", "") < recent_cut]
     forces_list = ([dict(name=c + ": (no unit listed)", country=c, task="find this country's military or intelligence cyber organisation") for c in gap]
                    + [dict(name=fname(u), country=u["country"], unit=u["unit"], verified=u["verified"], mandate=u["mandate"], summary=u["summary"], links=u["links"]) for u in fo])[:ar.forces]
-    plan = {"forces": forces_list, "new_candidates": cands[:ar.new],
+    # wording: rows whose prose cells break the SPEC "Writing" rules are reworded a few at a time, no research involved
+    import style as _st
+    sty = sorted([a for a in A if _st.row_problems(a) and seen.get("style:" + a["common_name"], "") < fix_cut],
+                 key=lambda a: (a["actor_type"] not in STATE_TYPES, seen.get("style:" + a["common_name"], ""), -len(_st.row_problems(a))))
+    style_list = [dict(common_name=a["common_name"], cells={k: a[k] for k in sorted({k for k, _, _ in _st.row_problems(a)})},
+                       problems=[f"{k}: {kind}: {ex}" for k, kind, ex in _st.row_problems(a)][:12]) for a in sty[:ar.style]]
+    plan = {"forces": forces_list, "style": style_list, "new_candidates": cands[:ar.new],
             "refresh": [dict(common_name=a["common_name"], country=a["country"], names=names(a), languages=LANGS.get(a["country"], ""),
                              latest=a["recent"][-300:]) for a in refresh[:ar.refresh]],
             "fix": [dict(common_name=a["common_name"], country=a["country"], problem=problem(a)) for a in fix[:ar.fix]]}
     out = Path(ar.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(plan, ensure_ascii=False, indent=1))
-    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {nfix} fix, {len(forces_list)} of {len(F) + len(gap)} cyber forces")
+    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {nfix} fix, {len(forces_list)} of {len(F) + len(gap)} cyber forces, {len(style_list)} of {len(sty)} wording")
 
 
 def cmd_lint(_):
@@ -403,6 +437,18 @@ def cmd_lint(_):
     print(f"{len(pairs):4}  row pairs where one row's common name is an alias on another (possible duplicates)")
     for p in sorted(pairs)[:40]:
         print("        ", p)
+
+
+def cmd_style(ar):
+    """Wording report on the built data: sentences over the length limit, stacked brackets, stock adjectives."""
+    import style as _st
+    hits = [(a, _st.row_problems(a)) for a in actors()]
+    hits = [(a, p) for a, p in hits if p]
+    kinds = Counter(kind for _, p in hits for _, kind, _ in p)
+    print(f"{len(hits)} rows with wording problems: " + ", ".join(f"{n} {k}" for k, n in kinds.most_common()))
+    for a, p in hits if ar.v else []:
+        for k, kind, ex in p:
+            print(f"  {a['common_name']} / {k}: {kind}: {ex}")
 
 
 def cmd_stale(ar):
@@ -598,12 +644,13 @@ def main():
     sp.add_parser("build").set_defaults(fn=cmd_build)
     p = sp.add_parser("find"); p.add_argument("terms", nargs="+"); p.set_defaults(fn=cmd_find)
     p = sp.add_parser("show"); p.add_argument("terms", nargs="+"); p.set_defaults(fn=cmd_show)
-    p = sp.add_parser("validate"); p.add_argument("files", nargs="+"); p.set_defaults(fn=cmd_validate)
+    p = sp.add_parser("validate"); p.add_argument("files", nargs="+"); p.add_argument("--style", action="store_true"); p.set_defaults(fn=cmd_validate)
     p = sp.add_parser("gaps"); p.add_argument("source", choices=["mitre", "ms", "misp"]); p.add_argument("-v", "--verbose", action="store_true"); p.set_defaults(fn=cmd_gaps)
     p = sp.add_parser("batch"); p.add_argument("source", choices=["misp"]); p.add_argument("n", type=int); p.set_defaults(fn=cmd_batch)
     p = sp.add_parser("brief"); p.add_argument("batch"); p.add_argument("out"); p.add_argument("--budget", type=int, default=25); p.add_argument("--today", default="2026-11-27"); p.set_defaults(fn=cmd_brief)
-    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--forces", type=int, default=8); p.add_argument("--unsourced", type=int, default=6); p.set_defaults(fn=cmd_plan)
+    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--forces", type=int, default=8); p.add_argument("--unsourced", type=int, default=6); p.add_argument("--style", type=int, default=int(os.environ.get("APT_STYLE_ROWS", "24"))); p.set_defaults(fn=cmd_plan)
     sp.add_parser("lint").set_defaults(fn=cmd_lint)
+    p = sp.add_parser("style"); p.add_argument("-v", action="store_true"); p.set_defaults(fn=cmd_style)
     p = sp.add_parser("stale"); p.add_argument("--n", type=int, default=40); p.set_defaults(fn=cmd_stale)
     p = sp.add_parser("linkcheck"); p.add_argument("--n", type=int, default=150); p.add_argument("--seed", type=int, default=1); p.set_defaults(fn=cmd_linkcheck)
     p = sp.add_parser("search"); p.add_argument("engine", choices=sorted(ENGINES)); p.add_argument("query", nargs="+"); p.add_argument("--n", type=int, default=10); p.set_defaults(fn=cmd_search)

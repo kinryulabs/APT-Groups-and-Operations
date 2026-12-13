@@ -10,12 +10,16 @@ If `data/add_{stamp}_forces.json` is listed below, it holds state cyber organisa
 Check each the same way: the page names the unit and its parent, `mandate` is "Offensive declared" only where the
 government itself says so, and no threat group is tied to the unit unless the page names who made that attribution.
 Validate it with the same command.
+If `data/add_{stamp}_style_updates.json` is listed below, its entries are rewordings of existing cells and have no
+source to fetch. For each, print the row with `{py} scripts/apt.py show "<common_name>"` and compare the reworded cell
+with the current one, sentence by sentence. If it changes, drops or adds a fact, a name, a number, a date or a caveat,
+or reads as more certain than the original, correct that sentence back or remove the entry. Verdicts as below.
 {scope}
 
 Read `data/SPEC.md` first (row schema, confidence rule, "Analyst rules" at the end).
 
 For EVERY entry, in order:
-1. Fetch each link in the entry. If a page refuses the fetch, try one web search for its title; if you still cannot
+1. (Rewording entries: no fetch, see above.) Fetch each link in the entry. If a page refuses the fetch, try one web search for its title; if you still cannot
    read it, the entry is "unverifiable", not "wrong".
 2. Compare the entry with the page, sentence by sentence:
    - the date is the date of the event or of the primary publication, as the page gives it;
@@ -32,10 +36,13 @@ For EVERY entry, in order:
    - claim the page does not make: remove the sentence; if nothing sourced is left, remove the entry;
    - unverifiable (no page could be read): keep it only if the sentence already names its claimant and date, and
      append " (unverified)" to that sentence; otherwise remove the entry;
-   - process wording ("I could not", "the page I read", "this pass"): rewrite as a statement of fact or remove.
+   - process wording ("I could not", "the page I read", "this pass"): rewrite as a statement of fact or remove;
+   - wording that breaks SPEC "Writing" (a sentence over 40 words, stacked brackets, stock adjectives): split or
+     trim it without changing what it claims. Malware internals may be cut; a caveat may not.
    Never add a new claim, link, alias or row. Never invent a URL. Do not touch any other file under `data/`.
-5. Run `{py} scripts/apt.py validate data/add_{stamp}.json data/add_{stamp}_updates.json` and fix every problem.
-6. Write `work/review_{stamp}.json`: a JSON array with one object per entry you checked:
+5. Run `{py} scripts/apt.py validate --style` on each file listed above and fix every problem.
+6. Write `work/review_{stamp}.json` (if it exists, another review session wrote it: keep its entries and add yours):
+   a JSON array with one object per entry you checked:
    `{{"common_name": "...", "verdict": "ok" | "corrected" | "removed" | "unverified", "why": "<one line>"}}`.
    Then append to `work/run_notes.md` one line: "Review: N ok, N corrected, N removed, N unverified", followed by
    one line per corrected or removed entry saying what was wrong.

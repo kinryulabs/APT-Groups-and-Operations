@@ -29,3 +29,9 @@ What the pipeline does when something goes wrong:
   longer match their row, an unreviewed cycle) is listed in the notification and in `work/attention.md`.
 - If the gate fails, this cycle's files are moved to `work/rejected/` and the previous workbook stays published.
 - A crash in any stage sends a notification.
+
+Wording: `data/SPEC.md` ("Writing") sets the rules for the prose cells and `apt.py validate --style` checks them. Each
+cycle a `style` pass rewords up to 24 existing rows that break them (`APT_STYLE_ROWS`), without research; the validator
+refuses a rewording that loses or adds a name, a number or a caveat. `apt.py style -v` lists what is still flagged.
+To run only that pass: add `-p Environment="APT_PASSES=style APT_STYLE_ROWS=48"` to the `systemd-run` line and give the
+stages `plan research review gate publish github notify`.

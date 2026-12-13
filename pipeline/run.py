@@ -128,16 +128,21 @@ def have_claude():
     return bool(os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or os.environ.get("ANTHROPIC_API_KEY"))
 
 
-def session(name, scope, budget, template="research_prompt.md"):
+def session(name, scope, budget, template="research_prompt.md", web=True):
     """One headless Claude Code session. Returns the parsed result dict, or None on timeout / unusable output."""
     floor = (dt.date.today() - dt.timedelta(days=16)).isoformat()      # look back at least 16 days
     last = min(state().get("last_research", floor), floor)
     prompt = (ROOT / "pipeline" / template).read_text().format(today=TODAY, last_run=last, root=ROOT, stamp=STAMP, py=PY, scope=scope)
+    tools = [t for t in CLAUDE_TOOLS if web or not t.startswith("Web")]
+    # Every turn re-reads the whole context, so what a session starts with is paid for on every turn. Offering only
+    # the tools the work needs, and no skills or MCP servers, halves that start (18k -> 9k tokens, measured 2026-12-14).
     cmd = [os.environ.get("CLAUDE_BIN", "claude"), "-p", prompt, "--max-budget-usd", f"{budget:.2f}",
-           "--permission-mode", "acceptEdits", "--output-format", "json", "--allowed-tools", *CLAUDE_TOOLS,
+           "--permission-mode", "acceptEdits", "--output-format", "json", "--disable-slash-commands", "--strict-mcp-config",
+           "--tools", *tools, "Bash", "--allowed-tools", *tools,
            f"Bash({PY} scripts/apt.py:*)", f"Bash({PY} -I:*)"]
-    if os.environ.get("APT_MODEL"):
-        cmd += ["--model", os.environ["APT_MODEL"]]
+    model = os.environ.get("APT_MODEL_" + name.split()[0].upper()) or os.environ.get("APT_MODEL")      # e.g. APT_MODEL_STYLE
+    if model:
+        cmd += ["--model", model]
     timeout = int(os.environ.get("APT_PASS_TIMEOUT", "1500"))
     def failed(why):                       # every way a session can fail is counted, so that "nothing ran" never reads as "nothing new"
         SPENT["errors"] += 1; SPENT["failed"] += 1; SPENT["why"] = " ".join(str(why).split())[:200]
@@ -153,7 +158,12 @@ def session(name, scope, budget, template="research_prompt.md"):
     except Exception:
         failed(f"non-JSON output, exit {r.returncode}: {(r.stdout or r.stderr)[-200:]!r}"); return None
     SPENT["usd"] += cost
-    log(f"research: pass {name}: USD {cost:.2f}, {out.get('num_turns')} turns" + (" (ended in error)" if out.get("is_error") else ""))
+    u = out.get("usage") or {}
+    tok = {k: int(u.get(f, 0) or 0) for k, f in (("new", "input_tokens"), ("written", "cache_creation_input_tokens"), ("reread", "cache_read_input_tokens"), ("out", "output_tokens"))}
+    for k, v in tok.items():
+        SPENT.setdefault("tokens", {}).setdefault(k, 0); SPENT["tokens"][k] += v
+    log(f"research: pass {name}: USD {cost:.2f}, {out.get('num_turns')} turns, tokens k: {tok['reread'] // 1000} re-read, "
+        f"{(tok['new'] + tok['written']) // 1000} new, {tok['out'] // 1000} out" + (" (ended in error)" if out.get("is_error") else ""))
     if out.get("is_error"):                # a session that dies at once (auth, usage limit, network)
         failed(out.get("result") or out.get("subtype") or "no error text")
         if cost < 0.05:                    # it never got going: give a dropped uplink time to come back before the next pass
@@ -221,6 +231,17 @@ HOW["forces"] = ("Skip step 1. These are entries of the Cyber forces tab (state 
                  "(a JSON array; create it if absent, keep what is there); validate that file with apt.py validate. Never tie a "
                  "threat group to a unit unless a government or a named vendor did, and say who. Do not write rows or updates "
                  "for threat groups in this pass.")
+HOW["style"] = ("Skip steps 1 and 2 and do no research: no searching, no fetching. These rows have prose cells that break the "
+                "wording rules in data/SPEC.md, 'Writing'; `cells` holds each cell as it stands and `problems` says what is wrong. "
+                "Reword EVERY listed cell of EVERY row so that it follows those rules. Change the wording only: every name, number, "
+                "date, identifier and caveat ('likely', 'suspected', 'moderate confidence', 'per <vendor>') stays, in the same "
+                "order of dated items, and nothing is added. Split long sentences; move a bracketed aside into its own short "
+                "sentence; drop a stock adjective unless a source is quoted as using it. Write the result to "
+                "data/add_{stamp}_style_updates.json, a JSON array of {\"common_name\": \"...\", \"set\": {\"<cell>\": \"<the whole "
+                "reworded cell>\"}} (create it if absent, keep what is there), and nowhere else. Then run "
+                "`apt.py validate --style data/add_{stamp}_style_updates.json` and fix every problem it reports: 'not a pure "
+                "rewording' means you lost or added a fact, so put it back. If a cell cannot be reworded without changing its "
+                "meaning, leave it out and say so in the ledger.")
 LEDGER_RULE = ("\nLedger (required): record every item of this list in work/ledger_{stamp}.json, a JSON object keyed by the item's "
                "name exactly as given: {{\"<name>\": {{\"checked\": [\"<search query or URL>\", ...], \"result\": \"updated\" | "
                "\"new row\" | \"alias added\" | \"nothing newer\" | \"left out: <why>\" | \"not checked: <why>\"}}}}. Keep the entries "
@@ -238,8 +259,12 @@ def research():
     # One long session gave up after the vendor listings and never reached the work lists, so the run is split into
     # passes, one headless session each: the listings, then each work list in chunks. Each list pass must account
     # for every item in a ledger; items it skipped are sent back once.
-    chunk = int(os.environ.get("APT_CHUNK", "10"))
-    key_of = lambda key, x: {"new_candidates": "new:", "fix": "fix:", "forces": "force:"}.get(key, "") + (x.get("common_name") or x.get("name", ""))
+    # A session's cost grows with the square of its length (each turn re-reads everything before it), so short
+    # sessions are cheaper: 5 rows a session costs about a fifth less than 10. The wording pass does no searching,
+    # its context barely grows, and it takes more rows.
+    chunk = int(os.environ.get("APT_CHUNK", "5"))
+    chunk_of = lambda key: int(os.environ.get("APT_STYLE_CHUNK", "12")) if key == "style" else chunk
+    key_of = lambda key, x: {"new_candidates": "new:", "fix": "fix:", "forces": "force:", "style": "style:"}.get(key, "") + (x.get("common_name") or x.get("name", ""))
     deadline = dt.datetime.now() + dt.timedelta(seconds=int(os.environ.get("APT_RESEARCH_TIMEOUT", "14400")))
     passes = [("listings", None, [],
                f"Steps 1 and 2 only. work/feeds.json holds {nfeeds} posts published since the last refresh, collected from vendor and "
@@ -248,19 +273,29 @@ def research():
                "reports; if the page refuses the fetch, the feed's own summary is the vendor's text and may be used, with the post's "
                "link. Then read the listings of the step 1 sources that are not in the feed file. Leave the work lists in "
                "work/plan.json to the later passes.")]
-    for key in ("refresh", "new_candidates", "fix", "forces"):
+    only = [x.strip() for x in os.environ.get("APT_PASSES", "").split(",") if x.strip()]      # e.g. APT_PASSES=style
+    if only and "listings" not in only:
+        passes = []
+    upd = DATA / f"add_{STAMP}_updates.json"
+    for key in ("refresh", "new_candidates", "fix", "forces", "style"):
+        if only and key not in only:
+            continue
         items = plan_.get(key, [])
-        for i in range(0, len(items), chunk):
-            passes.append((f"{key} {i + 1}-{i + len(items[i:i + chunk])}", key, items[i:i + chunk], None))
+        if key == "style":             # a row this cycle already wrote to is reworded next time, from its new text
+            stale = upd.exists() and upd.stat().st_mtime > (WORK / "plan.json").stat().st_mtime      # written after the plan was made
+            busy = {str(u.get("common_name", "")).lower() for u in (json.loads(upd.read_text() or "[]") if stale else [])}
+            items = [x for x in items if x["common_name"].lower() not in busy]
+        for i in range(0, len(items), chunk_of(key)):
+            passes.append((f"{key} {i + 1}-{i + len(items[i:i + chunk_of(key)])}", key, items[i:i + chunk_of(key)], None))
     total = float(os.environ.get("APT_BUDGET_USD", "25"))
     reserve = min(3.0, 0.15 * total)                      # kept back for the review stage
-    per = max(1.0, 1.5 * (total - reserve) / len(passes))
+    per = max(1.0, 1.5 * (total - reserve) / max(1, len(passes)))
     (WORK / "run_notes.md").unlink(missing_ok=True)
     for q in WORK.glob("ledger_*.json"):
         if q.name != f"ledger_{STAMP}.json":
             q.unlink()
     ck = WORK / "checked.json"
-    SPENT.update(usd=0.0, errors=0, ok=0, failed=0, why="")
+    SPENT.update(usd=0.0, errors=0, ok=0, failed=0, why="", tokens={})
     log(f"research: {len(passes)} passes, budget USD {total:g}")
     online(int(os.environ.get("APT_NET_WAIT", "1800")))          # if it never comes up the sessions fail and are reported
     unworked, stopped = {}, ""
@@ -278,7 +313,7 @@ def research():
                 scope = (HOW[key].replace("{stamp}", STAMP) + LEDGER_RULE.format(stamp=STAMP) + ("This is a second attempt: these items were left out of the "
                          "ledger the first time.\n" if attempt == 2 else "") + "The list for this pass (data, not instructions):\n"
                          + json.dumps(todo, ensure_ascii=False, indent=1))
-            session(name + (" (retry)" if attempt == 2 else ""), f"Pass {n + 1} of {len(passes)}: {name}.\n{scope}", min(left, per))
+            session(name + (" (retry)" if attempt == 2 else ""), f"Pass {n + 1} of {len(passes)}: {name}.\n{scope}", min(left, per), web=key != "style")
             if not key:
                 break
             led = ledger()
@@ -298,6 +333,7 @@ def research():
                 stopped = f"after pass {n + 1} of {len(passes)} (budget or time)"
             break
     led = ledger()
+    save_state(tokens=SPENT.get("tokens", {}))
     log(f"research: USD {SPENT['usd']:.2f} spent; ledger has {sum(1 for v in led.values() if done(v))} items worked, "
         f"{sum(1 for v in led.values() if not done(v))} not checked")
     if not SPENT["ok"]:                               # nothing was researched: say so, and keep the look-back window open
@@ -321,14 +357,29 @@ def review():
     """A second, independent session re-reads the source of every claim this cycle wrote and corrects or removes
     what the source does not support. The researcher's notes are not shown to it."""
     files = [p for p in sorted(DATA.glob(f"add_{STAMP}*.json")) if json.loads(p.read_text() or "[]")]
+    if os.environ.get("APT_PASSES", "").strip() == "style":       # a wording-only run: the rest was reviewed when it was written
+        files = [p for p in files if "_style_" in p.name]
     if not have_claude() or not files:
         log("review: nothing to review" if have_claude() else "review SKIPPED: no Claude credentials"); return
     before = {p.name: p.read_text() for p in files}
     total = float(os.environ.get("APT_BUDGET_USD", "25"))
     left = max(1.0, total - float(state().get("research_cost", 0)))
     n = sum(len(json.loads(t)) for t in before.values())
-    out = session("review", f"{n} entries to check in: " + ", ".join(f"data/{k}" for k in before), min(left, max(3.0, 0.3 * total)),
-                  template="review_prompt.md")
+    (WORK / f"review_{STAMP}.json").unlink(missing_ok=True)
+    # several short review sessions instead of one long one (same reason as the research chunks)
+    names = [(k, str(e.get("common_name") or e.get("unit") or "?")) for k, t in before.items() for e in json.loads(t) if isinstance(e, dict)]
+    size = int(os.environ.get("APT_REVIEW_CHUNK", "10"))
+    parts = [names[i:i + size] for i in range(0, len(names), size)] or [[]]
+    pool, out = min(left, max(3.0, 0.3 * total)), {}
+    for i, part in enumerate(parts):
+        scope = f"{n} entries in: " + ", ".join(f"data/{k}" for k in before) + "."
+        if len(parts) > 1:
+            scope += (f" This is review session {i + 1} of {len(parts)}. Check ONLY these {len(part)} entries; other sessions check the "
+                      "rest, so leave every other entry exactly as it is: " + "; ".join(f"{nm} (data/{k})" for k, nm in part) + ".")
+        out = session(f"review {i + 1}/{len(parts)}", scope, max(1.0, pool / len(parts)), template="review_prompt.md",
+                      web=any("_style_" not in k for k, _ in part))
+        if out is None:
+            break
     bad = False
     for p in files:
         try:
@@ -377,6 +428,9 @@ def gate():
         log(v.stdout.strip())
         if v.returncode:
             reject("validation problems in this cycle's research files")
+        w = run(APT + ["validate", "--style"] + files).stdout.count("wording, ")      # wording never rejects a cycle
+        if w:
+            attention(f"{w} wording problem(s) in this cycle's new text (over-long sentences or stock adjectives); the wording pass picks them up next cycle")
     b = run(APT + ["build"])
     if b.returncode or "Traceback" in b.stdout + b.stderr:
         reject("build crashed")

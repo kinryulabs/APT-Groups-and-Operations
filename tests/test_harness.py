@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "pipeline")]
-import fixups, feeds, forces                             # noqa: E402
+import fixups, feeds, forces, style                             # noqa: E402
 
 KEYS = ["common_name", "actor_type", "sponsor", "confidence", "status", "updated", "first_seen", "last_seen", "summary", "recent",
         "microsoft", "crowdstrike", "mandiant", "gtig", "unit42", "secureworks", "proofpoint", "kaspersky", "eset", "symantec",
@@ -119,14 +119,46 @@ def test_feed_parsing_rss_and_atom():
     assert feeds.parse(atom) == [("T", "https://v.example/b", "2026-11-30", "S")], feeds.parse(atom)
 
 
+def test_wording_check_flags_long_stacked_and_stock_but_not_quotes_or_titles():
+    long = "2026-12-11: Vendor said " + " ".join(["word"] * 45) + "."
+    kinds = lambda t: sorted({k for k, _ in style.problems(t)})
+    assert kinds(long) == ["long"], style.problems(long)
+    assert kinds("Vendor (a) saw it (b) in May (c) again.") == ["stacked"]
+    assert kinds("A sophisticated group that leverages phishing.") == ["stock"]
+    assert kinds("Prolific espionage group.") == ["stock"]
+    assert kinds("The FBI called the group 'highly sophisticated' in its alert.") == []
+    assert kinds("2026-06: CrowdStrike's Threat Landscape Report listed it. Tools include Infamous Chisel.") == []
+    assert kinds("2025-04: Radware reported it. It targets Israel and India.") == []
+
+
+def test_rewording_guard_keeps_names_numbers_and_caveats():
+    old = ("2026-12-11: Microsoft detailed ShadowWraith, a 64-bit .NET backdoor, used by Storm-2453 (assessed with moderate "
+           "confidence as a Secret Blizzard sub-cluster) against networks in Asia.")
+    good = ("2026-12-11: Microsoft detailed ShadowWraith, a 64-bit .NET backdoor. Storm-2453 used it against networks in Asia. "
+            "Microsoft assessed with moderate confidence that Storm-2453 is a Secret Blizzard sub-cluster.")
+    assert style.same_facts(old, good) == "", style.same_facts(old, good)
+    assert "caveat" in style.same_facts(old, good.replace("with moderate confidence ", ""))
+    assert "lost: 64-bit" in style.same_facts(old, good.replace("64-bit ", ""))
+    assert "added: europe" in style.same_facts(old, good.replace("in Asia", "in Asia and Europe"))
+    assert "added: 2027" in style.same_facts(old, good + " It continued into 2027.")
+
+
+def test_style_file_is_applied_as_a_cycle_file_after_that_cycles_updates():
+    a = row("Alpha", recent="2024-01: a very long old item.")
+    updates({"add_20991201_updates.json": [{"common_name": "Alpha", "recent_add": "2099-11: new item."}],
+             "add_20991201_style_updates.json": [{"common_name": "Alpha", "set": {"recent": "2024-01: an old item. 2099-11: new item."}}],
+             "add_20991215_updates.json": [{"common_name": "Alpha", "recent_add": "2099-12: newer item."}]}, [a])
+    assert a["recent"] == "2024-01: an old item. 2099-11: new item. 2099-12: newer item.", a["recent"]
+
+
 def pipeline(tmp, claude_script):
     """The pipeline module with its work and data folders in a temp dir and a stand-in for the claude binary."""
     import importlib.util, os, stat
     tmp = Path(tmp); (tmp / "work").mkdir(); (tmp / "data").mkdir()
     fake = tmp / "claude"; fake.write_text("#!/bin/sh\n" + claude_script + "\n"); fake.chmod(fake.stat().st_mode | stat.S_IXUSR)
     os.environ.update(CLAUDE_BIN=str(fake), CLAUDE_CODE_OAUTH_TOKEN="test", APT_NET_WAIT="0", ONEVIEW_NOTIFY_OFF="1")
-    for k in ("TG_TOKEN", "TG_CHAT", "APT_SHEET_ID"):
-        os.environ.pop(k, None)
+    for k in [k for k in os.environ if k.startswith(("APT_", "TG_")) and k not in ("APT_NET_WAIT",)]:
+        os.environ.pop(k, None)             # the gate runs this inside the service's environment: none of its settings may leak in
     spec = importlib.util.spec_from_file_location("apt_run", ROOT / "pipeline/run.py")
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     m.WORK, m.DATA = tmp / "work", tmp / "data"

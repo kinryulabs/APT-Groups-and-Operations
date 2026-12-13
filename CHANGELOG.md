@@ -1,28 +1,84 @@
 ## 2026-12-14
-943 actors (1 added, 18 updated).
+943 actors (1 added, 53 updated).
 
 - Added: Russia: Caspian Raven
+- Updated: Taiwan: APT-C-01 (Poison Vine / GreenSpot)
+- Updated: Taiwan: APT-C-65
+- Updated: Taiwan: APT-C-67
+- Updated: South Korea: APT-Q-14 (ClickOnce)
+- Updated: China: APT27
+- Updated: Russia: APT28
+- Updated: Russia: APT29
+- Updated: Vietnam: APT32 (OceanLotus)
+- Updated: North Korea: APT37 (ScarCruft)
+- Updated: North Korea: APT38 (BlueNoroff)
+- Updated: China: APT41
 - Updated: Palestine: Arid Viper
+- Updated: China: BlackTech
 - Updated: Unattributed: Bloody Wolf
+- Updated: Unattributed: BugDrop
 - Updated: Russia: COLDRIVER
 - Updated: Israel: Cellebrite
 - Updated: Unattributed: ChainedShark
+- Updated: North Korea: Contagious Interview
 - Updated: Iran: CyberAv3ngers
 - Updated: Iran: Emennet Pasargad (Cotton Sandstorm)
+- Updated: Unattributed: Evanescent Bat
 - Updated: China: Evasive Panda
+- Updated: North Korea: Famous Chollima (DPRK IT workers)
+- Updated: China: FamousSparrow
+- Updated: China: Flax Typhoon
 - Updated: Greece: Intellexa (Predator)
+- Updated: China: Jewelbug
+- Updated: North Korea: Kimsuky
 - Updated: United States: L3Harris Trenchant
+- Updated: North Korea: Lazarus Group
+- Updated: China: Mustang Panda
+- Updated: India: Outrider Tiger
 - Updated: Israel: Paragon Solutions
 - Updated: India: Patchwork
+- Updated: Israel: Predatory Sparrow (Gonjeshke Darande)
 - Updated: Israel: Radiant Research Labs
+- Updated: India: SideWinder
+- Updated: Russia: Solntsepek
+- Updated: China: Storm-0940
 - Updated: Iran: Storm-2035
+- Updated: Pakistan: Transparent Tribe
+- Updated: China: Tropic Trooper
 - Updated: Russia: Turla
+- Updated: Russia: UAC-0099
 - Updated: Russia: UAC-0184
 - Updated: China: UAT-7810
+- Updated: China: UNC3886
+- Updated: China: UNC5174
+- Updated: China: UNC5221
+- Updated: China: UTA0388
 - Updated: China: Vapor Panda
+- Updated: Iran: Volant Manticore
 
 Researcher notes:
-# Refresh 2026-12-14 run notes
+# Refresh run notes, 2026-12-14
+
+## Pass 1 (style 1-12)
+Reworded the `recent`/`summary`/`ttps`/`overlaps` cells of all 12 rows on the style 1-12 list (Mustang Panda,
+Jewelbug, APT-C-01, Vapor Panda, Flax Typhoon, Storm-0940, UNC5221, COLDRIVER, Famous Chollima, Contagious
+Interview, APT32, CyberAv3ngers) into `data/add_20261214_style_updates.json`, wording only, no research done.
+`apt.py validate --style` on that file now reports zero problems.
+Left the UNC5221 `overlaps` cell unchanged: dropping its sentence-initial stock word "Notable" made the
+pure-rewording checker treat the capitalised word as a lost proper noun, and no rewording could satisfy both
+the stock-word rule and that checker without papering over it with the quote exemption or mid-sentence
+capitalisation, neither of which fit; logged as a left-out item in the ledger instead of forcing it.
+
+## Pass 2 (style 13-24)
+Reworded the flagged cells of all 12 rows (APT41, UNC3886, Evasive Panda, Kimsuky, Storm-2035, Patchwork,
+Cellebrite, APT27, Tropic Trooper, FamousSparrow, BlackTech, UAT-7810) into the same style updates file. No research.
+Validate --style reports zero problems. Facts and caveats kept as they were, including the Evasive Panda line
+"No new 2026 campaign found", which the later 2026-12-10 item now contradicts; a research pass should remove it.
+Style pass 25-36 (UNC5174, UTA0388, APT28, APT29, Turla, UAC-0184, UAC-0099, Solntsepek, BugDrop, Lazarus Group, APT38, APT37): reworded the flagged cells, no research. Validate --style reports zero problems.
+Wording choices: "notable" and "notably" dropped. BugDrop's "more sophisticated" became "more capable", and Turla's "significant portion" became "large share".
+
+Review: 48 ok, 0 corrected, 0 removed, 0 unverified
+Evasive Panda: not changed. "No new 2026 campaign found" is process wording and the 2026-12-10 item contradicts it, but removing it makes the rewording checker refuse the entry, so it stays for a research pass.
 
 ## Pass 1 (listings)
 - Went through all 160 work/feeds.json posts; most were generic AI/agentic-offensive-framework (ARTEX/Cairn),

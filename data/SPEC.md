@@ -122,6 +122,35 @@ if the accused side or the discovering vendor disputes it. Do not downgrade a cl
   "Not publicly identified".
 - An item you could not check against a source is either left out or marked "(unverified)" in those words.
 
+## Writing (owner request, 2026-12-14)
+
+The prose cells (`summary`, `recent`, `ttps`, `overlaps`) are read by analysts scanning a row. Write them the way a
+desk analyst writes a log entry, not the way a vendor writes a blog post. `apt.py validate --style FILE` checks the
+first four rules.
+
+- Short sentences. Aim for 15 to 25 words; none over 40. One fact per sentence: who reported it, what happened, to whom.
+- No stacking. At most two brackets and two semicolons in a sentence. An aside that needs a bracket of more than a few
+  words is its own sentence.
+- No stock adjectives of your own: sophisticated, prolific, notable, notorious, robust, advanced, significant,
+  "a range of", "leveraging", "landscape". If the source calls an actor sophisticated and that matters, quote it and
+  name the source.
+- No dashes as punctuation, no "Furthermore", "Notably", "It is worth noting". Use a full stop.
+- A `recent` item is a date, then who said it, then what they said: "2026-12-08: JPCERT/CC found CJDoor, a Linux
+  backdoor, on two servers linked to UAT-7810." Malware internals (module counts, command counts, encryption
+  layers) belong in the linked report, not in the cell. Two or three sentences per item is normal; five is too many.
+- Plain verbs: "used", "sent", "stole", "said". Not "leveraged", "utilized", "highlighted", "underscored".
+- Keep every caveat the source gives ("likely", "moderate confidence", "suspected"). Short does not mean more certain.
+
+Example. Instead of: "Microsoft detailed new Secret Blizzard .NET tooling: ShadowWraith, a 64-bit .NET backdoor that
+compiles and runs operator-supplied C# in memory with layered C2 encryption, used by Storm-2453 (assessed with moderate
+confidence as a Secret Blizzard sub-cluster) against networks in Asia and the Middle East; and FrostyMorph ..."
+write: "Microsoft described two new Secret Blizzard .NET tools. ShadowWraith is a backdoor that runs operator-supplied
+C# in memory. Storm-2453 used it against networks in Asia and the Middle East. Microsoft assesses with moderate
+confidence that Storm-2453 is a Secret Blizzard sub-cluster. FrostyMorph ..."
+
+A wording-only change to an existing cell goes in `data/add_<stamp>_style_updates.json` (`common_name` and `set` only).
+The validator refuses it unless every name, number and caveat of the old cell is still there and nothing was added.
+
 ## Cyber forces (owner decision, 2026-12-05)
 
 The `Cyber forces` tab lists state cyber ORGANISATIONS: a military cyber command, service or branch, or an intelligence

@@ -253,7 +253,7 @@ def apply_updates(actors, log, data_dir):
     """Round-2 researcher updates: data/add_*_updates.json."""
     import json
     ok = bad = 0
-    _cyc = lambda q: bool(re.fullmatch(r"add_20\d{6}_updates", q.stem))     # written by the fortnightly pipeline
+    _cyc = lambda q: bool(re.fullmatch(r"add_20\d{6}(_style)?_updates", q.stem))     # written by the fortnightly pipeline
     for p in sorted(data_dir.glob("add_*_updates.json"), key=lambda q: (_cyc(q), q.name)):    # those last, in date order
         cycle = _cyc(p)
         for u in json.loads(p.read_text()):
