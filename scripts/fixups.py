@@ -253,8 +253,11 @@ def apply_updates(actors, log, data_dir):
     """Round-2 researcher updates: data/add_*_updates.json."""
     import json
     ok = bad = 0
-    _cyc = lambda q: bool(re.fullmatch(r"add_20\d{6}(_style)?_updates", q.stem))     # written by the fortnightly pipeline
-    for p in sorted(data_dir.glob("add_*_updates.json"), key=lambda q: (_cyc(q), q.name)):    # those last, in date order
+    _cyc = lambda q: bool(re.fullmatch(r"add_20\d{6}(_compress|_style)?_updates", q.stem))     # written by the fortnightly pipeline
+    # those last, in date order; within one cycle the researched updates first, then the cells condensed, then reworded
+    # (a rewording holds the whole cell as it stood after that cycle's updates, so it must land on top of them)
+    _ord = lambda q: (_cyc(q), q.stem[:12] if _cyc(q) else q.name, ("_compress" in q.stem) + 2 * ("_style" in q.stem), q.name)
+    for p in sorted(data_dir.glob("add_*_updates.json"), key=_ord):
         cycle = _cyc(p)
         for u in json.loads(p.read_text()):
             a = _find(actors, str(u.get("common_name", "")).strip()) or FOLDED.get(str(u.get("common_name", "")).strip().lower())

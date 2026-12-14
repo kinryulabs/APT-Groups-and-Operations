@@ -145,10 +145,10 @@ def test_rewording_guard_keeps_names_numbers_and_caveats():
 
 def test_style_file_is_applied_as_a_cycle_file_after_that_cycles_updates():
     a = row("Alpha", recent="2024-01: a very long old item.")
-    updates({"add_20991201_updates.json": [{"common_name": "Alpha", "recent_add": "2099-11: new item."}],
+    updates({"add_20991201_updates.json": [{"common_name": "Alpha", "recent_add": "2099-11: a new item, written at length."}],
              "add_20991201_style_updates.json": [{"common_name": "Alpha", "set": {"recent": "2024-01: an old item. 2099-11: new item."}}],
              "add_20991215_updates.json": [{"common_name": "Alpha", "recent_add": "2099-12: newer item."}]}, [a])
-    assert a["recent"] == "2024-01: an old item. 2099-11: new item. 2099-12: newer item.", a["recent"]
+    assert a["recent"] == "2024-01: an old item. 2099-11: new item. 2099-12: newer item.", a["recent"]      # not both copies of 2099-11
 
 
 def pipeline(tmp, claude_script):
