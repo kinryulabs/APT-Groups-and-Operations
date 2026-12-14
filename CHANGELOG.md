@@ -227,27 +227,9 @@
 - Updated: China: Yulong Flood
 
 Researcher notes:
-Correlate pass: merged Z-Pentest into CARR (US DoJ release says "CARR, also known as Z-Pentest").
-Related RipperSec to the Cyber Islamic Resistance umbrella (Securonix names it among the teams connected). Marked Dark Storm Team distinct: Securonix places it in a separate adjacent layer, and Cyble and Intel 471 describe pro-Russian alignment.
-Marked Iridium (Resecurity) and Sandworm distinct: the name is the only link.
-Not verified: the Cyble and Intel 471 alignment claims were read from search snippets only.
-Correlate pass 2: related Mustang Panda and LuminousMoth (Kaspersky, medium to high confidence, tracked separately), Stealth Falcon and Project Raven (Microsoft naming list), and Gootloader operators and Vanilla Tempest (Huntress).
-Marked Salt Typhoon and UAT-9244 distinct: Talos could not be fetched (403), so a secondary report supplies "no confirmed link". The Talos name was cleared from the Salt Typhoon row.
-Redacted the Amnesty and Reuters overlap sentence on Stealth Falcon: the Reuters page does not name Stealth Falcon and no Amnesty source was found.
-Redact pass: APT42 BELLACIAO/NICECURL claim redacted (no page names them); replaced by the GBHackers/DarkAtlas 2026-07-21 item. Bitter PapRAT item redacted and re-added with date and detail (press dates 2026-11-02/04; Fortinet's own page not fetched).
-BrazenBamboo "(unverified)" marker removed on the strength of the eSecurityPlanet search result; direct fetch gave 403 and only that outlet carries the Shenzhen claim.
-DSIRF and FinFisher "could not be verified" notes replaced with sourced 2023 items; the Austrian and Munich outcomes are not found. The bankinfosecurity fetch returned an unrelated page, so the FinFisher item rests on search results.
-Review: 4 ok, 4 corrected, 2 removed, 0 unverified
-Kimsuky compress: removed; dropped detail from items under two years old and could not be restored while staying 10% shorter.
-Lazarus Group compress: removed; same reason.
-Dark Storm Team distinct: removed Cyble/Intel 471 claim with no fetched source.
-Iridium/Sandworm distinct: removed unsourced Resecurity claim.
-Mustang Panda/LuminousMoth relate: removed "tracks it separately", not on the Kaspersky page.
-Salt Typhoon/UAT-9244 distinct: removed unsupported Talos/news claims and a false "name is removed" statement.
-Review (session 2): 4 ok, 3 corrected, 0 removed, 0 unverified
-APT42: removed process sentence about BELLACIAO/NICECURL not appearing on the page.
-Bitter: dated the item to the Hackread date and removed the process sentence about the Fortinet post date.
-FinFisher: indictment wording said "without required approval"; the page says evading export controls. Reworded and named the source.
+Review: 2 ok, 2 corrected, 0 removed, 0 unverified
+CyberAv3ngers: condensed Unit 42 item dropped the "likely" caveat on the PLC connection; restored.
+Lazarus Group: condensed Rapid7 item attributed the APT37 infrastructure link to Rapid7; the original did not, so it is now impersonal.
 
 ## Pass 1 (style 1-12)
 Reworded the `recent`/`summary`/`ttps`/`overlaps` cells of all 12 rows on the style 1-12 list (Mustang Panda,

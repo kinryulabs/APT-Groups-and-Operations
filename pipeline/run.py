@@ -334,13 +334,13 @@ def research():
         items = plan_.get(key, [])
         if key in ("style", "compress"):   # a row this cycle already wrote to is condensed or reworded next time, from its new text
             items = [x for x in items if x["common_name"].lower() not in busy()]
-            bp = WORK / f"style_base_{STAMP}.json"          # the text each rewording starts from: what the validator compares it with
+            bp = WORK / f"{key}_base_{STAMP}.json"          # the text each rewording or condensing starts from: what the validator compares it with
             base = json.loads(bp.read_text()) if bp.exists() else {}
             for x in items:
                 for k, v in x.get("cells", {}).items():
-                    base.setdefault(x["common_name"], {}).setdefault(k, v)
+                    base.setdefault(x["common_name"], {})[k] = v if key == "compress" else base.get(x["common_name"], {}).get(k, v)
             write(bp, json.dumps(base, ensure_ascii=False))
-            for q in WORK.glob("style_base_*.json"):
+            for q in WORK.glob(f"{key}_base_*.json"):
                 if q != bp:
                     q.unlink()
         for i in range(0, len(items), chunk_of(key)):
@@ -455,9 +455,10 @@ def review():
         (WORK / f"review_{STAMP}.json").unlink(missing_ok=True)
         for i, part in enumerate(parts):
             scope = f"{n} entries in: " + ", ".join(f"data/{k}" for k in before) + "."
-            if len(parts) > 1:
-                scope += (f" This is review session {i + 1} of {len(parts)}. Check ONLY these {len(part)} entries; other sessions check the "
-                          "rest, so leave every other entry exactly as it is: " + "; ".join(f"{nm} (data/{k})" for k, nm in part) + ".")
+            # always the exact entries: a session left to review "everything" once re-judged 250 entries it could not check
+            scope += (f" This is review session {i + 1} of {len(parts)}. Check ONLY these {len(part)} entries. Every other entry has "
+                      "been reviewed already or belongs to another session: do not judge it, edit it or remove it. "
+                      + "; ".join(f"{nm} (data/{k})" for k, nm in part) + ".")
             out = session(f"review {i + 1}/{len(parts)}", scope, max(1.0, pool / len(parts)), template="review_prompt.md",
                           web=any(not re.search(r"_(style|compress)_", k) for k, _ in part))
             if out is None or out.get("is_error"):

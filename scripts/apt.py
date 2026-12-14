@@ -193,8 +193,8 @@ def cmd_validate(ar):
             pruned = []
             # A rewording is judged against the text its session was given (work/style_base_<stamp>.json, written by
             # the pipeline), not against the built row: once a rewording is built in, the row IS the rewording.
-            bp = WORK / f"style_base_{p.name[4:12]}.json"
             edit = re.search(r"_(style|compress)_", p.name)
+            bp = WORK / f"{edit.group(1) if edit else 'style'}_base_{p.name[4:12]}.json"
             base = json.loads(bp.read_text()) if edit and bp.exists() else {}
             for u in rows:
                 a = byname.get(str(u.get("common_name", "")).lower())

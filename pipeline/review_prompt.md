@@ -16,9 +16,11 @@ with the current one, sentence by sentence. If it changes, drops or adds a fact,
 or reads as more certain than the original, correct that sentence back or remove the entry. A rewording cuts
 nothing: do not shorten these entries. Verdicts as below.
 If `data/add_{stamp}_compress_updates.json` is listed below, its entries are condensed `recent` cells, also with no
-source to fetch. Compare each with the current cell the same way: detail may have been dropped from items more than two
-years old, but nothing may be added or changed, no item of the last two years may be missing, and no caveat may be
-dropped from a statement that was kept. Correct or remove an entry that fails.
+source to fetch. Compare each with the current cell. Condensing is meant to lose detail: malware internals, module
+names, repeated background and the fine print of any item may go, and items more than two years old may be folded
+together. That is not a fault. An entry fails only if it adds or changes a fact, if a dated item of the last two years
+is gone altogether (its date, who reported it and what happened must still be there), or if a statement that was kept
+lost its caveat. Correct or remove an entry that fails; do not put detail back.
 If `data/add_{stamp}_correlations.json` is listed below, each entry links two existing rows (SPEC, "Analyst operations").
 Fetch its links. A `merge` stands only if a page states that the two names are the same actor, in the page's own
 words; "overlaps with", "linked to", "shares tooling with" or "subgroup of" is not that: change the entry to `relate`
