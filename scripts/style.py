@@ -74,3 +74,27 @@ def same_facts(old, new, allow=""):
     if added: why.append("added: " + ", ".join(added[:8]))
     if hedge: why.append("caveat dropped or weakened: " + ", ".join(hedge[:6]))
     return "; ".join(why)
+
+
+COMPRESS_OVER = 2500          # a `recent` cell longer than this is condensed (characters)
+KEEP_YEARS = 2                # dated items this recent are kept; older ones may be condensed
+
+
+def condensed_ok(old, new, allow="", this_year=None):
+    """Why `new` is not an acceptable condensed version of `old`, or '' if it is. Condensing may drop detail from
+    older items, but it adds nothing, keeps every dated item of the last KEEP_YEARS years, and really is shorter."""
+    import datetime
+    this_year = this_year or datetime.date.today().year
+    on, op, ow = _facts(old); nn, np_, nw = _facts(new)
+    ok_new = _STARTERS | {w.lower() for w in re.findall(r"\w+", allow)}
+    years = set(re.findall(r"(?<!\d)(?:19|20)\d\d(?!\d)", old))
+    span = lambda w: bool(re.fullmatch(r"(?:19|20)\d\d-(?:19|20)\d\d", w)) and set(w.split("-")) <= years       # "2019-2020" from two old items
+    added = sorted({w for w in nn - on if not span(w)} | {w for w in np_ - ow if w not in ok_new})
+    dates = lambda t: set(re.findall(r"(?<![\d-])(20\d\d(?:-\d\d){0,2})(?: \([^)]{0,60}\))?:", t))
+    lost = sorted(d for d in dates(old) - dates(new) if int(d[:4]) > this_year - KEEP_YEARS)
+    why = []
+    if added: why.append("added: " + ", ".join(added[:8]))
+    if lost: why.append("dated items of the last two years dropped: " + ", ".join(lost[:8]))
+    if len(new.strip()) > 0.9 * len(old): why.append("not shorter: a condensed cell is at least 10% shorter")
+    if len(new.strip()) < 0.3 * len(old): why.append("cut by more than 70%: too much was removed")
+    return "; ".join(why)

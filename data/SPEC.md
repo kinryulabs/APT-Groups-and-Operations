@@ -151,6 +151,37 @@ confidence that Storm-2453 is a Secret Blizzard sub-cluster. FrostyMorph ..."
 A wording-only change to an existing cell goes in `data/add_<stamp>_style_updates.json` (`common_name` and `set` only).
 The validator refuses it unless every name, number and caveat of the old cell is still there and nothing was added.
 
+## Analyst operations (owner request, 2026-12-14)
+
+The pipeline does more than add news. It also correlates rows, withdraws statements and condenses cells. Each
+operation has its own shape and its own mechanical check; none of them may introduce a fact.
+
+**Correlate** (`data/add_<stamp>_correlations.json`, a JSON array). One entry per pair of existing rows:
+
+| `op` | Fields | Meaning | Effect |
+|---|---|---|---|
+| `merge` | `from`, `into`, `why`, `links` | A vendor or government states the two names are one actor. | `from` is folded into `into`: its names become aliases, its dated items, tools and links are carried over, and a line in `notes` records the merge. At most 3 per cycle. |
+| `relate` | `a`, `b`, `text`, `links` | A source connects them without equating them. | `text` (one plain sentence naming who says so) is added to `overlaps` on both rows. |
+| `distinct` | `a`, `b`, `why` | Different actors, or no source connects them. | Nothing changes; the pair is not asked again for six months. |
+
+Rules: "overlaps with", "shares tooling" and "subgroup of" are `relate`, never `merge`. A shared commodity tool is not a
+link. Every `merge` and `relate` carries a link to a page that names both rows; the gate fetches it and drops the entry
+if no page does, and a merge whose page cannot be read is dropped too.
+
+**Redact** (a key on an ordinary update in `data/add_<stamp>_updates.json`):
+`{"common_name": "...", "redact": {"<cell>": ["<exact text copied from the cell>", ...]}, "why": "<what is wrong>"}`.
+The text is removed from the cell; text that is not found exactly changes nothing. Redact a statement when its source
+does not support it, when its source has withdrawn it, when it is marked unverified and no source can be found, or when
+it names a private individual whom no government has charged, sanctioned or publicly named. Age is not a reason.
+
+**Compress** (`data/add_<stamp>_compress_updates.json`: `common_name` and `set.recent` only). For a `recent` cell over
+2,500 characters. Every dated item of the last two years stays; older items may be folded together and lose detail.
+The validator refuses a condensed cell that adds a name, number or date, drops a recent dated item, or is not between
+30% and 90% of the original length.
+
+Order of application within one cycle: updates (with their redactions), then condensed cells, then rewordings;
+correlations after all updates.
+
 ## Cyber forces (owner decision, 2026-12-05)
 
 The `Cyber forces` tab lists state cyber ORGANISATIONS: a military cyber command, service or branch, or an intelligence

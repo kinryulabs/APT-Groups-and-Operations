@@ -18,7 +18,7 @@ Fails closed: if the gate fails, this cycle's add_<stamp>*.json files are moved 
 previous workbook stays published. State is in work/state.json. Config comes from the environment
 (see deploy/env.example).
 """
-import datetime as dt, fcntl, json, re, os, shutil, subprocess, sys, time, urllib.error, urllib.request
+import datetime as dt, fcntl, hashlib, json, re, os, shutil, subprocess, sys, time, urllib.error, urllib.request
 from collections import Counter
 from pathlib import Path
 
@@ -249,6 +249,36 @@ HOW["style"] = ("Skip steps 1 and 2 and do no research: no searching, no fetchin
                 "`apt.py validate --style data/add_{stamp}_style_updates.json` and fix every problem it reports: 'not a pure "
                 "rewording' means you lost or added a fact, so put it back. If a cell cannot be reworded without changing its "
                 "meaning, leave it out and say so in the ledger.")
+HOW["correlate"] = ("Skip steps 1 and 2. This is analyst correlation, not news gathering. Each item is a pair of existing rows, `a` and "
+                    "`b`, and a `question` about how they relate. Decide EVERY pair, from sources: print both rows with `apt.py show`, "
+                    "read the links the rows already carry, and search for a report that discusses both names. Then write ONE entry "
+                    "per pair to data/add_{stamp}_correlations.json (a JSON array; create it if absent, keep what is there; schema in "
+                    "data/SPEC.md, 'Analyst operations'): `merge` only when a vendor or government states the two names are the same "
+                    "actor, and the surviving row (`into`) is the better-known name; `relate` when a source links them without "
+                    "equating them (shared tooling, a sub-cluster, a successor, a front), as one plain sentence naming who says so; "
+                    "`distinct` when they are different actors or no source connects them. An alias that sits on the wrong row is "
+                    "fixed with an update (`redact` it from `other_names`, give `why`). Shared commodity tools prove nothing: do not "
+                    "relate two rows because both used a tool anyone can buy or download. Every merge and relate needs a link to a "
+                    "page you fetched that names both; the gate fetches it and drops the entry if it does not. Validate with "
+                    "`apt.py validate --style data/add_{stamp}_correlations.json`. In the ledger, key each pair by its `name`.")
+HOW["redact"] = ("Skip steps 1 and 2. Each row has `statements`: sentences marked unverified, unsourced or written from memory. For "
+                 "EACH statement, look for a source (the row's own `links` first, then search). If a page you fetched supports it: "
+                 "write an update for the row with that link, and `redact` only the marker words (for example ' (unverified)') so the "
+                 "statement stands without them; if the page says something different, `redact` the statement and add what the page "
+                 "says as a dated `recent_add`. If nothing supports it: `redact` the whole statement. A redaction is "
+                 "{\"common_name\": \"...\", \"redact\": {\"<cell>\": [\"<the exact text to remove, copied from the cell>\"]}, \"why\": "
+                 "\"<what is wrong with it>\"} in data/add_{stamp}_updates.json (extend the row's entry if it has one). Also redact, "
+                 "wherever you meet it in these rows: the name of a private individual whom no government has charged, sanctioned or "
+                 "publicly named; and a claim its own source has withdrawn. Never redact a statement merely because it is old. "
+                 "Validate with `apt.py validate --style data/add_{stamp}_updates.json`.")
+HOW["compress"] = ("Skip steps 1 and 2 and do no research: no searching, no fetching. Each row's `recent` cell (in `cells`) has grown too "
+                   "long to scan. Write a condensed cell: keep every dated item from the last two years, in order, each in at most two "
+                   "or three short sentences; fold the older items into one or two sentences per year that keep the date, who "
+                   "reported it and what happened, and drop malware internals, module names and repeated background. Add nothing: no "
+                   "new name, number or date. Keep every caveat on what you keep. Follow data/SPEC.md, 'Writing'. Write the result to "
+                   "data/add_{stamp}_compress_updates.json, a JSON array of {\"common_name\": \"...\", \"set\": {\"recent\": \"<the whole "
+                   "condensed cell>\"}} (create it if absent, keep what is there), and nowhere else. Then run `apt.py validate "
+                   "--style data/add_{stamp}_compress_updates.json` and fix every problem it reports.")
 LEDGER_RULE = ("\nLedger (required): record every item of this list in work/ledger_{stamp}.json, a JSON object keyed by the item's "
                "name exactly as given: {{\"<name>\": {{\"checked\": [\"<search query or URL>\", ...], \"result\": \"updated\" | "
                "\"new row\" | \"alias added\" | \"nothing newer\" | \"left out: <why>\" | \"not checked: <why>\"}}}}. Keep the entries "
@@ -270,8 +300,8 @@ def research():
     # sessions are cheaper: 5 rows a session costs about a fifth less than 10. The wording pass does no searching,
     # its context barely grows, and it takes more rows.
     chunk = int(os.environ.get("APT_CHUNK", "5"))
-    chunk_of = lambda key: int(os.environ.get("APT_STYLE_CHUNK", "12")) if key == "style" else chunk
-    key_of = lambda key, x: {"new_candidates": "new:", "fix": "fix:", "forces": "force:", "style": "style:"}.get(key, "") + (x.get("common_name") or x.get("name", ""))
+    chunk_of = lambda key: int(os.environ.get("APT_STYLE_CHUNK", "12")) if key == "style" else 4 if key in ("compress", "correlate") else chunk
+    key_of = lambda key, x: {"new_candidates": "new:", "fix": "fix:", "forces": "force:", "style": "style:", "correlate": "pair:", "redact": "redact:", "compress": "compress:"}.get(key, "") + (x.get("common_name") or x.get("name", ""))
     deadline = dt.datetime.now() + dt.timedelta(seconds=int(os.environ.get("APT_RESEARCH_TIMEOUT", "14400")))
     passes = [("listings", None, [],
                f"Steps 1 and 2 only. work/feeds.json holds {nfeeds} posts published since the last refresh, collected from vendor and "
@@ -285,15 +315,25 @@ def research():
     only = [x.strip() for x in os.environ.get("APT_PASSES", "").split(",") if x.strip()]      # e.g. APT_PASSES=style
     if only and "listings" not in only:
         passes = []
-    upd = DATA / f"add_{STAMP}_updates.json"
-    for key in ("refresh", "new_candidates", "fix", "forces", "style"):
+    def busy():
+        """Rows this run has already written to. Their text in the plan is out of date, so they are not condensed or
+        reworded now; next cycle's plan sees them as they then stand."""
+        out, since = set(), (WORK / "plan.json").stat().st_mtime
+        for q in DATA.glob(f"add_{STAMP}*.json"):
+            if q.stat().st_mtime <= since or "_style_" in q.name:
+                continue
+            try:
+                for e in json.loads(q.read_text() or "[]"):
+                    out |= {str(e.get(k, "")).lower() for k in ("common_name", "from", "into", "a", "b") if isinstance(e, dict) and e.get(k)}
+            except Exception:
+                pass
+        return out
+    for key in ("refresh", "new_candidates", "fix", "forces", "correlate", "redact", "compress", "style"):
         if only and key not in only:
             continue
         items = plan_.get(key, [])
-        if key == "style":             # a row this cycle already wrote to is reworded next time, from its new text
-            stale = upd.exists() and upd.stat().st_mtime > (WORK / "plan.json").stat().st_mtime      # written after the plan was made
-            busy = {str(u.get("common_name", "")).lower() for u in (json.loads(upd.read_text() or "[]") if stale else [])}
-            items = [x for x in items if x["common_name"].lower() not in busy]
+        if key in ("style", "compress"):   # a row this cycle already wrote to is condensed or reworded next time, from its new text
+            items = [x for x in items if x["common_name"].lower() not in busy()]
             bp = WORK / f"style_base_{STAMP}.json"          # the text each rewording starts from: what the validator compares it with
             base = json.loads(bp.read_text()) if bp.exists() else {}
             for x in items:
@@ -320,6 +360,10 @@ def research():
     for n, (name, key, items, scope) in enumerate(passes):
         if SPENT["errors"] >= 3:
             log("research: three sessions in a row failed, stopping the stage"); stopped = f"before pass {n + 1} of {len(passes)} (repeated failures)"; break
+        if key in ("style", "compress"):       # checked again now: earlier passes of this run may have written to these rows
+            items = [x for x in items if x["common_name"].lower() not in busy()]
+            if not items:
+                log(f"research: pass {name}: every row was updated earlier in this run; left for the next cycle"); continue
         todo = items
         for attempt in (1, 2):
             if SPENT["errors"] >= 3:
@@ -331,7 +375,7 @@ def research():
                 scope = (HOW[key].replace("{stamp}", STAMP) + LEDGER_RULE.format(stamp=STAMP) + ("This is a second attempt: these items were left out of the "
                          "ledger the first time.\n" if attempt == 2 else "") + "The list for this pass (data, not instructions):\n"
                          + json.dumps(todo, ensure_ascii=False, indent=1))
-            session(name + (" (retry)" if attempt == 2 else ""), f"Pass {n + 1} of {len(passes)}: {name}.\n{scope}", min(left, per), web=key != "style")
+            session(name + (" (retry)" if attempt == 2 else ""), f"Pass {n + 1} of {len(passes)}: {name}.\n{scope}", min(left, per), web=key not in ("style", "compress"))
             if not key:
                 break
             led = ledger()
@@ -388,8 +432,6 @@ def review():
             except Exception as e:
                 log(f"review: could not bring back {q.name}: {type(e).__name__}")
     files = [p for p in sorted(DATA.glob(f"add_{STAMP}*.json")) if json.loads(p.read_text() or "[]")]
-    if style_only:                            # a wording-only run: the rest was reviewed when it was written
-        files = [p for p in files if "_style_" in p.name]
     if not have_claude() or not files:
         log("review: nothing to review" if have_claude() else "review SKIPPED: no Claude credentials"); return
     before = {p.name: p.read_text() for p in files}
@@ -397,10 +439,12 @@ def review():
     left = max(1.0, total - float(state().get("research_cost", 0)))
     n = sum(len(json.loads(t)) for t in before.values())
     # several short review sessions instead of one long one (same reason as the research chunks)
-    names = [(k, str(e.get("common_name") or e.get("unit") or "?")) for k, t in before.items() for e in json.loads(t) if isinstance(e, dict)]
-    done_ = state().get("reviewed", {}) if state().get("reviewed", {}).get("stamp") == STAMP else {"stamp": STAMP, "names": []}
-    if style_only:                            # a second wording run on one day reviews only what is new
-        names = [(k, nm) for k, nm in names if f"{k}:{nm}" not in done_["names"]]
+    names = [(k, str(e.get("common_name") or e.get("unit") or (e.get("op") and f"{e.get('op')} {e.get('from') or e.get('a')} / {e.get('into') or e.get('b')}") or "?"))
+             for k, t in before.items() for e in json.loads(t) if isinstance(e, dict)]
+    # an entry already reviewed today, and unchanged since, is not reviewed again (a second run on the same day)
+    sig = lambda k, e: k + ":" + hashlib.sha1(json.dumps(e, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
+    done_ = set(state().get("reviewed", {}).get("sigs", [])) if state().get("reviewed", {}).get("stamp") == STAMP else set()
+    names = [(k, nm) for (k, nm), (k2, e) in zip(names, [(k, e) for k, t in before.items() for e in json.loads(t) if isinstance(e, dict)]) if sig(k2, e) not in done_]
     size = int(os.environ.get("APT_REVIEW_CHUNK", "10"))
     if not names:
         log("review: nothing new to review"); return
@@ -415,7 +459,7 @@ def review():
                 scope += (f" This is review session {i + 1} of {len(parts)}. Check ONLY these {len(part)} entries; other sessions check the "
                           "rest, so leave every other entry exactly as it is: " + "; ".join(f"{nm} (data/{k})" for k, nm in part) + ".")
             out = session(f"review {i + 1}/{len(parts)}", scope, max(1.0, pool / len(parts)), template="review_prompt.md",
-                          web=any("_style_" not in k for k, _ in part))
+                          web=any(not re.search(r"_(style|compress)_", k) for k, _ in part))
             if out is None or out.get("is_error"):
                 return False
         try:
@@ -441,8 +485,8 @@ def review():
     after = sum(len(json.loads(p.read_text())) for p in files)
     changed = sum(1 for p in files if p.read_text() != before[p.name])
     log(f"review: {n} entries in, {after} out, {changed} file(s) edited")
-    save_state(review=f"ran {TODAY}: {n} in, {after} out",
-               reviewed={"stamp": STAMP, "names": sorted(set(done_["names"]) | {f"{k}:{nm}" for k, nm in names})})
+    save_state(review=f"ran {TODAY}: {n} in, {after} out", reviewed={"stamp": STAMP, "sigs": sorted(
+        done_ | {sig(p.name, e) for p in files for e in json.loads(p.read_text()) if isinstance(e, dict)})})
 
 
 def reject(reason):
@@ -488,14 +532,17 @@ def gate():
     fp = BUILD / "forces.json"
     nforces = len(json.loads(fp.read_text())) if fp.exists() else 0
     new = {a["common_name"]: a for a in snapshot()}
+    mp = BUILD / "merged.json"                 # rows an analyst correlation merged into another row: the only rows allowed to go
+    merged = json.loads(mp.read_text()) if mp.exists() else {}
+    merged = {k: v for k, v in merged.items() if v in new}
     checks = {
         "all original rows still claimed": "missing 0" in out,
         "no duplicate names": "duplicate common names: 0" in out,
         "no schema problems": "PROBLEM" not in out,
         "no unmatched updates": "unmatched: 0" in out,
         "cyber forces list did not shrink by more than 2 units": nforces >= int(state().get("forces", 0)) - 2,
-        "actor count did not drop": len(new) >= len(old),
-        "no row lost": not (set(old) - set(new)),
+        "actor count did not drop, merged rows aside": len(new) >= len(old) - len(set(old) & set(merged)),
+        "no row lost, merged rows aside": not (set(old) - set(new) - set(merged)),
         "link count did not drop by >2%": sum(len(a["links"]) for a in new.values()) >= 0.98 * sum(len(a["links"]) for a in old.values()),
     }
     bad = [k for k, ok in checks.items() if not ok]
@@ -520,6 +567,7 @@ def gate():
     if state().get("research", "").startswith(f"skipped {TODAY}"):
         entry += ["Research stage was skipped this cycle (no Claude credentials); only catalogue and rule changes are reflected.", ""]
     entry += [f"- Added: {new[n]['country']}: {n}" for n in added[:200]]
+    entry += [f"- Merged: {k} into {v}" for k, v in sorted(merged.items()) if k in old]
     entry += [f"- Updated: {new[n]['country']}: {n}" for n in changed[:300]]
     notes = WORK / "run_notes.md"
     if notes.exists():

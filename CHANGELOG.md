@@ -1,7 +1,8 @@
 ## 2026-12-14
-943 actors (1 added, 213 updated).
+942 actors (1 added, 222 updated).
 
 - Added: Russia: Caspian Raven
+- Merged: Z-Pentest into Cyber Army of Russia Reborn
 - Updated: North Korea: 110th Research Center (Technical Reconnaissance Bureau)
 - Updated: Russia / CIS: ALPHV / BlackCat
 - Updated: Taiwan: APT-C-01 (Poison Vine / GreenSpot)
@@ -25,6 +26,7 @@
 - Updated: North Korea: APT38 (BlueNoroff)
 - Updated: China: APT40
 - Updated: China: APT41
+- Updated: Iran: APT42
 - Updated: Iran: Agrius
 - Updated: North Korea: Andariel
 - Updated: Sudan: Anonymous Sudan
@@ -60,10 +62,12 @@
 - Updated: China: CopperDragon
 - Updated: Ukraine: Core Werewolf
 - Updated: China: CrazyHunter
+- Updated: Russia: Cyber Army of Russia Reborn
 - Updated: Iran: Cyber Islamic Resistance (Electronic Operations Room)
 - Updated: Belarus: Cyber Partisans
 - Updated: Iran: Cyber Toufan
 - Updated: Iran: CyberAv3ngers
+- Updated: Austria: DSIRF (KNOTWEED)
 - Updated: Lebanon: Dark Caracal
 - Updated: South Korea: DarkHotel
 - Updated: Italy: Dataflow Security
@@ -86,8 +90,10 @@
 - Updated: Philippines: FUNNULL (Triad Nexus)
 - Updated: North Korea: Famous Chollima (DPRK IT workers)
 - Updated: China: FamousSparrow
+- Updated: Germany: FinFisher
 - Updated: China: Flax Typhoon
 - Updated: China: GoldFactory
+- Updated: Unattributed: Gootloader operators
 - Updated: Unattributed: Guacamaya
 - Updated: Unattributed: Gunra
 - Updated: Ukraine: Head Mare
@@ -105,6 +111,7 @@
 - Updated: North Korea: Lazarus Group
 - Updated: Russia: LockBit
 - Updated: United States: LuBian mining pool bitcoin theft (2020; CVERC claim, unnamed actor)
+- Updated: China: LuminousMoth
 - Updated: Ukraine / Russia: MUMMY SPIDER (Emotet)
 - Updated: North Korea: Moonstone Sleet
 - Updated: Iran: MuddyWater
@@ -127,6 +134,7 @@
 - Updated: Brazil: Poseidon Group
 - Updated: Russia: Positive Technologies
 - Updated: Israel: Predatory Sparrow (Gonjeshke Darande)
+- Updated: United Arab Emirates: Project Raven
 - Updated: Unattributed: PseudoSticky
 - Updated: Israel: Radiant Research Labs
 - Updated: Iran: Rampant Kitten
@@ -134,6 +142,7 @@
 - Updated: Iran: Ravin Academy
 - Updated: China: Red Heron
 - Updated: China: Red Menshen
+- Updated: Malaysia: RipperSec
 - Updated: Russia: RomCom
 - Updated: Russia / Ukraine: Royal / BlackSuit / Chaos
 - Updated: Russia: Rybar
@@ -153,6 +162,7 @@
 - Updated: Russia: Solntsepek
 - Updated: Unattributed: Sowbug
 - Updated: China: Space Pirates
+- Updated: United Arab Emirates: Stealth Falcon
 - Updated: Ukraine: Sticky Werewolf
 - Updated: Unattributed: StingyBasilisk
 - Updated: Unattributed: Storm-0501
@@ -217,40 +227,27 @@
 - Updated: China: Yulong Flood
 
 Researcher notes:
-Pass 2 (style 13-24): reworded 12 rows (Naikon, APT15, Pitty Tiger, Tonto Team, APT40, APT31, Impersonating Panda, APT10, TA410, Earth Berberoka, Red Menshen, Salt Typhoon) in data/add_20261214_style_updates.json. No research.
-Validation of my 12 rows is clean. The validator still flags rows from other passes (Vapor Panda, CyberAv3ngers, Evasive Panda, Storm-2035, Patchwork, Cellebrite, UAT-7810, Turla, UAC-0184, Arid Viper, Intellexa); I did not touch them.
-Pass 6 (style 61-72): reworded 12 rows (MuddyWater, Chafer, Scarred Manticore, Void Manticore, Agrius, Cyber Toufan, Domestic Kitten, Silent Librarian, Iridium, WIRTE, Dark Caracal, Unit 8200) in data/add_20261214_style_updates.json. No research.
-Validation of my 12 rows is clean. The validator still flags the same other-pass rows listed above; I did not touch them.
-Pass 7 (style 73-84): reworded 12 rows (NSO Group, Candiru, Paragon Solutions, Black Cube, Donot Team, Bitter, Mysterious Elephant, CNC, Bahamut, WindShift, Equation Group, Lamberts) in data/add_20261214_style_updates.json. No research.
-Pass 10 (style 109-120): reworded 12 rows (UNC7017, Rybar, Yulong Flood, BIA (NoviSpy operators), Vortex Werewolf, PseudoSticky, SiribClone, Unicorn, Unnamed APT (PT ESC), UAC-0244, UAC-0218, SLIME86) in data/add_20261214_style_updates.json. No research.
-Validation of my 12 rows is clean. The validator still flags the same other-pass rows (Vapor Panda, CyberAv3ngers, Evasive Panda, Storm-2035, Patchwork, Cellebrite, UAT-7810, Turla, UAC-0184, Arid Viper, Intellexa); I did not touch them.
-Validation of my 12 rows is clean. The validator still flags the same other-pass rows (Vapor Panda, CyberAv3ngers, Evasive Panda, Storm-2035, Patchwork, Cellebrite, UAT-7810, Turla, UAC-0184, Arid Viper, Intellexa); I did not touch them.
-Review: 8 ok, 2 corrected, 0 removed, 0 unverified
-Operation Parliament: overlaps cell had process wording ("recalled from that report") and an unattributed ranking; now names Kaspersky as the source and keeps the unverified caveat.
-NightEagle: recent cell said Kaspersky's wording "was not checked here" (process wording); now "is not confirmed".
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified
-Review: 9 ok, 1 corrected, 0 removed, 0 unverified
-Titan Panda: reword swapped "sophisticated" for "advanced" (a stock adjective); adjective removed.
-Review: 9 ok, 0 corrected, 1 removed, 0 unverified
-Groundbait: reword swapped CyberX's "more sophisticated" for "more advanced" (a stock adjective, not the source's word); entry removed and the old overlaps cell stays.
-Review: 9 ok, 0 corrected, 1 removed, 0 unverified
-UAT-11473: reword attributed 'highly sophisticated' to Talos, which the old cell did not say; entry removed and the old summary stays.
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified (session 11: UNK_AcademicFlare, UTA0355, APT-C-12, Armored Likho, ChainedShark, CL-STA-1009, StingyBasilisk, UAC-0226, UNC7017, Rybar)
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified (session 12: Yulong Flood, BIA, Vortex Werewolf, PseudoSticky, SiribClone, Unicorn, Unnamed APT PT ESC, UAC-0244, UAC-0218, SLIME86)
-Review: 9 ok, 1 corrected, 0 removed, 0 unverified (session 13: SLIME22, SLIME27, SHADOW-EARTH-067, Red Heron, Operation GriefLure, Positive Technologies, L3Harris Trenchant, Dataflow Security, Radiant Research Labs, VajraEleph)
-Operation GriefLure (unnamed actor): reworded ttps said the phishing "is lured"; changed to "The lures are" to match the original meaning.
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified
-Review: 8 ok, 2 corrected, 0 removed, 0 unverified (session 15)
-Cyber Partisans: process wording "article not retrievable from this network" replaced with "(unverified, not checked against the article)".
-Review: 10 ok, 0 corrected, 0 removed, 0 unverified (session 16)
-Head Mare: duplicated sentence removed; process wording "articles read" replaced; caveat that the vendors do not equate PhantomCore with Head Mare kept.
-Review: 8 ok, 1 corrected, 0 removed, 0 unverified (session 17)
-Bearlyfy: "its own GenieLocker ransomware" made the ransomware F6's; restored to "the group's own GenieLocker ransomware".
+Correlate pass: merged Z-Pentest into CARR (US DoJ release says "CARR, also known as Z-Pentest").
+Related RipperSec to the Cyber Islamic Resistance umbrella (Securonix names it among the teams connected). Marked Dark Storm Team distinct: Securonix places it in a separate adjacent layer, and Cyble and Intel 471 describe pro-Russian alignment.
+Marked Iridium (Resecurity) and Sandworm distinct: the name is the only link.
+Not verified: the Cyble and Intel 471 alignment claims were read from search snippets only.
+Correlate pass 2: related Mustang Panda and LuminousMoth (Kaspersky, medium to high confidence, tracked separately), Stealth Falcon and Project Raven (Microsoft naming list), and Gootloader operators and Vanilla Tempest (Huntress).
+Marked Salt Typhoon and UAT-9244 distinct: Talos could not be fetched (403), so a secondary report supplies "no confirmed link". The Talos name was cleared from the Salt Typhoon row.
+Redacted the Amnesty and Reuters overlap sentence on Stealth Falcon: the Reuters page does not name Stealth Falcon and no Amnesty source was found.
+Redact pass: APT42 BELLACIAO/NICECURL claim redacted (no page names them); replaced by the GBHackers/DarkAtlas 2026-07-21 item. Bitter PapRAT item redacted and re-added with date and detail (press dates 2026-11-02/04; Fortinet's own page not fetched).
+BrazenBamboo "(unverified)" marker removed on the strength of the eSecurityPlanet search result; direct fetch gave 403 and only that outlet carries the Shenzhen claim.
+DSIRF and FinFisher "could not be verified" notes replaced with sourced 2023 items; the Austrian and Munich outcomes are not found. The bankinfosecurity fetch returned an unrelated page, so the FinFisher item rests on search results.
+Review: 4 ok, 4 corrected, 2 removed, 0 unverified
+Kimsuky compress: removed; dropped detail from items under two years old and could not be restored while staying 10% shorter.
+Lazarus Group compress: removed; same reason.
+Dark Storm Team distinct: removed Cyble/Intel 471 claim with no fetched source.
+Iridium/Sandworm distinct: removed unsourced Resecurity claim.
+Mustang Panda/LuminousMoth relate: removed "tracks it separately", not on the Kaspersky page.
+Salt Typhoon/UAT-9244 distinct: removed unsupported Talos/news claims and a false "name is removed" statement.
+Review (session 2): 4 ok, 3 corrected, 0 removed, 0 unverified
+APT42: removed process sentence about BELLACIAO/NICECURL not appearing on the page.
+Bitter: dated the item to the Hackread date and removed the process sentence about the Fortinet post date.
+FinFisher: indictment wording said "without required approval"; the page says evading export controls. Reworded and named the source.
 
 ## Pass 1 (style 1-12)
 Reworded the `recent`/`summary`/`ttps`/`overlaps` cells of all 12 rows on the style 1-12 list (Mustang Panda,

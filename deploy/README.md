@@ -45,3 +45,10 @@ cycle a `style` pass rewords up to 24 existing rows that break them (`APT_STYLE_
 refuses a rewording that loses or adds a name, a number or a caveat. `apt.py style -v` lists what is still flagged.
 To run only that pass: add `-p Environment="APT_PASSES=style APT_STYLE_ROWS=48"` to the `systemd-run` line and give the
 stages `plan research review gate publish github notify`.
+
+Analyst operations (`data/SPEC.md`, "Analyst operations"): besides research, each cycle runs three more passes.
+`correlate` decides pairs of rows that may be one actor or should reference each other (merge, relate or distinct;
+`APT_CORRELATE`, default 8 pairs). `redact` sources or removes statements marked unverified (`APT_REDACT`, default 5
+rows); any pass may also redact a statement it finds wrong. `compress` condenses `recent` cells over 2,500 characters
+(`APT_COMPRESS`, default 4 rows). Each has a mechanical check, and at the gate a faulty entry is dropped on its own.
+`APT_PASSES=correlate,redact,compress` runs only those.

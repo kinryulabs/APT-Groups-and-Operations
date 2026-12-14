@@ -15,6 +15,18 @@ source to fetch. For each, print the row with `{py} scripts/apt.py show "<common
 with the current one, sentence by sentence. If it changes, drops or adds a fact, a name, a number, a date or a caveat,
 or reads as more certain than the original, correct that sentence back or remove the entry. A rewording cuts
 nothing: do not shorten these entries. Verdicts as below.
+If `data/add_{stamp}_compress_updates.json` is listed below, its entries are condensed `recent` cells, also with no
+source to fetch. Compare each with the current cell the same way: detail may have been dropped from items more than two
+years old, but nothing may be added or changed, no item of the last two years may be missing, and no caveat may be
+dropped from a statement that was kept. Correct or remove an entry that fails.
+If `data/add_{stamp}_correlations.json` is listed below, each entry links two existing rows (SPEC, "Analyst operations").
+Fetch its links. A `merge` stands only if a page states that the two names are the same actor, in the page's own
+words; "overlaps with", "linked to", "shares tooling with" or "subgroup of" is not that: change the entry to `relate`
+with a sentence saying what the page says, or remove it. A `relate` stands only if the page connects the two and its
+`text` says no more than the page does and names who says it. When in doubt remove the entry: a missing cross-reference
+costs little, a wrong merge deletes a row.
+An update with `redact` removes a statement from an existing row: check that `why` is true (fetch the row's links if
+it claims the source does not support the statement). If the statement is in fact supported, remove the `redact`.
 {scope}
 
 Read `data/SPEC.md` first (row schema, confidence rule, "Analyst rules" at the end).

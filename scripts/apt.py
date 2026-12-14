@@ -136,6 +136,41 @@ def cmd_validate(ar):
             m = re.search(r"[^.]{0,60}\b(?:the (?:page|report|post) I\b|I (?:could|did|fetched|read|found|was|cannot|have)\b|this (?:session|pass)\b)[^.]{0,40}", json.dumps(r, ensure_ascii=False))
             if m:
                 print(f"   PROBLEM {r.get('common_name')}: process wording in a cell: ...{m.group(0)}..."); bad += 1
+        if p.stem.endswith("_correlations"):                   # analyst correlation: merge / relate / distinct between two rows
+            names = {a["common_name"].lower() for a in ix.rows}
+            probs, merges = [], 0
+            rows = rows if isinstance(rows, list) else []
+            for i, op in enumerate(rows):
+                kind = op.get("op") if isinstance(op, dict) else None
+                x, y = (str(op.get("from", "")), str(op.get("into", ""))) if kind == "merge" else (str(op.get("a", "")), str(op.get("b", ""))) if kind in ("relate", "distinct") else ("", "")
+                tag = f"[{i}] {kind} {x} / {y}"
+                if kind not in ("merge", "relate", "distinct"): probs.append(f"{tag}: op must be merge, relate or distinct"); continue
+                gone = set(json.loads((BUILD / "merged.json").read_text())) if (BUILD / "merged.json").exists() else set()
+                for n in (x, y):
+                    if n.lower() not in names and n not in gone: probs.append(f"{tag}: no row named {n!r}")
+                if x.lower() == y.lower(): probs.append(f"{tag}: the same row twice")
+                links = op.get("links")
+                if kind != "distinct" and (not isinstance(links, list) or not links or any(not str(l).startswith("http") for l in links)):
+                    probs.append(f"{tag}: needs at least one http link to a page that names both")
+                if kind == "merge":
+                    merges += 1
+                    if len(str(op.get("why", "")).split()) < 6: probs.append(f"{tag}: `why` must say who states they are the same actor")
+                if kind == "relate":
+                    text = str(op.get("text", ""))
+                    if len(text.split()) < 6 or _st.problems(text): probs.append(f"{tag}: `text` must be one plain sentence (SPEC, Writing): {[k for k, _ in _st.problems(text)]}")
+                    if not re.search(r"\b(per|by|according to|says?|said|reports?|reported|links?|linked|assess\w*|attribut\w+|found|notes?d?|describes?d?|tracks?)\b", text, re.I):
+                        probs.append(f"{tag}: `text` must name who makes the link")
+                if kind == "distinct" and len(str(op.get("why", "")).split()) < 4: probs.append(f"{tag}: `why` is required")
+            if merges > _fx_max():
+                probs.append(f"{merges} merges in one cycle; at most {_fx_max()} are applied")
+            if probs and not ar.style:              # at the gate a faulty correlation is dropped; it never rejects the cycle
+                badi = {int(x[1:x.index("]")]) for x in probs if x.startswith("[")}
+                p.write_text(json.dumps([op for i, op in enumerate(rows) if i not in badi], ensure_ascii=False, indent=1))
+                print(f"{p.name}: {len(rows)} correlations, {len(badi)} dropped as faulty: " + "; ".join(probs)[:300]); continue
+            print(f"{p.name}: {len(rows)} correlations, {len(probs)} problems")
+            for x in probs:
+                print("    PROBLEM", x)
+            bad += len(probs); continue
         if p.stem.endswith("_forces") or p.stem == "cyber_forces":       # state cyber forces: organisations, own schema
             import forces as _fo
             rows = rows.get("units", []) if isinstance(rows, dict) else rows
@@ -159,16 +194,20 @@ def cmd_validate(ar):
             # A rewording is judged against the text its session was given (work/style_base_<stamp>.json, written by
             # the pipeline), not against the built row: once a rewording is built in, the row IS the rewording.
             bp = WORK / f"style_base_{p.name[4:12]}.json"
-            base = json.loads(bp.read_text()) if "_style_" in p.name and bp.exists() else {}
+            edit = re.search(r"_(style|compress)_", p.name)
+            base = json.loads(bp.read_text()) if edit and bp.exists() else {}
             for u in rows:
                 a = byname.get(str(u.get("common_name", "")).lower())
                 for k, v in ((u.get("set") or {}).items() if a else ()):
-                    if "_style_" in p.name:                     # a rewording: same facts, or it does not go in
+                    if edit:                                    # a rewording or a condensed cell: checked against its base, or it does not go in
                         was = base.get(a["common_name"], {}).get(k, a.get(k, ""))
                         if set(u) - {"common_name", "set"}:
-                            why = "a rewording entry holds only common_name and set"
+                            why = "this entry holds only common_name and set"
                         elif k not in _st.FIELDS or not isinstance(v, str):
                             why = "not a prose cell"
+                        elif edit.group(1) == "compress":
+                            why = ("only `recent` is condensed" if k != "recent" else _st.condensed_ok(was, v, a["common_name"]))
+                            why = why and f"not an acceptable condensed cell ({why})"
                         elif len(v.strip()) < 0.7 * len(was):
                             why = "more than 30% shorter than the cell it rewords: a rewording cuts nothing"
                         else:
@@ -180,6 +219,30 @@ def cmd_validate(ar):
                         why = _fx.set_problem(a, k, v)
                     if why:
                         print(f"   PROBLEM {u['common_name']}: set {k}: {why}"); bad += 1
+            before_red, bad0 = json.dumps(rows), bad
+            for u in rows:                                      # redaction: an exact statement taken out of a cell, with a reason
+                a = byname.get(str(u.get("common_name", "")).lower())
+                red = u.get("redact")
+                if red is None or not a:
+                    continue
+                if not ar.style and (not isinstance(red, dict) or len(str(u.get("why", "")).split()) < 4 or any(k not in _fx.REDACT_KEYS or not isinstance(v, list) or not all(isinstance(x, str) and x.strip() for x in v) for k, v in red.items())):
+                    u.pop("redact"); print(f"   dropped a faulty redaction on {u['common_name']}"); continue      # at the gate: dropped, never a rejection
+                if not isinstance(red, dict) or not all(isinstance(v, list) and all(isinstance(x, str) and x.strip() for x in v) for v in red.values()):
+                    print(f"   PROBLEM {u['common_name']}: redact must be {{cell: [exact text, ...]}}"); bad += 1; continue
+                if len(str(u.get("why", "")).split()) < 4:
+                    print(f"   PROBLEM {u['common_name']}: a redaction needs `why` (what is wrong with the statement)"); bad += 1
+                for k, cuts in red.items():
+                    cell = " ".join(str(a.get(k, "")).split())
+                    if k not in _fx.REDACT_KEYS:
+                        print(f"   PROBLEM {u['common_name']}: redact {k}: not a cell that can be redacted"); bad += 1
+                    elif ar.style:                              # only while writing: after a build the text is gone, as intended
+                        for cut in cuts:
+                            if " ".join(cut.split()) not in cell:
+                                print(f"   PROBLEM {u['common_name']}: redact {k}: text not found in the cell (give it exactly): {cut[:70]}"); bad += 1
+                        if sum(len(c) for c in cuts) > 0.6 * max(1, len(cell)):
+                            print(f"   PROBLEM {u['common_name']}: redact {k}: would remove more than 60% of the cell"); bad += 1
+            if json.dumps(rows) != before_red and not pruned:
+                p.write_text(json.dumps(rows, ensure_ascii=False, indent=1))
             if pruned:
                 for u, k, why in pruned:
                     u["set"].pop(k, None); print(f"   dropped rewording {u.get('common_name')} / {k}: {why}")
@@ -214,6 +277,11 @@ def cmd_validate(ar):
             print("   ", x)
         bad += len(probs)
     sys.exit(1 if bad else 0)
+
+
+def _fx_max():
+    import fixups as _fx
+    return _fx.MAX_MERGES
 
 
 def misp_missing(ix):
@@ -406,13 +474,59 @@ def cmd_plan(ar):
                  key=lambda a: (a["actor_type"] not in STATE_TYPES, seen.get("style:" + a["common_name"], ""), -len(_st.row_problems(a))))
     style_list = [dict(common_name=a["common_name"], cells={k: a[k] for k in sorted({k for k, _, _ in _st.row_problems(a)})},
                        problems=[f"{k}: {kind}: {ex}" for k, kind, ex in _st.row_problems(a)][:12]) for a in sty[:ar.style]]
-    plan = {"forces": forces_list, "style": style_list, "new_candidates": cands[:ar.new],
+    # analyst correlation: pairs of rows that may be one actor or that should point at each other
+    byname = {a["common_name"]: a for a in A}
+    pkey = lambda x, y: "pair:" + " | ".join(sorted((x, y)))
+    pairs, tok_rows = {}, {}
+    for t, rows in ix.tok.items():             # one row's common name is a name or alias on another row
+        if len(rows) > 1 and len(t) >= 6:
+            for i in range(len(rows)):
+                for j in range(i + 1, len(rows)):
+                    if norm(rows[i]["common_name"]) == t or norm(rows[j]["common_name"]) == t:
+                        pairs.setdefault(pkey(rows[i]["common_name"], rows[j]["common_name"]), (0, rows[i]["common_name"], rows[j]["common_name"], f"the name '{t}' appears on both rows: one actor, or an alias that belongs to only one of them?"))
+    rare = {}
+    for a in A:                                # two or more uncommon tools in common, and neither row mentions the other
+        for t in {x.strip().lower() for x in re.split(r"[,;/]", re.sub(r"\([^)]*\)", "", a["tools"])) if len(x.strip()) >= 5}:
+            rare.setdefault(t, []).append(a["common_name"])
+    shared = Counter()
+    for t, ns in rare.items():
+        if 2 <= len(ns) <= 4:
+            for i in range(len(ns)):
+                for j in range(i + 1, len(ns)):
+                    shared[(ns[i], ns[j], )] += 1; tok_rows.setdefault((ns[i], ns[j]), []).append(t)
+    says = lambda x, y: y.lower() in (byname[x]["overlaps"] + " " + byname[x]["other_names"] + " " + byname[x]["summary"] + " " + byname[x]["notes"]).lower()
+    for (x, y), n in shared.items():
+        if n >= 2 and not says(x, y) and not says(y, x):
+            pairs.setdefault(pkey(x, y), (1, x, y, "both rows list the tools " + ", ".join(sorted(tok_rows[(x, y)])[:4]) + " and neither mentions the other"))
+    for a in S:                                # a state row names another row in its overlaps; that row says nothing back
+        for b in A:
+            n = b["common_name"]
+            if b is not a and len(n) >= 6 and re.search(r"(?<![\w-])" + re.escape(n) + r"(?![\w-])", a["overlaps"]) and not says(n, a["common_name"]):
+                pairs.setdefault(pkey(a["common_name"], n), (2, a["common_name"], n, f"the {a['common_name']} row links itself to {n} ('{a['overlaps'][:200]}') but the {n} row does not mention {a['common_name']}"))
+    def brief(n):
+        r = byname[n]
+        return dict(common_name=n, country=r["country"], type=r["actor_type"], status=r["status"], names=names(r)[:200], summary=r["summary"][:300],
+                    tools=r["tools"][:200], overlaps=r["overlaps"][:300], links=r["links"][:4])
+    cor = sorted([(k, v) for k, v in pairs.items() if seen.get(k, "") < recent_cut], key=lambda kv: (seen.get(kv[0], ""), kv[1][0], kv[0]))
+    correlate_list = [dict(name=k[5:], question=v[3], a=brief(v[1]), b=brief(v[2])) for k, v in cor[:ar.correlate]]
+    # statements marked as unverified or written from memory: source them or take them out
+    MARK = re.compile(r"[^.]*(?:\(unverified\)|unsourced|could not be verified|not verified|no source link|from analyst knowledge|from memory|unconfirmed report)[^.]*\.?", re.I)
+    red = sorted([a for a in A if MARK.search(" ".join(a[k] for k in _st.FIELDS)) and seen.get("redact:" + a["common_name"], "") < fix_cut],
+                 key=lambda a: (a["actor_type"] not in STATE_TYPES, seen.get("redact:" + a["common_name"], ""), a["common_name"]))
+    redact_list = [dict(common_name=a["common_name"], country=a["country"], links=a["links"][:6],
+                        statements=[dict(cell=k, text=m.group(0).strip()) for k in _st.FIELDS for m in MARK.finditer(a[k])][:8]) for a in red[:ar.redact]]
+    # `recent` cells grown too long to scan: condense the older items
+    big = sorted([a for a in A if len(a["recent"]) > _st.COMPRESS_OVER and seen.get("compress:" + a["common_name"], "") < fix_cut],
+                 key=lambda a: (seen.get("compress:" + a["common_name"], ""), -len(a["recent"])))
+    compress_list = [dict(common_name=a["common_name"], length=len(a["recent"]), cells={"recent": a["recent"]}) for a in big[:ar.compress]]
+    style_list = [x for x in style_list if x["common_name"] not in {c["common_name"] for c in compress_list}]      # condensed first, reworded next cycle
+    plan = {"forces": forces_list, "style": style_list, "correlate": correlate_list, "redact": redact_list, "compress": compress_list, "new_candidates": cands[:ar.new],
             "refresh": [dict(common_name=a["common_name"], country=a["country"], names=names(a), languages=LANGS.get(a["country"], ""),
                              latest=a["recent"][-300:]) for a in refresh[:ar.refresh]],
             "fix": [dict(common_name=a["common_name"], country=a["country"], problem=problem(a)) for a in fix[:ar.fix]]}
     out = Path(ar.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(plan, ensure_ascii=False, indent=1))
-    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {nfix} fix, {len(forces_list)} of {len(F) + len(gap)} cyber forces, {len(style_list)} of {len(sty)} wording")
+    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {nfix} fix, {len(forces_list)} of {len(F) + len(gap)} cyber forces, {len(style_list)} of {len(sty)} wording, {len(correlate_list)} of {len(cor)} correlation pairs, {len(redact_list)} of {len(red)} unverified, {len(compress_list)} of {len(big)} to condense")
 
 
 def cmd_lint(_):
@@ -614,6 +728,24 @@ def cmd_sourcecheck(ar):
         links = sorted({l for it in items for l in (it.get("links") or []) if isinstance(l, str)})
         with cf.ThreadPoolExecutor(6) as ex:
             pages = dict(zip(links, ex.map(page, links)))
+        if p.stem.endswith("_correlations"):          # a link between two rows stands only if one page names both of them
+            toks = lambda n: {t for t in name_tokens(ix.get(n, {"common_name": n})) if len(t) >= 5} | {norm(n)}
+            for it in items:
+                if it.get("op") == "distinct":
+                    keep.append(it); continue
+                x, y = (it.get("from"), it.get("into")) if it.get("op") == "merge" else (it.get("a"), it.get("b"))
+                got = [pages[l] for l in (it.get("links") or []) if pages.get(l)]
+                both = any(any(t in pg for t in toks(str(x))) and any(t in pg for t in toks(str(y))) for pg in got)
+                if both or (not got and it.get("op") == "relate"):       # an unreadable page: a cross-reference may stand, a merge may not
+                    keep.append(it); blind += not got
+                else:
+                    drop.append(it)
+            if drop:
+                WORK.mkdir(exist_ok=True)
+                (WORK / f"dropped_{p.name}").write_text(json.dumps(drop, ensure_ascii=False, indent=1))
+                p.write_text(json.dumps(keep, ensure_ascii=False, indent=1))
+            print(f"{p.name}: {len(items)} items, {len(drop)} dropped (no page names both rows), {blind} could not be checked")
+            continue
         for it in items:
             base = ix.get(it.get("common_name"), {})
             names = {t for t in name_tokens({**base, **{k: v for k, v in it.items() if isinstance(v, str)}}) if len(t) >= 5}
@@ -656,7 +788,7 @@ def main():
     p = sp.add_parser("gaps"); p.add_argument("source", choices=["mitre", "ms", "misp"]); p.add_argument("-v", "--verbose", action="store_true"); p.set_defaults(fn=cmd_gaps)
     p = sp.add_parser("batch"); p.add_argument("source", choices=["misp"]); p.add_argument("n", type=int); p.set_defaults(fn=cmd_batch)
     p = sp.add_parser("brief"); p.add_argument("batch"); p.add_argument("out"); p.add_argument("--budget", type=int, default=25); p.add_argument("--today", default="2026-11-27"); p.set_defaults(fn=cmd_brief)
-    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--forces", type=int, default=8); p.add_argument("--unsourced", type=int, default=6); p.add_argument("--style", type=int, default=int(os.environ.get("APT_STYLE_ROWS", "24"))); p.set_defaults(fn=cmd_plan)
+    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--forces", type=int, default=8); p.add_argument("--unsourced", type=int, default=6); p.add_argument("--correlate", type=int, default=int(os.environ.get("APT_CORRELATE", "8"))); p.add_argument("--redact", type=int, default=int(os.environ.get("APT_REDACT", "5"))); p.add_argument("--compress", type=int, default=int(os.environ.get("APT_COMPRESS", "4"))); p.add_argument("--style", type=int, default=int(os.environ.get("APT_STYLE_ROWS", "24"))); p.set_defaults(fn=cmd_plan)
     sp.add_parser("lint").set_defaults(fn=cmd_lint)
     p = sp.add_parser("style"); p.add_argument("-v", action="store_true"); p.set_defaults(fn=cmd_style)
     p = sp.add_parser("stale"); p.add_argument("--n", type=int, default=40); p.set_defaults(fn=cmd_stale)

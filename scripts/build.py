@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 ACTOR_FILES = ["china_a", "china_b", "china_new", "russia_cis", "korea_sea", "iran", "mena",
                "south_asia", "west_latam_africa", "ecrime", "unattributed"]
-ACTOR_FILES += sorted(p.stem for p in (Path(__file__).resolve().parent.parent / "data").glob("add_*.json") if not p.stem.endswith(("_updates", "_forces")))
+ACTOR_FILES += sorted(p.stem for p in (Path(__file__).resolve().parent.parent / "data").glob("add_*.json") if not p.stem.endswith(("_updates", "_forces", "_correlations")))
 ORIG_ACTOR_TABS = ["China", "Russia", "North Korea", "Iran", "Israel", "NATO", "Middle East", "Others", "Unknown"]
 import datetime
 from openpyxl.worksheet.hyperlink import Hyperlink
@@ -573,6 +573,7 @@ def main():
     bdir = ROOT / "build"; bdir.mkdir(exist_ok=True)
     (bdir / "actors.json").write_text(json.dumps(actors, ensure_ascii=False, indent=1))
     (bdir / "forces.json").write_text(json.dumps(funits, ensure_ascii=False, indent=1))
+    (bdir / "merged.json").write_text(json.dumps(fixups.MERGED, ensure_ascii=False, indent=1))      # rows a correlation merged away
     (DATA / "existing_names.txt").write_text("\n".join(sorted(
         (f"{a['common_name']} [{a['country']}; {a['actor_type']}] :: {all_names(a)}" for a in actors), key=str.lower)) + "\n")
 

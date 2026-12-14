@@ -66,6 +66,19 @@ python3 -m venv .venv && .venv/bin/pip install openpyxl
 .venv/bin/python scripts/apt.py build
 ```
 
+## How it is updated
+
+An unattended pipeline runs every two weeks. In each run it:
+
+- reads what vendors and governments published since the last run and adds dated, sourced items to the rows they concern;
+- re-checks a rotating set of existing rows for anything newer;
+- correlates rows: where a source states two names are the same actor the rows are merged, and where a source links
+  two actors the link is recorded on both rows;
+- withdraws statements that no source supports, and condenses "Latest" cells that have grown too long to scan;
+- has a second, independent session re-read the source of every change before anything is published.
+
+The rules it works to are in [data/SPEC.md](data/SPEC.md).
+
 ## Corrections
 
 Email contact@kinryu.sh with the row, what is wrong, and a link. Any language.

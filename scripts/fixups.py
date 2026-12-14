@@ -249,6 +249,57 @@ def apply_ms(actors, log):
     log.append(f"Microsoft names filled: {n}")
 
 
+REDACT_KEYS = ("summary", "recent", "ttps", "overlaps", "operations", "tools", "sponsor", "other_names", "target_sectors", "target_regions")
+MAX_MERGES = 3           # per cycle file: a merge removes a row, so one bad session must not be able to remove many
+MERGED = {}              # row merged away this build -> the row it went into (the gate lets exactly these disappear)
+
+
+def apply_correlations(actors, log, data_dir):
+    """Analyst correlation written by the pipeline: data/add_<stamp>_correlations.json (schema: data/SPEC.md,
+    "Analyst operations"). `merge` folds one row into another and carries its content over; `relate` records a sourced
+    link between two rows on both of them; `distinct` changes nothing (it only stops the pair being asked again)."""
+    import json
+    vendor = ("microsoft", "crowdstrike", "mandiant", "gtig", "unit42", "secureworks", "proofpoint", "kaspersky", "eset", "symantec",
+              "trendmicro", "recordedfuture", "talos")
+    for p in sorted(data_dir.glob("add_20*_correlations.json")):
+        merges = 0
+        for op in json.loads(p.read_text() or "[]"):
+            kind = op.get("op")
+            if kind == "merge":
+                s, d = _find(actors, str(op.get("from", ""))), _find(actors, str(op.get("into", "")))
+                if not s or not d or s is d or merges >= MAX_MERGES:
+                    log.append(f"merge skipped: {op.get('from')} -> {op.get('into')}"); continue
+                for k in vendor:                               # the surviving row keeps its own names; the other row's become aliases
+                    if s[k] and not d[k]: d[k] = s[k]
+                    elif s[k]: _add_alias(d, s[k])
+                for x in s["other_names"].split(","):
+                    if x.strip(): _add_alias(d, x.strip())
+                for k in ("first_seen",):
+                    if s[k] and (not d[k] or s[k] < d[k]): d[k] = s[k]
+                if s["last_seen"] > d["last_seen"]: d["last_seen"] = s["last_seen"]
+                if s["status"] == "Active": d["status"] = "Active"
+                for k in ("tools", "operations", "target_sectors", "target_regions"):
+                    have = d[k].lower()
+                    extra = [x.strip() for x in re.split(r"[;,]\s*(?![^()]*\))", s[k]) if x.strip() and x.strip().lower() not in have]
+                    if extra: d[k] = (d[k].rstrip(" ;,") + ", " if d[k] else "") + ", ".join(extra)
+                _append(d, "recent", s["recent"]); _append(d, "overlaps", s["overlaps"])
+                _add_links_evict(d, [l for l in (op.get("links") or []) if isinstance(l, str) and l.startswith("http")], log)
+                name = s["common_name"]
+                fold(actors, (name, None), (d["common_name"], None), log)
+                _append(d, "notes", f"Merged with the row '{name}' on {p.stem[4:12]}: {' '.join(str(op.get('why', '')).split())}")      # after the fold, which adds the name as an alias
+                MERGED[name] = d["common_name"]; merges += 1
+            elif kind == "relate":
+                x, y = _find(actors, str(op.get("a", ""))) or FOLDED.get(str(op.get("a", "")).lower()), _find(actors, str(op.get("b", ""))) or FOLDED.get(str(op.get("b", "")).lower())
+                text = " ".join(str(op.get("text", "")).split())
+                if not x or not y or x is y or not text:
+                    log.append(f"relate skipped: {op.get('a')} / {op.get('b')}"); continue
+                for t in (x, y):
+                    _append(t, "overlaps", text)
+                    _add_links_evict(t, [l for l in (op.get("links") or []) if isinstance(l, str) and l.startswith("http")], log)
+    if MERGED:
+        log.append(f"correlation: merged {len(MERGED)} row(s): " + "; ".join(f"{k} -> {v}" for k, v in MERGED.items()))
+
+
 def apply_updates(actors, log, data_dir):
     """Round-2 researcher updates: data/add_*_updates.json."""
     import json
@@ -268,7 +319,7 @@ def apply_updates(actors, log, data_dir):
                     if not keys(k):
                         continue
                     if cycle:                              # pipeline files: `set` replaces the cell (see data/SPEC.md)
-                        why = set_problem(a, k, v) if "_style_" not in p.name else "" if k in ("summary", "recent", "ttps", "overlaps") and isinstance(v, str) else "not a prose cell"      # rewordings were checked against their own base
+                        why = set_problem(a, k, v) if not re.search(r"_(style|compress)_", p.name) else "" if k in ("summary", "recent", "ttps", "overlaps") and isinstance(v, str) else "not a prose cell"      # rewordings and condensed cells were checked against their own base
                         if why:
                             log.append(f"UPDATE set ignored: {a['common_name']} / {k}: {why}")
                         else:
@@ -279,6 +330,12 @@ def apply_updates(actors, log, data_dir):
                             a[k] = v.strip()
                         elif v.strip().lower() not in a[k].lower():
                             _add_alias(a, v.strip())
+            for k, cuts in ((u.get("redact") or {}).items() if cycle and isinstance(u.get("redact"), dict) else ()):
+                for cut in (cuts if isinstance(cuts, list) else [cuts]):          # a statement withdrawn: exact text, or nothing happens
+                    cut = " ".join(str(cut).split())
+                    if k in REDACT_KEYS and cut and cut in " ".join(str(a.get(k, "")).split()):
+                        a[k] = re.sub(r"\s+([,;.])", r"\1", " ".join(" ".join(a[k].split()).replace(cut, " ").split())).strip(" ;,")
+                        log.append(f"redacted from {a['common_name']} / {k}: {cut[:80]}")
             _set(lambda k: cycle and k == "recent")        # a corrected cell first, so recent_add lands after it
             txt = " ".join(str(u.get("recent_add", "")).split())
             if txt:
@@ -835,6 +892,7 @@ def apply(actors, keys):
         a["mitre_id"] = "G1018"
     apply_ms(actors, log)
     apply_updates(actors, log, __import__("pathlib").Path(__file__).resolve().parent.parent / "data")
+    apply_correlations(actors, log, __import__("pathlib").Path(__file__).resolve().parent.parent / "data")
     apply_symmetric_confidence(actors, log)
     apply_ms_notes(actors, log)
     apply_gtig(actors, log)

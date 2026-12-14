@@ -1,5 +1,19 @@
 [
   {
+    "common_name": "Salt Typhoon",
+    "set": {
+      "talos": ""
+    },
+    "why": "Cisco Talos tracks UAT-9244 as a separate cluster tied to FamousSparrow and Tropic Trooper. A report on the Talos findings says no confirmed link has been established with Salt Typhoon, and Microsoft's naming list does not give UAT-9244 as a Salt Typhoon name."
+  },
+  {
+    "common_name": "Stealth Falcon",
+    "redact": {
+      "overlaps": ["Amnesty and Reuters reporting suggest overlap with Project Raven (see that row)."]
+    },
+    "why": "The Reuters page fetched does not mention Stealth Falcon and no Amnesty source was found. The Microsoft naming list link is recorded by the correlation entry instead."
+  },
+  {
     "common_name": "Intellexa (Predator)",
     "recent_add": "2026-12-11: The appeal (second-instance) hearing of the Predatorgate case opened at the Athens Three-Member Misdemeanour Court of Appeal, reconsidering the February 2026 conviction of Tal Dilian, Sara Hamou, Felix Bitzios and Yiannis Lavranos. Dilian testified that Greece's National Intelligence Service (NIS/EYP) bought the Predator system from the Intellexa group and was its sole operator in Greece from mid-2020 to mid-2021, that former NIS chief Panagiotis Kontoleon falsely denied knowing him or the company, and that he and the other defendants were made scapegoats to shield the NIS; he said he and his family had faced unlawful pressure and threats and asked the Greek state to protect him and his wife. Per Protothema, the article did not report any response from the Greek government or from Kontoleon to these claims.",
     "links": [
@@ -139,6 +153,58 @@
     "links": [
       "https://ukdefencejournal.org.uk/iran-network-targeted-scottish-vote-researchers-say/"
     ]
+  },
+  {
+    "common_name": "APT42",
+    "redact": {
+      "recent": ["2026-07/08: secondary reporting describes generative-AI use for personas and an updated BELLACIAO / TAMECAT / NICECURL campaign (not verified against a primary source)."]
+    },
+    "recent_add": "2026-07-21: GBHackers, citing DarkAtlas research, reported that APT42 (TA453) uses generative AI across its workflow, including target research and persona and pretext development, and that TAMECAT has become a modular surveillance and collection framework.",
+    "links": [
+      "https://gbhackers.com/apt42-uses-ai-assisted-phishing/"
+    ],
+    "why": "The BELLACIAO and NICECURL claim is not supported by any page found. The GBHackers page supports the generative-AI and TAMECAT part only."
+  },
+  {
+    "common_name": "Bitter",
+    "redact": {
+      "recent": ["2026: Fortinet attributed a PapRAT campaign with three attack chains and diplomatic-meeting lures to Bitter (exact publication date not verified)."]
+    },
+    "recent_add": "2026-11-02: Hackread reported that FortiGuard Labs (Fortinet) attributed a PapRAT campaign to Bitter with high confidence. It used three infection chains. One used LNK shortcuts with diplomatic and military themes. One used a VHDX disk image titled as a letter about the 11th Belt and Road Summit. One used a RAR archive with a URL shortcut that fetches an LNK over WebDAV.",
+    "links": [
+      "https://hackread.com/bitter-apt-fake-diplomatic-documents-paprat-spyware/"
+    ],
+    "why": "The statement had no date. Press coverage dates the Fortinet report to early November 2026 and gives the details."
+  },
+  {
+    "common_name": "BrazenBamboo",
+    "redact": {
+      "recent": [" (unverified)"]
+    },
+    "links": [
+      "https://www.esecurityplanet.com/cybersecurity/news-lightspy-router-spyware/"
+    ],
+    "why": "The eSecurityPlanet page, a row link, says the investigation traced LightSpy development to a small private software company in Shenzhen. The marker is no longer needed."
+  },
+  {
+    "common_name": "DSIRF (KNOTWEED)",
+    "set": {
+      "recent": "2023: DSIRF said Subzero development had ended and that its entities were being liquidated, per futurezone."
+    },
+    "links": [
+      "https://futurezone.at/b2b/wiener-spionagesoftwarefirma-dsirf-machine-learning-systems-staatstrojaner-subzero-cybersecurity/402441273"
+    ],
+    "why": "The old text was a process note, not a sourced fact. No page found reports the outcome of the Austrian investigation, so the cell now holds the last sourced item."
+  },
+  {
+    "common_name": "FinFisher",
+    "set": {
+      "recent": "2023-05: Munich prosecutors indicted four former FinFisher executives, accused of evading export controls by selling FinSpy to Turkey's intelligence service in 2015 through a Bulgarian company, per BankInfoSecurity."
+    },
+    "links": [
+      "https://www.bankinfosecurity.com/german-prosecutors-indict-finfisher-spyware-executives-a-22174"
+    ],
+    "why": "The old text was a process note, not a sourced fact. No page found reports the outcome of the Munich case, so the cell now holds the last sourced item."
   },
   {
     "common_name": "Paragon Solutions",

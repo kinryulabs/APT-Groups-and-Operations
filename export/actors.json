@@ -2134,7 +2134,7 @@
   "tools": "PlugX/Korplug (Hodur, DOPLUGS, THOR, SOGU.SEC), TONESHELL, PUBLOAD, Claimloader, MQsTTang, FDMTP, PTSOCKET, HIUPAN, StarProxy, SplatCloak, SnakeDisk, CoolClient, LOTUSLITE, STATICPLUGIN, CANONSTAGER, Cobalt Strike, RCSession, ORat, China Chopper",
   "ttps": "Spear phishing with geopolitical lures delivering archives and LNK files, DLL side-loading through signed binaries, USB-propagating PlugX variants, adversary-in-the-middle captive-portal redirection, and frequent retooling.",
   "operations": "Mongolia and NGO targeting (2017-2019); Vatican and Catholic diocese of Hong Kong (2020); Operation Dianxun against telecoms (2021); European diplomatic entities with Ukraine-war lures (2022); MQsTTang (2023); Philippines and ASEAN government campaigns (2023-2024); FBI and French operation removing PlugX from infected computers (2024-2025); captive-portal hijack of diplomats' web traffic (2025); CVE-2025-9491 LNK exploitation against European diplomats (2025); LOTUSLITE campaigns (2026)",
-  "overlaps": "UNC6384 (Google; assessed as associated and listed as an alias by MITRE); LuminousMoth",
+  "overlaps": "UNC6384 (Google; assessed as associated and listed as an alias by MITRE); LuminousMoth Kaspersky assesses with medium to high confidence that LuminousMoth is connected to HoneyMyte (Mustang Panda), while Microsoft lists LuminousMoth as another name for Twill Typhoon.",
   "microsoft": "Twill Typhoon",
   "crowdstrike": "Mustang Panda",
   "mandiant": "TEMP.Hex (UNC6384 associated)",
@@ -2163,7 +2163,9 @@
    "https://attack.mitre.org/groups/G0129/",
    "https://unit42.paloaltonetworks.com/chinese-apts-target-asean-entities/",
    "https://www.welivesecurity.com/2022/03/23/mustang-panda-hodur-old-tricks-new-korplug-variant/",
-   "https://cloud.google.com/blog/topics/threat-intelligence/prc-nexus-espionage-targets-diplomats/"
+   "https://cloud.google.com/blog/topics/threat-intelligence/prc-nexus-espionage-targets-diplomats/",
+   "https://securelist.com/apt-luminousmoth/103332/",
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
   ],
   "_file": "china_a"
  },
@@ -3442,7 +3444,7 @@
   "tools": "PlugX, Cobalt Strike, fake Zoom stealer, USB propagation modules",
   "ttps": "Spearphishing with Dropbox links, DLL side-loading and worm-like spread via removable drives.",
   "operations": "",
-  "overlaps": "Mustang Panda / HoneyMyte (MITRE lists LuminousMoth as an associated name of Mustang Panda) Microsoft lists LuminousMoth under Twill Typhoon, its Mustang Panda entry.",
+  "overlaps": "Mustang Panda / HoneyMyte (MITRE lists LuminousMoth as an associated name of Mustang Panda) Kaspersky assesses with medium to high confidence that LuminousMoth is connected to HoneyMyte (Mustang Panda), while Microsoft lists LuminousMoth as another name for Twill Typhoon. Microsoft lists LuminousMoth under Twill Typhoon, its Mustang Panda entry.",
   "microsoft": "",
   "crowdstrike": "",
   "mandiant": "",
@@ -3459,11 +3461,12 @@
   "other_names": "",
   "mitre_id": "G1014",
   "notes": "",
-  "updated": "2026-11-28",
+  "updated": "2026-12-14",
   "country": "China",
   "orig_ref": "China:100",
   "links": [
-   "https://securelist.com/apt-luminousmoth/103332/"
+   "https://securelist.com/apt-luminousmoth/103332/",
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
   ],
   "_file": "china_b"
  },
@@ -4626,7 +4629,7 @@
   "symantec": "",
   "trendmicro": "Earth Estries",
   "recordedfuture": "RedMike",
-  "talos": "UAT-9244 (linked by Talos via TernDoor)",
+  "talos": "",
   "other_names": "SLIME40 (TeamT5)",
   "mitre_id": "G1045",
   "notes": "The original row filed it as an alias of FamousSparrow together with UNC4841; it is split out here as the primary entry.",
@@ -10175,13 +10178,13 @@
   "first_seen": "2022",
   "last_seen": "2026",
   "summary": "Telegram 'hacktivist' brand created with GRU support; responsible for the first publicly claimed OT tampering incidents on US soil (2024).",
-  "recent": "2024-07-19: OFAC sanctioned leaders Yuliya Pankratova and Denis Degtyarenko. 2025-12-09: US DoJ unsealed indictments (Victoria Dubranova) and a multi-agency advisory (AA25-343A) on pro-Russia hacktivist attacks against OT. 2026-07: Spain announced a March arrest of a man who helped a CARR-linked Ukrainian hacker flee to Russia. 2026-07-13: the EU sanctioned CARR members Denis Degtyarenko and Yuliya Pankratova.",
-  "target_sectors": "Water and wastewater, energy, food and agriculture, government",
+  "recent": "2024-07-19: OFAC sanctioned leaders Yuliya Pankratova and Denis Degtyarenko. 2025-12-09: US DoJ unsealed indictments (Victoria Dubranova) and a multi-agency advisory (AA25-343A) on pro-Russia hacktivist attacks against OT. 2026-07: Spain announced a March arrest of a man who helped a CARR-linked Ukrainian hacker flee to Russia. 2026-07-13: the EU sanctioned CARR members Denis Degtyarenko and Yuliya Pankratova. 2025-12-09: named in the joint advisory on pro-Russia hacktivists. 2026-07: Spanish arrest of an associate announced. 2026-11-03: with NoName057(16), claimed the European supermarket refrigeration attacks; the claim is unverified and France attributed the attacks to Iran's Shahid Kaveh (2026-11-09).",
+  "target_sectors": "Water and wastewater, energy, food and agriculture, government, oil and gas, water utilities",
   "target_regions": "United States, Ukraine, Poland, France, wider Europe",
   "tools": "DDoS tooling, VNC and HMI scanning, default-credential abuse",
   "ttps": "Scans for internet-exposed VNC/HMI interfaces with weak or default passwords, tampers with set-points and posts screen recordings to Telegram; DDoS for publicity.",
-  "operations": "DDoS and leak amplification against Ukraine (2022-2023); manipulation of water-system HMIs in Texas, Poland and France (2024); attacks on US food and energy OT (2024-2025)",
-  "overlaps": "Front persona for Sandworm/APT44 alongside XakNet and Solntsepek. Z-Pentest and Sector16 are offshoots or partners.",
+  "operations": "DDoS and leak amplification against Ukraine (2022-2023); manipulation of water-system HMIs in Texas, Poland and France (2024); attacks on US food and energy OT (2024-2025), Claimed intrusions into oil, gas and water control systems in the US and Europe (2024-2026)",
+  "overlaps": "Front persona for Sandworm/APT44 alongside XakNet and Solntsepek. Z-Pentest and Sector16 are offshoots or partners. Formed in September 2024 by CARR and NoName057(16) members; the US DoJ treats Z-Pentest as an alias of CARR. Partners with Sector16.",
   "microsoft": "",
   "crowdstrike": "",
   "mandiant": "",
@@ -10195,10 +10198,10 @@
   "trendmicro": "",
   "recordedfuture": "",
   "talos": "",
-  "other_names": "CARR, People's Cyber Army of Russia (Народная CyberАрмия), Z-Pentest (alias per US DoJ)",
+  "other_names": "CARR, People's Cyber Army of Russia (Народная CyberАрмия), Z-Pentest (alias per US DoJ), Z-Pentest Alliance",
   "mitre_id": "",
-  "notes": "",
-  "updated": "2026-11-28",
+  "notes": "Merged with the row 'Z-Pentest' on 20261214: The US Department of Justice release says 'CARR, also known as Z-Pentest'. The Z-Pentest row already notes that the DoJ treats it as an alias of CARR.",
+  "updated": "2026-12-14",
   "country": "Russia",
   "orig_ref": "new",
   "links": [
@@ -10208,51 +10211,8 @@
    "https://www.lawfaremedia.org/article/dumb-and-dumber--russia%27s-state-backed-%27hacktivists%27",
    "https://securityaffairs.com/194894/hacktivism/spanish-police-arrest-man-linked-to-carr-z-pentest-and-noname05716.html",
    "https://www.securityweek.com/recent-ot-and-espionage-attacks-linked-to-russias-sandworm-now-named-apt44/amp/",
-   "https://www.bleepingcomputer.com/news/security/eu-and-uk-hit-russia-with-first-joint-cyber-sanctions-package/"
-  ],
-  "_file": "russia_cis"
- },
- {
-  "common_name": "Z-Pentest",
-  "actor_type": "Hacktivist persona (state-linked)",
-  "sponsor": "GRU (indirect; via CARR lineage)",
-  "confidence": "Confirmed",
-  "status": "Active",
-  "first_seen": "2024",
-  "last_seen": "2026",
-  "summary": "OT-focused pro-Russia hacktivist offshoot covered in joint advisory AA25-343A. Claims frequently exaggerate impact.",
-  "recent": "2025-12-09: named in the joint advisory on pro-Russia hacktivists. 2026-07: Spanish arrest of an associate announced. 2026-11-03: with NoName057(16), claimed the European supermarket refrigeration attacks; the claim is unverified and France attributed the October 2026 wave to Iran's Shahid Kaveh (2026-11-09) but not the November wave.",
-  "target_sectors": "Energy, oil and gas, water utilities",
-  "target_regions": "United States, Europe",
-  "tools": "",
-  "ttps": "Opportunistic access to exposed HMI/SCADA interfaces, with tampering videos posted for propaganda effect; avoids DDoS in favour of OT intrusion claims.",
-  "operations": "Claimed intrusions into oil, gas and water control systems in the US and Europe (2024-2026)",
-  "overlaps": "Formed in September 2024 by CARR and NoName057(16) members; the US DoJ treats Z-Pentest as an alias of CARR. Partners with Sector16.",
-  "microsoft": "",
-  "crowdstrike": "",
-  "mandiant": "",
-  "gtig": "",
-  "unit42": "",
-  "secureworks": "",
-  "proofpoint": "",
-  "kaspersky": "",
-  "eset": "",
-  "symantec": "",
-  "trendmicro": "",
-  "recordedfuture": "",
-  "talos": "",
-  "other_names": "Z-Pentest Alliance",
-  "mitre_id": "",
-  "notes": "",
-  "updated": "2026-11-28",
-  "country": "Russia",
-  "orig_ref": "new",
-  "links": [
-   "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4355881/nsa-fbi-and-others-call-out-pro-russia-hacktivist-groups-targeting-critical-inf/",
-   "https://www.justice.gov/opa/pr/justice-department-announces-actions-combat-two-russian-state-sponsored-cyber-criminal",
-   "https://securityaffairs.com/194894/hacktivism/spanish-police-arrest-man-linked-to-carr-z-pentest-and-noname05716.html",
-   "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/",
-   "https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/"
+   "https://www.bleepingcomputer.com/news/security/eu-and-uk-hit-russia-with-first-joint-cyber-sanctions-package/",
+   "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/"
   ],
   "_file": "russia_cis"
  },
@@ -12783,7 +12743,7 @@
   "first_seen": "2015",
   "last_seen": "2026",
   "summary": "Mandiant's name for the IRGC-IO operators who surveil and phish individuals of strategic interest to Iran. Three members were indicted by the US in September 2024 for the hack-and-leak against the Trump presidential campaign.",
-  "recent": "2024-05: Mandiant detailed cloud-focused intrusions and the NICECURL and TAMECAT backdoors. 2024-08: Trump campaign disclosed a breach; Google TAG and Microsoft tied it to APT42 / Mint Sandstorm and stolen material was offered to media by the 'Robert' persona. 2024-09-27: US DoJ indicted Masoud Jalili, Seyyed Ali Aghamiri and Yasar Balaghi; Treasury sanctioned related individuals. 2025-07: 'Robert' threatened to release a further 100 GB of emails from Trump associates. 2025-11: Israel's National Digital Agency described the SpearSpecter campaign using TAMECAT against senior defence and government officials; Proofpoint published the overlapping UNK_SmudgedSerpent. 2026-03: TA453 phishing of a US think tank continued through the first weeks of the 2026 war. 2026-07/08: secondary reporting describes generative-AI use for personas and an updated BELLACIAO / TAMECAT / NICECURL campaign (not verified against a primary source). 2026-11-17: Google GTIG's AI Threat Tracker, using the new name CALANQUE ION (previously APT42), reported the group using LLMs including Gemini to augment reconnaissance and targeted social engineering. 2026-11-17: GTIG, in its AI Threat Tracker, described CALANQUE ION (previously tracked as APT42) as Iranian government-backed and reported that it used LLMs, including Gemini, to augment reconnaissance and targeted social engineering; the post gives no dates for this activity.",
+  "recent": "2024-05: Mandiant detailed cloud-focused intrusions and the NICECURL and TAMECAT backdoors. 2024-08: Trump campaign disclosed a breach; Google TAG and Microsoft tied it to APT42 / Mint Sandstorm and stolen material was offered to media by the 'Robert' persona. 2024-09-27: US DoJ indicted Masoud Jalili, Seyyed Ali Aghamiri and Yasar Balaghi; Treasury sanctioned related individuals. 2025-07: 'Robert' threatened to release a further 100 GB of emails from Trump associates. 2025-11: Israel's National Digital Agency described the SpearSpecter campaign using TAMECAT against senior defence and government officials; Proofpoint published the overlapping UNK_SmudgedSerpent. 2026-03: TA453 phishing of a US think tank continued through the first weeks of the 2026 war. 2026-11-17: Google GTIG's AI Threat Tracker, using the new name CALANQUE ION (previously APT42), reported the group using LLMs including Gemini to augment reconnaissance and targeted social engineering. 2026-11-17: GTIG, in its AI Threat Tracker, described CALANQUE ION (previously tracked as APT42) as Iranian government-backed and reported that it used LLMs, including Gemini, to augment reconnaissance and targeted social engineering; the post gives no dates for this activity. 2026-07-21: GBHackers, citing DarkAtlas research, reported that APT42 (TA453) uses generative AI across its workflow, including target research and persona and pretext development, and that TAMECAT has become a modular surveillance and collection framework.",
   "target_sectors": "Think tanks, NGOs, journalists, academics, government officials, political campaigns, Iranian dissidents and diaspora, healthcare and pharma",
   "target_regions": "United States, Israel, United Kingdom, Europe, Middle East, Iran (domestic)",
   "tools": "TAMECAT, NICECURL, POWERPOST, CHAIRSMACK, GHAMBAR, PINEFLOWER (Android), VINETHORN (Android), BROKEYOLK, TABBYCAT, GCollection / LCollection phishing kits",
@@ -12806,7 +12766,7 @@
   "other_names": "UNC788, Yellow Garuda (PwC), ITG18 (IBM), Educated Manticore (Check Point), CharmingCypress (Volexity), CALANQUE (Google TAG), 'Robert' (leak persona), TAG-56 (Recorded Future temporary designator, 2022; overlap with APT42 reported by secondary sources)",
   "mitre_id": "G1044",
   "notes": "",
-  "updated": "2026-12-05",
+  "updated": "2026-12-14",
   "country": "Iran",
   "orig_ref": "Iran:36",
   "links": [
@@ -12818,7 +12778,8 @@
    "https://www.kelacyber.com/blog/irans-apts-us-enterprise-2026/",
    "https://attack.mitre.org/groups/G1044/",
    "https://www.levelblue.com/blogs/spiderlabs-blog/levelblue-spiderlabs-breaks-down-the-role-of-cyber-operations-taken-in-the-iran-crisis",
-   "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+   "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
+   "https://gbhackers.com/apt42-uses-ai-assisted-phishing/"
   ],
   "_file": "iran"
  },
@@ -14123,7 +14084,7 @@
   "tools": "DDoS tooling, defacement, leak channels on Telegram",
   "ttps": "A Telegram coordination layer that synchronises DDoS, defacement and leak claims by dozens of sympathetic groups with military events; many claims are unverified.",
   "operations": "Coordinated DDoS and defacement waves during the June 2025 Israel-Iran war; 150+ claimed incidents around 27-28 February 2026; attacks on Gulf airports and banks (2026)",
-  "overlaps": "Amplifies state-linked personas such as Handala and CyberAv3ngers; several member groups are not Iranian (Iraqi, Bangladeshi, pro-Russian).",
+  "overlaps": "Amplifies state-linked personas such as Handala and CyberAv3ngers; several member groups are not Iranian (Iraqi, Bangladeshi, pro-Russian). Securonix describes Cyber Islamic Resistance and the Electronic Operations Room as umbrella constructs connecting teams such as 313 Team, RipperSec, Cyb3rDrag0nzz and DieNet.",
   "microsoft": "",
   "crowdstrike": "",
   "mandiant": "",
@@ -15940,7 +15901,7 @@
   "tools": "Win32/StealthFalcon BITS backdoor, PowerShell backdoor, Deadglyph, Apollo (customised Mythic agent), Horus Agent, Horus Loader, CHAINSHOT exploit kit (shared), credential dumper, keylogger",
   "ttps": "Spear phishing with links or .url / LNK attachments, repeated use of Windows zero-days, WebDAV-hosted payloads and living-off-the-land binaries, custom implants on the Mythic framework with heavy anti-analysis.",
   "operations": "Spyware attacks on Emirati journalists and dissidents (2012-2016); Windows zero-days CVE-2016-3393, CVE-2018-8453, CVE-2018-8611, CVE-2019-0797 (2016-2019); BITS-based backdoor (2019); Deadglyph against a Middle East government entity (2023); WebDAV zero-day CVE-2025-33053 with Horus Agent (2025)",
-  "overlaps": "Kaspersky's FruityArmor and Citizen Lab's Stealth Falcon are treated as the same actor. Amnesty and Reuters reporting suggest overlap with Project Raven (see that row). Shared the CHAINSHOT exploit kit with SandCat.",
+  "overlaps": "Kaspersky's FruityArmor and Citizen Lab's Stealth Falcon are treated as the same actor. Shared the CHAINSHOT exploit kit with SandCat. Microsoft says in its naming list that Stealth Falcon, Fruity Armor and Project Raven are other names for its actor Daffodil Gust.",
   "microsoft": "Daffodil Gust",
   "crowdstrike": "",
   "mandiant": "",
@@ -15957,7 +15918,7 @@
   "other_names": "Project Raven (possible overlap)",
   "mitre_id": "G0038",
   "notes": "The original sheet had it on the Unknown tab as FruityArmor with no origin.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-14",
   "country": "United Arab Emirates",
   "orig_ref": "Unknown:19",
   "links": [
@@ -15967,7 +15928,8 @@
    "https://malpedia.caad.fkie.fraunhofer.de/actor/stealth_falcon",
    "https://securelist.com/blog/research/76396/windows-zero-day-exploit-used-in-targeted-attacks-by-fruityarmor-apt/",
    "https://securelist.com/cve-2018-8453-used-in-targeted-attacks/88151/",
-   "https://securelist.com/zero-day-in-windows-kernel-transaction-manager-cve-2018-8611/89253/"
+   "https://securelist.com/zero-day-in-windows-kernel-transaction-manager-cve-2018-8611/89253/",
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
   ],
   "_file": "mena"
  },
@@ -15986,7 +15948,7 @@
   "tools": "Karma and Karma 2 zero-click iOS exploit systems",
   "ttps": "Team of former US intelligence operators running offensive operations for the UAE, including purchased zero-click iMessage exploits that needed only a phone number or email address.",
   "operations": "Project Raven surveillance of dissidents, journalists and foreign governments (2014-2019); Karma zero-click iPhone exploitation (2016-2017)",
-  "overlaps": "Possible overlap with Stealth Falcon. DarkMatter staff later moved to other Emirati entities; the US side of the story is the DoJ case against three former US operatives.",
+  "overlaps": "Possible overlap with Stealth Falcon. DarkMatter staff later moved to other Emirati entities; the US side of the story is the DoJ case against three former US operatives. Microsoft says in its naming list that Stealth Falcon, Fruity Armor and Project Raven are other names for its actor Daffodil Gust.",
   "microsoft": "Daffodil Gust",
   "crowdstrike": "",
   "mandiant": "",
@@ -16003,13 +15965,14 @@
   "other_names": "DarkMatter, Development Research Exploitation and Analysis Department (DREAD)",
   "mitre_id": "",
   "notes": "",
-  "updated": "2026-11-28",
+  "updated": "2026-12-14",
   "country": "United Arab Emirates",
   "orig_ref": "new",
   "links": [
    "https://therecord.media/us-fines-former-nsa-employees-who-provided-hacker-for-hire-services-to-uae",
    "https://www.lawfaremedia.org/article/prosecuting-project-raven-new-frontier-export-control-enforcement",
-   "https://www.cyberscoop.com/former-u-s-intelligence-operatives-charged-with-helping-uae-hack-rivals-u-s-citizens/"
+   "https://www.cyberscoop.com/former-u-s-intelligence-operatives-charged-with-helping-uae-hack-rivals-u-s-citizens/",
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
   ],
   "_file": "mena"
  },
@@ -17060,7 +17023,8 @@
    "https://techcrunch.com/2026/04/08/hack-for-hire-group-caught-targeting-android-devices-and-icloud-backups/",
    "https://thehackernews.com/2025/06/bitter-hacker-group-expands-cyber.html",
    "https://unit42.paloaltonetworks.com/multiple-artradownloader-variants-used-by-bitter-to-target-pakistan/",
-   "https://securelist.com/zero-day-vulnerability-in-desktop-window-manager-cve-2021-28310-used-in-the-wild/101898/"
+   "https://securelist.com/zero-day-vulnerability-in-desktop-window-manager-cve-2021-28310-used-in-the-wild/101898/",
+   "https://hackread.com/bitter-apt-fake-diplomatic-documents-paprat-spyware/"
   ],
   "_file": "south_asia"
  },
@@ -18627,7 +18591,7 @@
   "first_seen": "2008",
   "last_seen": "2022",
   "summary": "German maker of the FinSpy 'lawful intercept' suite, one of the earliest and most widely abused commercial spyware products. After a criminal complaint over unlicensed exports to Turkey, prosecutors seized its accounts and the company group declared insolvency in 2022; four former executives were later indicted.",
-  "recent": "No 2024-2026 activity found; the outcome of the Munich criminal case could not be verified.",
+  "recent": "2023-05: Munich prosecutors indicted four former FinFisher executives, accused of evading export controls by selling FinSpy to Turkey's intelligence service in 2015 through a Bulgarian company, per BankInfoSecurity.",
   "target_sectors": "Targets of government customers: dissidents, journalists, opposition politicians, activists",
   "target_regions": "Global - Turkey, Egypt, Bahrain, Ethiopia, Myanmar and others",
   "tools": "FinSpy (Windows, macOS, Linux, Android, iOS), FinFly ISP / FinFly Web, UEFI and MBR bootkit loaders",
@@ -18650,7 +18614,7 @@
   "other_names": "Gamma Group, Gamma International, Wingbird (Microsoft malware name), Lench IT Solutions (UK entity, per xorl), Vilicius Holding GmbH (parent), Elaman GmbH (German distributor of FinSpy)",
   "mitre_id": "",
   "notes": "Customer clusters tracked separately in the original sheet: BlackOasis and NEODYMIUM (FinFisher users) - owned by other researchers.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-14",
   "country": "Germany",
   "orig_ref": "new",
   "links": [
@@ -18673,7 +18637,7 @@
   "first_seen": "2016",
   "last_seen": "2022",
   "summary": "Vienna-based private-sector offensive actor named by Microsoft in July 2022 as the developer of the Subzero malware. DSIRF announced in 2023 that Subzero development had ended and its entities were being liquidated.",
-  "recent": "No activity reported 2024-2026; the result of the Austrian investigation could not be verified.",
+  "recent": "2023: DSIRF said Subzero development had ended and that its entities were being liquidated, per futurezone.",
   "target_sectors": "Law firms, banks, strategic consultancies",
   "target_regions": "Austria, United Kingdom, Panama",
   "tools": "Subzero, Corelump, Jumplump, Mex, PassLib, Chisel, Mimikatz, SharpHound3, Rubeus, PingCastle, Seatbelt, Inveigh, SCShell, SpoolSample, SharpExec",
@@ -18696,7 +18660,7 @@
   "other_names": "KNOTWEED (legacy Microsoft name), DSIRF, Subzero",
   "mitre_id": "",
   "notes": "The original sheet's free-text description contained errors: it is a company, not a government-linked APT, and 'PIPEDREAM' is unrelated ICS malware.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-14",
   "country": "Austria",
   "orig_ref": "Others:95",
   "links": [
@@ -19699,7 +19663,7 @@
   "tools": "HelloKitty/FiveHands, Zeppelin, BlackCat, Quantum Locker, Rhysida, INC ransomware, PrintNightmare exploits, PortStarter, SystemBC, Supper backdoor, Oyster (Broomstick) backdoor, Gootloader (for access)",
   "ttps": "Opportunistic intrusions via exposed applications and purchased access (Gootloader, Storm-0494), heavy use of commodity ransomware payloads rather than its own locker, double extortion.",
   "operations": "Los Angeles Unified School District 2022; US/UK education-sector campaign 2022 (CISA AA22-249A); INC ransomware against US healthcare 2024; fake Microsoft Teams installer / Oyster backdoor campaign leading to Rhysida 2025",
-  "overlaps": "Rhysida. Vice Society's leak-site brand stopped in mid-2023 as Rhysida emerged. Microsoft and others assess the same operators moved to Rhysida. INC Ransom, whose payload was used in 2024. Interlock, with assessed links to Rhysida.",
+  "overlaps": "Rhysida. Vice Society's leak-site brand stopped in mid-2023 as Rhysida emerged. Microsoft and others assess the same operators moved to Rhysida. INC Ransom, whose payload was used in 2024. Interlock, with assessed links to Rhysida. Huntress reports that Storm-0494, the Gootloader operator, grants access from Gootloader infections to Vanilla Tempest, which commonly uses the Supper backdoor.",
   "microsoft": "Vanilla Tempest",
   "crowdstrike": "VICE SPIDER",
   "mandiant": "",
@@ -19727,7 +19691,8 @@
    "https://blog.sekoia.io/vice-society-a-discreet-but-steady-double-extortion-ransomware-group/",
    "https://www.wired.com/story/vice-society-ransomware-gang/",
    "https://socradar.io/dark-web-profile-vice-society/",
-   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+   "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming",
+   "https://www.huntress.com/blog/gootloader-threat-detection-woff2-obfuscation"
   ],
   "_file": "ecrime"
  },
@@ -24166,7 +24131,7 @@
   "tools": "Gootloader (JScript loader), Supper backdoor, Cobalt Strike",
   "ttps": "SEO poisoning of legal-document searches leads to hacked WordPress sites serving malicious archives; access is handed to ransomware operators.",
   "operations": "Operation Endgame action 12 November 2026",
-  "overlaps": "Access supplier to Vanilla Tempest / Rhysida and earlier REvil",
+  "overlaps": "Access supplier to Vanilla Tempest / Rhysida and earlier REvil Huntress reports that Storm-0494, the Gootloader operator, grants access from Gootloader infections to Vanilla Tempest, which commonly uses the Supper backdoor.",
   "microsoft": "Storm-0494",
   "crowdstrike": "",
   "mandiant": "UNC2565",
@@ -24183,14 +24148,15 @@
   "other_names": "Gootkit loader, Hive0127",
   "mitre_id": "",
   "notes": "",
-  "updated": "2026-11-27",
+  "updated": "2026-12-14",
   "country": "Unattributed",
   "orig_ref": "new",
   "links": [
    "https://www.bleepingcomputer.com/news/security/police-dismantles-gootloader-castlerat-stealc-malware-infrastructure/",
    "https://www.europol.europa.eu/media-press/newsroom/news/64-million-victim-datasets-secured-in-international-operation-against-malware-networks",
    "https://www.bleepingcomputer.com/news/security/gootloader-now-uses-1-000-part-zip-archives-for-stealthy-delivery/",
-   "https://www.bleepingcomputer.com/news/security/gootloader-malware-is-back-with-new-tricks-after-7-month-break/"
+   "https://www.bleepingcomputer.com/news/security/gootloader-malware-is-back-with-new-tricks-after-7-month-break/",
+   "https://www.huntress.com/blog/gootloader-threat-detection-woff2-obfuscation"
   ],
   "_file": "ecrime"
  },
@@ -26135,7 +26101,7 @@
   "tools": "MegaMedusa (public Node.js web DDoS tool)",
   "ttps": "Community-driven HTTP-flood DDoS using a publicly shared tool, plus defacements and data-leak claims on Telegram.",
   "operations": "DDoS campaigns against Israel and its perceived supporters (2023-); #FreeDurov campaign (Aug 2024); most active claimant against India during the May 2025 India-Pakistan crisis",
-  "overlaps": "Holy League; allied pro-Palestinian and pro-Russian hacktivist groups",
+  "overlaps": "Holy League; allied pro-Palestinian and pro-Russian hacktivist groups Securonix describes Cyber Islamic Resistance and the Electronic Operations Room as umbrella constructs connecting teams such as 313 Team, RipperSec, Cyb3rDrag0nzz and DieNet.",
   "microsoft": "",
   "crowdstrike": "",
   "mandiant": "",
@@ -26152,13 +26118,14 @@
   "other_names": "",
   "mitre_id": "",
   "notes": "",
-  "updated": "2026-11-27",
+  "updated": "2026-12-14",
   "country": "Malaysia",
   "orig_ref": "new",
   "links": [
    "https://www.radware.com/blog/security/2024/08/megamedusa-rippersec-public-web-ddos-attack-tool/",
    "https://blog.checkpoint.com/security/hacktivists-call-for-release-of-telegram-founder-with-freedurov-ddos-campaign/",
-   "https://www.cyjax.com/the-hacktivist-response-to-uk-foreign-policy/"
+   "https://www.cyjax.com/the-hacktivist-response-to-uk-foreign-policy/",
+   "https://connect.securonix.com/threat-research-intelligence-62/shadow-fronts-the-pro-iran-hacktivist-ecosystem-driving-disruption-doxxing-and-ot-targeting-in-2026-436"
   ],
   "_file": "unattributed"
  },

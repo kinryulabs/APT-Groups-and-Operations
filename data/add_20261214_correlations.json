@@ -1,0 +1,62 @@
+[
+  {
+    "op": "merge",
+    "from": "Z-Pentest",
+    "into": "Cyber Army of Russia Reborn",
+    "why": "The US Department of Justice release says 'CARR, also known as Z-Pentest'. The Z-Pentest row already notes that the DoJ treats it as an alias of CARR.",
+    "links": ["https://www.justice.gov/opa/pr/justice-department-announces-actions-combat-two-russian-state-sponsored-cyber-criminal"]
+  },
+  {
+    "op": "distinct",
+    "a": "Cyber Islamic Resistance (Electronic Operations Room)",
+    "b": "Dark Storm Team",
+    "why": "The Securonix page calls Dark Storm Team a pro-Palestinian and pro-Iranian collective. Its list of groups under the Electronic Operations Room umbrella does not include Dark Storm Team."
+  },
+  {
+    "op": "relate",
+    "a": "Cyber Islamic Resistance (Electronic Operations Room)",
+    "b": "RipperSec",
+    "text": "Securonix describes Cyber Islamic Resistance and the Electronic Operations Room as umbrella constructs connecting teams such as 313 Team, RipperSec, Cyb3rDrag0nzz and DieNet.",
+    "links": ["https://connect.securonix.com/threat-research-intelligence-62/shadow-fronts-the-pro-iran-hacktivist-ecosystem-driving-disruption-doxxing-and-ot-targeting-in-2026-436"]
+  },
+  {
+    "op": "distinct",
+    "a": "Iridium (Australian Parliament hack)",
+    "b": "Sandworm",
+    "why": "Microsoft's naming list gives IRIDIUM as a former name of Seashell Blizzard (Sandworm). The Australian Parliament row uses the same word as a separate label. No source connects the two actors."
+  },
+  {
+    "op": "relate",
+    "a": "Mustang Panda",
+    "b": "LuminousMoth",
+    "text": "Kaspersky assesses with medium to high confidence that LuminousMoth is connected to HoneyMyte (Mustang Panda), while Microsoft lists LuminousMoth as another name for Twill Typhoon.",
+    "links": [
+      "https://securelist.com/apt-luminousmoth/103332/",
+      "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+    ]
+  },
+  {
+    "op": "relate",
+    "a": "Stealth Falcon",
+    "b": "Project Raven",
+    "text": "Microsoft says in its naming list that Stealth Falcon, Fruity Armor and Project Raven are other names for its actor Daffodil Gust.",
+    "links": [
+      "https://learn.microsoft.com/en-us/unified-secops-platform/microsoft-threat-actor-naming"
+    ]
+  },
+  {
+    "op": "distinct",
+    "a": "Salt Typhoon",
+    "b": "UAT-9244",
+    "why": "Microsoft's naming list gives Salt Typhoon the names Operator Panda, GhostEmperor and FamousSparrow, not UAT-9244. No fetched page equates the two."
+  },
+  {
+    "op": "relate",
+    "a": "Gootloader operators",
+    "b": "Vanilla Tempest (Vice Society)",
+    "text": "Huntress reports that Storm-0494, the Gootloader operator, grants access from Gootloader infections to Vanilla Tempest, which commonly uses the Supper backdoor.",
+    "links": [
+      "https://www.huntress.com/blog/gootloader-threat-detection-woff2-obfuscation"
+    ]
+  }
+]

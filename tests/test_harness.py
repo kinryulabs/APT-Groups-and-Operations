@@ -151,6 +151,49 @@ def test_style_file_is_applied_as_a_cycle_file_after_that_cycles_updates():
     assert a["recent"] == "2024-01: an old item. 2099-11: new item. 2099-12: newer item.", a["recent"]      # not both copies of 2099-11
 
 
+def test_redaction_removes_exact_text_only():
+    a = row("Alpha", recent="2024-01: a sourced item. 2025-02: a rumour about the group (unverified). 2025-06: another item.")
+    updates({"add_20991201_updates.json": [{"common_name": "Alpha", "why": "no source supports it",
+                                            "redact": {"recent": ["2025-02: a rumour about the group (unverified).", "text that is not there"]}}]}, [a])
+    assert a["recent"] == "2024-01: a sourced item. 2025-06: another item.", a["recent"]
+
+
+def test_condensed_cell_may_drop_old_detail_but_not_recent_items_or_add_facts():
+    old = ("2019-03: Vendor A described the ALPHA loader, its 14 modules and its XOR key 0x5A in a long report on the group. "
+           "2020-07: Vendor B saw the group again in Asia, using the BETA implant against two ministries and one bank. "
+           "2098-05: Vendor C reported a new campaign against ministries. 2099-01: Vendor D said the group likely moved to cloud targets.")
+    good = ("2019-2020: Vendor A and Vendor B described the ALPHA loader and the BETA implant, used in Asia. "
+            "2098-05: Vendor C reported a new campaign against ministries. 2099-01: Vendor D said the group likely moved to cloud targets.")
+    ok = lambda new: style.condensed_ok(old, new, this_year=2099)
+    assert ok(good) == "", ok(good)
+    assert "dropped: 2098-05" in ok(good.replace("2098-05: Vendor C reported a new campaign against ministries. ", ""))
+    assert "added" in ok(good.replace("used in Asia", "used in Asia and Europe"))
+    assert "not shorter" in ok(old)
+
+
+def test_correlation_merges_carry_content_and_are_capped():
+    A = [row("Alpha", microsoft="Storm-1", tools="ToolA", recent="2024-01: a.", other_names="A1", links=["https://v.example/a"]),
+         row("Beta", microsoft="Storm-2", crowdstrike="WICKED PANDA", tools="ToolA, ToolB", recent="2025-03: b.", other_names="B1", links=["https://v.example/b"]),
+         row("Gamma"), row("Delta"), row("Eps"), row("Zeta"), row("Eta"), row("Theta")]
+    for a in A:
+        a["_file"] = "t"
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "add_20991201_correlations.json").write_text(json.dumps([
+            dict(op="merge", **{"from": "Beta"}, into="Alpha", why="Vendor X states that Beta is its name for Alpha.", links=["https://v.example/x"]),
+            dict(op="relate", a="Alpha", b="Gamma", text="Vendor Y links Alpha and Gamma through shared infrastructure.", links=["https://v.example/y"]),
+            dict(op="distinct", a="Alpha", b="Delta", why="no source connects them"),
+            dict(op="merge", **{"from": "Delta"}, into="Gamma", why="w w w w w w", links=["https://v.example/x"]),
+            dict(op="merge", **{"from": "Eps"}, into="Gamma", why="w w w w w w", links=["https://v.example/x"]),
+            dict(op="merge", **{"from": "Zeta"}, into="Gamma", why="w w w w w w", links=["https://v.example/x"])]))
+        log = []; fixups.MERGED.clear(); fixups.apply_correlations(A, log, Path(d))
+    names = [a["common_name"] for a in A]; al = A[0]
+    assert "Beta" not in names and "Zeta" in names and len(fixups.MERGED) == fixups.MAX_MERGES == 3, (names, fixups.MERGED)
+    assert al["microsoft"] == "Storm-1" and al["crowdstrike"] == "WICKED PANDA" and all(x in al["other_names"] for x in ("Beta", "Storm-2", "B1")), al
+    assert "ToolB" in al["tools"] and "2025-03: b." in al["recent"] and "Merged with the row 'Beta'" in al["notes"], al
+    assert "Vendor Y links" in al["overlaps"] and "Vendor Y links" in A[1]["overlaps"] and "https://v.example/b" in al["links"]
+    fixups.MERGED.clear()
+
+
 def pipeline(tmp, claude_script):
     """The pipeline module with its work and data folders in a temp dir and a stand-in for the claude binary."""
     import importlib.util, os, stat

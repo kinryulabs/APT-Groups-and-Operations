@@ -199,7 +199,7 @@ Crowdfense [United Arab Emirates; Private-sector offensive actor] :: Crowdfense 
 Curious Gorge [China; State] :: UNC3742
 Curly COMrades [Russia; State-aligned] :: 
 Cyber Anarchy Squad [Ukraine; Hacktivist] :: C.A.S
-Cyber Army of Russia Reborn [Russia; Hacktivist persona (state-linked)] :: CARR, People's Cyber Army of Russia (Народная CyberАрмия), Z-Pentest (alias per US DoJ)
+Cyber Army of Russia Reborn [Russia; Hacktivist persona (state-linked)] :: CARR, People's Cyber Army of Russia (Народная CyberАрмия), Z-Pentest (alias per US DoJ), Z-Pentest Alliance
 Cyber Berkut [Russia; Hacktivist persona (state-linked)] :: КиберБеркут
 Cyber Corps [Ukraine; State-aligned] :: 
 Cyber Fattah [Iran; Hacktivist] :: Cyber Fattah Team
@@ -601,7 +601,7 @@ RUBYCARP [Romania; eCrime] ::
 Rybar [Russia; State-sponsored contractor] :: Volga Flood, Storm-1841 (Microsoft legacy), Rybar LLC
 Sabre Panda [China; Unknown] :: Sabre Panda
 SafePay [Unattributed; eCrime] :: 
-Salt Typhoon [China; State-sponsored contractor] :: Salt Typhoon, Operator Panda, UNC2286, UNC5807, GhostEmperor, Earth Estries, RedMike, UAT-9244 (linked by Talos via TernDoor), SLIME40 (TeamT5)
+Salt Typhoon [China; State-sponsored contractor] :: Salt Typhoon, Operator Panda, UNC2286, UNC5807, GhostEmperor, Earth Estries, RedMike, SLIME40 (TeamT5)
 SALTY SPIDER [Russia; eCrime] :: SALTY SPIDER, Sality operators, KuKu, SalLoad, Kookoo, Kukacka, SaliCode (malware family aliases)
 SandCat [Uzbekistan; State] :: SandCat
 Sandman [China; Unknown] :: Storm-0866 (linked), Red Dev 40 (PwC, linked), Sandman APT
@@ -935,7 +935,6 @@ Yanluowang [Russia; eCrime] :: Yanluowang ransomware
 Yemen Cyber Army [Yemen; Hacktivist persona (state-linked)] :: 
 YoroTrooper [Kazakhstan; Unknown] :: SturgeonPhisher, YoroTrooper, Cavalry Werewolf (BI.ZONE), Silent Lynx (Seqrite), Comrade Saiga (Positive Technologies), ShadowSilk (Group-IB), Salted Earth, Sturgeon Fisher, UAT-6275 (Cisco Talos), TAG-193 (Recorded Future)
 Yulong Flood [China; State-aligned] :: Yulong Flood, Storm-1852 (Microsoft legacy)
-Z-Pentest [Russia; Hacktivist persona (state-linked)] :: Z-Pentest Alliance
 Zarya [Russia; Hacktivist] :: Заря
 ZeroCleare / Dustman operators (Bapco attack) [Iran; State] :: ZeroCleare, Dustman, xHunt / Hive0081 (co-operator per IBM)
 Zerodium [United States; Private-sector offensive actor] :: Vupen, VUPEN Security (French predecessor; wound down 2015), Chaouki Bekrar (founder)
