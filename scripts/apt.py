@@ -156,20 +156,28 @@ def cmd_validate(ar):
             import fixups as _fx
             byname = {a["common_name"].lower(): a for a in ix.rows}
             pruned = []
+            # A rewording is judged against the text its session was given (work/style_base_<stamp>.json, written by
+            # the pipeline), not against the built row: once a rewording is built in, the row IS the rewording.
+            bp = WORK / f"style_base_{p.name[4:12]}.json"
+            base = json.loads(bp.read_text()) if "_style_" in p.name and bp.exists() else {}
             for u in rows:
                 a = byname.get(str(u.get("common_name", "")).lower())
                 for k, v in ((u.get("set") or {}).items() if a else ()):
-                    why = _fx.set_problem(a, k, v)
-                    if not why and "_style_" in p.name:         # a rewording: same facts, or it does not go in
+                    if "_style_" in p.name:                     # a rewording: same facts, or it does not go in
+                        was = base.get(a["common_name"], {}).get(k, a.get(k, ""))
                         if set(u) - {"common_name", "set"}:
                             why = "a rewording entry holds only common_name and set"
-                        elif k not in _st.FIELDS:
+                        elif k not in _st.FIELDS or not isinstance(v, str):
                             why = "not a prose cell"
+                        elif len(v.strip()) < 0.7 * len(was):
+                            why = "more than 30% shorter than the cell it rewords: a rewording cuts nothing"
                         else:
-                            diff = _st.same_facts(a[k], v, a["common_name"])
+                            diff = _st.same_facts(was, v, a["common_name"])
                             why = diff and f"not a pure rewording ({diff})"
                         if why and not ar.style:                # at the gate a bad rewording is dropped, never a reason to reject the cycle
                             pruned.append((u, k, why)); why = ""
+                    else:
+                        why = _fx.set_problem(a, k, v)
                     if why:
                         print(f"   PROBLEM {u['common_name']}: set {k}: {why}"); bad += 1
             if pruned:

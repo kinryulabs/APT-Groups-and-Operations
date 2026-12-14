@@ -19,16 +19,26 @@ Who owns which files:
   `CHANGELOG.md`. `install.sh` never overwrites or deletes those; it prints a note when the checkout's copy differs.
   To change one of them by hand, edit the service's copy, or better, add an entry to a fix file.
 
-What the pipeline does when something goes wrong:
+What the pipeline does when something goes wrong. Nothing waits for a person; each case is handled by the run itself
+and written to the log and `work/run_report.md`:
 
-- A second run while one is in progress refuses to start (`work/run.lock`).
-- Before research it waits up to 30 minutes for the Claude API to be reachable (`APT_NET_WAIT`, seconds; 0 turns it off).
-- A research session that fails for any reason is counted. If none succeeds, the changelog and the notification say
-  that research did not run, and the next run looks back over the missed period.
-- Anything a person should look at (failed sessions, a feed that has failed three runs in a row, hand fixes that no
-  longer match their row, an unreviewed cycle) is listed in the notification and in `work/attention.md`.
-- If the gate fails, this cycle's files are moved to `work/rejected/` and the previous workbook stays published.
-- A crash in any stage sends a notification.
+| What happens | What the pipeline does |
+|---|---|
+| A second run starts while one is in progress | It refuses to start (`work/run.lock`). |
+| The network is down at the start | Waits up to 30 minutes for the Claude API (`APT_NET_WAIT`, seconds; 0 turns it off). |
+| More than half the feeds fail | Waits for the network and collects once more. |
+| A feed keeps failing | The listings session is told to read that source's own listing page instead. |
+| Some research sessions fail, or budget or time runs out | The unworked items stay at the front of the next cycle's lists. |
+| No research session succeeds | Publishes without new research, says so in the notification, keeps the look-back window open and runs again the next Friday. |
+| The review fails | Tries once more. If that fails too, the cycle's entries are held in `work/held/`, not published, and joined to the next run, which is brought forward a week. |
+| A rewording loses or adds a fact | That rewording is dropped; the cell stays as it was. |
+| New text still breaks the wording rules | The wording pass rewords those rows next cycle. |
+| A hand fix no longer finds its text | Logged only: the text it corrected has been rewritten. |
+| The gate fails | The cycle's files go to `work/rejected/`, the previous workbook stays published, and the pipeline runs again the next Friday. |
+| A stage crashes | A notification is sent and the pipeline runs again the next Friday. |
+
+"Runs again the next Friday" is the file `work/retry`: the service normally skips every second week, and runs in the
+week between when that file exists. A full run removes it at the start.
 
 Wording: `data/SPEC.md` ("Writing") sets the rules for the prose cells and `apt.py validate --style` checks them. Each
 cycle a `style` pass rewords up to 24 existing rows that break them (`APT_STYLE_ROWS`), without research; the validator

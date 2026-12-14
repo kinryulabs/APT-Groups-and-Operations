@@ -13,7 +13,8 @@ Validate it with the same command.
 If `data/add_{stamp}_style_updates.json` is listed below, its entries are rewordings of existing cells and have no
 source to fetch. For each, print the row with `{py} scripts/apt.py show "<common_name>"` and compare the reworded cell
 with the current one, sentence by sentence. If it changes, drops or adds a fact, a name, a number, a date or a caveat,
-or reads as more certain than the original, correct that sentence back or remove the entry. Verdicts as below.
+or reads as more certain than the original, correct that sentence back or remove the entry. A rewording cuts
+nothing: do not shorten these entries. Verdicts as below.
 {scope}
 
 Read `data/SPEC.md` first (row schema, confidence rule, "Analyst rules" at the end).

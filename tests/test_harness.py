@@ -177,7 +177,8 @@ def test_research_that_never_runs_is_reported_as_failed():
         assert sum("FAILED" in x for x in m.LOG) == 3 and any("three sessions in a row failed" in x for x in m.LOG), m.LOG
         m.save_state(pending=dict(total=1, added=0, changed=0))
         m.notify()
-        assert any("RESEARCH DID NOT RUN" in x and "Credit balance" in x for x in m.LOG), m.LOG
+        assert any("Research did not run" in x and "Credit balance" in x and "next Friday" in x for x in m.LOG), m.LOG
+        assert (m.WORK / "retry").exists(), "a run with no research must bring the next run forward"
 
 
 def test_missing_claude_binary_and_garbage_output_count_as_failures():
@@ -200,11 +201,28 @@ def test_partly_failed_research_asks_for_a_look():
         m.research()
         s = m.state()
         assert s["research"] == f"ran {m.TODAY}" and s["last_research"] == m.TODAY, s
-        att = " | ".join(s["attention"])
-        assert "3 research session(s) failed" in att and "research stopped before pass" in att, att
+        rep = " | ".join(s["notes"])
+        assert "3 session(s) failed" in rep and "stopped before pass" in rep and "next cycle" in rep, rep
         m.save_state(pending=dict(total=1, added=0, changed=0))
         m.notify()
-        assert any("Needs a look" in x for x in m.LOG) and (m.WORK / "attention.md").exists(), m.LOG
+        said = [x for x in m.LOG if x.startswith("notify")]
+        assert said and not any("look" in x.lower() or "failed" in x.lower() for x in said), said
+        assert (m.WORK / "run_report.md").exists() and not (m.WORK / "retry").exists()
+
+
+def test_review_that_fails_twice_holds_the_cycle_back_and_the_next_run_takes_it():
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, """echo '{"is_error": true, "result": "API Error", "total_cost_usd": 0}'""")
+        f = m.DATA / f"add_{m.STAMP}_updates.json"; f.write_text(json.dumps([{"common_name": "Alpha", "recent_add": "2099-01: x."}]))
+        m.review()
+        assert not f.exists() and (m.WORK / "held" / f.name).exists(), "an unreviewed file must not stay where the build reads it"
+        assert m.state()["review"].startswith("held") and (m.WORK / "retry").exists()
+        (m.WORK / "held" / f.name).rename(m.WORK / "held" / "add_20990101_updates.json")       # as if held by an earlier cycle
+        import os
+        fake = Path(os.environ["CLAUDE_BIN"]); fake.write_text("#!/bin/sh\necho '{\"is_error\": false, \"total_cost_usd\": 0.1}'\n")
+        m.review()
+        assert json.loads(f.read_text())[0]["common_name"] == "Alpha" and not list((m.WORK / "held").glob("*.json")), list(m.DATA.iterdir())
+        assert m.state()["review"].startswith("ran")
 
 
 def test_state_file_is_replaced_whole():

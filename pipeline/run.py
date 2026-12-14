@@ -59,14 +59,20 @@ def save_state(**kw):
     write(WORK / "state.json", json.dumps(s, indent=1))
 
 
-def attention(text=None, reset=False):
-    """Things from this run that a person should look at. They go in the notification and in work/attention.md,
-    not in the public changelog."""
-    items = [] if reset else list(state().get("attention", []))
+def note(text=None, reset=False):
+    """What went wrong in this run and what the pipeline did about it. Nothing here waits for a person: every case
+    is retried, rotated to the next cycle or held back by the pipeline itself. Kept in the log and work/run_report.md."""
+    items = [] if reset else list(state().get("notes", []))
     if text and text not in items:
-        items.append(text); log("NEEDS A LOOK:", text)
-    save_state(attention=items)
+        items.append(text); log("handled:", text)
+    save_state(notes=items)
+    write(WORK / "run_report.md", f"# Run of {TODAY}: what went wrong and what was done about it\n\n" + "\n".join(f"- {x}" for x in items) + "\n")
     return items
+
+
+def retry_next_week(why):
+    """The service runs every second Friday; with this flag it also runs the Friday in between (see apt-sheet.service)."""
+    write(WORK / "retry", f"{TODAY}: {why}\n"); log("will run again next Friday instead of in two weeks:", why)
 
 
 def run(cmd, **kw):
@@ -96,20 +102,21 @@ def feeds():
     sys.path.insert(0, str(ROOT / "pipeline"))
     import feeds as F
     since = (dt.date.today() - dt.timedelta(days=int(os.environ.get("APT_FEED_DAYS", "21")))).isoformat()
-    try:
-        res = F.collect(since, log=lambda m: log(m) if "FAILED" in m else None)
-    except Exception as e:
-        log("feeds FAILED:", type(e).__name__, str(e)[:120]); res = []
-        attention(f"the feed collector crashed ({type(e).__name__}); the listings pass had no feed list")
-    write(WORK / "feeds.json", json.dumps(res, ensure_ascii=False, indent=1))
     names = [n for n, _, _ in F.feed_list()]
-    fails = {n: int(state().get("feed_fails", {}).get(n, 0)) + 1 for n in F.FAILED if n in names}     # runs in a row
-    save_state(feed_fails=fails)
-    stuck = sorted(n for n, c in fails.items() if c >= 3)
-    if stuck:
-        attention(f"{len(stuck)} feed(s) failed three or more runs in a row: " + ", ".join(f"{n} ({F.FAILED[n][:40]})" for n in stuck))
-    if names and len(F.FAILED) > len(names) / 2:
-        attention(f"{len(F.FAILED)} of {len(names)} feeds failed this run (network?)")
+    res = []
+    for attempt in (1, 2):
+        try:
+            res = F.collect(since, log=lambda m: log(m) if "FAILED" in m else None)
+        except Exception as e:
+            log("feeds FAILED:", type(e).__name__, str(e)[:120]); res = []; F.FAILED.update({n: "collector crashed" for n in names})
+        if attempt == 2 or len(F.FAILED) <= len(names) / 2:
+            break
+        log(f"feeds: {len(F.FAILED)} of {len(names)} failed, which looks like the network; waiting and collecting once more")
+        online(int(os.environ.get("APT_NET_WAIT", "1800")), settle=60)
+    write(WORK / "feeds.json", json.dumps(res, ensure_ascii=False, indent=1))
+    save_state(feeds_failed=sorted(n for n in F.FAILED if n in names))      # the listings pass reads these sources' own pages instead
+    if F.FAILED:
+        note(f"{len(F.FAILED)} feed(s) could not be read ({', '.join(sorted(F.FAILED))}); the listings pass is told to read those sources' own listing pages")
     log(f"feeds: {len(res)} posts since {since} from {len({x['source'] for x in res})} sources, {sum(1 for x in res if x['rows'])} mention an existing row")
 
 
@@ -272,7 +279,9 @@ def research():
                "names. Go through ALL of them. For each post about state-sponsored activity, fetch the link and record what it "
                "reports; if the page refuses the fetch, the feed's own summary is the vendor's text and may be used, with the post's "
                "link. Then read the listings of the step 1 sources that are not in the feed file. Leave the work lists in "
-               "work/plan.json to the later passes.")]
+               "work/plan.json to the later passes."
+               + (" These feeds could not be read this run, so their posts are NOT in the file; read these sources' own listing pages: "
+                  + ", ".join(state().get("feeds_failed", [])) + "." if state().get("feeds_failed") else ""))]
     only = [x.strip() for x in os.environ.get("APT_PASSES", "").split(",") if x.strip()]      # e.g. APT_PASSES=style
     if only and "listings" not in only:
         passes = []
@@ -285,6 +294,15 @@ def research():
             stale = upd.exists() and upd.stat().st_mtime > (WORK / "plan.json").stat().st_mtime      # written after the plan was made
             busy = {str(u.get("common_name", "")).lower() for u in (json.loads(upd.read_text() or "[]") if stale else [])}
             items = [x for x in items if x["common_name"].lower() not in busy]
+            bp = WORK / f"style_base_{STAMP}.json"          # the text each rewording starts from: what the validator compares it with
+            base = json.loads(bp.read_text()) if bp.exists() else {}
+            for x in items:
+                for k, v in x.get("cells", {}).items():
+                    base.setdefault(x["common_name"], {}).setdefault(k, v)
+            write(bp, json.dumps(base, ensure_ascii=False))
+            for q in WORK.glob("style_base_*.json"):
+                if q != bp:
+                    q.unlink()
         for i in range(0, len(items), chunk_of(key)):
             passes.append((f"{key} {i + 1}-{i + len(items[i:i + chunk_of(key)])}", key, items[i:i + chunk_of(key)], None))
     total = float(os.environ.get("APT_BUDGET_USD", "25"))
@@ -336,17 +354,16 @@ def research():
     save_state(tokens=SPENT.get("tokens", {}))
     log(f"research: USD {SPENT['usd']:.2f} spent; ledger has {sum(1 for v in led.values() if done(v))} items worked, "
         f"{sum(1 for v in led.values() if not done(v))} not checked")
-    if not SPENT["ok"]:                               # nothing was researched: say so, and keep the look-back window open
-        save_state(research=f"failed {TODAY}: {SPENT['why'] or 'no session ran (budget or time)'}", research_cost=round(SPENT["usd"], 2))
+    if not SPENT["ok"]:                               # nothing was researched: keep the look-back window open and come back sooner
+        why = SPENT["why"] or "no session ran (budget or time)"
+        save_state(research=f"failed {TODAY}: {why}", research_cost=round(SPENT["usd"], 2))
+        retry_next_week("research did not run: " + why[:120])
     else:
         save_state(last_research=TODAY, research=f"ran {TODAY}", research_cost=round(SPENT["usd"], 2))
-        if SPENT["failed"]:
-            attention(f"{SPENT['failed']} research session(s) failed (last: {SPENT['why'][:100]})")
-        if stopped:
-            attention(f"research stopped {stopped}")
         left = sum(unworked.values())
-        if left:
-            attention(f"{left} work-list item(s) were not accounted for after a second attempt; they come back next cycle")
+        if SPENT["failed"] or stopped or left:
+            note(f"research: {SPENT['failed']} session(s) failed" + (f", stopped {stopped}" if stopped else "") + f", {left} list item(s) not worked"
+                 + (f" (last error: {SPENT['why'][:100]})" if SPENT["failed"] else "") + "; unworked items stay at the front of the next cycle's lists")
     for suffix in ("", "_updates"):
         p = DATA / f"add_{STAMP}{suffix}.json"
         if not p.exists():
@@ -355,9 +372,23 @@ def research():
 
 def review():
     """A second, independent session re-reads the source of every claim this cycle wrote and corrects or removes
-    what the source does not support. The researcher's notes are not shown to it."""
+    what the source does not support. The researcher's notes are not shown to it. Nothing unreviewed is published:
+    if the review cannot be completed after a second try, this cycle's entries are held in work/held/ and join the
+    next run's entries, which is then brought forward a week."""
+    style_only = os.environ.get("APT_PASSES", "").strip() == "style"
+    held = WORK / "held"
+    if have_claude() and not style_only:      # entries a failed review held back: they are this cycle's entries now
+        for q in sorted(held.glob("add_20*.json")):
+            suffix = re.sub(r"^add_20\d{6}", "", q.stem)
+            dst = DATA / f"add_{STAMP}{suffix}.json"
+            try:
+                merged = (json.loads(dst.read_text() or "[]") if dst.exists() else []) + json.loads(q.read_text() or "[]")
+                write(dst, json.dumps(merged, ensure_ascii=False, indent=1)); q.unlink()
+                log(f"review: {q.name} was held by an earlier run; its entries joined {dst.name}")
+            except Exception as e:
+                log(f"review: could not bring back {q.name}: {type(e).__name__}")
     files = [p for p in sorted(DATA.glob(f"add_{STAMP}*.json")) if json.loads(p.read_text() or "[]")]
-    if os.environ.get("APT_PASSES", "").strip() == "style":       # a wording-only run: the rest was reviewed when it was written
+    if style_only:                            # a wording-only run: the rest was reviewed when it was written
         files = [p for p in files if "_style_" in p.name]
     if not have_claude() or not files:
         log("review: nothing to review" if have_claude() else "review SKIPPED: no Claude credentials"); return
@@ -365,46 +396,65 @@ def review():
     total = float(os.environ.get("APT_BUDGET_USD", "25"))
     left = max(1.0, total - float(state().get("research_cost", 0)))
     n = sum(len(json.loads(t)) for t in before.values())
-    (WORK / f"review_{STAMP}.json").unlink(missing_ok=True)
     # several short review sessions instead of one long one (same reason as the research chunks)
     names = [(k, str(e.get("common_name") or e.get("unit") or "?")) for k, t in before.items() for e in json.loads(t) if isinstance(e, dict)]
+    done_ = state().get("reviewed", {}) if state().get("reviewed", {}).get("stamp") == STAMP else {"stamp": STAMP, "names": []}
+    if style_only:                            # a second wording run on one day reviews only what is new
+        names = [(k, nm) for k, nm in names if f"{k}:{nm}" not in done_["names"]]
     size = int(os.environ.get("APT_REVIEW_CHUNK", "10"))
-    parts = [names[i:i + size] for i in range(0, len(names), size)] or [[]]
-    pool, out = min(left, max(3.0, 0.3 * total)), {}
-    for i, part in enumerate(parts):
-        scope = f"{n} entries in: " + ", ".join(f"data/{k}" for k in before) + "."
-        if len(parts) > 1:
-            scope += (f" This is review session {i + 1} of {len(parts)}. Check ONLY these {len(part)} entries; other sessions check the "
-                      "rest, so leave every other entry exactly as it is: " + "; ".join(f"{nm} (data/{k})" for k, nm in part) + ".")
-        out = session(f"review {i + 1}/{len(parts)}", scope, max(1.0, pool / len(parts)), template="review_prompt.md",
-                      web=any("_style_" not in k for k, _ in part))
-        if out is None:
-            break
-    bad = False
-    for p in files:
+    if not names:
+        log("review: nothing new to review"); return
+    parts = [names[i:i + size] for i in range(0, len(names), size)]
+    pool = min(left, max(3.0, 0.3 * total))
+
+    def attempt():
+        (WORK / f"review_{STAMP}.json").unlink(missing_ok=True)
+        for i, part in enumerate(parts):
+            scope = f"{n} entries in: " + ", ".join(f"data/{k}" for k in before) + "."
+            if len(parts) > 1:
+                scope += (f" This is review session {i + 1} of {len(parts)}. Check ONLY these {len(part)} entries; other sessions check the "
+                          "rest, so leave every other entry exactly as it is: " + "; ".join(f"{nm} (data/{k})" for k, nm in part) + ".")
+            out = session(f"review {i + 1}/{len(parts)}", scope, max(1.0, pool / len(parts)), template="review_prompt.md",
+                          web=any("_style_" not in k for k, _ in part))
+            if out is None or out.get("is_error"):
+                return False
         try:
-            json.loads(p.read_text())
+            return all(isinstance(json.loads(p.read_text()), list) for p in files)
         except Exception:
-            bad = True
-    if out is None or bad:                    # a broken review must not damage the researcher's files
+            return False
+
+    ok = attempt()
+    if not ok:                                # a broken review must not damage the researcher's files: start again from them
         for p in files:
             p.write_text(before[p.name])
-        log("review: failed or left a file unparseable; the researcher's files were restored unreviewed")
-        attention(f"the review session failed; {n} researched entries went to the gate unreviewed")
-        save_state(review=f"failed {TODAY}"); return
+        log("review: failed or left a file unparseable; trying once more")
+        online(int(os.environ.get("APT_NET_WAIT", "1800")), settle=60)
+        ok = attempt()
+    if not ok:
+        held.mkdir(parents=True, exist_ok=True)
+        for p in files:
+            p.write_text(before[p.name]); shutil.move(str(p), held / p.name)
+        note(f"the review failed twice, so this cycle's {n} entries were held back unpublished (work/held/); they are reviewed with the next run")
+        save_state(review=f"held {TODAY}: {n} entries")
+        retry_next_week("review could not be completed")
+        return
     after = sum(len(json.loads(p.read_text())) for p in files)
     changed = sum(1 for p in files if p.read_text() != before[p.name])
     log(f"review: {n} entries in, {after} out, {changed} file(s) edited")
-    save_state(review=f"ran {TODAY}: {n} in, {after} out")
+    save_state(review=f"ran {TODAY}: {n} in, {after} out",
+               reviewed={"stamp": STAMP, "names": sorted(set(done_["names"]) | {f"{k}:{nm}" for k, nm in names})})
 
 
 def reject(reason):
     rej = WORK / "rejected"; rej.mkdir(parents=True, exist_ok=True)
+    since = float(state().get("published_at", 0)) if state().get("last_ok") == TODAY else 0
     for p in DATA.glob(f"add_{STAMP}*.json"):
-        shutil.move(str(p), rej / p.name)
+        if p.stat().st_mtime > since:          # a file already published today, and untouched since, is not this run's work
+            shutil.move(str(p), rej / p.name)
     run(APT + ["build"])                      # back to the last good data
     save_state(last_result=f"rejected {TODAY}: {reason}")
     log("GATE FAILED:", reason)
+    retry_next_week("the gate rejected this cycle: " + reason[:120])
     notify(f"APT sheet refresh {TODAY} rejected: {reason}. Previous version stays published.")
     sys.exit(1)
 
@@ -430,7 +480,7 @@ def gate():
             reject("validation problems in this cycle's research files")
         w = run(APT + ["validate", "--style"] + files).stdout.count("wording, ")      # wording never rejects a cycle
         if w:
-            attention(f"{w} wording problem(s) in this cycle's new text (over-long sentences or stock adjectives); the wording pass picks them up next cycle")
+            note(f"{w} wording problem(s) left in this cycle's new text; the wording pass rewords those rows next cycle")
     b = run(APT + ["build"])
     if b.returncode or "Traceback" in b.stdout + b.stderr:
         reject("build crashed")
@@ -451,12 +501,12 @@ def gate():
     bad = [k for k, ok in checks.items() if not ok]
     if bad:
         reject("; ".join(bad))
-    # hand fixes are anchored to a cell's text; when a later update rewrites the cell they stop applying. Usually that
-    # means the fix is no longer needed, but only a person can tell, so each one is reported once.
+    # A hand fix in data/analyst_fixes.json removes or replaces one exact piece of text. When a later update or a
+    # rewording has rewritten the cell, that text is gone and the fix has nothing left to correct; it is only logged.
     unapplied = sorted({x.strip(" '\"") for m in re.findall(r"NOT APPLIED: \[(.*?)\]", out) for x in m.split("', '")})
     fresh = [x for x in unapplied if x not in state().get("unapplied", [])]
-    if fresh and "unapplied" in state():
-        attention(f"{len(fresh)} hand fix(es) in data/analyst_fixes.json no longer match their row: " + "; ".join(fresh)[:300])
+    if fresh:
+        log(f"gate: {len(fresh)} hand fix(es) no longer have their text to correct (the cell was rewritten): " + "; ".join(fresh)[:300])
     save_state(unapplied=unapplied)
     added = sorted(set(new) - set(old))
     skip = ("updated", "_file")
@@ -492,7 +542,7 @@ def publish():
         shutil.copy2(XLSX, d / XLSX.name); shutil.copy2(XLSX, d / f"APT_Groups_and_Operations_V2_{STAMP}.xlsx")
         log("published xlsx to", d)
     google_publish()
-    save_state(last_ok=TODAY, last_result=f"published {TODAY}")
+    save_state(last_ok=TODAY, last_result=f"published {TODAY}", published_at=time.time())
 
 
 def github():
@@ -598,12 +648,12 @@ def notify(text=None):
     if text is None:
         p = state().get("pending", {})
         text = f"APT sheet refreshed {TODAY}: {p.get('total')} actors, {p.get('added')} added, {p.get('changed')} updated."
-        if state().get("research", "").startswith((f"failed {TODAY}", f"skipped {TODAY}")):
-            text += " RESEARCH DID NOT RUN (" + state()["research"][:120] + ")."
-        att = state().get("attention", [])
-        if att:
-            write(WORK / "attention.md", f"# Needs a look, run of {TODAY}\n\n" + "\n".join(f"- {x}" for x in att) + "\n")
-            text += f" Needs a look ({len(att)}): " + " | ".join(att)[:600] + "."
+        if state().get("research", "").startswith(f"failed {TODAY}"):
+            text += " Research did not run (" + state()["research"].split(": ", 1)[-1][:100] + "); the pipeline runs again next Friday."
+        elif state().get("research", "").startswith(f"skipped {TODAY}"):
+            text += " Research was skipped: no Claude credentials are configured."
+        elif state().get("review", "").startswith(f"held {TODAY}"):
+            text += " The review could not be completed, so this cycle's research is held back and the pipeline runs again next Friday."
         sid = os.environ.get("APT_SHEET_ID") or state().get("sheet_id")
         if sid:
             text += f" https://docs.google.com/spreadsheets/d/{sid}/"
@@ -632,13 +682,14 @@ if __name__ == "__main__":
     except OSError:
         sys.exit("another pipeline run holds work/run.lock; not starting a second one")
     if todo[0] == "sync" or len(todo) == len(STAGES):
-        attention(reset=True)
+        note(reset=True); (WORK / "retry").unlink(missing_ok=True)
     st = ""
     try:
         for st in todo:
             log("== stage", st); STAGES[st]()
     except Exception as e:                         # a crash must not pass silently: the published sheet is simply not refreshed
         log(f"CRASHED in stage {st}: {type(e).__name__}: {e}")
+        retry_next_week(f"crashed in stage {st}")
         notify(f"APT sheet refresh {TODAY} CRASHED in stage {st}: {type(e).__name__}: {str(e)[:200]}. Previous version stays published"
                + ("" if st in ("github", "notify") else " unless the publish stage had already run") + ".")
         raise

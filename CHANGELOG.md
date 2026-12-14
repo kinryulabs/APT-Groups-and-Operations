@@ -1,63 +1,256 @@
 ## 2026-12-14
-943 actors (1 added, 53 updated).
+943 actors (1 added, 213 updated).
 
 - Added: Russia: Caspian Raven
+- Updated: North Korea: 110th Research Center (Technical Reconnaissance Bureau)
+- Updated: Russia / CIS: ALPHV / BlackCat
 - Updated: Taiwan: APT-C-01 (Poison Vine / GreenSpot)
+- Updated: Unattributed: APT-C-12 (Sapphire Mushroom)
+- Updated: South Korea: APT-C-60
+- Updated: Taiwan: APT-C-62
 - Updated: Taiwan: APT-C-65
 - Updated: Taiwan: APT-C-67
 - Updated: South Korea: APT-Q-14 (ClickOnce)
+- Updated: South Korea: APT-Q-15
+- Updated: China: APT1
+- Updated: China: APT10
+- Updated: China: APT15
 - Updated: China: APT27
 - Updated: Russia: APT28
 - Updated: Russia: APT29
+- Updated: China: APT31
 - Updated: Vietnam: APT32 (OceanLotus)
+- Updated: Iran: APT33
 - Updated: North Korea: APT37 (ScarCruft)
 - Updated: North Korea: APT38 (BlueNoroff)
+- Updated: China: APT40
 - Updated: China: APT41
+- Updated: Iran: Agrius
+- Updated: North Korea: Andariel
+- Updated: Sudan: Anonymous Sudan
 - Updated: Palestine: Arid Viper
+- Updated: Unattributed: Armored Likho
+- Updated: China: Axiom
+- Updated: Serbia: BIA (NoviSpy operators)
+- Updated: India: Bahamut
+- Updated: Ukraine: Bearlyfy
+- Updated: India: Bitter
+- Updated: Indonesia: Bjorka
+- Updated: Russia: Black Basta
+- Updated: Israel: Black Cube
+- Updated: Iran: Black Reward
 - Updated: China: BlackTech
 - Updated: Unattributed: Bloody Wolf
+- Updated: China: BrazenBamboo
 - Updated: Unattributed: BugDrop
+- Updated: Unattributed: CL-STA-1009
+- Updated: Unattributed: CL-STA-1020
+- Updated: India: CNC
 - Updated: Russia: COLDRIVER
+- Updated: Israel: Candiru
+- Updated: Russia / Ukraine: Carbanak (Anunak)
+- Updated: Iran: Cavern Manticore
 - Updated: Israel: Cellebrite
+- Updated: Iran: Chafer (APT39)
 - Updated: Unattributed: ChainedShark
+- Updated: Iran: Charming Kitten (APT35)
+- Updated: Unattributed: Cloud Atlas
+- Updated: China: CloudSorcerer
 - Updated: North Korea: Contagious Interview
+- Updated: China: CopperDragon
+- Updated: Ukraine: Core Werewolf
+- Updated: China: CrazyHunter
+- Updated: Iran: Cyber Islamic Resistance (Electronic Operations Room)
+- Updated: Belarus: Cyber Partisans
+- Updated: Iran: Cyber Toufan
 - Updated: Iran: CyberAv3ngers
+- Updated: Lebanon: Dark Caracal
+- Updated: South Korea: DarkHotel
+- Updated: Italy: Dataflow Security
+- Updated: China: Daxin (unnamed actor)
+- Updated: Iran: Domestic Kitten
+- Updated: India: Donot Team
+- Updated: Unattributed: DragonForce
+- Updated: China: Earth Baxia
+- Updated: China: Earth Berberoka
+- Updated: China: Earth Krahang
+- Updated: China: Earth Longzhi
+- Updated: Colombia: El Machete
 - Updated: Iran: Emennet Pasargad (Cotton Sandstorm)
+- Updated: Ukraine: EncryptHub
+- Updated: United States: Equation Group
 - Updated: Unattributed: Evanescent Bat
 - Updated: China: Evasive Panda
+- Updated: Russia: Evil Corp (INDRIK SPIDER)
+- Updated: Russia / Ukraine: FIN7
+- Updated: Philippines: FUNNULL (Triad Nexus)
 - Updated: North Korea: Famous Chollima (DPRK IT workers)
 - Updated: China: FamousSparrow
 - Updated: China: Flax Typhoon
+- Updated: China: GoldFactory
+- Updated: Unattributed: Guacamaya
+- Updated: Unattributed: Gunra
+- Updated: Ukraine: Head Mare
+- Updated: Unattributed: Hellhounds
+- Updated: China: Impersonating Panda
 - Updated: Greece: Intellexa (Predator)
+- Updated: Unattributed: Iridium (Australian Parliament hack)
 - Updated: China: Jewelbug
 - Updated: North Korea: Kimsuky
+- Updated: North Korea: Konni
 - Updated: United States: L3Harris Trenchant
+- Updated: Unattributed: Lab Dookhtegan
+- Updated: United States: Lamberts
+- Updated: China: Lancefly
 - Updated: North Korea: Lazarus Group
+- Updated: Russia: LockBit
+- Updated: United States: LuBian mining pool bitcoin theft (2020; CVERC claim, unnamed actor)
+- Updated: Ukraine / Russia: MUMMY SPIDER (Emotet)
+- Updated: North Korea: Moonstone Sleet
+- Updated: Iran: MuddyWater
 - Updated: China: Mustang Panda
+- Updated: India: Mysterious Elephant
+- Updated: Israel: NSO Group
+- Updated: China: Naikon
+- Updated: United States: NightEagle
+- Updated: Iran: OilRig (APT34)
+- Updated: Unattributed: Operation GriefLure (unnamed actor)
+- Updated: Palestine: Operation Parliament
+- Updated: United States: Operation Triangulation
 - Updated: India: Outrider Tiger
+- Updated: Vietnam: PXA Stealer operators (Lone None)
 - Updated: Israel: Paragon Solutions
 - Updated: India: Patchwork
+- Updated: North Korea: Pearl Sleet
+- Updated: China: Phantom Taurus
+- Updated: China: Pitty Tiger
+- Updated: Brazil: Poseidon Group
+- Updated: Russia: Positive Technologies
 - Updated: Israel: Predatory Sparrow (Gonjeshke Darande)
+- Updated: Unattributed: PseudoSticky
 - Updated: Israel: Radiant Research Labs
+- Updated: Iran: Rampant Kitten
+- Updated: Unattributed: Rare Werewolf
+- Updated: Iran: Ravin Academy
+- Updated: China: Red Heron
+- Updated: China: Red Menshen
+- Updated: Russia: RomCom
+- Updated: Russia / Ukraine: Royal / BlackSuit / Chaos
+- Updated: Russia: Rybar
+- Updated: China: SHADOW-EARTH-067
+- Updated: China: SHADOW-EARTH-068
+- Updated: China: SLIME22
+- Updated: Unattributed: SLIME27
+- Updated: China: SLIME86
+- Updated: China: SLIME88
+- Updated: China: Salt Typhoon
+- Updated: Russia: Sandworm
+- Updated: Iran: Scarred Manticore (UNC1860)
+- Updated: Multinational: ShinyHunters / Scattered LAPSUS$ Hunters
 - Updated: India: SideWinder
+- Updated: Iran: Silent Librarian (Mabna Institute)
+- Updated: Unattributed: SiribClone
 - Updated: Russia: Solntsepek
+- Updated: Unattributed: Sowbug
+- Updated: China: Space Pirates
+- Updated: Ukraine: Sticky Werewolf
+- Updated: Unattributed: StingyBasilisk
+- Updated: Unattributed: Storm-0501
 - Updated: China: Storm-0940
 - Updated: Iran: Storm-2035
+- Updated: China: Storm-3119
+- Updated: China: TA-ShadowCricket
+- Updated: China: TA410
+- Updated: Russia / CIS: TA505
+- Updated: Unattributed: TA544
+- Updated: China: TAG-28
+- Updated: China: TianWu
+- Updated: China: Titan Panda
+- Updated: China: Tonto Team
+- Updated: North Korea: TraderTraitor
 - Updated: Pakistan: Transparent Tribe
 - Updated: China: Tropic Trooper
 - Updated: Russia: Turla
+- Updated: Unattributed: Tyui Worm
+- Updated: Russia: UAC-0050
 - Updated: Russia: UAC-0099
 - Updated: Russia: UAC-0184
+- Updated: Unattributed: UAC-0218
+- Updated: Russia: UAC-0226
+- Updated: Unattributed: UAC-0244
+- Updated: China: UAT-4356 (ArcaneDoor)
 - Updated: China: UAT-7810
+- Updated: North Korea: UNC1069 (CryptoCore)
+- Updated: China: UNC215
+- Updated: North Korea: UNC3782
 - Updated: China: UNC3886
 - Updated: China: UNC5174
 - Updated: China: UNC5221
+- Updated: Russia: UNC5812
+- Updated: Vietnam: UNC6032
+- Updated: China: UNC6201
+- Updated: Vietnam: UNC6229
+- Updated: Unattributed: UNC7017
+- Updated: Russia: UNK_AcademicFlare
+- Updated: Iran: UNK_SmudgedSerpent
+- Updated: United States: US intelligence intrusions into Chinese technology and defence firms (CNCERT cases, unnamed actor)
+- Updated: Russia: UTA0355
 - Updated: China: UTA0388
+- Updated: China: Unfading Sea Haze
+- Updated: Unattributed: Unicorn
+- Updated: Israel: Unit 8200
+- Updated: Unattributed: Unnamed APT (PT ESC, State Duma election lures 2026)
+- Updated: Unattributed: VajraEleph
+- Updated: Russia / CIS: Vanilla Tempest (Vice Society)
 - Updated: China: Vapor Panda
+- Updated: China: Vault Panda
+- Updated: Philippines: Vault Viper
+- Updated: China: Velvet Ant
+- Updated: Iran: Void Manticore (Handala)
 - Updated: Iran: Volant Manticore
+- Updated: China: Volt Typhoon
+- Updated: Unattributed: Vortex Werewolf
+- Updated: Palestine: WIRTE
+- Updated: Unattributed: Wild Neutron
+- Updated: Unattributed: WindShift
+- Updated: Kazakhstan: YoroTrooper
+- Updated: China: Yulong Flood
 
 Researcher notes:
-# Refresh run notes, 2026-12-14
+Pass 2 (style 13-24): reworded 12 rows (Naikon, APT15, Pitty Tiger, Tonto Team, APT40, APT31, Impersonating Panda, APT10, TA410, Earth Berberoka, Red Menshen, Salt Typhoon) in data/add_20261214_style_updates.json. No research.
+Validation of my 12 rows is clean. The validator still flags rows from other passes (Vapor Panda, CyberAv3ngers, Evasive Panda, Storm-2035, Patchwork, Cellebrite, UAT-7810, Turla, UAC-0184, Arid Viper, Intellexa); I did not touch them.
+Pass 6 (style 61-72): reworded 12 rows (MuddyWater, Chafer, Scarred Manticore, Void Manticore, Agrius, Cyber Toufan, Domestic Kitten, Silent Librarian, Iridium, WIRTE, Dark Caracal, Unit 8200) in data/add_20261214_style_updates.json. No research.
+Validation of my 12 rows is clean. The validator still flags the same other-pass rows listed above; I did not touch them.
+Pass 7 (style 73-84): reworded 12 rows (NSO Group, Candiru, Paragon Solutions, Black Cube, Donot Team, Bitter, Mysterious Elephant, CNC, Bahamut, WindShift, Equation Group, Lamberts) in data/add_20261214_style_updates.json. No research.
+Pass 10 (style 109-120): reworded 12 rows (UNC7017, Rybar, Yulong Flood, BIA (NoviSpy operators), Vortex Werewolf, PseudoSticky, SiribClone, Unicorn, Unnamed APT (PT ESC), UAC-0244, UAC-0218, SLIME86) in data/add_20261214_style_updates.json. No research.
+Validation of my 12 rows is clean. The validator still flags the same other-pass rows (Vapor Panda, CyberAv3ngers, Evasive Panda, Storm-2035, Patchwork, Cellebrite, UAT-7810, Turla, UAC-0184, Arid Viper, Intellexa); I did not touch them.
+Validation of my 12 rows is clean. The validator still flags the same other-pass rows (Vapor Panda, CyberAv3ngers, Evasive Panda, Storm-2035, Patchwork, Cellebrite, UAT-7810, Turla, UAC-0184, Arid Viper, Intellexa); I did not touch them.
+Review: 8 ok, 2 corrected, 0 removed, 0 unverified
+Operation Parliament: overlaps cell had process wording ("recalled from that report") and an unattributed ranking; now names Kaspersky as the source and keeps the unverified caveat.
+NightEagle: recent cell said Kaspersky's wording "was not checked here" (process wording); now "is not confirmed".
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified
+Review: 9 ok, 1 corrected, 0 removed, 0 unverified
+Titan Panda: reword swapped "sophisticated" for "advanced" (a stock adjective); adjective removed.
+Review: 9 ok, 0 corrected, 1 removed, 0 unverified
+Groundbait: reword swapped CyberX's "more sophisticated" for "more advanced" (a stock adjective, not the source's word); entry removed and the old overlaps cell stays.
+Review: 9 ok, 0 corrected, 1 removed, 0 unverified
+UAT-11473: reword attributed 'highly sophisticated' to Talos, which the old cell did not say; entry removed and the old summary stays.
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified (session 11: UNK_AcademicFlare, UTA0355, APT-C-12, Armored Likho, ChainedShark, CL-STA-1009, StingyBasilisk, UAC-0226, UNC7017, Rybar)
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified (session 12: Yulong Flood, BIA, Vortex Werewolf, PseudoSticky, SiribClone, Unicorn, Unnamed APT PT ESC, UAC-0244, UAC-0218, SLIME86)
+Review: 9 ok, 1 corrected, 0 removed, 0 unverified (session 13: SLIME22, SLIME27, SHADOW-EARTH-067, Red Heron, Operation GriefLure, Positive Technologies, L3Harris Trenchant, Dataflow Security, Radiant Research Labs, VajraEleph)
+Operation GriefLure (unnamed actor): reworded ttps said the phishing "is lured"; changed to "The lures are" to match the original meaning.
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified
+Review: 8 ok, 2 corrected, 0 removed, 0 unverified (session 15)
+Cyber Partisans: process wording "article not retrievable from this network" replaced with "(unverified, not checked against the article)".
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified (session 16)
+Head Mare: duplicated sentence removed; process wording "articles read" replaced; caveat that the vendors do not equate PhantomCore with Head Mare kept.
+Review: 8 ok, 1 corrected, 0 removed, 0 unverified (session 17)
+Bearlyfy: "its own GenieLocker ransomware" made the ransomware F6's; restored to "the group's own GenieLocker ransomware".
 
 ## Pass 1 (style 1-12)
 Reworded the `recent`/`summary`/`ttps`/`overlaps` cells of all 12 rows on the style 1-12 list (Mustang Panda,

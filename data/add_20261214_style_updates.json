@@ -69,12 +69,6 @@
   }
  },
  {
-  "common_name": "CyberAv3ngers",
-  "set": {
-   "recent": "2024-02: Treasury sanctioned six IRGC-CEC officials; rewards of up to USD 10 million followed. 2024-12: Claroty published the IOCONTROL IoT/OT malware. 2026-04-07: joint advisory AA26-097A (FBI, CISA, NSA, EPA, DOE, CNMF) reported Iranian-affiliated actors disrupting Rockwell / Allen-Bradley PLCs at US water, energy and government sites since at least March 2026. The advisory says 'Iranian-affiliated APT actors' and does not name CyberAv3ngers for this campaign. 2026-07-22: update added Schneider Electric and Siemens PLCs, project-file exfiltration and a case where safety logic was overridden. 2026-09-03: Rewards for Justice offered up to USD 10 million for IRGC-CEC official Amir Yaryab, said to oversee CyberAv3ngers and the Shahid Hemmat and Shahid Shushtari units. 2026-11-09: France's Ministry for Europe and Foreign Affairs attributed the 2026-10-11/12 attack on supermarket refrigeration controllers to Shahid Kaveh, which it describes as an offensive cyber unit linked to the IRGC. The attack hit about 700 retail sites, per the French national cybersecurity agency, with at least 15 fires, per Cybersecurity Dive (2026-11-10). The same report says a similar round of attacks on supermarket refrigerators across Europe followed in early November, and it records no denial. 2026-11-30: Unit 42 published a timeline of TGR-STA-1128, which it equates with CyberAv3ngers / Storm-0784, from February 2025 to August 2026. The activity targeted internet-exposed PLCs, including CIP SendRRData transactions against US state-government and academic OT networks in March 2026, and a second cluster in Bulgaria in July 2026. The post names no sponsor and cites CISA AA23-335A for the actor's geopolitical associations. 2026-11-20: Recorded Future published that it tracks GreenJuliett, also known as CyberAv3ngers and Bauxite, and assesses it likely belongs to an element of Shahid Kaveh. It says France attributed the 2026-10-11/12 refrigeration-controller attacks to Shahid Kaveh, a unit of the IRGC Cyber-Electronic Command, on 2026-11-09, and that it has not independently tied GreenJuliett infrastructure to those attacks. It reported GreenJuliett-linked infrastructure scanning or attempting to exploit FortiGate firewalls in Bahrain, Israel, Jordan, Kuwait, Saudi Arabia and Qatar between August and October 2026. It also found the group building infrastructure aimed at internet-facing PLCs through at least 2026-10-30. 2026-11-30: Unit 42, tracking the activity as TGR-STA-1128, detailed an 18-month campaign from February 2025 to August 2026. It targeted internet-exposed PLCs in US water/wastewater systems and the UK energy sector, with pre-positioned infrastructure dating to at least January 2024. The actor later scanned 16 organizations, including US state and local government, healthcare and higher-education OT networks. CIP transactions in March 2026 hit US state-government and academic OT networks. The last observed engineering workstation closed its administrative ports on 2026-07-24; one host remained active at publication. The report found the activity likely connected to exposed PLCs via commercially available engineering-workstation software and legitimate protocols, EtherNet/IP, OPC-UA and ISO-TSAP, rather than custom malware. It used leased European VPS hosting with rotated hosts. Unit 42 did not explicitly attribute the activity to the IRGC in this report, citing only prior CISA advisory AA23-335A and news coverage for the Iran link."
-  }
- },
- {
   "common_name": "APT41",
   "set": {
    "recent": "2024-07: Mandiant/Google reported the DUST campaign (DUSTPAN, DUSTTRAP) against shipping, logistics, media, technology and automotive firms in Europe and Asia. 2024-07: Zscaler described the DodgeBox loader and MoonWalk backdoor (Earth Baku). 2024-10: Proofpoint attributed the VOLDEMORT backdoor campaign to TA415. 2025-05: Google disrupted TOUGHPROGRESS, which used Google Calendar for C2 and was delivered from a compromised government website. 2025-07: Kaspersky reported an APT41 intrusion into government IT services in Africa. 2025-09: Proofpoint reported TA415 impersonating the US-China Business Council and Rep. John Moolenaar (July-August 2025) to plant VS Code remote tunnels at US government, think-tank and academic targets. 2026-02: Check Point linked a new cluster, Amaranth-Dragon, to APT41 on tooling overlap. 2025-02-13: LAC published RevivalStone, a Winnti Group campaign it confirmed in 2024-03 against Japanese manufacturing, materials and energy companies. The attackers used SQL injection into an ERP system on a public web server, then China Chopper/Behinder web shells. They then deployed a new Winnti v5.0 (Winnti Loader/PRIVATELOG, Winnti RAT/DEPLOYLOG, WINNKIT rootkit, UNAPIMON). They pivoted through a shared operations vendor's account into an infrastructure provider and its customers. 2025-01 (JSAC2025): Trend Micro described Earth Freybug campaigns (first via a misconfigured IBM Lotus Domino server, then 2024-06 via Exchange) against chemical, manufacturing and transport organisations in Taiwan and Japan with DEATHLOTUS, CUNNINGPIGEON, WINDJAMMER, SHADOWGAZE and NETSHATTER. 2026-01-04: Taiwan's National Security Bureau (NSB) published the report 'Analysis on China's Cyber Threats to Taiwan's Critical Infrastructure in 2025'. It named APT41 as one of five PRC hacker groups attacking Taiwan's energy, healthcare, communications, government and technology sectors. The other four are BlackTech, Flax Typhoon, Mustang Panda and UNC3886. The report counts 2.63 million intrusion attempts a day in 2025: 57% vulnerability exploitation, 21% DDoS, 18% social engineering and 4% supply chain. It does not break activity down per group. 2025-05 to 2025-07: TeamT5, which tracks the group as Amoeba, reported it exploiting SAP NetWeaver CVE-2025-31324 from May 2025 against recycling, automotive and tourism targets in India, Germany, Turkey and Spain, deploying web shells, vshell and Cobalt Strike. 2020-09-18 (historic): Taiwan's Investigation Bureau (MJIB) attributed the May 2020 ransomware attack on state oil company CPC and another energy firm to the Winnti group / APT41. It said the backdoor, relay-server and cloud-host data it gave the FBI helped the US indict five Chinese nationals. The FBI's Taiwan representative attended the press conference."
@@ -103,12 +97,6 @@
   "common_name": "Storm-2035",
   "set": {
    "recent": "2024-08: Microsoft exposed the network; OpenAI banned accounts linked to it. 2025: OpenAI reported disrupting further accounts tied to the same operation. 2026-03: ISD (2026-03-31) analysed four X accounts posing as Irish users. They were created 2024-08-16 and attributed by OpenAI and Clemson University to Storm-2035. They posted 5,405 times up to February 2026. By March 2026 two were suspended and two had been rebranded as Scottish independence activists. The wider network is put at 60 or more accounts across platforms. 2026-12-09: The Sunday Times, per UK Defence Journal's summary, reported that the Centre for Information Resilience (CIR) assessed a network as likely the work of Storm-2035. The network flooded Scottish social media with pro-independence messages ahead of the May 2026 Holyrood election. A law enforcement operation involving the FBI and technology firms then disrupted it. CIR said the network had posted pro-SNP material since 2023. CIR identified a further account cluster (named Natasha, Iona, Darcey and TelloLeyla). It strongly suspects the accounts are fake but had not fully verified them. More than 80% of their posts were made within three seconds of each other, suggesting scheduled or automated activity. CIR's CEO said Scottish independence is a \"ready-made fault line\" Iran can exploit, and separately described Britain as divided."
-  }
- },
- {
-  "common_name": "Patchwork",
-  "set": {
-   "recent": "2024-02: ESET documented VajraSpy Android RAT distributed via romance-scam chat apps. 2024-07: Bhutan-linked entities targeted with Brute Ratel C4 and PGoShell. 2025-07: Arctic Wolf reported a campaign against a Turkish precision-guided-missile manufacturer using conference-themed LNK lures, VLC side-loading and encrypted shellcode. 2026-06: a China-themed shortcut chain deployed a reworked memory-resident RAT (per Picus timeline); 2026-08: SOC Prime published detections for the VLC side-loading and Android tooling. 2025-07-11: Qi An Xin reported the group spoofing university domains for data theft. 2025-12-02: Qi An Xin described StreamSpy, a new trojan that takes commands over WebSocket and moves files over HTTP and resembles the group's Spyder downloader. 2026-01: 360's 2025 annual report says APT-C-09 ran repeated phishing campaigns against China in 2025. 2026-12-03: Group-IB reported that it found two exposed Patchwork operator workspaces. It attributes them to Patchwork with high confidence, citing operator files in an open directory, a bounce notification matching a delivered phishing email, shared infrastructure and the BADNEWS backdoor. Group-IB describes Patchwork as India-nexus. It ties the workspaces to 2026 phishing campaigns against Pakistani government, telecom and ISP targets. The workspace referenced over 100 Pakistani organisations, about three in five of them government. The campaigns used compromised mailboxes, password-protected RAR archives with LNK files, DLL side-loading and scheduled tasks to deliver BADNEWS and a.NET downloader called Protego. It also reports linked activity against universities, research, aerospace and energy targets in China and against Sri Lankan armed forces personnel. 2026-12-11: Group-IB examined exposed Patchwork operator workspaces. It assessed with high confidence that the group ran 2026 campaigns primarily against Pakistan. The basis was a correlated bounce-notification email, shared infrastructure, BADNEWS use, and a Java jli.dll side-loading pair used since at least 2017. Targets in Pakistan were government bodies (about 60% of referenced organizations), private-sector firms (about 25%), and ISPs/telecoms. There were also lures aimed at Chinese universities, research institutions, aerospace and energy organizations, and a lure for Sri Lankan armed forces personnel. New tooling included the Protego.NET downloader and a modified BADNEWS build encrypting traffic with Salsa20. It also included a rogue IMAP credential harvester (fake_imap.py) and session-cookie forgery using a leaked Roundcube encryption key. Other tooling was a GoProxy root certificate used to decrypt HTTPS traffic and abuse of Cisco Smart Install to pull device configuration data. Campaigns ran throughout 2026, with an encrypted payload recovered from a November 2026 campaign."
   }
  },
  {
@@ -173,12 +161,6 @@
   "common_name": "APT29",
   "set": {
    "recent": "2024-01: Microsoft and HPE disclosed mailbox breaches by Midnight Blizzard. 2024-10: joint US/UK advisory on SVR vulnerability exploitation; Microsoft warned of RDP-file spear-phishing against 100+ organisations. 2025-04: Check Point reported GRAPELOADER wine-tasting lures against European diplomats. 2025-08: Amazon disrupted an APT29 watering-hole campaign abusing Microsoft device-code authentication. 2026-07-31: Microsoft published CaptiveCrunch (sub-cluster Storm-2945 hijacking hotel/conference captive portals since May 2026 to deliver CornFlake and ChocoShell) and reassessed Storm-2372 as a Midnight Blizzard initial-access sub-cluster. 2026-08-21: Google GTIG tied UNC6293 and UNC7005 to ICE RELIC (formerly APT29) with moderate confidence. 2026-11: Sekoia attributed (moderate-to-high confidence) mobile watering holes using n-day iOS/Android chains, a Plerdy analytics supply-chain compromise and the DarkSword and AndroSnitch payloads. 2026-09-10: Anthropic's September 2026 threat intelligence report described GTG-20006, a Russian state-nexus espionage operator. One operator used the handle JackPoterz. The actor used Claude across its attack chain against more than 20 government, defence and diplomatic organisations concentrated in Ukraine and Europe. It included hotel Wi-Fi compromises and WhatsApp account takeovers of former Ukrainian officials. It also included device-code phishing ('Embassy Kit'). A breach of a North African government technology authority exposed over 300,000 identity records. Anthropic says its attribution is consistent with public reporting linking the actor to Midnight Blizzard. 2026-08: Qi An Xin's mid-2026 report gives APT-Q-77 as its number for APT29. In 2023 Qi An Xin used APT-Q-77 for a then-unnamed cluster, active since 2022-07. That cluster phished Chinese organisations during national cyber-exercises and impersonated Qi An Xin itself. It used MicroBackdoor, Cobalt Strike, a Rust trojan and Chisel. It targeted chip makers and China's overseas energy projects. If the numbering is consistent, Qi An Xin is attributing that China-targeting activity to APT29, but it has not said so explicitly."
-  }
- },
- {
-  "common_name": "Turla",
-  "set": {
-   "recent": "2024-12: Microsoft and Lumen showed Secret Blizzard commandeering Pakistan-linked Storm-0156 infrastructure and other actors' tools to reach Ukrainian targets. 2025-07: Microsoft reported ISP-level adversary-in-the-middle delivery of ApolloShadow against embassies in Moscow. 2025-09: ESET documented Gamaredon deploying Turla's Kazuar in Ukraine. 2026-05-14: Microsoft described Kazuar's evolution into a modular peer-to-peer botnet. 2026-06-26: Google GTIG published STOCKSTAY, a .NET backdoor developed since Dec 2022 and used against Ukrainian government and military and European foreign-ministry targets. 2026-11: ESET disclosed the Cereal toolset, a passive backdoor suite on government Microsoft Exchange servers in Kazakhstan and Romania (first seen Nov 2025). 2026-10-28: ESET observed Gamaredon using Turla's VBScript tool Rezzuar, further evidence of tool sharing between the two FSB-linked groups. 2026-08: Qi An Xin's mid-2026 report ranks APT-Q-78 (its number for Turla) third by alert volume among groups attacking China in H1 2026 (government, defence). Its 2023 annual report described APT-Q-78 as interested in China's land, natural-resource and geological data, entering through web zero-days and N-days (sqlmap over SoftEther VPN) and using cloud-drive API trojans, WordPress relays and VMProtect-packed second stages. This is a single-vendor claim of Turla activity against China. 2026-11-16: Check Point Research's weekly report summarised analysis of Turla's Cereal toolset found on compromised government Microsoft Exchange servers in Kazakhstan and Romania. The toolset was used to extract emails, credentials and system information. The report says Romanian operations reportedly targeted communications involving NATO and EU organisations. The summary gives no date for the activity. 2026-12-11: Microsoft detailed new Secret Blizzard .NET tooling. ShadowWraith is a 64-bit .NET backdoor that compiles and runs operator-supplied C# in memory with layered C2 encryption. Storm-2453 used it against networks in Asia and the Middle East. Storm-2453 was assessed with moderate confidence as a Secret Blizzard sub-cluster. FrostyMorph, also called K1MORPHER, is a .NET obfuscation library. It protects the Kazuar sub-cluster's FrostyStash framework, also known as STOCKSTAY. Google Threat Intelligence Group first publicly exposed STOCKSTAY in June 2026. The Kazuar sub-cluster used FrostyStash against networks in Europe, Asia and South America. Both sub-clusters actively target networks in Ukraine. A large share of Secret Blizzard's current operations are concentrated there. The group generally targets foreign ministries, embassies, government offices and defense organizations."
   }
  },
  {
@@ -305,6 +287,1034 @@
   "set": {
    "recent": "2025-05-20 and 2025-05-27: Guangzhou Tianhe police notices on the attack, the second blaming a Taiwan-linked hacker group. 2025-06-05: Guangzhou police published names and ID numbers of 20 alleged ICEFCOM personnel with a reward of CNY 10,000 each, and the CVERC / 360 report named APT-C-67. Taiwan called the accusations unfounded. 2026-01: 360's 2025 annual report describes APT-C-67 as focused on internet-exposed video-surveillance and other IoT systems in mainland China, Hong Kong and Macao. They were found through asset-mapping platforms and mass scanning. They were exploited with known flaws to collect video and geospatial intelligence. The report dates an intrusion at a Chinese technology company to April 2025.",
    "summary": "Named in the 2025-06-05 report by China's National Computer Virus Emergency Response Center, the National Engineering Laboratory for Computer Virus Prevention Technology and 360 Digital Security Group. The report claims it is one of five groups run by Taiwan's Information, Communications and Electronic Force Command (ICEFCOM). This is an adversary-government claim with no independent corroboration; Taiwan's defence ministry and ICEFCOM reject the allegations. Chinese police tied this designation to the May 2025 attack on a Guangzhou technology company. Graded Confirmed because a government (here China, through its CVERC report and public-security wanted notices) has formally named the unit. Taiwan rejects the attribution."
+  }
+ },
+ {
+  "common_name": "CopperDragon",
+  "set": {
+   "recent": "2026-11-10: Check Point published the CopperDragon report. It describes three clusters sharing Sparrow-family code. SilentDelivery used Europe/Asia watering holes from early 2026. OceanGate targeted Asian government and critical infrastructure. DarkWire targeted Latin American telecoms and government from mid-2025. 2026-11-16: Check Point Research's weekly report described CopperDragon as a suspected 'digital quartermaster' for China-nexus threat actors. It said CopperDragon runs espionage campaigns against government, military, telecom and critical-infrastructure organisations worldwide. It does this through compromised internet-facing systems and legitimate websites. The summary gives no date for the activity."
+  }
+ },
+ {
+  "common_name": "110th Research Center (Technical Reconnaissance Bureau)",
+  "set": {
+   "summary": "RGB cyber organisations sanctioned by name. South Korea designated the Technical Reconnaissance Bureau, the 110th Research Center and the Pyongyang University of Automation on 2023-02-10, among four individuals and seven organisations. US Treasury designated the same three on 2023-05-23. Included as the officially named state unit behind Lazarus-type operations. No campaign reporting uses this name, so tools and targets are left blank. The Dormant status only reflects the lack of public reporting under this name since 2023. It is not an assessment that the unit stopped operating.",
+   "ttps": "Organisational unit rather than a vendor-tracked intrusion set. US Treasury describes the Technical Reconnaissance Bureau as leading development of offensive cyber tools. It says the bureau oversees departments linked to the Lazarus Group. It describes the 110th Research Center as a subordinate cyber unit conducting operations worldwide."
+  }
+ },
+ {
+  "common_name": "Ravin Academy",
+  "set": {
+   "recent": "2025-10-22: researcher Nariman Gharib published a leaked enrolment list of Ravin Academy students. It had names, phone numbers and courses. It appeared days before the academy's annual Olympiad on 27-30 October 2025. The source of the leak was not identified and Ravin's response was not found. 2026-08-28: The Arabian Post reported that Ravin Academy was recruiting 600 to 1,200 Iranians aged 17 to 30. The programme is a free, year-long cybersecurity scholarship called Namavar, with at least 600 scholarships. The article says the academy has kept expanding despite the 2022 US sanctions. It says those sanctions allege the academy trained hackers. It also says they allege it recruited some graduates for Iran's Ministry of Intelligence and Security. The article states there is no evidence linking the academy directly to the intrusions affecting US water utilities in 2026."
+  }
+ },
+ {
+  "common_name": "Operation Parliament",
+  "set": {
+   "overlaps": "Kaspersky in 2019 described this activity as Gaza Cybergang Group 3. Kaspersky called it the most capable of three sub-groups, alongside Molerats (Group 1) and Arid Viper (Group 2). This claim is unverified."
+  }
+ },
+ {
+  "common_name": "NightEagle",
+  "set": {
+   "recent": "2025-07: Qi An Xin presented the NightEagle (APT-Q-95) findings. Western press relayed the claim without independent confirmation. 2025-12-08: Qi An Xin's 'Operation Tornado' report lists APT-Q-95 among groups attacking China's domestic-platform (Xinchuang) systems and government networks. 2026-01: 360's 2025 annual report introduced APT-C-78, a North American group. It has an Exchange in-memory implant, for which 360 issued a self-check tool on 2025-07-03. It looks like the same activity, but 360 does not say so. See the APT-C-78 row. 2026-09-18: a Chinese-language summary of Kaspersky research says NightEagle turned to large and mid-sized companies in Russia. The summary is by Baize Security Lab, on Secrss. It says the actor entered through stolen VPN accounts. It says the actor deployed the fileless .NET backdoor GhostContainer on Exchange. It says the actor tunnelled with Microsoft Dev Tunnels and rdp2tcp. The 'North American' label and the NightEagle name are the summary's. Kaspersky's own wording is not confirmed."
+  }
+ },
+ {
+  "common_name": "SHADOW-EARTH-068",
+  "set": {
+   "summary": "Temporary Trend Micro (TrendAI) designation for an intrusion set. It is covered in the China section of its 2026 H1 APT report. It focuses on maritime, semiconductor and logistics targets. Confirmed victims include government bodies, shipbuilders, semiconductor fabs, logistics firms, NGOs and research institutes. Single-vendor attribution.",
+   "ttps": "Poses as a business and exchanges emails for weeks to build trust before sending a malicious payload. It also hijacks trusted websites. These show a fake browser-certificate error that tells visitors to download the 'CertFixer' tool. The error appears in Traditional Chinese, English, German and Indonesian."
+  }
+ },
+ {
+  "common_name": "Daxin (unnamed actor)",
+  "set": {
+   "recent": "2026-05: Symantec found Daxin still running on a host at the Taiwan subsidiary of a multinational high-tech manufacturer. The Daxin driver was compiled in 2013-01. It ran alongside the previously unknown Stupig backdoor, compiled in 2013-02. The suspected entry point was an end-of-life Digiwin SSO portal. Dwell time may be as long as 13 years. 2026-08-28: CyCraft published a Chinese-language analysis for Taiwanese defenders.",
+   "ttps": "Daxin is a signed kernel driver. It hijacks legitimate inbound TCP sessions for encrypted, passive C2. It relays commands across chains of infected hosts. Stupig loads into winlogon.exe as a fake keyboard layout. It hooks LsaLogonUser and CredUnprotectA. It runs commands as SYSTEM from the login screen."
+  }
+ },
+ {
+  "common_name": "APT-Q-15",
+  "set": {
+   "overlaps": "Qi An Xin says APT-Q-11, APT-Q-12, APT-Q-14 and APT-Q-15 overlap and are all offshoots of DarkHotel. APT-Q-11 is ShadowTiger. APT-Q-12 is APT-C-60. APT-Q-14 is ClickOnce.",
+   "ttps": "Lures taken from North Korean state media (Rodong Sinmun). One-click exploits against the Android version of a Chinese mail app. These overwrite app libraries (ZipperDown) or inject JavaScript to steal tokens through an undocumented local-file interface. Per-machine encrypted loaders. Large pool of IoT relay nodes."
+  }
+ },
+ {
+  "common_name": "LuBian mining pool bitcoin theft (2020; CVERC claim, unnamed actor)",
+  "set": {
+   "summary": "Not a tracked group. In November 2025 China's National Computer Virus Emergency Response Center (CVERC) published a technical tracing report. It argues that the bitcoin the US Justice Department said it forfeited from Chen Zhi in October 2025 is the same 127,272 BTC stolen from LuBian in December 2020. It says the US government 'may have' taken it by hacking back then. The report's wording is conditional. The US has not said how it obtained the keys. This is recorded at Low confidence because the claim itself is tentative. A follow-up CVERC report (2026-02) repeats it as part of a wider allegation about US seizures of crypto assets."
+  }
+ },
+ {
+  "common_name": "Bloody Wolf",
+  "set": {
+   "recent": "2025-11: Group-IB and a Kyrgyz state partner reported a campaign in Kyrgyzstan since at least June 2025. It reached Uzbekistan by October 2025. The group switched from STRRAT to NetSupport. 2026-02: Kaspersky (Securelist, 2026-02-05) reported Stan Ghouls hitting about 50 victims in Uzbekistan and about 10 in Russia. It used Java loaders and NetSupport RAT. Kaspersky assessed the primary motive as financial, with espionage not ruled out. It noted Mirai files on related infrastructure (low confidence). 2026-05-21: Kaspersky ICS CERT's Q1 2026 industrial-threats report restated the Stan Ghouls (Bloody Wolf) campaign. It put the Uzbekistan victim count at more than 50. It added a limited number of victims in Russia, Kazakhstan, Turkey, Serbia and Belarus. The latter three, Turkey, Serbia and Belarus, were assessed as likely collateral rather than deliberate targeting. It said the group has shifted from the STRRAT RAT to the legitimate NetSupport remote-access tool as its main payload. It said the group continues to use Java-based loaders and newly registered domains per wave. Indicators also suggested adoption of Mirai IoT malware."
+  }
+ },
+ {
+  "common_name": "APT1",
+  "set": {
+   "summary": "PLA Unit 61398, exposed by Mandiant in February 2013 as one of the most active Chinese economic-espionage units. Five of its officers were indicted by the US in May 2014. No activity under this name has been reported for years. The PLA's 2015 reorganisation folded 3PLA units into the Strategic Support Force."
+  }
+ },
+ {
+  "common_name": "Axiom",
+  "set": {
+   "summary": "Umbrella name coined by Novetta's 2014 Operation SMN coalition for an advanced China-based intrusion set. MITRE keeps it separate from APT17 and Winnti Group, although vendors have long noted heavy overlap. The name is no longer used for current activity."
+  }
+ },
+ {
+  "common_name": "Naikon",
+  "set": {
+   "recent": "2024-06: Symantec reported a multi-year espionage campaign against telecom operators in an Asian country. It used tools tied to Firefly, Fireant and Needleminer. Firefly is Naikon. Fireant is Mustang Panda. Needleminer is Nomad Panda. 2025-09: Cisco Talos attributed a RainyDay/Turian/PlugX campaign to Naikon with medium confidence. The campaign hit telecom and manufacturing firms in Central and South Asia. Talos noted ties to BackdoorDiplomacy."
+  }
+ },
+ {
+  "common_name": "APT15",
+  "set": {
+   "recent": "2025-06: SentinelOne described the PurpleHaze activity cluster as loosely overlapping APT15 and UNC5174. The cluster included intrusions in late 2024. These included reconnaissance of SentinelOne's own infrastructure and a South Asian government entity. 2025-03-16: Iran's AFTA Strategic Management Center announced it had identified APT15 inside important Iranian organisations with access to sensitive information. AFTA is presidency-affiliated. It listed the aliases Vixen Panda, Backdoor Diplomacy and Nickel. It said it had cut the group's access to critical infrastructure. AFTA did not name a sponsoring state. Radio Farda notes others tie the group to China. 2026-02: Taiwan's TeamT5, in its APAC 2025 review, attributed notable 2025 compromises of national telecom networks to 'China-nexus SocialNetworkTeam and SLIME40 (aka Salt Typhoon)'. The compromises were used for long-term traffic interception, through DNS manipulation and ISP-level hijacking. SocialNetworkTeam matches the legacy iSight alias 'Social Network Team', which is an APT15 alias. TeamT5 does not spell out the equivalence to APT15 / Ke3chang on that page. Treat the mapping as probable rather than confirmed."
+  }
+ },
+ {
+  "common_name": "Pitty Tiger",
+  "set": {
+   "recent": "Late 2025: Google Threat Intelligence published research on a group it calls APT24 (BADAUDIO downloader, Taiwan-focused). Mandiant historically equated APT24 with PittyTiger. Microsoft's table maps APT24 to Canary Typhoon / BlackTech. So it is unclear whether that activity belongs to this entry. 2026-07: Trend Micro's 2026 H1 APT report described a group it calls APT24 hiding malicious LNK files behind Google Drive links. The group deployed SUESTAG, a fake updater for the Taiwanese 'Going' input method editor. SUESTAG captures credentials and installs the NOMASTEAL infostealer. As with Google's 2025 APT24 reporting, it is unclear whether this APT24 is the historic PittyTiger set."
+  }
+ },
+ {
+  "common_name": "Tonto Team",
+  "set": {
+   "recent": "No campaign-level reporting for 2024-2026 could be verified. Microsoft's naming table (updated 2026-11) carries the actor as Copper Typhoon. 2025-05-14: LAC reported new variants of the EAGERBEE (Thumtais) downloader, which it had seen used against Japanese organisations in 2024-06. LAC assessed Tonto Team as the most likely operator of that activity. It based this on Japan/Russia targeting and use of the OAED Loader. Tick also uses the OAED Loader. Payloads were NKN-goRAT, ShadowPad and ABK downloader. LAC notes EAGERBEE is shared by several China-based groups, and REF5961 also uses it. So the attribution is tentative. 2024 activity extended to Russia and the Middle East."
+  }
+ },
+ {
+  "common_name": "APT40",
+  "set": {
+   "recent": "2024-07: ASD's ACSC published 'APT40 Advisory: PRC MSS tradecraft in action' (CISA AA24-190A) with US, UK, Canadian, New Zealand, German, Japanese and South Korean agencies. It has two Australian incident case studies. 2025-02: Samoa's national CERT issued an advisory warning of APT40 activity against Pacific island networks. 2026-02: ASD republished the 2024 advisory in further languages: Japanese, Chinese, Vietnamese, Filipino, Tamil and French. No new campaign reporting for 2026 verified. 2020-08-19 (historic): Taiwan's Investigation Bureau (MJIB) named APT40 and MustangPanda as examples of Chinese groups that broke into Taiwanese government agencies. At least 10 bodies and 4 IT service providers were hit. The groups stole VPN accounts from contractors. They then installed SoftEther VPN and created domain administrator accounts."
+  }
+ },
+ {
+  "common_name": "APT31",
+  "set": {
+   "recent": "2024-03: US Justice Department indicted seven APT31 members. OFAC and the UK sanctioned Wuhan XRZ and two individuals. The UK attributed reconnaissance against parliamentarians to APT31. 2025-05-28: the Czech government, with EU and NATO support, attributed a campaign against its Ministry of Foreign Affairs running since 2022 to APT31. 2025-07: Microsoft reported Violet Typhoon exploiting SharePoint ToolShell flaws from 7 July 2025. 2025-11: Positive Technologies reported APT31 intrusions into the Russian IT sector using cloud-service C2. 2026-09-09: Proofpoint (TA412) and Volexity (JungleBamboo) reported APT31 as the first user of the BlueMoon exploit kit, from 2026-08-28. The kit chained Chrome CVE-2026-85046 and CVE-2026-87491 with Windows CVE-2026-85880. It was used against US NGOs, mining companies and commodity traders. It delivered the GemStone / LONGTALE malicious browser extension. Three other clusters adopted the kit within days."
+  }
+ },
+ {
+  "common_name": "Impersonating Panda",
+  "set": {
+   "recent": "2012-04: per CrowdStrike's adversary profile, a US-based financial services firm was targeted by a spearphishing email. The profile status is inactive. The email carried a malicious executable disguised as a PDF. Opening it dropped malicious files plus benign content meant to make the email look legitimate."
+  }
+ },
+ {
+  "common_name": "APT10",
+  "set": {
+   "overlaps": "MirrorFace / Earth Kasha. ESET assessed it as an APT10 sub-group. Japanese NPA links it to APT10. Earth Tengshe / A41APT. Blue Termite is possible, per Kaspersky. Test Panda. TA410 is a loose overlap."
+  }
+ },
+ {
+  "common_name": "TA410",
+  "set": {
+   "recent": "2026-11-19: Symantec reported that an African stock exchange's investment API and securities depository gateway were compromised. Six persistence implants were on the server. Symantec attributes them with high confidence to Witchetty, which it calls a China-linked espionage group. Earliest malicious evidence dates to April 2026. One Witchetty implant was first seen in 2020. Symantec does not attribute to any group the AI-assisted 41-module PowerShell toolkit run through a web shell on 2026-09-20. It says the motive is unclear. Targeting suggests financial gain, but espionage is not ruled out."
+  }
+ },
+ {
+  "common_name": "Earth Berberoka",
+  "set": {
+   "recent": "2024-07-30: Qi An Xin's 'Operation Giant' report says the group breached more than ten large Chinese financial firms from 2020. It also hit hospitals and gaming companies. Qi An Xin spells the name BerBeroka. It considers the group to share an origin with DRBControl and TAG-33. The group moved from PlugX and Servantshell via its Medialoader to a new Golang trojan, which Qi An Xin names CLMPSUZ, in 2023. Qi An Xin describes the operators as outsourced Chinese-speaking hackers after market-moving financial data. It describes them as separate from Winnti, its APT-Q-29."
+  }
+ },
+ {
+  "common_name": "Red Menshen",
+  "set": {
+   "recent": "2025-04-14: Trend Micro published an undocumented BPFDoor controller, attributed with medium confidence to Earth Bluecrow. 2024 victims were in South Korean, Hong Kong and Myanmar telecoms, Malaysian retail and Egyptian finance. 2025: BPFDoor variants were found in the SK Telecom breach in South Korea. There is no public attribution to this group. BPFDoor source leaked in 2022, so attribution of later sightings is weaker. 2026-03: Rapid7 Labs published 'BPFdoor in Telecom Networks: Sleeper Cells in the Backbone' on 2026-03-26. It attributed long-running intrusions into telecom operators and government networks to Red Menshen. It documented new BPFDoor variants. One hides its trigger in HTTPS traffic. Another is an ICMP-based relay between infected hosts."
+  }
+ },
+ {
+  "common_name": "Salt Typhoon",
+  "set": {
+   "recent": "2024-09/12: US press and then the White House confirmed breaches of at least nine US telecoms. 2025-01-17: Treasury sanctioned Sichuan Juxinhe Network Technology for direct involvement. 2025-02: Recorded Future (RedMike) and Cisco Talos documented continued Cisco device exploitation despite sanctions. 2025-07: reported nine-month compromise of a US state's Army National Guard network. 2025-08-27: joint advisory AA25-239A from 13 countries named three Chinese companies. FBI cited 600+ organisations in 80 countries. 2026-02-19: FBI said the threat is 'still very, very much ongoing'. 2026-05: Bitdefender attributed a December 2025 to February 2026 intrusion at an Azerbaijani oil and gas company using Deed RAT and TernDoor. The attribution was moderate-to-high confidence. Press reported 2026 compromises in Norway. No primary source was seen. 2026-11-10: Check Point's CopperDragon report listed Earth Estries among users of the shared Sparrow malware framework. 2026-02: TeamT5's APAC 2025 review names the group SLIME40 ('aka Salt Typhoon'). It credits SLIME40 and SocialNetworkTeam with telecom-network compromises used for long-term interception. SocialNetworkTeam is probably APT15, see that row. The compromises included DNS manipulation and ISP-level hijacking. 2026-11-25: Microsoft listed Salt Typhoon among actors it has observed, as of November 2026, integrating the ARTEX agentic AI framework into their tooling. The list is introduced with 'such as'. It covers both state-sponsored and financially motivated actors. The post gives no Salt Typhoon-specific detail."
+  }
+ },
+ {
+  "common_name": "Volt Typhoon",
+  "set": {
+   "recent": "2024-01: FBI announced court-authorised disruption of the KV-botnet. 2024-08: Lumen tied Versa Director zero-day exploitation to the group. 2024-11: botnet rebuilding reported. 2025: Dragos disclosed a roughly 300-day VOLTZITE presence at a Massachusetts municipal utility. 2026-02-17: Dragos annual report said Voltzite reached OT control systems, used Sierra Wireless AirLink devices to enter US pipeline networks, and is fed access by SYLVANITE. 2026-04: US and partner agencies warned on covert networks of hijacked SOHO devices used by Volt and Flax Typhoon. 2026-10-28: Lumen Black Lotus Labs exposed 'Silent Train', a relay framework built as KV-botnet was dismantled. It spans 27+ device classes. It was used with at least four zero-days in management platforms against US government, defense contractors, telecoms and utilities. The platforms were VeloCloud Orchestrator CVE-2026-16812, Cisco Catalyst SD-WAN CVE-2026-20127, N-able N-central CVE-2025-8875/8876 and suspected Quest KACE."
+  }
+ },
+ {
+  "common_name": "BrazenBamboo",
+  "set": {
+   "recent": "2024-11: Volexity reports DEEPDATA abusing an unpatched FortiClient VPN credential-disclosure flaw (reported to Fortinet in July 2024) and a new Windows LightSpy variant. 2026-08: per press coverage of an Arctic Wolf Black Hat USA talk, LightSpy spyware was seen in more than 13 countries. It had at least 117 servers and router targeting. Arctic Wolf described it as a commercial platform run by one operator. It said development was traced to a small private software company in Shenzhen (unverified)."
+  }
+ },
+ {
+  "common_name": "Earth Krahang",
+  "set": {
+   "recent": "2024-03: Trend Micro publishes Earth Krahang research covering activity since early 2022, shortly after the i-Soon leak. 2026-07-29: Trend Micro's 2026 H1 APT report said Earth Krahang used generative AI to turn a public exploit into a large-scale scanner. 2026-01 (JSAC2026): Trend Micro presented two campaigns it connects to the former i-Soon ecosystem. PONDSNAKE ran from about 2024-10 against government, insurance and securities firms. Trend Micro attributed it to Earth Krahang with medium-to-high confidence. WILYCODE ran from about 2025-05 against government, education and hospitals. Trend Micro made a low-confidence link to Earth Lusca. The tools were SnakeC2, NEOBEACON, VShell, Cobalt Strike and SoftEther. The campaigns also exploited React2Shell (CVE-2025-55182)."
+  }
+ },
+ {
+  "common_name": "Earth Longzhi",
+  "set": {
+   "summary": "APT41 subgroup named by Trend Micro in November 2022, focused on Taiwan and Southeast Asia and known for security-product-disabling tooling. No public reporting under this name since 2023."
+  }
+ },
+ {
+  "common_name": "Lancefly",
+  "set": {
+   "overlaps": "Symantec notes low-confidence overlaps with three groups. APT41: shared certificate. APT17 / Hidden Lynx: ZXShell. APT27 / Iron Tiger: loader file names."
+  }
+ },
+ {
+  "common_name": "Phantom Taurus",
+  "set": {
+   "overlaps": "Operates on infrastructure shared with Iron Taurus, Starchy Taurus and Stately Taurus, but with compartmented, unique components. Iron Taurus is APT27. Starchy Taurus is Winnti. Stately Taurus is Mustang Panda."
+  }
+ },
+ {
+  "common_name": "Space Pirates",
+  "set": {
+   "recent": "2026-05: ESET published research on Webworm covering its 2025 activity. Press coverage of the report equates Webworm with Space Pirates. Targeting expanded from Asia to European government organisations. There were two new backdoors: EchoCreep (Discord C2) and GraphWorm (Microsoft Graph / OneDrive C2). Between December 2025 and January 2026 the operators staged files in a compromised S3 bucket. These included data taken from a government organisation in Spain. 2025-12-08: LAC reported an April 2025 campaign against Japanese shipping and transport companies and their subsidiaries. It entered through Ivanti Connect Secure (CVE-2024-21887, CVE-2024-21893). It deployed MetaRAT, a new PlugX variant named by LAC, together with Talisman PlugX. LAC attributes it to a China-based group, with medium confidence Space Pirates or Calypso, possibly RedFoxtrot. The 2024 MetaRAT infrastructure overlapped Space Pirates'. No single group is confirmed."
+  }
+ },
+ {
+  "common_name": "Titan Panda",
+  "set": {
+   "summary": "China-nexus targeted-intrusion adversary listed in CrowdStrike's public adversary catalogue, first identified in 2021 and described as focused on strategic intelligence collection. Single-vendor name; no public technical reporting or cross-vendor aliases could be confirmed."
+  }
+ },
+ {
+  "common_name": "UAT-4356 (ArcaneDoor)",
+  "set": {
+   "recent": "2024-04-24: Talos discloses ArcaneDoor. 2025-09-25: UK NCSC and Cisco report the same actor targeting Cisco ASA 5500-X devices with new RayInitiator bootkit and LINE VIPER malware. 2026-11-25: Microsoft listed Crystal Typhoon among state actors integrating the ARTEX agentic AI pentest framework into their tooling (no further detail given). 2026-11-25: Microsoft listed Crystal Typhoon among actors it has observed, as of November 2026, integrating the ARTEX agentic AI framework into their tooling. The list is introduced with 'such as'. It covers both state-sponsored and financially motivated actors. The post gives no Crystal Typhoon-specific detail."
+  }
+ },
+ {
+  "common_name": "UNC6201",
+  "set": {
+   "overlaps": "Overlaps with UNC5221 / ARMORY CASTLE (shared BRICKSTORM use and C2), but Google does not currently consider them the same cluster."
+  }
+ },
+ {
+  "common_name": "Unfading Sea Haze",
+  "set": {
+   "recent": "2024-05: Bitdefender publishes the first report on the group. 2026-01 (JSAC2026): Palo Alto Networks described one incident involving several clusters. They included CL-STA-1049, which it links to Unfading Sea Haze on strong tool overlap. They also included CL-STA-1048 (possible low-confidence link to Earth Estries) and Stately Taurus. Malware named included EggStreme Loader, Gorem RAT, Masol RAT, RawCookie and FluffyGh0st. Dates and victims were not given in the public summary."
+  }
+ },
+ {
+  "common_name": "Vault Panda",
+  "set": {
+   "summary": "China-nexus adversary introduced in CrowdStrike's 2025 Global Threat Report, active since at least October 2021 and assessed to support intelligence collection, especially against financial services. Single-vendor name with limited public reporting."
+  }
+ },
+ {
+  "common_name": "Velvet Ant",
+  "set": {
+   "summary": "China-nexus espionage actor named by Sygnia in 2024, known for extreme persistence on network devices and for exploiting a Cisco NX-OS zero-day."
+  }
+ },
+ {
+  "common_name": "Sandworm",
+  "set": {
+   "recent": "2024-04: Mandiant named the group APT44 and tied it to hacktivist personas and to water-utility incidents in the US and Poland; WithSecure published the Kapeka backdoor. 2025-02: Microsoft exposed the multi-year BadPilot initial-access subgroup. 2025-11: ESET reported ZEROLOT and Sting wipers and repeated wiper attacks on Ukrainian government, energy, logistics and grain entities. 2025-12: Amazon described a 2021-2025 campaign against Western energy-sector edge devices shifting from exploits to misconfigured appliances. 2025-12-29/30: wiper attack on two Polish combined heat-and-power plants and a renewable-energy management system; ESET attributed DynoWiper to Sandworm ('most likely'), no outage occurred, and CERT Polska's own report pointed to a different FSB-linked cluster. 2026-09: leaked Bauman University files linked a GRU training department to Unit 74455 placements. 2026-10-22: ESET reported a UAC-0099 to Sandworm hand-off: after UAC-0099 breached a Ukrainian grain logistics company (July 2025), Sandworm wiped it on 2025-09-17 using SDelete pushed via Active Directory Group Policy. 2026-08-08: per a Chinese-language summary of a CERT-UA alert, UAC-0002 posted fake system-administrator jobs on the Ukrainian site robota.ua under the name ATLAS Business Group. UAC-0002 is CERT-UA's main identifier for Sandworm. It ran full mock interviews over Telegram to compromise IT staff."
+  }
+ },
+ {
+  "common_name": "UNC5812",
+  "set": {
+   "recent": "2024-10-28: Google TAG/Mandiant report; Ukraine blocked the site nationally. 2024-10-29: GTIG published that the Civil Defense Telegram channel (created early September 2024) and website (registered April 2024) offered a lure app. The app delivered Pronsis Loader and PURESTEALER on Windows and a CRAXSRAT variant on Android. GTIG judged the actor probably still active after an 8 October promotion. Ukraine blocked resolution of the domain after being notified."
+  }
+ },
+ {
+  "common_name": "UAC-0050",
+  "set": {
+   "recent": "2024-10: CERT-UA described its financial-theft and psyop branches. 2025: continued Remcos and stealer campaigns reported by CERT-UA and vendors. 2026-10: CERT-UA and Ukraine's SSSCIP (2026-10-30) reported a UAC-0050 mass-phishing wave detected on 2026-10-29. It impersonated the energy company DTEK with electricity-bill lures sent to government institutions. A PDF link led via DigitalOcean Spaces to nested RAR archives and an SFX. The SFX installed the legitimate LiteManager remote-access tool as a service."
+  }
+ },
+ {
+  "common_name": "RomCom",
+  "set": {
+   "summary": "Hybrid cybercrime and espionage group aligned with Russian interests, known for burning four zero-days in 2023-2025."
+  }
+ },
+ {
+  "common_name": "Core Werewolf",
+  "set": {
+   "recent": "2024-10: Kaspersky reported the switch from UltraVNC to MeshAgent against Russian government agencies and contractors. 2025-01: Knownsec described GamaCopy mimicking Gamaredon. 2026: BI.ZONE reported the undocumented CoreRAT replacing UltraVNC, in use since March 2026. 2026-08-18: BI.ZONE detailed the June-July 2026 campaign against Russia's public sector and defence industry. 7zSFX and Rust droppers sent by email and Telegram install the custom CoreRAT. CoreRAT has been in use since March 2026 and replaces UltraVNC. One decoy matched a document used by Vortex Werewolf (SkyCloak). BI.ZONE raised the possibility that the two clusters share development infrastructure or are one group. 2026: Kaspersky (Securelist) reported Awaken Likho moving to its own TokenBuoy and TokenBuoySH backdoors (article title seen; body not retrievable). Positive Technologies' Q2 2026 review lists the group as PseudoGamaredon using executable lures about missile and drone danger."
+  }
+ },
+ {
+  "common_name": "Sticky Werewolf",
+  "set": {
+   "recent": "2025-02: Kaspersky reported a new undocumented implant delivering Lumma Stealer. 2026: Positive Technologies' Q1 2026 review (as summarised by Kaspersky ICS CERT, 2026-08-03) reported PhaseShifters (listed as aka Angry Likho, Sticky Werewolf) storing payload URLs in a Bitbucket repository and updating them through commits. Separately, Russian press in 2026 described a look-alike cluster, PseudoSticky, imitating the group's tradecraft. 2026-02-18: F6 documented a separate group, PseudoSticky, deliberately imitating its tools and even using its name as an archive password. F6 calls Sticky Werewolf one of the most active pro-Ukrainian APT groups. The origin claim is F6's. F6 sees no direct link between the two."
+  }
+ },
+ {
+  "common_name": "YoroTrooper",
+  "set": {
+   "ttps": "Spear-phishing with archive and LNK lures impersonating government correspondence. Credential-harvesting pages. Exfiltration through Telegram bots. Routes operations through Azerbaijani VPN exit nodes."
+  }
+ },
+ {
+  "common_name": "Cloud Atlas",
+  "set": {
+   "recent": "2024-12: Kaspersky documented the VBCloud backdoor in attacks mostly on Russian targets. 2025: Russian vendors continued to report Cloud Atlas phishing against Russian and Belarusian government, defence and agro-industrial organisations; included in Kaspersky's September 2025 cluster study. 2025-12: Kaspersky published 'Cloud Atlas activity in the first half of 2025: what changed'. 2026-05: Kaspersky (Securelist, 2026-05-22) published 'Cloud Atlas activity in the second half of 2025 and early 2026: new tools and a new payload'. 2026: Positive Technologies described a late-2025 campaign against Russian industrial and military-industrial organisations ending in DeerStealer via HijackLoader, using compromised sites carrying injections matching Mustard Tempest (as summarised by Kaspersky ICS CERT). 2026-07-13: Positive Technologies reported a May 2026 Cloud Atlas campaign. It routed HTA delivery through chains of oEmbed requests on compromised WordPress sites. Targets were Russian energy, defence-industry and transport organisations with a focus on Crimea. Some documents were aimed at users in Iraq."
+  }
+ },
+ {
+  "common_name": "UNC1069 (CryptoCore)",
+  "set": {
+   "recent": "2026-02: Mandiant reports UNC1069 using AI-generated video lures and seven malware families against a fintech firm. 2026-11-12: DoJ FaceStealer disruption names UNC1069 among the aliases of the actors (more than USD 400M stolen in 18 months). 2026-11-17: Google GTIG described suspected MIDNIGHT NEPTUNE intrusions at cryptocurrency firms in North America and Europe. They used SynthID-watermarked fake recruiter personas and ClickFix lures. They also used a modified .claude/settings.json in internal repositories that downloads the SOMBERMEME backdoor when Claude Code starts, and GitHub tokens named after Microsoft Copilot. Unit 42 (2026-10-07) equates Midnight Neptune with Alluring Pisces / Sapphire Sleet."
+  }
+ },
+ {
+  "common_name": "TraderTraitor",
+  "set": {
+   "recent": "2024-12: FBI, DC3 and Japan's NPA attribute the USD 308M DMM Bitcoin theft. 2025-02-26: FBI attributes the roughly USD 1.5B Bybit theft (Safe{Wallet} developer compromise). 2025-07 and 2026-03: Google Cloud Threat Horizons reports describe UNC4899 moving from developer devices into Google Cloud/AWS and Kubernetes to alter financial logic. 2026-04-18: KelpDAO bridge drained of about USD 292M via poisoned RPC nodes; attributed to North Korea by TRM Labs, which ties the laundering to the TraderTraitor playbook. 2026-06: Microsoft observes Jade Sleet posing as recruiters for a spoofed AI blockchain-intelligence firm via three front companies. 2026-10-29: more than USD 6.3B stolen from Binance, the largest theft on record. FBI, US Secret Service and IRS-CI attribute it to TraderTraitor (about 2026-11-01). 2026-11-12: DoJ obtains authority to seize or restrain more than USD 1.2B, with over USD 2.7B frozen overall. 2026-07-01: S2W published an analysis of North Korean money-laundering infrastructure after the Bybit theft. 2026-11-04: S2W published an incident analysis of the Binance hot-wallet compromise and multi-chain theft."
+  }
+ },
+ {
+  "common_name": "Andariel",
+  "set": {
+   "recent": "2024-07-25: joint advisory AA24-207A and US indictment of Rim Jong Hyok (Maui ransomware against hospitals, NASA and US Air Force base intrusions; USD 10M reward). 2024-07: Mandiant graduates the cluster to APT45. 2024-10: Unit 42 assesses Jumpy Pisces acted as access broker or affiliate in a Play ransomware incident. 2025-10 to 2026-03: ESET sees Andariel re-emerge in South Korea with TigerRAT and attempted Rook ransomware at a hydrogen/nuclear equipment engineering firm. 2026-08 to 2026-10: Microsoft reports Onyx Sleet mass-producing AI-generated PDF lures against South Korean users and, with Pearl Sleet, using the agentic pentest framework ARTEX. 2024-08-05: South Korean cyber-security agencies (NCSC-led joint advisory) warned that Kimsuky and Andariel were stealing construction and machinery technology. 2024-12: AhnLab reported Andariel attacks on Korean asset-management and DLP solutions (SmallTiger); 2025-01: AhnLab documented its RID-hijacking technique. 2026-09-16: S2W tracks the Medusa ransomware intrusion at a US healthcare organisation that Symantec linked to Andariel as puNK-012, because the exact Lazarus sub-organisation is unconfirmed. Earlier official record: Seoul police with the FBI attributed defence-technology theft and ransomware proceeds sent to North Korea to Andariel, tracing access to Ryugyong-dong, Pyongyang (2023-12-05); police and DAPA attributed defence-contractor intrusions to Lazarus, Andariel and Kimsuky (2024-04-23). 2026-11-25: Microsoft listed Onyx Sleet among actors it has observed integrating the ARTEX agentic AI framework into their tooling, as of November 2026. The list is introduced with 'such as'. It covers both state-sponsored and financially motivated actors. The post gives no Onyx Sleet-specific detail."
+  }
+ },
+ {
+  "common_name": "Konni",
+  "set": {
+   "recent": "2025-11: Genians reports Konni operators hijacking KakaoTalk PC sessions and remotely wiping victims' Android phones through Google Find Hub. 2026-01: campaign against blockchain engineers in Asia-Pacific using AI-generated PowerShell malware. 2026-03: EndRAT, RftRAT and RemcosRAT spread through victims' KakaoTalk contacts. 2026-08: SOCRadar-sourced reporting describes spear-phishing against Ukraine (Operation Conflict Compass). 2026-01 (JSAC2026): LAC reported Konni's new AutoIt-based GSRAT, seen from 2025-02 and replacing its custom Lilith RAT. In 2025-05 spear-phishing posing as an affiliated company targeted organisations related to a Japanese financial institution. The chain used a ZIP with LNK, VBS/BAT scripts, AutoIt, startup-folder and scheduled-task persistence. 2025-02-14: S2W analysed LINKON, a Konni LNK downloader disguised as a Financial Services Commission virtual-asset inspection document (2025-01 sample). 2026-01-18: Genians Operation Poseidon: spear-phishing impersonating South Korean financial institutions and North Korean human-rights groups, hiding download links behind Google Ads and Naver ad-click redirects and loading EndRAT through AutoIt."
+  }
+ },
+ {
+  "common_name": "Moonstone Sleet",
+  "set": {
+   "summary": "North Korean actor named by Microsoft in May 2024 that mixes espionage with revenue generation, known for front companies, a malicious tank game and its own ransomware."
+  }
+ },
+ {
+  "common_name": "Pearl Sleet",
+  "set": {
+   "recent": "2026-10-29: Microsoft reports Pearl Sleet likely using AI-assisted development and, since late 2026-10, the ARTEX agentic framework together with Onyx Sleet. 2026-11-25: Microsoft listed Pearl Sleet among actors it has observed integrating the ARTEX agentic AI framework into their tooling, as of November 2026. The list is introduced with 'such as'. It covers both state-sponsored and financially motivated actors. The post gives no Pearl Sleet-specific detail."
+  }
+ },
+ {
+  "common_name": "UNC3782",
+  "set": {
+   "recent": "2025-04: Press coverage of Mandiant's M-Trends 2025 described UNC3782 as a suspected North Korean cluster running large-scale phishing against the cryptocurrency sector. The coverage described a 2023 operation against TRON users that moved more than USD 137 million in a single day. It also described a 2024 campaign sending Solana users to drainer pages."
+  }
+ },
+ {
+  "common_name": "DarkHotel",
+  "set": {
+   "recent": "MITRE updated the group in 2026-07 to add the Microsoft name Zigzag Hail. Activity Microsoft groups under Zigzag Hail continues as APT-C-60. 2025-06 and 2025-11: QiAnXin reports describe its Northeast Asia clusters APT-Q-12 (Pseudo Hunter), APT-Q-14 (ClickOnce) and APT-Q-15 as all belonging to DarkHotel. The reports are APT-Q-14 ClickOnce and Operation South Star. QiAnXin credits the clusters with nearly 20 zero-days against Chinese software. They were mostly aimed at North Korean individuals in northeast China and their Chinese contacts. Single-vendor (Chinese) claim. 2023 (360 annual report): 360 says DarkHotel used a zero-day in a Chinese mail system against government, research and North Korea-related bodies. This followed 2022 Firefox zero-days (CVE-2022-26485, CVE-2022-26486) in watering holes. 2024-02 and 2025-06: Qi An Xin states that its APT-Q-11, APT-Q-12, APT-Q-14 and APT-Q-15 clusters all derive from DarkHotel. 2026-01: 360's 2025 annual report says DarkHotel activity against China increased in 2025 with updated tooling (waves in June and later in H2 2025)."
+  }
+ },
+ {
+  "common_name": "APT-C-60",
+  "set": {
+   "recent": "2024-08: ESET discloses CVE-2024-7262 exploitation. 2024-12: JPCERT/CC documents the 2024-08 attack on a Japanese organisation. 2025-11: JPCERT/CC update with SpyGlace 3.1.12 to 3.1.14. 2026-07-13: JPCERT/CC reports continued 2026 attacks on Japan with Proton Drive links, mshta/jsDelivr and git.exe execution, new staging on GitLab and Codeberg, SpyGlace 3.1.15 to 3.1.18 and 24 victim device identifiers found in the attacker's repository. 2026-08-20: AhnLab monthly APT group report lists Larva-25001 delivering SpyGlace through Proton Drive and RAR/LNK chains and tags the item APT-C-60; AhnLab keeps its own unidentified-actor label. 2025-04-10: Qi An Xin reported APT-Q-12 exploiting a Foxmail client flaw (QVD-2025-13936, fixed in Foxmail 7.2.25 of 2025-03-28). Simply clicking the mail triggers code execution. It delivered a new Rust trojan. Qi An Xin describes this as a continuation of its 'Operation DevilTiger'. 2026-01: 360's 2025 annual report lists APT-C-60 with DarkHotel as groups hitting Chinese government, overseas missions and Korea-related targets through application zero-days."
+  }
+ },
+ {
+  "common_name": "Charming Kitten (APT35)",
+  "set": {
+   "recent": "2024-01: Microsoft reported a Mint Sandstorm subgroup targeting Middle East researchers at universities with the MediaPl backdoor. 2024-02: Volexity documented CharmingCypress fake webinar portals and BASICSTAR. 2025-05: Unit 42 found a cloned German model-agency site used for visitor profiling, attributed with lower confidence to an Agent Serpens overlap. 2025-06: Check Point reported Educated Manticore spear-phishing Israeli journalists, cyber experts and computer science professors with fake Google Meet pages during the Israel-Iran war. 2025-10: an anonymous 'KittenBusters' leak published purported internal documents of the group (authenticity not independently verified). 2026-03: Proofpoint saw TA453 phish a US think tank on 8 March, days after the 28 February 2026 US-Israeli strikes on Iran, spoofing a Henry Jackson Society researcher. 2026-04: CloudSEK assessed years of APT35 reconnaissance against Gulf critical infrastructure (vendor claim). 2025-09-30 to 2025-12: the 'KittenBusters' (گربه‌شکن‌ها) GitHub leak was analysed in Persian by Nariman Gharib. It describes the group as Department 40 of IRGC Intelligence Organization Unit 1500, led by Abbas Rahravi (alias Abbas Hosseini). It lists 60+ staff in five centres. It lists sub-teams: Aghigh women's unit, Pelak 1, a Karaj intrusion team, a Marzdaran team for Gulf neighbours and a phishing team. It names three front companies. Contents include ProxyShell target lists for Turkey, Saudi Arabia, Kuwait, South Korea, Lebanon and Iran. They also include monthly performance reports, payslips, a document said to be stolen from the IAEA and the 'Kashef' surveillance platform. They also include claimed access to police, airline and telecom systems in the UAE, Jordan, Egypt and Afghanistan. The leak also alleges support for assassination plotting. Leaker unknown; documents not independently authenticated here."
+  }
+ },
+ {
+  "common_name": "UNK_SmudgedSerpent",
+  "set": {
+   "overlaps": "Proofpoint found overlaps with TA453, TA455 and TA450 and could not assign it to one. TA453 is Charming Kitten / APT42. TA455 is UNC1549 / Smoke Sandstorm. TA450 is MuddyWater. Symantec later described the same Maloney-impersonation activity under Seedworm (MuddyWater)."
+  }
+ },
+ {
+  "common_name": "APT33",
+  "set": {
+   "recent": "2023-12: Microsoft reported the FalseFont backdoor against defence industrial base workers. 2024-08: Microsoft disclosed the Tickler multi-stage backdoor and Azure-hosted C2 used April-July 2024 against satellite, communications equipment, oil and gas and government targets in the US and UAE. 2026: during the US-Israel-Iran war secondary sources report renewed satellite-telecom phishing (August 2026) and claims of Tickler / SHAPESHIFT use against aerospace and petrochemical targets; these were not confirmed against a primary vendor report. 2026-05-06: Anomali reported that its collection ingested five new samples between 4 and 6 May 2026, which it links to APT33. They include a netcat-based Linux backdoor, an HTML lure aimed at financial services and government and a JAR aimed at commercial and technology sectors. Anomali called them consistent with APT33's GitHub-distributed fake-resume campaigns. The post publishes no hashes. The attribution is Anomali's alone."
+  }
+ },
+ {
+  "common_name": "Emennet Pasargad (Cotton Sandstorm)",
+  "set": {
+   "recent": "2024-10-30: FBI, Treasury and Israel's INCD advisory described new tradecraft under the name Aria Sepehr Ayandehsazan (ASA), including the July 2024 Paris Olympics display hack, the 'Cyber Court' persona and harvesting of Israeli IP cameras. 2024-10: Microsoft reported Cotton Sandstorm scanning US election-related websites. 2024-11: Check Point published the WezRat infostealer. 2025: rewards offered for employees of the unit, described as Shahid Shushtari (reported). 2026-03: after the 28 February 2026 strikes, researchers reported revival of the Altoufan Team persona targeting Bahrain, assessed as a possible Cotton Sandstorm reactivation. 2026-03-16: The Council of the EU sanctioned Emennet Pasargad. It stated the firm unlawfully accessed a French subscriber database and offered the data for sale on the dark web. It also stated the firm compromised advertising billboards to spread disinformation during the 2024 Paris Olympic Games. It also stated the firm breached a Swedish SMS service affecting a large number of EU citizens. The sanctions impose an EU asset freeze and bar EU persons and companies from making funds or economic resources available to the firm."
+  }
+ },
+ {
+  "common_name": "OilRig (APT34)",
+  "set": {
+   "recent": "2024-09: Check Point reported the Veaty and Spearal backdoors against Iraqi government networks. 2024-10: Trend Micro (Earth Simnavaz) reported exploitation of CVE-2024-30088 and the STEALHOOK Exchange backdoor against UAE and Gulf targets. 2025-06: ESET published BladedFeline, assessed as an OilRig subgroup. 2026: FortiGuard reports a March 2026 Karkoff deployment signed with a stolen certificate in suspected targeting of Thailand's energy sector (single source). Wartime round-ups describe Exchange web shells and long-term access in Gulf and US finance and aviation networks (secondary sources). 2026-10-28: ESET reported that the OilRig subgroup FilthyFeline resumed operations, mainly against Israeli entities plus a few US companies, and took over access to an Uzbek cellular data provider previously compromised by BladedFeline."
+  }
+ },
+ {
+  "common_name": "MuddyWater",
+  "set": {
+   "summary": "MOIS espionage group. A 2022 US-UK advisory named it as a subordinate element of the ministry. Known for volume phishing and abuse of legitimate remote-management software."
+  }
+ },
+ {
+  "common_name": "Chafer (APT39)",
+  "set": {
+   "recent": "No significant public reporting under this name found for 2024-2026. 2025-07-19: Persian-language researcher Nariman Gharib published 'Amnban files'. These are gigabytes of leaked internal data from Tehran firm Amnban (Sharif Advanced Technologies). They show reconnaissance and attack planning against some 20 airlines, including Turkish Airlines, Emirates, Qatar Airways, Etihad, flydubai, Royal Jordanian and Wizz Air. They also show planning against logistics firms (FedEx, DHL, USPS, Aramex) and social-engineering of crypto-exchange staff. He ties the company and its CEO to APT39 and the MOIS. Single-source claim, not confirmed by a government or vendor."
+  }
+ },
+ {
+  "common_name": "Scarred Manticore (UNC1860)",
+  "set": {
+   "recent": "2024-09: Mandiant published UNC1860 as MOIS's initial-access provider with GUI controllers TEMPLEPLAY and VIROGREEN. 2025-2026: AttackIQ and Trellix describe continued access hand-offs to Void Manticore and persistence in Qatari, Saudi and Israeli telecom and government networks. 2026-08-05: CYFIRMA's report on Iranian activity around the Strait of Hormuz describes a pattern in which stealthy access obtained for espionage is passed to a separate cluster for a destructive phase. It names the Scarred Manticore to Void Manticore transition as 'the reference case'. It places Void Manticore (Handala) among destructive clusters assessed to be linked to MOIS. It states no sponsor for Scarred Manticore directly. It does not mention UNC1860, and it gives no confidence levels."
+  }
+ },
+ {
+  "common_name": "Void Manticore (Handala)",
+  "set": {
+   "recent": "2024-05: Check Point named Void Manticore. 2025-06: wiper attack on Tirana city services. 2025-12: Handala claimed access to phones of Naftali Bennett and Tzachi Braverman (researchers: limited to Telegram). 2026-03-11: Stryker confirmed a global cyberattack disrupting its Microsoft environment. Handala claimed it, and secondary reports say Intune was abused to wipe 200,000+ devices. 2026-03-12: Check Point published Handala's modus operandi. 2026-03-19: DoJ seized Justicehomeland.org, Handala-Hack.to, Karmabelow80.org and Handala-Redwanted.to as MOIS-run. 2026-04: threats sent to US service members in Bahrain and a claimed leak of 2,379 US Marines. 2026-09-15/17: FBI FLASH on HEAVYGRAM malware used against dissidents. Group-IB linked it to Handala. 2026-10-21: unverified claim of video from inside IDF bases. 2026-11: leaflet intimidation campaign in Tel Aviv, with a local arrest announced 23 November. 2025-01-25: researcher Nariman Gharib, citing Iran International, named Tehran firm Parsian Afzar Rayan Borna as the cover company for Banished Kitten under the MOIS Internal Security Deputy. 2025-07: Handala claimed a breach of Iran International and leaked staff identities. 2025-08-13: Iran International said Handala is run by Banished Kitten under MOIS internal-security deputy Seyed Yahya Hosseini Panjaki, who is already US-sanctioned. It named an alleged channel administrator and his MOIS handler. This is unverified outside that outlet. 2025-11-29: leaked personal details of Unit 8200 soldiers. 2025-12-03: Gharib showed that a 15 November 2025 'Israeli airport security' claim actually pictured Bangkok's Suvarnabhumi airport. 2026-01: leaked photos from former minister Ayelet Shaked's phone. 2026-02: claimed data on 10,000 Clalit health-fund patients. 2026-03: Handala offered a USD 250,000 bounty on two critics. It defaced the Academy of the Hebrew Language site. It leaked about 300 emails from FBI Director Kash Patel's personal account on 27 March. The US offered up to USD 10 million for information on members. 2026-04: claimed access to the phone of former IDF chief Herzi Halevi (Ynet) and to Israeli defence contractor PSK Wind Technologies."
+  }
+ },
+ {
+  "common_name": "Agrius",
+  "set": {
+   "recent": "2023-11: Unit 42 documented new wipers (MultiLayer, PartialWasher, BFG Agonizer) against Israeli education and tech. 2025-06: during the Israel-Iran war Symantec observed the group (Marshtreader) scanning for vulnerable cameras in Israel using CVE-2023-6895 and CVE-2017-7921. No distinct 2026 campaign report found. 2024 (Cybertech Tel Aviv): Israel National Cyber Directorate head Gaby Portnoy publicly said Black Shadow works for Iran's Intelligence Ministry. He said it works out of a Tehran front company founded in 2013 that poses as an IT support and software firm. He said it uses the names Agrius and Malek Team, and cooperates with Hezbollah's Lebanese Cedar. He cited CyberServe, the Atraf dating site, two attacks on Ziv hospital (the second blocked) and an attack on the Justice Ministry. Iran International published the office location and staff names. 2024-11-22: researcher Nariman Gharib named the firm as Jahatpardaz and published six further alleged members. He reported repeated office moves after each exposure. 2026-08-12: Anomali's Iran threat bulletin (day 165 of its tracking of the Iran conflict) listed SPECTRAL KITTEN/Agrius. It gave a 40% probability of activating dormant ICS persistence in an Israeli utility within 30 days, citing a 'mid-June intrusion confirmed'. The page gives no source, confidence rating or precise date for the intrusion. The attribution is Anomali's alone."
+  }
+ },
+ {
+  "common_name": "Cyber Toufan",
+  "set": {
+   "recent": "2025: continued leaks claiming data from Israeli defence-sector suppliers. 2026-02/03: listed among the proxy personas that surged after the 28 February 2026 strikes on Iran. Tenable lists its sponsor as unknown. Background from Hebrew sources: the November 2023 Signature-IT breach wiped more than 1,000 servers. It took the Israel State Archives' online catalogue offline for about six months. It leaked personal data of roughly 13,000 archive users. Haaretz and Maariv linked the group to Iran. The Knesset Science and Technology Committee discussed the incident on 2024-03-11."
+  }
+ },
+ {
+  "common_name": "Domestic Kitten",
+  "set": {
+   "recent": "The last report found was ESET's October 2022 analysis of a new FurBall version. Nothing found for 2024-2026."
+  }
+ },
+ {
+  "common_name": "Silent Librarian (Mabna Institute)",
+  "set": {
+   "recent": "2026-08-18: the US DoJ unsealed a 14-count superseding indictment charging 17 Mabna Institute members, nine from the 2018 case. It covers intrusions at 144 US and 178 foreign universities, 53 companies, five US government agencies and two NGOs. The State Department offered up to USD 10 million for five defendants including Behzad Mesri and Mojtaba Galekuhi."
+  }
+ },
+ {
+  "common_name": "Iridium (Australian Parliament hack)",
+  "set": {
+   "summary": "Not a verified Iranian actor. Resecurity alone claimed an Iranian group 'Iridium' breached Australia's Parliament and Citrix. The claim was disputed, and Citrix never confirmed it. Reuters reported in September 2019 that Australian intelligence concluded China's Ministry of State Security was responsible for the Parliament hack (never publicly announced). Moved out of Iran on that basis, with low confidence. Unattributed: the only Iran attribution was a single disputed vendor claim. Later press reporting pointed to China but no government has formally attributed it."
+  }
+ },
+ {
+  "common_name": "WIRTE",
+  "set": {
+   "recent": "2024-02: SameCoin wiper campaign against Israeli organisations using an Israeli National Cyber Directorate lure. 2024-10: second SameCoin wave via emails sent in the name of ESET's Israeli partner, hitting hospitals and municipalities. Check Point attributed both to WIRTE in 2024-11. 2025-12-11: Unit 42 named the group Ashen Lepus and attributed it to Hamas with high confidence. It documented the AshTag .NET suite used against a dozen-plus Middle Eastern government and diplomatic bodies. Hands-on activity continued after the October 2025 Gaza ceasefire."
+  }
+ },
+ {
+  "common_name": "Dark Caracal",
+  "set": {
+   "recent": "2023-12: Fortinet documented a new Bandook variant. 2025-02-28: Positive Technologies attributed the Poco RAT campaign (483 samples since June 2024) in Spanish-speaking Latin America to Dark Caracal. 2026-08: Arctic Wolf Labs (2026-08-26) attributed with medium confidence a June 2026 intrusion at a Venezuelan communications organisation to Dark Caracal. It documented GoCaracal, a new modular Go framework with an Ethereum smart-contract C2 fallback. It was deployed alongside an updated Bandook variant. 249 related samples trace development from January to July 2026. Wider Latin American targeting is assessed at moderate confidence."
+  }
+ },
+ {
+  "common_name": "Unit 8200",
+  "set": {
+   "recent": "2026-03: After the late-February 2026 strike that killed Iran's Supreme Leader, the Financial Times reported that Israel had years-long access to Tehran's traffic-camera network to track his security detail. The source was anonymous sources, relayed by Times of Israel. Mossad was said to have taken over the cameras. Unit 8200 was said to have done most of the data analysis. Unconfirmed by Israel."
+  }
+ },
+ {
+  "common_name": "NSO Group",
+  "set": {
+   "recent": "2024-12: US judge found NSO liable in the WhatsApp case. 2025-05: jury awarded Meta about 168 million dollars. 2025-10-17: the court issued a permanent injunction barring NSO from targeting WhatsApp and cut damages to about 4 million dollars. 2025-10: a US investor group led by Robert Simonds agreed to buy NSO, subject to Israeli and US approvals (completion not verified). 2026: Citizen Lab reported Pegasus targeting of Serbian pro-democracy figures. 2026-06: WhatsApp accused NSO Group of fresh Pegasus targeting of its users. It said this violated the October 2025 US injunction. Meta said it would ask the court to hold NSO in contempt. The sources were the New York Times (2026-06-08) and a Citizen Lab note (2026-06-19)."
+  }
+ },
+ {
+  "common_name": "Candiru",
+  "set": {
+   "recent": "2025-04: CTech reported US firm Integrity Partners acquired Candiru for about 30 million dollars, moving staff and assets to a new entity (Integrity Labs Ltd) that is not on the Entity List. 2025-08-05: Recorded Future's Insikt Group identified eight DevilsTongue operator clusters, with likely active ones in Hungary and Saudi Arabia, one in Indonesia active until November 2024 and two uncertain in Azerbaijan. 2026-10-15: Citizen Lab's 'AdFection' research, done with Confiant, reported that Candiru used the Israeli ad firm Discover-Tech's platform to deliver zero-click spyware through online ads. Candiru now operates as Integrity Labs. A second spyware maker, Bindecy, did the same. At least 45 Windows computers at Al Jazeera were infected in 2024-2025. Google cut Discover-Tech off from its ad exchanges and IAB Europe suspended its vendor status."
+  }
+ },
+ {
+  "common_name": "Paragon Solutions",
+  "set": {
+   "recent": "2025-01: WhatsApp notified about 90 users of Graphite targeting. 2025-03-19: Citizen Lab mapped Paragon infrastructure and suspected customers. 2025-06-12: first forensic confirmation of Graphite on European journalists' iPhones; Paragon and Italy ended their contract. 2025-11: Citizen Lab noted a new Paragon infection in Italy. 2026-02: Paragon reportedly exposed a Graphite control panel in a LinkedIn post. 2026-03: Italian prosecutors confirmed journalist Francesco Cancellato was hacked with Graphite. 2026-04: NPR reported US Immigration and Customs Enforcement acknowledged using Paragon's Graphite. 2026-04-28: Wired Italy reported, per TechCrunch, that Paragon has not responded to a formal information request. Italian prosecutors sent it through the Israeli government. They sent it about a year after their investigation into the hacking of Fanpage journalists Francesco Cancellato and Ciro Pellegrino opened. TechCrunch said it could not independently confirm the non-cooperation claim. In March 2026 Italian prosecutors said a forensic analysis confirmed Cancellato's phone was hacked but could not reach the same conclusion for Pellegrino's. Paragon has said it cancelled its AISE/AISI contracts with Italy's intelligence agencies in June 2025 partly because Italy refused its offer to help investigate the Cancellato case; the Italian government has denied hacking the journalists. Paragon, the Israeli embassy in Washington, and the Rome and Naples prosecutors did not respond to TechCrunch's requests for comment."
+  }
+ },
+ {
+  "common_name": "Black Cube",
+  "set": {
+   "recent": "2023-11: Microsoft stated at CYBERWARCON 2023 that it tracks Black Cube as Blue Tsunami. It described its use of honeypot profiles, fake jobs and fake companies on LinkedIn. The use was for HUMINT against people with access to organisations of interest to its clients."
+  }
+ },
+ {
+  "common_name": "Donot Team",
+  "set": {
+   "recent": "2025-01: CYFIRMA reported the Tanzeem Android app used for intelligence collection. 2025-07: Trellix reported the first documented use of LoptikMod against a European (reportedly Italian) ministry of foreign affairs, delivered by spear-phishing impersonating defence officials. 2026-08: Bangladesh's BGD e-GOV CIRT (2026-08-17) issued an advisory on a DoNot (APT-C-35) espionage campaign against Bangladesh military and defence personnel. Cyderes Howler Cell first tracked it. The lure was a weaponised RTF 'biography' with remote template injection. It used layered shellcode and a DLL implant persisting as a fake OneDrive telemetry task. A follow-on module was still being served from live infrastructure."
+  }
+ },
+ {
+  "common_name": "Bitter",
+  "set": {
+   "recent": "2024-12: Proofpoint reported TA397 targeting a Turkish defence organisation with WmRAT and MiyaRAT. 2025-06: Proofpoint and Threatray published 'The Bitter End' (eight years of activity; assessed Indian intelligence nexus), later presented at VB2025. 2026-04-08: Lookout, Access Now and SMEX exposed a likely hack-for-hire operation with ties to Bitter. It used ProSpy Android spyware and iCloud / Signal phishing against journalists and officials in Egypt, Lebanon, Bahrain, UAE and Saudi Arabia. Samples ran from Aug 2024 to Mar 2026. 2026: Fortinet attributed a PapRAT campaign with three attack chains and diplomatic-meeting lures to Bitter (exact publication date not verified). 2026-01: 360's 2025 annual report says APT-C-08 ran large concentrated attacks in July-August 2025 on government bodies in Chinese provinces near the China-India border. 2026-08: Qi An Xin's mid-2026 report describes H1 2026 chains using ACCDR files with Access AutoExec macros and DbgNexum-based loaders, and NUITKA-packed Python samples delivering a command backdoor, a file stealer and Remcos."
+  }
+ },
+ {
+  "common_name": "Mysterious Elephant",
+  "set": {
+   "recent": "2024-11: Knownsec reported Hajj-themed lures delivering an upgraded Asyncshell. 2025-10-14: Kaspersky GReAT described a campaign under way since early 2025 using BabShell and MemLoader HidenDesk and exfiltrating WhatsApp data from government and foreign-affairs targets in Asia-Pacific. 2026-07-22: cloud provider E2E Networks published a security advisory on a cyber espionage campaign it attributes to Mysterious Elephant. It also lists the actor as APT-C-08, APT-K-47 and TAG-179. The campaign used phishing emails with official-looking documents that install the Remcos RAT. It was aimed at government, law-enforcement, defence and public-sector bodies in South Asia. The advisory is a secondary summary that cites no underlying research and gives no campaign dates or indicators."
+  }
+ },
+ {
+  "common_name": "CNC",
+  "set": {
+   "recent": "2025: QiAnXin's 'Operation Sea Elephant' report profiles the CNC group as a South Asian actor. In the last two years it targeted Chinese teachers, students and research institutions, here with a focus on ocean-related research. The report links the 2024 UTG-Q-011 activity to it. 2025-03-03 (date confirmed on the Secrss copy): Qi An Xin's 'Operation sea elephant'. 2026-01: 360's 2025 annual report says APT-C-48 mainly used 'XXX's resume' phishing in 2025. 2026-08: Qi An Xin's mid-2026 report says CNC, which it also calls 幼象 and tracks in part as UTG-Q-011, kept using recruitment and CV lures in H1 2026 (RAR with a double-extension executable, VBS stage, OpenSSL-linked remote-control component)."
+  }
+ },
+ {
+  "common_name": "Bahamut",
+  "set": {
+   "overlaps": "MITRE lists Bahamut as an associated name of Windshift (G0112); BlackBerry (2020) also linked it to The White Company / Operation Shaheen. Trend Micro's Urpage research found links to Confucius and Patchwork, and Lookout (2026) found Android code shared only between Bahamut malware and Bitter's BitterDawn."
+  }
+ },
+ {
+  "common_name": "WindShift",
+  "set": {
+   "summary": "Surveillance-focused actor presented by DarkMatter researcher Taha Karim at HITB 2018, known for macOS malware used against specific individuals in Gulf governments. DarkMatter did not attribute it."
+  }
+ },
+ {
+  "common_name": "Equation Group",
+  "set": {
+   "recent": "2025-04: Harbin police and Chinese CERTs accused the NSA of attacks on the Feb 2025 Asian Winter Games and named three alleged NSA employees; claim unverified. 2025-10: China's Ministry of State Security alleged an NSA operation against the National Time Service Center (2022-2024) using 42 'specialised cyberattack weapons'; no samples or IOCs were published and the NSA declined to confirm or deny. 2025-10-19: alongside the MSS announcement, China's CNCERT published a technical analysis of the National Time Service Center case, so some technical detail does exist. It says the NSA first used the 'Operation Triangulation' iPhone chain against more than ten staff phones to obtain credentials. This ran from 2022-03 to 2023-04. From 2023-08 to 2024-06 it deployed 42 tools in three families. It names them as eHome_0cx for outpost and persistence, Back_eleven for tunnelling and New_Dsz_Implant for data theft. It describes four nested encryption layers. No hashes or network indicators are included. 2026-01: 360's 2025 annual report restates these claims under APT-C-40 and says three alleged TAO staff are wanted over the Asian Winter Games case."
+  }
+ },
+ {
+  "common_name": "Lamberts",
+  "set": {
+   "summary": "Espionage toolkit family named by Kaspersky (Lamberts) and Symantec (Longhorn); Symantec tied it to the CIA tools described in WikiLeaks' Vault 7 in 2017, and 360 tracks the same activity as APT-C-39. Attribution rests on leaks and vendor inference plus Chinese government-aligned claims; the US has not acknowledged it."
+  }
+ },
+ {
+  "common_name": "Operation Triangulation",
+  "set": {
+   "recent": "2026-03: Google GTIG described the 'Coruna' iOS exploit kit (5 chains, 23 exploits, iOS 13.0-17.2.1). Kaspersky said one kernel exploit is an updated version of the Triangulation exploit. It said it is confident the kernel exploits share an author. Press reports that Coruna originated as US government tooling are unconfirmed. 2025-10-19: China's CNCERT stated in its National Time Service Center report that the US NSA used the 'Triangulation' operation between 2022-03-24 and 2023-04-11. It said the operation compromised more than ten staff iPhones there. This is a formal Chinese government attribution of this campaign to the NSA. Kaspersky, which discovered it, has not attributed it."
+  }
+ },
+ {
+  "common_name": "Project TajMahal",
+  "set": {
+   "summary": "Spying framework disclosed by Kaspersky in April 2019 with a single confirmed victim. Kaspersky found no links to known actors."
+  }
+ },
+ {
+  "common_name": "El Machete",
+  "set": {
+   "summary": "Long-running Spanish-speaking espionage group focused on Latin American militaries and governments. It is best known for spying on the Venezuelan armed forces. So Venezuela is the main victim rather than a demonstrated sponsor. 360 claimed the stolen data served Venezuela's opposition. CrowdStrike (as GALACTIC OCELOT) assesses a nexus to the Colombian government. Single-vendor attribution, hence Low confidence."
+  }
+ },
+ {
+  "common_name": "Sowbug",
+  "set": {
+   "summary": "Espionage group named by Symantec in November 2017 after Forcepoint documented its Felismus backdoor. It is one of few groups focused on South American governments. Symantec judged it well resourced but never attributed it. MITRE, ETDA and MISP still list the origin as unknown."
+  }
+ },
+ {
+  "common_name": "CL-STA-1020",
+  "set": {
+   "summary": "State-backed-motivation activity cluster (CL-STA) published by Unit 42 in July 2025. It hides C2 behind AWS Lambda URLs. Unit 42 has not attributed it to a country or promoted it to a named constellation group."
+  }
+ },
+ {
+  "common_name": "APT-C-62",
+  "set": {
+   "summary": "Named in the 2025-06-05 report by China's National Computer Virus Emergency Response Center, the National Engineering Laboratory for Computer Virus Prevention Technology and 360 Digital Security Group. The report claims it is one of five groups run by Taiwan's Information, Communications and Electronic Force Command (ICEFCOM). This is an adversary-government claim with no independent corroboration. Taiwan's defence ministry and ICEFCOM reject the allegations. Graded Confirmed because a government has formally named the unit. Here that government is China, through its CVERC report and public-security wanted notices. Taiwan rejects the attribution."
+  }
+ },
+ {
+  "common_name": "Lab Dookhtegan",
+  "set": {
+   "recent": "2025-03: claimed to have cut communications on 116 Iranian ships. 2025-08: claimed to have breached satellite provider Fannava after about five months of access. It claimed to have wiped the Falcon terminals of roughly 60 NITC and IRISL vessels (39 tankers, 25 cargo ships). This was documented by researcher Nariman Gharib and relayed by Security Affairs on 2025-08-30. Unverified by Iranian authorities."
+  }
+ },
+ {
+  "common_name": "Rampant Kitten",
+  "set": {
+   "ttps": "Lure documents with remote templates and macros. Infostealers that hijack the Telegram Desktop updater and steal Telegram, KeePass and browser data. An Android backdoor that forwards SMS two-factor codes. Telegram account phishing."
+  }
+ },
+ {
+  "common_name": "Earth Baxia",
+  "set": {
+   "recent": "2024-09: Trend Micro published the group. 2026-07: Trend Micro's 2026 H1 APT report described Earth Baxia's Rust backdoor CRAITHNEX. It takes commands from unsent Microsoft 365 mail drafts through the Graph API and moves files through OneDrive. It was delivered by HTA/WSF attachments with decoy PDFs on territorial-dispute and policy themes. The targets were Indo-Pacific government bodies."
+  }
+ },
+ {
+  "common_name": "TA-ShadowCricket",
+  "set": {
+   "ttps": "Compromises poorly managed, internet-exposed Windows and MS-SQL servers and RDP. Installs backdoors and IRC bots and keeps long-term control. AhnLab saw RDP access to the C2 from China-based IPs between 2020-07 and 2025-02. It saw little evidence of extortion or bulk data theft."
+  }
+ },
+ {
+  "common_name": "SLIME88",
+  "set": {
+   "recent": "2026-04: first ActiveMQ exploitation seen days after disclosure. 2026-06-10: TeamT5 public alert. TeamT5 detail: SLIME88 earlier targeted Taiwan's energy sector with phishing emails and a fake certificate installer. It deployed AdaptixC2 and Cobalt Strike. It hides C2 addresses behind Cloudflare. In the ActiveMQ campaign it installed SoxAgent on IT and manufacturing victims in the US, South Korea, India and France. SoxAgent is a Linux backdoor that turns hosts into SOCKS5 relay nodes."
+  }
+ },
+ {
+  "common_name": "TAG-28",
+  "set": {
+   "summary": "Recorded Future temporary designation for a suspected Chinese state-sponsored activity group. In 2021 it intruded into Indian media conglomerate Bennett Coleman and Co (The Times Group). It also intruded into the Unique Identification Authority of India (UIDAI) and the Madhya Pradesh Police. It used Winnti malware."
+  }
+ },
+ {
+  "common_name": "TianWu",
+  "set": {
+   "recent": "2026-01 (JSAC2026): Internet Initiative Japan (IIJ) presented continued development of Tianwu's Pangolin8RAT. It is plugin-based and loaded by CoreX Loader via regsvr32. C2 is through Nutstore WebDAV and Host-header substitution. IIJ also presented a customised Cobalt Strike Beacon. IIJ describes Tianwu as a China-linked APT active since 2022. Activity possibly resumed around 2024-10, and a sample was uploaded to VirusTotal in 2025-09. Targets were not stated in the public summary."
+  }
+ },
+ {
+  "common_name": "UNC215",
+  "set": {
+   "summary": "Mandiant cluster for a Chinese espionage operation active since at least 2014. It was published in August 2021 for a multi-year campaign against Israeli government, technology and telecommunications organisations. The operators planted Farsi strings and other false flags to suggest Iran."
+  }
+ },
+ {
+  "common_name": "Cavern Manticore",
+  "set": {
+   "ttps": "Abuses RMM software already present at IT providers. It hops from one provider to the next. It abused SysAid's software-update feature to deploy malware. DLL side-loading via WinDirStat.exe. Modules built in three .NET compilation formats with per-module AppDomain isolation."
+  }
+ },
+ {
+  "common_name": "UNK_AcademicFlare",
+  "set": {
+   "recent": "2025-12-18: Proofpoint described the cluster in its device-code phishing report. 2026: Proofpoint's Europe threat report says it continued targeting European government, education and think-tank organisations."
+  }
+ },
+ {
+  "common_name": "UTA0355",
+  "set": {
+   "ttps": "Email invitations from compromised legitimate accounts, followed up on Signal or WhatsApp. OAuth links targeting the Device Registration Service to register an attacker device in the victim's Entra ID. Then a socially engineered 2FA approval. Then mail download through geo-matched proxies."
+  }
+ },
+ {
+  "common_name": "APT-C-12 (Sapphire Mushroom)",
+  "set": {
+   "recent": "2021-10 to 2022 (360 annual report for 2022): after about a year of dormancy the group resumed attacks on Chinese telecom and defence units in October 2021. It took over a Chinese vendor's VPN servers to push components of its Winsta_Dropper family. 360 compares this method to DarkHotel's 2020 VPN exploitation. Affected users were still seen in 2022. 360 files the group under 'East Asia - other' without naming a country."
+  }
+ },
+ {
+  "common_name": "Armored Likho",
+  "set": {
+   "recent": "2026-07-03: Kaspersky published 'Armored Likho: APT with BusySnake Stealer'. 2026-04-16: BI.ZONE introduced Eagle Werewolf. It has been active since at least May 2023 and targets state bodies, industry and drone makers. A February 2026 campaign compromised a drone-focused Telegram channel to spread Rust and Go droppers, the Go2Tunnel SSH tunneller and the new Rust AquilaRAT. 2026-08-13: Kaspersky attributed a fake charity-donation app campaign (found May 2026) to Armored Likho, also known as Eagle Werewolf. It used the Rust Still Toolkit, which shares an encryption key with AquilaRAT. Still Sync steals Telegram sessions. Still Audio records the microphone. 2026-10-27: F6 listed Eagle Werewolf among nine pro-state groups using AI-built tools in 2026."
+  }
+ },
+ {
+  "common_name": "ChainedShark",
+  "set": {
+   "recent": "2024-05: first observed wave using the LinkedShell trojan. 2024-11: latest described attack, using GrimResource. 2026-02: NSFOCUS listed the group's emergence among its top security incidents of 2025. 2026-06: NSFOCUS Fuying Lab's \"2025 APT Annual Landscape Report\" listed ChainedShark (Actor240820). It was one of 11 of the 72 APT groups NSFOCUS monitored that showed clear AI-assisted attack characteristics. Another was a group it named ShadowRay. The report said ChainedShark's regional origin has not been confirmed."
+  }
+ },
+ {
+  "common_name": "CL-STA-1009",
+  "set": {
+   "ttps": "Malware that abuses the AirWatch / Workspace ONE UEM MDM API as a covert dead-drop C2 channel. It steals Chrome, Edge and Island browser cookies, history and bookmarks. It is signed with a likely stolen, quickly revoked certificate. The PE timestamps are manipulated."
+  }
+ },
+ {
+  "common_name": "StingyBasilisk",
+  "set": {
+   "recent": "2026-02: reported lateral movement across isolated government network segments using SMB and named-pipe relays. 2026-11-12: Positive Technologies (PT ESC IR) published its analysis. The actor has been active since at least April 2022 and was found in early 2026. Agents are controlled over Windows named pipes. Persistence uses COM hijacking (SilentCOM) and Time Providers (TediousLoader). The CunningDoor loader spread over SMB from February 2026. The actor uses raw-socket sniffing to learn C2 addresses. PT assesses espionage and finds no link to any known group."
+  }
+ },
+ {
+  "common_name": "UAC-0226",
+  "set": {
+   "recent": "2025-04: CERT-UA alert CERT-UA#14303. 2025-06: Arctic Wolf reported GIFTEDCROOK evolving from a browser stealer into a document-exfiltration tool in campaigns from April to June 2025. 2026-06-08: Trend Micro reported that a cluster it tracks temporarily as SHADOW-EARTH-066 moved by February 2026 to a RAR5 archive exploiting WinRAR CVE-2025-8088. Trend Micro describes the cluster as the one CERT-UA tracks as UAC-0226. The archive delivers result.dll, an in-memory evolution of GIFTEDCROOK. It targets Chromium browsers and Firefox and steals files with 35 extensions. C&C runs over HTTPS in place of Telegram bots. Targets: Ukrainian military innovation centres, military formations, law enforcement and local self-government bodies near the eastern border. The newest of four DLL builds has a compile timestamp of 9 April 2026. Trend Micro bases the UAC-0226 link on malware lineage. It calls its UTC+3 timezone inference tentative. It names no sponsor."
+  }
+ },
+ {
+  "common_name": "UNC7017",
+  "set": {
+   "ttps": "Ephemeral supply-chain tampering. Update and promotion configuration files on the vendor's origin servers were altered for five to ten minutes at a time. This redirected users to an attacker-hosted archive, and the files were then restored. Trojanised Radmin components delivered a downloader and backdoor. One case coerced NetNTLMv2 authentication via a hidden WebDAV popup."
+  }
+ },
+ {
+  "common_name": "Rybar",
+  "set": {
+   "overlaps": "Other Russian influence actors tracked by Microsoft: Doppelganger, also called Ruza Flood. Storm-1516, also called Neva Flood. Storm-1679, also called Oka Flood."
+  }
+ },
+ {
+  "common_name": "Yulong Flood",
+  "set": {
+   "recent": "2024-09: Microsoft reported that Storm-1852 had pivoted to short-form video criticising the Biden administration and Harris campaign before some of its assets disappeared from social media. Later renamed Yulong Flood on Microsoft's naming page. 2024-09-17: Microsoft's fourth MTAC election report, as quoted by China Digital Times, said Storm-1852 pivoted to short-form video criticising the Biden administration and Harris campaign. It said most of its personas pose as conservative US voters and a handful create anti-Trump content. It said the actor likely aims to seed doubt and confusion among American voters ahead of the 2024 election."
+  }
+ },
+ {
+  "common_name": "BIA (NoviSpy operators)",
+  "set": {
+   "recent": "2024-12-16: Amnesty Security Lab published the NoviSpy findings, including a sample configured to reach an address range tied to BIA. 2026-09-02: SHARE Foundation reported at least 14 people in Serbia targeted with spyware since the start of 2026. They were students, activists, an MP and a local councillor. After forensic analysis, SHARE found two infections with a new NoviSpy version. One was on the phone of a student movement member confiscated during police questioning. Amnesty's Security Lab and Citizen Lab independently confirmed the findings. Citizen Lab found Pegasus on one student's phone. SHARE's page does not itself name BIA or the police for the new infections. The BIA link rests on Amnesty's December 2024 report. Reuters, via Internazionale, reported that Ana Brnabic, Speaker of parliament and a senior figure in the ruling SNS, rejected the claims."
+  }
+ },
+ {
+  "common_name": "Vortex Werewolf",
+  "set": {
+   "ttps": "Phishing links disguised as Telegram file-sharing URLs are sent by bulk email and to selected Telegram accounts. They lead to archives with an LNK and PowerShell script. The implant installs Tor and OpenSSH. It exposes RDP, SMB, SFTP and SSH through Tor hidden services, kept alive by scheduled tasks. Can also take over victims' Telegram accounts."
+  }
+ },
+ {
+  "common_name": "PseudoSticky",
+  "set": {
+   "ttps": "Phishing from compromised mailboxes and look-alike domains. The domains include a regional court and invented defence plants. Lure files are named after military products such as aircraft missiles and UAVs. The group uses LLMs in building attacks. It deliberately copies Sticky Werewolf tooling, even using that group's name as an archive password."
+  }
+ },
+ {
+  "common_name": "SiribClone",
+  "set": {
+   "ttps": "Operators pose as women seeking contact or as volunteers. They talk to soldiers on Telegram and other platforms. They push fake secure photo-sharing apps and military-themed documents for desktop and mobile. They also phish Telegram sessions. A panel stores hijacked sessions with notes on each victim's rank, unit and location."
+  }
+ },
+ {
+  "common_name": "Unicorn",
+  "set": {
+   "ttps": "Template phishing emails (\"We are sending you outgoing No. ...\") carry a ZIP holding an HTA. The HTA drops paired scripts. They collect user files, browser and Telegram data and removable-drive contents, and exfiltrate them. C2 infrastructure is long-lived, with minimal malware changes."
+  }
+ },
+ {
+  "common_name": "Unnamed APT (PT ESC, State Duma election lures 2026)",
+  "set": {
+   "ttps": "Spearphishing goes to official work addresses with PDF lures about the September 2026 State Duma elections and one party's materials. The victim receives an ISO image with three EXE files using PDF icons. They show a decoy. A Base64 PowerShell stage profiles the host, registers it with the C2 and installs a custom PowerShell backdoor."
+  }
+ },
+ {
+  "common_name": "UAC-0244",
+  "set": {
+   "ttps": "Email conversations about humanitarian aid lead to a link. The link goes to AI-built fake organisation sites or XSS-vulnerable legitimate sites. It downloads an archive with a shortcut running an HTA. A loader injects shellcode, then AGINGFLY is installed. Its command handlers are fetched from the C2 as source code and compiled at run time. It steals browser and WhatsApp data, scans and tunnels inside the network."
+  }
+ },
+ {
+  "common_name": "UAC-0218",
+  "set": {
+   "ttps": "Emails with \"invoice\" and \"details\" subjects link to RAR archives. The archives hold password-protected decoys and a VBE script. The script recursively collects documents, mail stores and archives and uploads them by HTTP PUT. C2 domains are registered via HostZealot, with a Python BaseHTTP receiver."
+  }
+ },
+ {
+  "common_name": "SLIME86",
+  "set": {
+   "summary": "Chinese cluster named by Taiwan's TeamT5 in its 2025 APAC APT review. Public detail is limited to one paragraph: a Chinese actor that reaches Taiwanese government, military and critical-infrastructure networks through their IT service providers. Single-vendor attribution."
+  }
+ },
+ {
+  "common_name": "SLIME22",
+  "set": {
+   "recent": "2026-08-24: Bloomberg, citing TeamT5 chief analyst Charles Li, reported that Chinese state-backed groups had more than doubled attack volume since adopting AI. It also reported that Slime22 used Claude Code to move through a Taiwanese technology company's systems. This is seen here through secondary coverage. The baseline for 'doubled' was not disclosed."
+  }
+ },
+ {
+  "common_name": "SLIME27",
+  "set": {
+   "summary": "Cluster in TeamT5's SLIME nn series. The only public trace is the title of TeamT5's PIVOTcon 2026 talk, 'Know Thy Network, Because They Already Do: A Case Study of SLIME27's Campaign against Telecoms'. No abstract, country, victims or tools are public. Most SLIME clusters are China-nexus, but TeamT5 does not say so here."
+  }
+ },
+ {
+  "common_name": "SHADOW-EARTH-067",
+  "set": {
+   "ttps": "WHISPERNOTE uses Microsoft DevTunnel, OneNote and OneDrive for C2. It falls back to network settings hidden in Stellar blockchain transaction memos. It builds a peer-to-peer mesh between infected hosts over KCP/UDP, with SMB named pipes as fallback. It disables EDR by loading the VIRIFUSE rootkit through a vulnerable signed driver. This is used to tamper with kernel memory and ETW-TI telemetry."
+  }
+ },
+ {
+  "common_name": "Red Heron",
+  "set": {
+   "ttps": "Finds Gitea servers with open registration through FOFA. Self-registers and exploits the diffpatch RCE within days of the public proof of concept. Plants raw TCP and fake metrics-API backdoors and SSH keys. Dumps and cracks the Gitea database and steals repositories in bulk. In one case it moved from a Synology NAS to a three-node Proxmox cluster and exfiltrated VM backups."
+  }
+ },
+ {
+  "common_name": "Operation GriefLure (unnamed actor)",
+  "set": {
+   "ttps": "Spear phishing with nested RAR archives holding LNK files. The lures are genuine legal documents from a real data-breach dispute and fabricated whistleblower complaints. Uses the native ftp.exe as a living-off-the-land dropper. Assembles implants from chunked .doc files. Exfiltrates over HTTPS to servers in Hong Kong."
+  }
+ },
+ {
+  "common_name": "Positive Technologies",
+  "set": {
+   "summary": "Major Russian cybersecurity company sanctioned by the US Treasury in April 2021 for supporting the FSB. It was added to the Commerce Entity List later that year with NSO Group, Candiru and COSEINC. The EU listed it in 2023 among IT firms said to develop hacking tools for Russian intelligence. The company calls the accusations groundless and continues to trade and publish research."
+  }
+ },
+ {
+  "common_name": "L3Harris Trenchant",
+  "set": {
+   "recent": "2025-10-29: former general manager Peter Williams, an Australian national, pleaded guilty to two counts of theft of trade secrets for selling Trenchant exploits to a Russian broker for cryptocurrency. 2026-02: he was sentenced to 87 months with about 1.3 million dollars forfeited. Prosecutors put Trenchant's loss above 35 million dollars. Treasury sanctioned the buyer, Operation Zero. 2026-05: A US federal court, in an amended judgment, ordered Peter Williams to pay $10 million in restitution jointly to Trenchant and parent L3Harris Technologies. Williams was the former Trenchant general manager, convicted of stealing and selling zero-day exploits to Russian broker Operation Zero. The $10 million is on top of the $1.3 million already ordered under his plea agreement, a total of $11.3 million. Prosecutors had sought $35 million. A sealed restitution hearing was canceled and the amount was set by the amended judgment instead."
+  }
+ },
+ {
+  "common_name": "Dataflow Security",
+  "set": {
+   "recent": "2026-09-23: an IrpiMedia investigation reported nearly 63 million euros of revenue over three years, about 63 percent from outside the EU. It also reported two Herzliya subsidiaries run by a former senior Mossad official. It reported a 122,500 dollar Parsons Government Services subcontract dated 2026-04-20."
+  }
+ },
+ {
+  "common_name": "Radiant Research Labs",
+  "set": {
+   "recent": "2026-02-06: The Jerusalem Post profiled the company, reporting about ten tools developed since 2023, sales to Western intelligence agencies and tools given to IDF intelligence that reportedly helped locate hostages. 2026-02-09: Euronews, syndicating the Jerusalem Post's reporting, added that Radiant was founded in May 2023 by CEO Tal Slomka and head of marketing Tzvika Moshkowitz. Both have IDF intelligence backgrounds and prior NSO Group experience. Euronews also added that the company built its first zero-click tool in about six months. The article named no confirmed client. It said Radiant emphasises that it works almost exclusively with democratic countries."
+  }
+ },
+ {
+  "common_name": "VajraEleph",
+  "set": {
+   "ttps": "Organised military espionage against Pakistani personnel, chiefly the Frontier Corps (FC Balochistan in particular) and Special Service Group, with a few Federal Investigation Agency and police targets."
+  }
+ },
+ {
+  "common_name": "Tyui Worm",
+  "set": {
+   "summary": "False-flag operation reported in Qi An Xin's mid-2026 report. It is a USB-spreading trojan in one Chinese province that mimics a 2020 UTG-Q-016 implant. Qi An Xin, on infrastructure grounds, judges it to be a separate operation running since 2025 with a political purpose. No actor or country is named."
+  }
+ },
+ {
+  "common_name": "US intelligence intrusions into Chinese technology and defence firms (CNCERT cases, unnamed actor)",
+  "set": {
+   "ttps": "Exchange exploitation, including a claimed zero-day, to plant memory-only implants and export executives' mail. Exploitation of domestic electronic-document systems, followed by trojan delivery through the software-upgrade function. Non-repeating relay IPs in Germany, Finland, Romania, the Netherlands, South Korea and Singapore. Activity in US East Coast working hours on weekdays, none on US holidays. Log wiping and anti-forensic checks."
+  }
+ },
+ {
+  "common_name": "CloudSorcerer",
+  "set": {
+   "recent": "2024-07: Kaspersky reported CloudSorcerer, a backdoor using public cloud services and GitHub for command and control against Russian government entities. It judged this a distinct actor from CloudWizard because the code is entirely different. 2024-08: Kaspersky's EastWind report described a modified CloudSorcerer variant downloaded from that campaign's C2 servers. Kaspersky described the EastWind activity as likely China-nexus and did not tie it to a specific group. 2026-05: Cisco Talos published its UAT-8302 research. Per SecurityOnline's summary, Talos calls UAT-8302 a China-nexus APT. It lists CloudSorcerer (v3) among the malware it deploys alongside NetDraft. Talos assesses with high confidence that its main purpose is long-term access to government and related entities. It says UAT-8302 has targeted government bodies in South America and south-eastern Europe since late 2024. It also says the group shares tools with other Chinese-speaking clusters. The summary does not say that UAT-8302 and the original CloudSorcerer operators are the same actor."
+  }
+ },
+ {
+  "common_name": "Hellhounds",
+  "set": {
+   "recent": "2024-06: The Hacker News, summarising Positive Technologies, reported a Windows version of Decoy Dog. Its decrypted payload is nearly identical to the Linux build. It also reported at least 48 confirmed victims in Russia by Q2 2024. In at least two incidents initial access came through a contractor's compromised SSH credentials."
+  }
+ },
+ {
+  "common_name": "Rare Werewolf",
+  "set": {
+   "recent": "2025-06: Kaspersky published 'Sleep with one eye open: how Librarian Ghouls steal data by night'. 2026: Positive Technologies' Q1 2026 review reported the group moving its exfiltration from the Blat SMTP utility to commenting on a GitHub Gist. Kaspersky ICS CERT summarised the review on 2026-08-03. 2026-11-17: F6 reported autumn 2026 Rezet experiments with AI-built tools for automating and scaling phishing, RustDesk-based access and a ready-made attack panel it calls AnyDoor. F6 describes Rezet as one of the most active groups attacking Russia in 2026. It says Rezet also hit Belarus and Kazakhstan. Positive Technologies ranked Rare Werewolf first by unique samples in both Q2 (224) and Q3 2026 (296). It noted AnyDesk-based espionage chains."
+  }
+ },
+ {
+  "common_name": "ShinyHunters / Scattered LAPSUS$ Hunters",
+  "set": {
+   "overlaps": "Scattered Spider and LAPSUS$ merged their branding in Scattered LAPSUS$ Hunters in 2025-08. The Com. BreachForums administration. HellCat, via the persona 'Rey'. Brief 2026 partnership with TeamPCP. Feud with Cl0p. UNC6395 was the Salesloft Drift campaign. ShinyHunters claimed it. Google has not confirmed the link.",
+   "recent": "2025-06 to 2025-10: Google reported UNC6040/UNC6240 vishing of Salesforce customers. An FBI flash on 2025-09-12 covered UNC6040 and UNC6395. The leak site launched 2025-10 and domains were reportedly seized. 2026-01: Mandiant described expanded ShinyHunters-branded SSO vishing, with 100+ targets. 2026-05: FBI FLASH on the group. Instructure Canvas data theft. 2026-06: began exploiting Oracle PeopleSoft CVE-2026-35273. Kodak confirmed an incident in 2026-06 and McKesson in 2026-08. 2026-09: defaced Cl0p's leak site. On 2026-09-22 it defaced apply.fbijobs.gov and claimed 2-3 TB of FBI personnel data. The FBI said only that it was investigating 'unauthorized activity affecting FBIjobs.gov'. It did not confirm a breach or data theft. Mandiant estimated nearly USD 100M in 2026 extortion payments. Dutch police arrested Pepijn van der Stap ('Umbreon') on 2026-09-15. 2026-10: Saif al-Din Khader ('Rey') was reported detained in Jordan and cooperating with the FBI. The FBI announced a further arrest tied to the FBIJobs breach on 2026-10-09. 2026-09-25: Mandiant reported a renewed UNC6240 mass-exploitation wave against Oracle PeopleSoft CVE-2026-35273. It used a URL-encoded path to bypass WAF rules. It deployed JSP web shells, the SIDEEYE backdoor, Neo-reGeorg and MeshAgent across dozens of systems. 2026-10-10: Edward Dubrovsky, a Canadian ransomware-negotiation executive, was arrested in Pennsylvania in a sealed extortion case reportedly linked to ShinyHunters. The FBI has not confirmed the link. 2026-11-20: Unit 42, which tracks the group as Bling Libra, mapped Com-affiliated vishing/extortion clusters. CL-CRI-1116 is Redact, ex BlackFile. CL-CRI-1147 is Pink. CL-CRI-1182 is Falcon. CL-CRI-1192 is Helix, Google UNC6671. CL-CRI-1264 is Vortex. CL-CRI-1274 is Cinder."
+  }
+ },
+ {
+  "common_name": "Cyber Islamic Resistance (Electronic Operations Room)",
+  "set": {
+   "recent": "2025-06: CSIS analysis counted more than 178 hacktivist and proxy groups active in the twelve-day war. 2026-02-28 onward: surge of DDoS and defacement after the US-Israeli strikes. 313 Team DDoS of Canonical / Ubuntu with extortion messaging was reported May 2026. 2026-07: Securonix mapped the coalition layer. 2026-02-28/03-01: CloudSEK's Arabic-language report listed DieNet (شبكة دينت). DieNet claimed DDoS on government portals, telecoms, airports and banks in Bahrain, Qatar, the UAE, Kuwait and Saudi Arabia in the first two days of the war. The UAE had said on 22-23 February that it foiled AI-enabled attacks on government, financial and vital sectors. The attribution is unconfirmed. 2026-04: UAE cybersecurity chief Mohamed Al Kuwaiti said attacks on UAE infrastructure rose from 200,000 to 600,000 since the war began. The unit was not stated in the report. He said the attacks shifted from DDoS to breaches, wipers and ransomware. UAE firm Cypherleak called the Iran-aligned groups independent actors rather than part of the state."
+  }
+ },
+ {
+  "common_name": "Vanilla Tempest (Vice Society)",
+  "set": {
+   "overlaps": "Rhysida. Vice Society's leak-site brand stopped in mid-2023 as Rhysida emerged. Microsoft and others assess the same operators moved to Rhysida. INC Ransom, whose payload was used in 2024. Interlock, with assessed links to Rhysida.",
+   "summary": "Intrusion group best known as Vice Society, known for hitting schools and hospitals. It switches between other gangs' ransomware. Russian-speaking origin is assessed, not proven."
+  }
+ },
+ {
+  "common_name": "DragonForce",
+  "set": {
+   "overlaps": "Scattered Spider deployed DragonForce in the 2025 UK retail attacks. DragonForce claimed takeover of RansomHub. Devman split off in July 2025. Coinbase Cartel and Obscura were reported as possible sub-brands. Storm-2570 deploys it. Not shown to be the Malaysian hacktivist group of the same name",
+   "summary": "Ransomware-as-a-service that rebranded as a 'cartel' in March 2025 and became known for the Marks & Spencer and Co-op attacks."
+  }
+ },
+ {
+  "common_name": "Vault Viper",
+  "set": {
+   "summary": "DNS threat actor named by Infoblox in research done with UNODC, tied to the iGaming supplier BBIN (Baoying Group) and to Southeast Asian organised crime. Infoblox says the group was founded in Taiwan more than two decades ago. It has used the Philippines (Clark Freeport, later CEZA) as its main operational base since 2006, with a casino presence in Sihanoukville, Cambodia. The row sits under the Philippines for that reason. Infoblox could not verify malicious use of the browser but rates it a high-risk collection platform.",
+   "ttps": "Distributes a 'privacy' browser. The browser routes traffic through servers in China, injects code, monitors the clipboard, changes the DNS resolver, persists at startup and evades sandboxes. Runs tens of thousands of gambling domains on its own name servers and ASNs, including WOODSNET-PH AS55547."
+  }
+ },
+ {
+  "common_name": "GoldFactory",
+  "set": {
+   "summary": "Chinese-speaking mobile banking-fraud group named by Group-IB, known for GoldPickaxe, the first iOS trojan seen harvesting facial biometrics for deepfake-enabled bank fraud. Group-IB assesses Chinese-speaking developers with Thai/Vietnamese-speaking operators; no state link."
+  }
+ },
+ {
+  "common_name": "Anonymous Sudan",
+  "set": {
+   "summary": "DDoS group. The US indictment unsealed on 2024-10-16 charged two Sudanese brothers and seized the DCAT tool, and investigators found no evidence of Russian state control; the operators are Sudanese."
+  }
+ },
+ {
+  "common_name": "Cyber Partisans",
+  "set": {
+   "recent": "2024-04: claimed breach of the Belarusian KGB network. 2025-07-28: with Silent Crow, claimed destruction of about 7,000 Aeroflot servers after a year-long intrusion. Dozens of flights were cancelled. 2025-12: Meduza reconstruction traced the entry point to an Aeroflot software contractor. 2026-03-14: Solar 4RAYS tracks the group as Partisan Zmiy. It classes it as a full APT group with espionage goals rather than hacktivists. It attributes the summer 2025 Aeroflot attack to it. Solar's H1 2026 report again lists Partisan Zmiy among the few known clusters confirmed in its investigations. 2026-02-11: Russian press (Anti-Malware.ru) reported APT groups joining forces against Russian critical infrastructure. It named GOFFEE and Cyberpartisans-BY among those seen in joint campaigns (unverified, not checked against the article)."
+  }
+ },
+ {
+  "common_name": "Head Mare",
+  "set": {
+   "recent": "2025-03: Kaspersky linked Head Mare to Twelve and described a new wave against Russian industrial enterprises. 2026: Kaspersky reported possible BO Team co-operation. 2026-04: Positive Technologies attributed exploitation of a three-bug chain in TrueConf video-conferencing servers in Russia to PhantomCore. The exploitation has been ongoing since September 2025. Positive Technologies reported this on 2026-04-27. PhantomCore is the name F6 and Positive Technologies use. Press reporting equates PhantomCore with Head Mare. The vendors' own reports cited here do not equate them. 2026-01-22: F6 blocked 19 and 21 January 2026 mailings ('technical specification for approval') to Russian companies and dates the group to 2022. 2026-04-16: Positive Technologies described a January 2026 intrusion where PhantomCore entered through a video-conferencing platform flaw and held domain-admin access for about two weeks. 2026-04-17: F6 reported the new KermitRAT. 2026-09-08: Positive Technologies reported PhantomCore abusing misconfigured 1C servers on Linux, ReverseSSH tunnels and the croc file-transfer tool. 2026-10-27: F6 found the CyberStrikeAI AI pentest platform on a PhantomCore-linked server."
+  }
+ },
+ {
+  "common_name": "UNC6229",
+  "set": {
+   "ttps": "Fake company profiles post remote jobs on legitimate job sites. Applicants receive follow-ups sent through abused CRM and SaaS platforms. These include Salesforce, Google Groups and AppSheet. The follow-ups carry RAT attachments or phishing links. The aim is to hijack corporate advertising and social-media accounts for resale or ad fraud."
+  }
+ },
+ {
+  "common_name": "Wild Neutron",
+  "set": {
+   "summary": "Corporate-espionage group that breached major technology companies in 2013 and reappeared in 2015. Symantec assessed it as financially motivated rather than state-sponsored. Vendors noted English-language fluency plus Romanian and Russian strings. No country attribution exists."
+  }
+ },
+ {
+  "common_name": "Guacamaya",
+  "set": {
+   "summary": "Self-described anti-imperialist, environmentalist hacktivist collective from Latin America that leaked terabytes of military and police email in 2022, including from Mexico's defence ministry. Membership and country are unknown. The label reflects the region it claims and targets. Filed as Unattributed: a regional Latin American collective with no single national base."
+  }
+ },
+ {
+  "common_name": "Poseidon Group",
+  "set": {
+   "summary": "Brazilian-Portuguese-speaking commercial espionage and extortion group disclosed by Kaspersky in 2016, known for blackmailing victims into business relationships. No state link is claimed."
+  }
+ },
+ {
+  "common_name": "FIN7",
+  "set": {
+   "overlaps": "Shares the Carbanak backdoor with the Carbanak/Anunak bank-theft group but is tracked separately. MITRE G0046 vs G0008. EmpireMonkey/CobaltGoblin. Tooling shared with Black Basta. Delivered Cl0p in 2023, per Microsoft."
+  }
+ },
+ {
+  "common_name": "Carbanak (Anunak)",
+  "set": {
+   "overlaps": "FIN7 shares the Carbanak backdoor. CrowdStrike tracks both as CARBON SPIDER. Cobalt Group has the same alleged leader, arrested 2018. EmpireMonkey."
+  }
+ },
+ {
+  "common_name": "TA505",
+  "set": {
+   "summary": "Russian-speaking malware distributor behind the largest Dridex and Locky spam waves, later the origin of the Cl0p operation."
+  }
+ },
+ {
+  "common_name": "Royal / BlackSuit / Chaos",
+  "set": {
+   "recent": "2025-07-24: Operation Checkmate seized BlackSuit's leak and negotiation sites. 2025-08: US DHS said Royal/BlackSuit hit more than 450 US organisations. About US$1.09M in crypto was seized. 2025: Talos assessed the new Chaos brand as likely run by former BlackSuit/Royal members. 2026-11-18: Ukraine's National Police and the FBI arrested four key members of a 27-person organisation. The organisation is linked to a wider 60-person network including former Conti members. It was tied to more than US$40.5M in ransoms from 28 companies. Court records name Chaos as the ransomware. One victim had been claimed by BlackSuit in 2024. 2026-07-14: US charges against the operators of Media Land / ML.Cloud. It is the bulletproof host whose November 2025 sanctions cited service to BlackSuit."
+  }
+ },
+ {
+  "common_name": "Evil Corp (INDRIK SPIDER)",
+  "set": {
+   "overlaps": "DoppelPaymer / DOPPEL SPIDER. 2019 splinter. SocGholish operator TA569 / Mustard Tempest. Access supplier. LockBit. Member Aleksandr Ryzhenkov named as an affiliate. RansomHub."
+  }
+ },
+ {
+  "common_name": "MUMMY SPIDER (Emotet)",
+  "set": {
+   "summary": "Operators of Emotet, for years the most active malware-delivery botnet. Infrastructure was seized in January 2021 with raids in Ukraine. It returned in late 2021 and went quiet again in 2023."
+  }
+ },
+ {
+  "common_name": "TA544",
+  "set": {
+   "ttps": "Geographically targeted malspam with Italian and Japanese lures, macro documents and steganography, delivering banking trojans."
+  }
+ },
+ {
+  "common_name": "LockBit",
+  "set": {
+   "summary": "The most active ransomware-as-a-service of 2021-2023. Operation Cronos was NCA/FBI-led in February 2024 and seized its infrastructure. Administrator Dmitry Yuryevich Khoroshev (LockBitSupp) was unmasked, indicted and sanctioned in May 2024. The brand survived at reduced scale and regained ground with LockBit 5.0."
+  }
+ },
+ {
+  "common_name": "ALPHV / BlackCat",
+  "set": {
+   "overlaps": "Successor of DarkSide / BlackMatter. Affiliates included Scattered Spider, FIN8, FIN12 and Storm-0501. After the exit scam, affiliates moved to RansomHub. Embargo and Cicada3301 are assessed possible successors."
+  }
+ },
+ {
+  "common_name": "Black Basta",
+  "set": {
+   "overlaps": "Conti splinter. FIN7 tooling overlaps. Storm-1811 / CURLY SPIDER social-engineering cluster. After the 2025 collapse, members were linked to Cactus, Akira and other brands."
+  }
+ },
+ {
+  "common_name": "Storm-0501",
+  "set": {
+   "summary": "Financially motivated affiliate tracked by Microsoft. It is known for extending ransomware operations from on-premises networks into hybrid cloud environments."
+  }
+ },
+ {
+  "common_name": "Gunra",
+  "set": {
+   "recent": "2026-03: researchers found the Linux variant's keys come from a weak time-seeded PRNG, making some files recoverable. 2026-08-10: FBI, CISA, NSA, DC3, USSS and Korea's National Police Agency published advisory AA26-222A. 2026-07-30: AhnLab Operation Double Barrel and the South Korean joint advisory (NIS, National Police Agency, KISA, Financial Security Institute): Gunra intrusions shared exploited Korean financial-security software flaws with a state-sponsored group. They also shared malware, SSH key fingerprints and tunnelling infrastructure. AhnLab judges them separate actors that shared tools or cooperated to a limited extent."
+  }
+ },
+ {
+  "common_name": "EncryptHub",
+  "set": {
+   "summary": "Sloppy actor that breached more than 600 organisations. Researchers assessed it as largely one individual of Ukrainian origin who also reported bugs to Microsoft. Single-source attribution."
+  }
+ },
+ {
+  "common_name": "CrazyHunter",
+  "set": {
+   "recent": "2025-02/04: Taiwanese hospital attacks and CIB attribution; Trend Micro published a technical profile. 2025-02 and 2025-03: TeamT5 published a technical case study of the CrazyHunter ransomware attacks on Taiwanese hospitals. 2026-01-04: Taiwan's National Security Bureau report on 2025 said PRC cyber forces attacked major hospitals with ransomware. It said they sold stolen medical data on dark-web forums at least 20 times in 2025. The report does not name CrazyHunter. This is a government claim of a state link for what is otherwise treated as crime."
+  }
+ },
+ {
+  "common_name": "PXA Stealer operators (Lone None)",
+  "set": {
+   "ttps": "Phishing with archives or links, using fake copyright takedown notices from law firms in ten or more languages. DLL sideloading through legitimate signed software such as Haihaisoft PDF Reader. A bundled Python interpreter renamed svchost.exe. Telegram bots for C2 and exfiltration. Resale of stolen logs through Telegram-based marketplaces. Later builds add clipboard hijacking of cryptocurrency wallet addresses."
+  }
+ },
+ {
+  "common_name": "UNC6032",
+  "set": {
+   "ttps": "Thousands of Facebook and LinkedIn ads lead to more than 30 fake AI video generator sites. The sites serve a ZIP holding an executable disguised as an .mp4 with a double extension. Rust and Python droppers install backdoors and infostealers. These exfiltrate credentials, cookies, card data and Facebook information via the Telegram API."
+  }
+ },
+ {
+  "common_name": "Bjorka",
+  "set": {
+   "summary": "Data-leak persona that has embarrassed Indonesian institutions since 2022, mixing hacktivist messaging with data sales. The operator's identity and even location are unconfirmed. Indonesian police arrested a 22-year-old in North Sulawesi in September 2025 as the alleged user of the alias. They did not confirm he is the original Bjorka. An account using the name leaked police data afterwards."
+  }
+ },
+ {
+  "common_name": "FUNNULL (Triad Nexus)",
+  "set": {
+   "ttps": "Infrastructure laundering. It buys IP addresses in bulk from major cloud providers and resells them. It generates domains with DGAs and supplies site templates to scam operators. In 2024 it altered a purchased web-developer code repository (polyfill.io) to redirect visitors of legitimate sites to scam and gambling pages."
+  }
+ },
+ {
+  "common_name": "Black Reward",
+  "set": {
+   "summary": "Anti-Islamic Republic hack-and-leak group that appeared during the 2022 Mahsa Amini protests. It is best known for leaking internal email of Iran's atomic energy company. The Atomic Energy Organization confirmed an intrusion into a subsidiary's mail server without naming a perpetrator. No state attribution in the sources read."
+  }
+ },
+ {
+  "common_name": "Storm-3119",
+  "set": {
+   "ttps": "Uses automation to find expired organisation names and creates fake organisations to obtain or hijack cloud tenants. It silently resets passwords and abuses SharePoint and OneDrive for hosting. It then resells accounts, licences and storage through an automated storefront paid in Alipay, WeChat Pay or USDT."
+  }
+ },
+ {
+  "common_name": "Bearlyfy",
+  "set": {
+   "recent": "2026-03: F6 attributed more than 70 attacks to the group. The Record reported this on 2026-03-26. F6 said about one in five victims pays. F6 described the group's own GenieLocker ransomware as in use since early March 2026. Demands reached hundreds of thousands of dollars."
+  }
+ },
+ {
+  "common_name": "CyberAv3ngers",
+  "set": {
+   "recent": "2024-02: Treasury sanctioned six IRGC-CEC officials; rewards of up to USD 10 million followed. 2024-12: Claroty published the IOCONTROL IoT/OT malware. 2026-04-07: joint advisory AA26-097A (FBI, CISA, NSA, EPA, DOE, CNMF) reported Iranian-affiliated actors disrupting Rockwell / Allen-Bradley PLCs at US water, energy and government sites since at least March 2026. The advisory says 'Iranian-affiliated APT actors' and does not name CyberAv3ngers for this campaign. 2026-07-22: update added Schneider Electric and Siemens PLCs, project-file exfiltration and a case where safety logic was overridden. 2026-09-03: Rewards for Justice offered up to USD 10 million for IRGC-CEC official Amir Yaryab, said to oversee CyberAv3ngers and the Shahid Hemmat and Shahid Shushtari units. 2026-11-09: France's Ministry for Europe and Foreign Affairs attributed the 2026-10-11/12 attack on supermarket refrigeration controllers to Shahid Kaveh, which it describes as an offensive cyber unit linked to the IRGC. The attack hit about 700 retail sites, per the French national cybersecurity agency, with at least 15 fires, per Cybersecurity Dive (2026-11-10). The same report says a similar round of attacks on supermarket refrigerators across Europe followed in early November, and it records no denial. 2026-11-30: Unit 42 published a timeline of TGR-STA-1128, which it equates with CyberAv3ngers / Storm-0784, from February 2025 to August 2026. The activity targeted internet-exposed PLCs, including CIP SendRRData transactions against US state-government and academic OT networks in March 2026, and a second cluster in Bulgaria in July 2026. The post names no sponsor and cites CISA AA23-335A for the actor's geopolitical associations. 2026-11-20: Recorded Future published that it tracks GreenJuliett, also known as CyberAv3ngers and Bauxite, and assesses it likely belongs to an element of Shahid Kaveh. It says France attributed the 2026-10-11/12 refrigeration-controller attacks to Shahid Kaveh, a unit of the IRGC Cyber-Electronic Command, on 2026-11-09, and that it has not independently tied GreenJuliett infrastructure to those attacks. It reported GreenJuliett-linked infrastructure scanning or attempting to exploit FortiGate firewalls in Bahrain, Israel, Jordan, Kuwait, Saudi Arabia and Qatar between August and October 2026. It also found the group building infrastructure aimed at internet-facing PLCs through at least 2026-10-30. 2026-11-30: Unit 42, tracking the activity as TGR-STA-1128, detailed an 18-month campaign from February 2025 to August 2026. It targeted internet-exposed PLCs in US water/wastewater systems and the UK energy sector, with pre-positioned infrastructure dating to at least January 2024. The actor later scanned 16 organizations, including US state and local government, healthcare and higher-education OT networks. CIP transactions in March 2026 hit US state-government and academic OT networks. The last observed engineering workstation closed its administrative ports on 2026-07-24; one host remained active at publication. The report found the activity likely connected to exposed PLCs via commercially available engineering-workstation software and legitimate protocols, EtherNet/IP, OPC-UA and ISO-TSAP, rather than custom malware. It used leased European VPS hosting with rotated hosts. Unit 42 did not explicitly attribute the activity to the IRGC in this report, citing only prior CISA advisory AA23-335A and news coverage for the Iran link."
+  }
+ },
+ {
+  "common_name": "Patchwork",
+  "set": {
+   "recent": "2024-02: ESET documented VajraSpy Android RAT distributed via romance-scam chat apps. 2024-07: Bhutan-linked entities targeted with Brute Ratel C4 and PGoShell. 2025-07: Arctic Wolf reported a campaign against a Turkish precision-guided-missile manufacturer using conference-themed LNK lures, VLC side-loading and encrypted shellcode. 2026-06: a China-themed shortcut chain deployed a reworked memory-resident RAT (per Picus timeline); 2026-08: SOC Prime published detections for the VLC side-loading and Android tooling. 2025-07-11: Qi An Xin reported the group spoofing university domains for data theft. 2025-12-02: Qi An Xin described StreamSpy, a new trojan that takes commands over WebSocket and moves files over HTTP and resembles the group's Spyder downloader. 2026-01: 360's 2025 annual report says APT-C-09 ran repeated phishing campaigns against China in 2025. 2026-12-03: Group-IB reported that it found two exposed Patchwork operator workspaces. It attributes them to Patchwork with high confidence, citing operator files in an open directory, a bounce notification matching a delivered phishing email, shared infrastructure and the BADNEWS backdoor. Group-IB describes Patchwork as India-nexus. It ties the workspaces to 2026 phishing campaigns against Pakistani government, telecom and ISP targets. The workspace referenced over 100 Pakistani organisations, about three in five of them government. The campaigns used compromised mailboxes, password-protected RAR archives with LNK files, DLL side-loading and scheduled tasks to deliver BADNEWS and a.NET downloader called Protego. It also reports linked activity against universities, research, aerospace and energy targets in China and against Sri Lankan armed forces personnel. 2026-12-11: Group-IB examined exposed Patchwork operator workspaces. It assessed with high confidence that the group ran 2026 campaigns primarily against Pakistan. The basis was a correlated bounce-notification email, shared infrastructure, BADNEWS use, and a Java jli.dll side-loading pair used since at least 2017. Targets in Pakistan were government bodies (about 60% of referenced organizations), private-sector firms (about 25%), and ISPs/telecoms. There were also lures aimed at Chinese universities, research institutions, aerospace and energy organizations, and a lure for Sri Lankan armed forces personnel. New tooling included the Protego.NET downloader and a modified BADNEWS build encrypting traffic with Salsa20. It also included a rogue IMAP credential harvester (fake_imap.py) and session-cookie forgery using a leaked Roundcube encryption key. Other tooling was a GoProxy root certificate used to decrypt HTTPS traffic and abuse of Cisco Smart Install to pull device configuration data. Campaigns ran throughout 2026, with an encrypted payload recovered from a November 2026 campaign."
+  }
+ },
+ {
+  "common_name": "Turla",
+  "set": {
+   "recent": "2024-12: Microsoft and Lumen showed Secret Blizzard commandeering Pakistan-linked Storm-0156 infrastructure and other actors' tools to reach Ukrainian targets. 2025-07: Microsoft reported ISP-level adversary-in-the-middle delivery of ApolloShadow against embassies in Moscow. 2025-09: ESET documented Gamaredon deploying Turla's Kazuar in Ukraine. 2026-05-14: Microsoft described Kazuar's evolution into a modular peer-to-peer botnet. 2026-06-26: Google GTIG published STOCKSTAY, a .NET backdoor developed since Dec 2022 and used against Ukrainian government and military and European foreign-ministry targets. 2026-11: ESET disclosed the Cereal toolset, a passive backdoor suite on government Microsoft Exchange servers in Kazakhstan and Romania (first seen Nov 2025). 2026-10-28: ESET observed Gamaredon using Turla's VBScript tool Rezzuar, further evidence of tool sharing between the two FSB-linked groups. 2026-08: Qi An Xin's mid-2026 report ranks APT-Q-78 (its number for Turla) third by alert volume among groups attacking China in H1 2026 (government, defence). Its 2023 annual report described APT-Q-78 as interested in China's land, natural-resource and geological data, entering through web zero-days and N-days (sqlmap over SoftEther VPN) and using cloud-drive API trojans, WordPress relays and VMProtect-packed second stages. This is a single-vendor claim of Turla activity against China. 2026-11-16: Check Point Research's weekly report summarised analysis of Turla's Cereal toolset found on compromised government Microsoft Exchange servers in Kazakhstan and Romania. The toolset was used to extract emails, credentials and system information. The report says Romanian operations reportedly targeted communications involving NATO and EU organisations. The summary gives no date for the activity. 2026-12-11: Microsoft detailed new Secret Blizzard .NET tooling. ShadowWraith is a 64-bit .NET backdoor that compiles and runs operator-supplied C# in memory with layered C2 encryption. Storm-2453 used it against networks in Asia and the Middle East. Storm-2453 was assessed with moderate confidence as a Secret Blizzard sub-cluster. FrostyMorph, also called K1MORPHER, is a .NET obfuscation library. It protects the Kazuar sub-cluster's FrostyStash framework, also known as STOCKSTAY. Google Threat Intelligence Group first publicly exposed STOCKSTAY in June 2026. The Kazuar sub-cluster used FrostyStash against networks in Europe, Asia and South America. Both sub-clusters actively target networks in Ukraine. A large share of Secret Blizzard's current operations are concentrated there. The group generally targets foreign ministries, embassies, government offices and defense organizations."
   }
  }
 ]

@@ -265,7 +265,7 @@ def apply_updates(actors, log, data_dir):
                     if not keys(k):
                         continue
                     if cycle:                              # pipeline files: `set` replaces the cell (see data/SPEC.md)
-                        why = set_problem(a, k, v)
+                        why = set_problem(a, k, v) if "_style_" not in p.name else "" if k in ("summary", "recent", "ttps", "overlaps") and isinstance(v, str) else "not a prose cell"      # rewordings were checked against their own base
                         if why:
                             log.append(f"UPDATE set ignored: {a['common_name']} / {k}: {why}")
                         else:
