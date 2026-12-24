@@ -37,7 +37,16 @@ CATALOGUES = {
 
 
 def log(*a):
-    print(dt.datetime.now().strftime("%H:%M:%S"), *a, flush=True)
+    line = " ".join(str(x) for x in (dt.datetime.now().strftime("%H:%M:%S"), *a))
+    print(line, flush=True)
+    try:                                   # the system journal here keeps only a short history: keep our own copy of each run
+        d = WORK / "logs"; d.mkdir(parents=True, exist_ok=True)
+        with open(d / f"run_{STAMP}.log", "a", encoding="utf-8") as f:
+            f.write(line + "\n")
+        for q in sorted(d.glob("run_*.log"))[:-26]:
+            q.unlink()
+    except OSError:
+        pass
 
 
 def state():

@@ -1,0 +1,18 @@
+# The pipeline's runtime, and nothing else: Python with the three libraries the pipeline imports, git and ssh for
+# the mirror push. The code, its data and the Claude CLI are bind-mounted from /srv/apt-sheet at run time, so a
+# code change needs no rebuild and deploy/install.sh stays the only way code reaches the service.
+#
+# Build (as the service user; deploy/container/install.sh does it):
+#   podman build -t localhost/apt-sheet-runtime:YYYY-MM-DD -f Containerfile .
+# Patching: rebuild monthly and after a Debian security advisory for any package below, then re-pin Image= in
+# apt-sheet-run.container to the new image's digest.
+#
+# docker.io/library/debian:13-slim, linux/amd64 manifest, pulled 2026-12-20.
+# Multi-arch index digest of the same tag: sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
+FROM docker.io/library/debian@sha256:110eb7328fd5fe79e6ffe98b9049db1d444f645f6978f5b3575aefdf998d4dea
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends python3 python3-openpyxl python3-google-auth python3-google-auth-oauthlib \
+      python3-requests git openssh-client ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+# svc-apt's uid and gid on the host; with UserNS=keep-id the process is svc-apt outside as well.
+USER 975:965

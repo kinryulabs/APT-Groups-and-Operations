@@ -57,10 +57,21 @@ fi
 sudo chown root:"$SVC" "$CONF/env"; sudo chmod 0640 "$CONF/env"
 
 step "systemd units"
-sudo install -o root -g root -m 0644 "$REPO_DIR/deploy/apt-sheet.service" "$REPO_DIR/deploy/apt-sheet.timer" "$UNITS/"
+sudo install -o root -g root -m 0644 "$REPO_DIR/deploy/apt-sheet.service" "$REPO_DIR/deploy/apt-sheet.timer" \
+    "$REPO_DIR/deploy/apt-sheet-dash.service" "$UNITS/"
 sudo systemctl daemon-reload
-sudo systemctl enable --now apt-sheet.timer
+# One schedule only: once the container timer is switched on (deploy/container/install.sh --switch) the native
+# timer stays off, or the pipeline would run twice on the same Friday.
+if sudo test -e "$BASE/.config/systemd/user/timers.target.wants/apt-sheet-run.timer"; then
+    sudo systemctl disable --now apt-sheet.timer 2>/dev/null || true
+    echo "  schedule: container timer (apt-sheet-run.timer, svc-apt's user manager); native timer left off"
+else
+    sudo systemctl enable --now apt-sheet.timer
+fi
+sudo systemctl enable apt-sheet-dash.service
+sudo systemctl restart apt-sheet-dash.service     # the dashboard: loopback only, reached through the Oneview hub
 
 step "state"
 systemctl list-timers apt-sheet.timer --no-pager | sed -n 1,3p
+( cd / && sudo -u "$SVC" env XDG_RUNTIME_DIR="/run/user/$(id -u "$SVC")" systemctl --user list-timers apt-sheet-run.timer --no-pager 2>/dev/null | sed -n 1,2p ) || true
 echo "Config: $CONF/env   Output: $BASE/out   Logs: journalctl -u apt-sheet.service"

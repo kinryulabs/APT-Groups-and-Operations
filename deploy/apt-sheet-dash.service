@@ -1,0 +1,48 @@
+[Unit]
+Description=APT sheet dashboard (read-only page on 127.0.0.1:8986, shown through the Oneview hub)
+
+[Service]
+User=svc-apt
+Group=svc-apt
+WorkingDirectory=/srv/apt-sheet/app
+Environment=APT_APP=/srv/apt-sheet/app APT_DASH_PORT=8986
+# System Python, standard library only; -I keeps the environment and the working folder out of the import path.
+ExecStart=/usr/bin/python3 -I /srv/apt-sheet/app/dashboard/serve.py
+Restart=on-failure
+RestartSec=10s
+
+# Reads the pipeline's files, writes nothing, talks to loopback only.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+RestrictAddressFamilies=AF_INET
+IPAddressDeny=any
+IPAddressAllow=localhost
+CapabilityBoundingSet=
+AmbientCapabilities=
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged @resources
+PrivateUsers=yes
+RemoveIPC=yes
+UMask=0077
+MemoryMax=256M
+TasksMax=32
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,61 @@
+# apt-sheet-run: the fortnightly pipeline as a rootless Podman Quadlet under svc-apt (clanker-server RUNTIME.md
+# section 4). Installed as /etc/containers/systemd/users/975/apt-sheet-run.container (root:root 0644) by
+# deploy/container/install.sh. Generated user unit: apt-sheet-run.service in svc-apt's manager, started by
+# apt-sheet-run.timer. A job that runs and exits, not a server: no port, no health check, no restart.
+
+[Unit]
+Description=APT Groups and Operations V2 fortnightly refresh (rootless container, svc-apt)
+
+[Container]
+ContainerName=apt-sheet-run
+# Built on this node from deploy/container/Containerfile; the tag it was built under is in the comment.
+# IMAGE_TAG
+Image=IMAGE_REF
+Pull=never
+
+# The process is uid 975 inside and svc-apt outside; files it writes under /srv/apt-sheet stay svc-apt's.
+UserNS=keep-id
+User=975
+Group=965
+# Keeps svc-apt's oneview-ai group, which the AI credential broker's socket requires.
+GroupAdd=keep-groups
+
+# Outbound only (feeds, Anthropic, Google, GitHub), through the tunnel like every process here. No published port.
+Network=pasta
+ReadOnly=true
+NoNewPrivileges=true
+DropCapability=all
+
+# The service's home: code (app/), its work files, the publish copy (out/), the mirror checkout (repo/), the
+# CLI's own state and the push key. Same path inside as outside, so the settings file needs no second version.
+Volume=/srv/apt-sheet:/srv/apt-sheet
+# Podman's own image store lives under that home; an empty, unreadable tmpfs keeps it out of the container.
+Tmpfs=/srv/apt-sheet/.local
+Volume=/srv/apt-sheet/.config:/srv/apt-sheet/.config:ro
+Volume=/srv/apt-sheet/bin:/srv/apt-sheet/bin:ro
+# Settings and the Google service-account key (root:svc-apt 0640, not writable by the service). Read by entry.py.
+Volume=/etc/apt-sheet:/etc/apt-sheet:ro
+# Oneview: the credential broker, the Telegram relay, its client and its claude shim.
+Volume=/run/oneview/aicred.sock:/run/oneview/aicred.sock
+Volume=/run/oneview/notify.sock:/run/oneview/notify.sock
+Volume=/usr/local/bin/oneview:/usr/local/bin/oneview:ro
+Volume=/usr/local/lib/oneview/claude-shim:/usr/local/lib/oneview/claude-shim:ro
+
+# The pipeline stamps its files with the local date; without this the container runs on UTC and a Friday 04:00
+# run would be filed under Thursday.
+Timezone=local
+Environment=HOME=/srv/apt-sheet
+Environment=ONEVIEW_AI_LANE=apt-sheet
+WorkingDir=/srv/apt-sheet/app
+Exec=/usr/bin/python3 /srv/apt-sheet/app/deploy/container/entry.py
+
+LogDriver=journald
+PodmanArgs=--memory=4g --pids-limit=2048
+
+[Service]
+Type=oneshot
+# Fortnightly: only in odd weeks counted from the Unix epoch (2026-12-25, 2027-01-08, ...), or when the last
+# run left work/retry. Runs on the host, before any container is made.
+ExecCondition=/bin/sh -c 'test -e /srv/apt-sheet/app/work/retry || test $$(( $$(date +%%s) / 604800 %% 2 )) -eq 1'
+TimeoutStartSec=8h
+Restart=no

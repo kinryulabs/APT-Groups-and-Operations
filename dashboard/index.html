@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APT sheet</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light;
+  --surface: #ffffff; --surface-2: #f4f4f4; --line: #dddddd; --text: #191919; --text-2: #666666;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --other: #9a9a9a; --edge: #bdbdbd; --nodata: #ececec;
+  --r1: #b6d5f8; --r2: #6aabf1; --r3: #257de0; --r4: #1b64be; --r5: #0e3d7e;
+  --good: #0aac23; --warn: #fbb315; --crit: #dc3c3d;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --surface: #191919; --surface-2: #242424; --line: #3a3a3a; --text: #efefef; --text-2: #9c9c9c;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --other: #777777; --edge: #505050; --nodata: #2c2c2c;
+    --r1: #0f4a96; --r2: #1b64be; --r3: #257de0; --r4: #6aabf1; --r5: #b6d5f8;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface); color: var(--text); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px; padding: 14px 20px 0; }
+h1 { font-size: 18px; margin: 0; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+.sub { color: var(--text-2); font-size: 13px; }
+nav { display: flex; gap: 4px; padding: 10px 20px 0; border-bottom: 1px solid var(--line); }
+nav button { border: 0; background: none; color: var(--text-2); font: inherit; padding: 8px 12px; cursor: pointer; border-bottom: 2px solid transparent; }
+nav button[aria-selected=true] { color: var(--text); border-bottom-color: var(--s1); font-weight: 600; }
+main { padding: 16px 20px 40px; max-width: 1400px; }
+section { display: none; }
+section.on { display: block; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.tile { background: var(--surface-2); border-radius: 8px; padding: 12px 14px; }
+.tile b { display: block; font-size: 24px; font-weight: 600; line-height: 1.2; }
+.tile span { color: var(--text-2); font-size: 12.5px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 16px; }
+.card { border: 1px solid var(--line); border-radius: 8px; padding: 14px; min-width: 0; }
+.bars { display: grid; grid-template-columns: max-content 1fr max-content; gap: 5px 10px; align-items: center; font-size: 13px; }
+.bars .l { color: var(--text); max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bars .b { height: 12px; background: var(--s1); border-radius: 0 4px 4px 0; min-width: 2px; }
+.bars .v { color: var(--text-2); font-variant-numeric: tabular-nums; text-align: right; }
+.bars .row { display: contents; }
+.ctl { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 10px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: none; color: var(--text-2); font: inherit; padding: 5px 11px; cursor: pointer; }
+.seg button[aria-pressed=true] { background: var(--surface-2); color: var(--text); font-weight: 600; }
+select, input[type=search] { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; }
+@media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
+.side { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; max-height: 620px; overflow: auto; font-size: 13px; }
+.side h3 { font-size: 14px; margin: 0 0 6px; }
+.side ul { margin: 4px 0 10px; padding-left: 18px; }
+.side li { margin: 2px 0; }
+.side .k { color: var(--text-2); }
+#map svg { width: 100%; height: auto; display: block; }
+#map path, #map circle { stroke: var(--surface); stroke-width: .5; cursor: pointer; }
+#map path:hover, #map circle:hover { stroke: var(--text); stroke-width: 1; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12.5px; color: var(--text-2); margin-top: 8px; align-items: center; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.legend i.ln { height: 0; border-radius: 0; border-top: 2px solid var(--edge); vertical-align: 4px; width: 22px; }
+canvas { width: 100%; height: 620px; display: block; border: 1px solid var(--line); border-radius: 8px; cursor: grab; touch-action: none; }
+#tip { position: fixed; pointer-events: none; background: var(--text); color: var(--surface); padding: 6px 9px; border-radius: 6px; font-size: 12.5px; max-width: 320px; display: none; z-index: 5; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--text-2); font-weight: 600; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+details { margin-top: 12px; }
+summary { cursor: pointer; color: var(--text-2); }
+.flow { width: 100%; height: auto; display: block; }
+.flow rect { fill: var(--surface-2); stroke: var(--line); }
+.flow text { fill: var(--text); font-size: 12.5px; }
+.flow text.t2 { fill: var(--text-2); font-size: 11px; }
+.flow line, .flow path.a { stroke: var(--text-2); stroke-width: 1.2; fill: none; }
+.st { font-weight: 600; }
+.st.good::before { content: "✓ "; color: var(--good); }
+.st.crit::before { content: "✕ "; color: var(--crit); }
+.st.warn::before { content: "! "; color: var(--warn); }
+.note { color: var(--text-2); font-size: 13px; margin: 6px 0 0; }
+</style>
+</head>
+<body>
+<header><h1>APT Groups and Operations V2</h1><span class="sub" id="stamp">loading…</span></header>
+<nav role="tablist">
+  <button data-tab="overview">Overview</button><button data-tab="map">Map</button>
+  <button data-tab="graph">Relationships</button><button data-tab="pipeline">Pipeline</button>
+</nav>
+<main>
+<section id="overview">
+  <div class="tiles" id="tiles"></div>
+  <div class="grid2">
+    <div class="card"><h2>Rows by actor type</h2><div class="bars" id="b-types"></div></div>
+    <div class="card"><h2>Rows by attributed origin (top 15)</h2><div class="bars" id="b-origin"></div></div>
+    <div class="card"><h2>Rows by status</h2><div class="bars" id="b-status"></div></div>
+    <div class="card"><h2>Rows changed per published cycle</h2><div class="bars" id="b-hist"></div>
+      <p class="note">Added plus updated rows, from the changelog. A bar is one publication date.</p></div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="ctl">
+    <div class="seg" id="metric">
+      <button data-m="actors">Attributed actors</button><button data-m="targeted">Targeted by</button><button data-m="forces">Cyber force units</button>
+    </div>
+    <span class="sub" id="map-what"></span>
+  </div>
+  <div class="split">
+    <div><div id="map-svg"></div><div class="legend" id="map-legend"></div>
+      <p class="note" id="map-off"></p></div>
+    <div class="side" id="map-side"><span class="k">Select a country.</span></div>
+  </div>
+  <details><summary>Table view</summary><div id="map-table"></div></details>
+</section>
+
+<section id="graph">
+  <div class="ctl">
+    <label>Origin <select id="g-origin"></select></label>
+    <input type="search" id="g-find" placeholder="Find a row…" size="22">
+    <label><input type="checkbox" id="g-names"> Name every node</label>
+    <span class="sub" id="g-what"></span>
+  </div>
+  <div class="split">
+    <div><canvas id="cv"></canvas>
+      <div class="legend">
+        <span><i style="background:var(--s1)"></i>China</span><span><i style="background:var(--s2)"></i>Russia</span>
+        <span><i style="background:var(--s3)"></i>Iran</span><span><i style="background:var(--other)"></i>Other or unattributed</span>
+        <span><i class="ln"></i>named in the Overlaps cell</span>
+        <span><i class="ln" style="border-top:3px solid var(--text)"></i>related (analyst pass)</span>
+        <span><i class="ln" style="border-top:2px dashed var(--text)"></i>judged distinct (analyst pass)</span>
+      </div>
+      <p class="note">A line means one row's Overlaps cell names the other row, or the correlate pass compared the pair. Scroll to zoom, drag to move, select a node for its links.</p></div>
+    <div class="side" id="g-side"><span class="k">Select a node.</span></div>
+  </div>
+  <details><summary>Table view: pairs the analyst pass has judged, and merged rows</summary><div id="g-table"></div></details>
+</section>
+
+<section id="pipeline">
+  <div class="tiles" id="p-tiles"></div>
+  <div class="card" style="margin-bottom:16px"><h2>Stages of one run</h2><div id="flow"></div>
+    <details><summary>Table view</summary><div id="flow-table"></div></details></div>
+  <div class="grid2">
+    <div class="card"><h2 id="h-ledger">What the last research cycle did</h2><div class="bars" id="b-ledger"></div></div>
+    <div class="card"><h2>Cost per research pass, last logged run</h2><div class="bars" id="b-cost"></div><p class="note" id="cost-note"></p></div>
+    <div class="card"><h2>Rows checked so far, by pass</h2><div class="bars" id="b-rota"></div>
+      <p class="note">Entries in the rotation record: a checked row rests before the same pass takes it again.</p></div>
+    <div class="card"><h2>Feed posts collected, last run</h2><div class="bars" id="b-feeds"></div><p class="note" id="feeds-note"></p></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h2>Notes from the last run</h2><div id="notes"></div></div>
+</section>
+</main>
+<div id="tip"></div>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const tip = $("#tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.display = "block"; const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - w - 8) + "px"; tip.style.top = Math.max(8, Math.min(e.clientY + 14, innerHeight - h - 8)) + "px"; }
+const hideTip = () => { tip.style.display = "none"; };
+function bars(sel, items, unit) {
+  const el = $(sel), max = Math.max(1, ...items.map(i => i[1]));
+  el.innerHTML = items.length ? items.map(([l, v, t]) => `<div class="row" title="${esc(l)}: ${esc(t ?? v)}"><span class="l">${esc(l)}</span><span><div class="b" style="width:${(100 * v / max).toFixed(1)}%${v ? "" : ";visibility:hidden"}"></div></span><span class="v">${esc(t ?? v)}${unit || ""}</span></div>`).join("") : `<span class="sub" style="grid-column:1/-1">Nothing recorded yet.</span>`;
+}
+const fmtDate = s => s ? new Date(s).toLocaleString(undefined, { weekday: "short", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
+let D, W;
+
+function tabs() {
+  const go = id => { document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === id));
+    document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === id));
+    if (id === "graph") G.start(); };
+  document.querySelectorAll("nav button").forEach(b => b.onclick = () => { location.hash = b.dataset.tab; });
+  const pick = () => go(["overview", "map", "graph", "pipeline"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "overview");
+  addEventListener("hashchange", pick); pick();
+}
+
+function overview() {
+  const c = D.counts, p = D.pipeline, s = p.state;
+  $("#stamp").textContent = `Last published ${s.last_ok || "never"} · page data read ${fmtDate(D.generated)}`;
+  $("#tiles").innerHTML = [[c.actors, "rows (actors and operations)"], [c.forces, `cyber force units in ${c.force_countries} countries`],
+    [D.graph.edges.length, "links between rows"], [s.last_ok || "never", "last published"], [fmtDate(p.next.at).replace(/,? \d\d:\d\d.*$/, ""), p.next.retry ? "next run (retry flagged)" : "next scheduled run"]]
+    .map(([b, t]) => `<div class="tile"><b>${esc(b)}</b><span>${esc(t)}</span></div>`).join("");
+  bars("#b-types", Object.entries(c.types)); bars("#b-status", Object.entries(c.status));
+  const o = {}; D.actors.forEach(a => { o[a.c] = (o[a.c] || 0) + 1; });
+  bars("#b-origin", Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 15));
+  bars("#b-hist", p.history.map(h => [h.date, h.added + h.updated, `${h.added} added, ${h.updated} updated`]));
+}
+
+const M = { metric: "actors", bins: [1, 2, 5, 15, 50],
+  text: { actors: "Rows whose origin is attributed to the country. A row filed under two countries counts for both.",
+          targeted: "Rows whose Target regions cell names the country.", forces: "Units listed on the Cyber forces tab." },
+  val(code) { const c = D.geo.countries[code]; return !c ? 0 : this.metric === "targeted" ? c.targeted : c[this.metric].length; },
+  fill(v) { if (!v) return "var(--nodata)"; let i = 0; while (i < 4 && v >= this.bins[i + 1]) i++; return `var(--r${i + 1})`; },
+  draw() {
+    $("#map-what").textContent = this.text[this.metric];
+    document.querySelectorAll("#metric button").forEach(b => b.setAttribute("aria-pressed", b.dataset.m === this.metric));
+    let h = `<svg viewBox="0 0 ${W.w} ${W.h}" role="img" aria-label="World map coloured by ${esc(this.metric)}">`;
+    for (const [k, c] of Object.entries(W.countries)) h += `<path d="${c.d}" data-c="${k}" fill="${this.fill(this.val(k))}"/>`;
+    for (const [k, pt] of Object.entries(W.points)) if (this.val(k)) h += `<circle cx="${pt[0]}" cy="${pt[1]}" r="3.5" data-c="${k}" fill="${this.fill(this.val(k))}"/>`;
+    $("#map-svg").innerHTML = h + "</svg>";
+    const lab = ["1", "2–4", "5–14", "15–49", "50 or more"];
+    $("#map-legend").innerHTML = `<span><i style="background:var(--nodata)"></i>none</span>` + lab.map((l, i) => `<span><i style="background:var(--r${i + 1})"></i>${l}</span>`).join("");
+    const rows = Object.entries(D.geo.countries).map(([k, c]) => [c.name, c.actors.length, c.targeted, c.forces.length]).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    $("#map-table").innerHTML = `<table><tr><th>Country</th><th class="n">Attributed actors</th><th class="n">Targeted by</th><th class="n">Cyber force units</th></tr>` +
+      rows.map(r => `<tr><td>${esc(r[0])}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td class="n">${r[3]}</td></tr>`).join("") + "</table>";
+  },
+  side(code) {
+    const c = D.geo.countries[code], name = c ? c.name : code;
+    if (!c) { $("#map-side").innerHTML = `<h3>${esc(name)}</h3><span class="k">Nothing in the workbook names this country.</span>`; return; }
+    const acts = c.actors.map(i => D.actors[i]).sort((a, b) => a.n.localeCompare(b.n));
+    $("#map-side").innerHTML = `<h3>${esc(name)}</h3><div class="k">${acts.length} attributed · named as a target by ${c.targeted} rows · ${c.forces.length} cyber force units</div>` +
+      (c.forces.length ? `<h3 style="margin-top:10px">Cyber forces</h3><ul>${c.forces.map(f => `<li>${esc(f.unit)} <span class="k">${esc([f.kind, f.mandate, f.established].filter(Boolean).join(", "))}</span></li>`).join("")}</ul>` : "") +
+      (acts.length ? `<h3 style="margin-top:10px">Attributed rows</h3><ul>${acts.map(a => `<li>${esc(a.n)} <span class="k">${esc([a.t, a.s].filter(Boolean).join(", "))}</span></li>`).join("")}</ul>` : "");
+  },
+  init() {
+    $("#metric").onclick = e => { if (e.target.dataset.m) { this.metric = e.target.dataset.m; this.draw(); } };
+    const el = $("#map-svg");
+    el.onmousemove = e => { const k = e.target.dataset && e.target.dataset.c; if (!k) return hideTip();
+      const c = D.geo.countries[k]; showTip(e, `<b>${esc(c ? c.name : k)}</b><br>${c ? `${c.actors.length} attributed · targeted by ${c.targeted} · ${c.forces.length} units` : "nothing listed"}`); };
+    el.onmouseleave = hideTip;
+    el.onclick = e => { const k = e.target.dataset && e.target.dataset.c; if (k) this.side(k); };
+    const off = Object.entries(D.geo.off_map).map(([k, v]) => `${v} ${k}`).join(", ");
+    $("#map-off").textContent = off ? `Not on the map, because the origin is not one country: ${off}.` : "";
+    this.draw();
+  } };
+
+const G = { started: false, nodes: [], edges: [], k: 1, ox: 0, oy: 0, sel: null, hover: null, ticks: 0,
+  build() {
+    const want = $("#g-origin").value, deg = new Map();
+    D.graph.edges.forEach(([i, j]) => { deg.set(i, (deg.get(i) || 0) + 1); deg.set(j, (deg.get(j) || 0) + 1); });
+    const keep = new Set();
+    D.graph.edges.forEach(([i, j]) => { if (want === "*" || D.actors[i].c === want || D.actors[j].c === want) { keep.add(i); keep.add(j); } });
+    const ids = [...keep], at = new Map(ids.map((id, n) => [id, n]));
+    this.nodes = ids.map((id, n) => { const a = 2 * Math.PI * n / ids.length, r = 60 + 14 * Math.sqrt(ids.length);
+      return { id, a: D.actors[id], x: r * Math.cos(a), y: r * Math.sin(a), vx: 0, vy: 0, d: deg.get(id) }; });
+    this.edges = D.graph.edges.filter(([i, j]) => keep.has(i) && keep.has(j)).map(([i, j, kind]) => ({ s: this.nodes[at.get(i)], t: this.nodes[at.get(j)], kind }));
+    this.nb = new Map(this.nodes.map(n => [n, []])); this.edges.forEach(e => { this.nb.get(e.s).push([e.t, e.kind]); this.nb.get(e.t).push([e.s, e.kind]); });
+    this.sel = null; this.ticks = 0; this.k = 1; this.ox = 0; this.oy = 0; this.fitted = false;
+    $("#g-what").textContent = `${this.nodes.length} rows, ${this.edges.length} links` + (want === "*" ? "" : ` touching ${want}`);
+  },
+  step() {
+    const N = this.nodes, R = 900, cool = Math.max(0.03, 1 - this.ticks / 320);
+    for (let i = 0; i < N.length; i++) { const a = N[i];
+      for (let j = i + 1; j < N.length; j++) { const b = N[j]; let dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy + 0.01;
+        if (d2 > 90000) continue; const f = R / d2; dx *= f; dy *= f; a.vx += dx; a.vy += dy; b.vx -= dx; b.vy -= dy; }
+      a.vx -= a.x * 0.012; a.vy -= a.y * 0.012; }
+    for (const e of this.edges) { const dx = e.t.x - e.s.x, dy = e.t.y - e.s.y, d = Math.sqrt(dx * dx + dy * dy) + 0.01, f = (d - 34) * 0.045 / d;
+      e.s.vx += dx * f; e.s.vy += dy * f; e.t.vx -= dx * f; e.t.vy -= dy * f; }
+    for (const n of N) { const sp = Math.hypot(n.vx, n.vy), m = Math.min(1, 12 / (sp + 0.01)) * cool; n.x += n.vx * m; n.y += n.vy * m; n.vx *= 0.6; n.vy *= 0.6; }
+    this.ticks++;
+  },
+  fit() { const c = $("#cv"), xs = this.nodes.map(n => n.x), ys = this.nodes.map(n => n.y); if (!xs.length) return;
+    const w = Math.max(...xs) - Math.min(...xs) + 80, h = Math.max(...ys) - Math.min(...ys) + 80;
+    this.k = Math.min(c.clientWidth / w, c.clientHeight / h, 2.5); this.ox = -(Math.max(...xs) + Math.min(...xs)) / 2; this.oy = -(Math.max(...ys) + Math.min(...ys)) / 2; },
+  rad: n => 3.5 + Math.min(7, Math.sqrt(n.d) * 1.3),
+  draw() {
+    const c = $("#cv"), dpr = devicePixelRatio || 1, w = c.clientWidth, h = c.clientHeight;
+    if (c.width !== w * dpr || c.height !== h * dpr) { c.width = w * dpr; c.height = h * dpr; }
+    const g = c.getContext("2d"), col = { China: css("--s1"), Russia: css("--s2"), Iran: css("--s3"), Other: css("--other") }, text = css("--text"), surf = css("--surface"), edge = css("--edge");
+    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h); g.translate(w / 2, h / 2); g.scale(this.k, this.k); g.translate(this.ox, this.oy);
+    const focus = this.sel || this.hover, near = focus ? new Set([focus, ...this.nb.get(focus).map(x => x[0])]) : null, q = $("#g-find").value.trim().toLowerCase();
+    for (const e of this.edges) { const on = !near || e.s === focus || e.t === focus; g.globalAlpha = on ? 1 : 0.12;
+      g.beginPath(); g.moveTo(e.s.x, e.s.y); g.lineTo(e.t.x, e.t.y);
+      g.setLineDash(e.kind === "distinct" ? [4 / this.k, 3 / this.k] : []); g.lineWidth = (e.kind === "relate" ? 2.6 : e.kind === "distinct" ? 1.6 : on && near ? 1.4 : 0.8) / this.k;
+      g.strokeStyle = e.kind === "overlap" ? (on && near ? text : edge) : text; g.stroke(); }
+    g.setLineDash([]);
+    const all = $("#g-names").checked; g.font = `${11 / this.k}px system-ui, sans-serif`; g.textBaseline = "middle";
+    for (const n of this.nodes) { const on = !near || near.has(n), hit = q && n.a.n.toLowerCase().includes(q), r = this.rad(n) / Math.sqrt(this.k);
+      g.globalAlpha = on ? 1 : 0.18; g.beginPath(); g.arc(n.x, n.y, r, 0, 6.3); g.fillStyle = col[n.a.g]; g.fill();
+      g.lineWidth = (hit || n === this.sel ? 2.5 : 1.5) / this.k; g.strokeStyle = hit || n === this.sel ? text : surf; g.stroke();
+    }
+    for (const n of this.nodes) { const hit = q && n.a.n.toLowerCase().includes(q), r = this.rad(n) / Math.sqrt(this.k);
+      if (hit || (near && near.has(n)) || (all && this.k > 0.9) || (!near && !q && n.d >= 9)) { g.globalAlpha = 1; const nm = n.a.n.replace(/ \(.*$/, ""); g.lineWidth = 3 / this.k; g.strokeStyle = surf; g.lineJoin = "round"; g.strokeText(nm, n.x + r + 3 / this.k, n.y); g.fillStyle = text; g.fillText(n.a.n.replace(/ \(.*$/, ""), n.x + r + 3 / this.k, n.y); } }
+    g.globalAlpha = 1;
+  },
+  loop() { if (this.ticks < 320) { for (let i = 0; i < 4; i++) this.step(); if (!this.fitted || this.ticks < 320) { if (!this.moved) this.fit(); } this.draw(); requestAnimationFrame(() => this.loop()); } else { this.fitted = true; this.draw(); } },
+  at(e) { const c = $("#cv"), b = c.getBoundingClientRect(), x = (e.clientX - b.left - b.width / 2) / this.k - this.ox, y = (e.clientY - b.top - b.height / 2) / this.k - this.oy;
+    let best = null, bd = 1e9; for (const n of this.nodes) { const d = Math.hypot(n.x - x, n.y - y); if (d < bd) { bd = d; best = n; } }
+    return best && bd < (this.rad(best) + 5) / Math.sqrt(this.k) + 4 / this.k ? best : null; },
+  side(n) { if (!n) { $("#g-side").innerHTML = `<span class="k">Select a node.</span>`; return; }
+    const a = n.a, word = { overlap: "", relate: "related", distinct: "judged distinct" };
+    $("#g-side").innerHTML = `<h3>${esc(a.n)}</h3><div class="k">${esc([a.c, a.t, a.s].filter(Boolean).join(" · "))}</div>` +
+      (a.sp ? `<div><span class="k">Sponsor:</span> ${esc(a.sp)}</div>` : "") + `<div><span class="k">Seen:</span> ${esc(a.f || "?")} to ${esc(a.l || "?")} <span class="k">· updated ${esc(a.u)}</span></div>` +
+      `<p style="margin:8px 0">${esc(a.x)}${a.x.length >= 280 ? "…" : ""}</p><h3>Linked rows (${this.nb.get(n).length})</h3><ul>` +
+      this.nb.get(n).sort((p, q) => p[0].a.n.localeCompare(q[0].a.n)).map(([m, k]) => `<li>${esc(m.a.n)} <span class="k">${esc([m.a.c, word[k]].filter(Boolean).join(", "))}</span></li>`).join("") + "</ul>"; },
+  start() { if (this.started) return; this.started = true; this.build(); this.moved = false; this.loop(); },
+  init() {
+    const n = {}; D.graph.edges.forEach(([i, j]) => { n[D.actors[i].c] = (n[D.actors[i].c] || 0) + 1; n[D.actors[j].c] = (n[D.actors[j].c] || 0) + 1; });
+    $("#g-origin").innerHTML = `<option value="*">All origins</option>` + Object.entries(n).filter(x => x[1] >= 3).sort((a, b) => b[1] - a[1]).map(([k]) => `<option>${esc(k)}</option>`).join("");
+    $("#g-origin").onchange = () => { this.build(); this.moved = false; this.side(null); this.loop(); };
+    $("#g-find").oninput = $("#g-names").onchange = () => this.draw();
+    const c = $("#cv"); let drag = null;
+    c.onpointerdown = e => { drag = { x: e.clientX, y: e.clientY, moved: false }; c.setPointerCapture(e.pointerId); };
+    c.onpointermove = e => { if (drag) { const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true;
+        if (drag.moved) { this.ox += dx / this.k; this.oy += dy / this.k; drag.x = e.clientX; drag.y = e.clientY; this.moved = true; this.draw(); } return; }
+      const n = this.at(e); if (n !== this.hover) { this.hover = n; this.draw(); }
+      n ? showTip(e, `<b>${esc(n.a.n)}</b><br>${esc(n.a.c)} · ${n.d} links`) : hideTip(); };
+    c.onpointerup = e => { if (drag && !drag.moved) { this.sel = this.at(e); this.side(this.sel); this.draw(); } drag = null; };
+    c.onpointerleave = () => { hideTip(); if (this.hover) { this.hover = null; this.draw(); } };
+    c.onwheel = e => { e.preventDefault(); this.k = Math.max(0.15, Math.min(8, this.k * (e.deltaY < 0 ? 1.15 : 0.87))); this.moved = true; this.draw(); };
+    addEventListener("resize", () => this.started && this.draw());
+    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => this.started && this.draw());
+    const word = { merge: "merged", relate: "related", distinct: "judged distinct" };
+    $("#g-table").innerHTML = `<table><tr><th>Cycle</th><th>Verdict</th><th>Row</th><th>Row</th><th>Why</th></tr>` +
+      D.graph.judged.map(j => `<tr><td>${esc(j.cycle)}</td><td>${esc(word[j.op] || j.op)}</td><td>${esc(j.a)}</td><td>${esc(j.b)}</td><td>${esc(j.why)}</td></tr>`).join("") + "</table>";
+  } };
+
+function pipeline() {
+  const p = D.pipeline, s = p.state, tok = s.tokens || {};
+  const cls = t => /fail|held|reject|crash/i.test(t) ? "crit" : /skip/i.test(t) ? "warn" : /ran|publish|ok/i.test(t) ? "good" : "";
+  const st = t => `<span class="st ${cls(t || "")}">${esc(t || "not recorded")}</span>`;
+  $("#p-tiles").innerHTML = [[st(s.last_result), "last result"], [esc(fmtDate(p.next.at)), p.next.retry ? "next run: retry flagged, runs this Friday" : "next run (fortnightly, Fridays)"],
+    [st(s.research), "research"], [st(s.review), "review"], [s.research_cost != null ? "USD " + Number(s.research_cost).toFixed(2) : "–", "research cost, last run that used it"],
+    [p.held, "review files held for the next run"]].map(([b, t]) => `<div class="tile"><b style="font-size:17px">${b}</b><span>${esc(t)}</span></div>`).join("");
+  const bw = 108, gap = 13, n = p.stages.length, Wd = n * bw + (n - 1) * gap, cost = Object.fromEntries(((p.last_log || {}).passes || []).map(x => [x.name, x]));
+  let h = `<svg class="flow" viewBox="0 0 ${Wd} 190" role="img" aria-label="Pipeline stages in order, with the research passes"><defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="context-stroke"/></marker></defs>`;
+  p.stages.forEach((sg, i) => { const x = i * (bw + gap);
+    h += `<rect x="${x}" y="4" width="${bw}" height="46" rx="6"/><text x="${x + bw / 2}" y="24" text-anchor="middle" font-weight="600">${i + 1}. ${esc(sg.id)}</text><text class="t2" x="${x + bw / 2}" y="40" text-anchor="middle">${esc(sg.at ? "started " + sg.at : ((d => d.length > 17 ? d.split(" ")[0] : d)((sg.detail || "").split(":")[0])))}</text>`;
+    if (i < n - 1) h += `<line x1="${x + bw + 1}" y1="27" x2="${x + bw + gap - 1}" y2="27" marker-end="url(#ar)"/>`; });
+  const rx = 3 * (bw + gap) + bw / 2; h += `<path class="a" d="M${rx} 50V84M${bw / 2} 84H${Wd - bw / 2}"/>`;
+  p.passes.forEach((ps, i) => { const x = i * (bw + gap), c = cost[ps.id];
+    h += `<path class="a" d="M${x + bw / 2} 84V100" marker-end="url(#ar)"/><rect x="${x}" y="102" width="${bw}" height="46" rx="6"/><text x="${x + bw / 2}" y="122" text-anchor="middle">${esc(ps.id.replace("_", " "))}</text><text class="t2" x="${x + bw / 2}" y="138" text-anchor="middle">${c ? (c.error ? "failed" : "USD " + c.usd.toFixed(2)) : ""}</text>`; });
+  h += `<text class="t2" x="0" y="172">Research runs these passes in order, each as one or more sessions; times and costs come from the last kept run log${p.last_log ? " (" + esc(p.last_log.stamp) + ")" : ", and none is kept yet"}.</text></svg>`;
+  $("#flow").innerHTML = h;
+  $("#flow-table").innerHTML = `<table><tr><th>Stage</th><th>What it does</th><th>Started, last log</th><th>Last recorded result</th></tr>` + p.stages.map(x => `<tr><td>${esc(x.id)}</td><td>${esc(x.text)}</td><td>${esc(x.at)}</td><td>${esc(x.detail)}</td></tr>`).join("") +
+    p.passes.map(x => `<tr><td>research: ${esc(x.id)}</td><td>${esc(x.text)}</td><td></td><td>${cost[x.id] ? "USD " + cost[x.id].usd.toFixed(2) + ", " + esc(cost[x.id].turns) + " turns" : ""}</td></tr>`).join("") + "</table>";
+  $("#h-ledger").textContent = `What research did with ${p.ledger.items} items, cycle ${p.ledger.cycle || "?"}`;
+  bars("#b-ledger", Object.entries(p.ledger.kinds));
+  const ps = (p.last_log || {}).passes || [], agg = {}; ps.forEach(x => { agg[x.name] = (agg[x.name] || 0) + x.usd; });
+  bars("#b-cost", Object.entries(agg).map(([k, v]) => [k, v, v.toFixed(2)]), "");
+  $("#cost-note").textContent = ps.length ? `US dollars, run ${p.last_log.stamp}. Tokens in the last research stage: ${Math.round((tok.reread || 0) / 1000)}k re-read, ${Math.round(((tok.new || 0) + (tok.written || 0)) / 1000)}k new, ${Math.round((tok.out || 0) / 1000)}k out.`
+    : p.last_log ? `The last logged run (${p.last_log.stamp}) ran no research session.` : "No run log is kept yet.";
+  bars("#b-rota", Object.entries(p.rotation)); bars("#b-feeds", Object.entries(p.feeds.sources).slice(0, 14));
+  const bad = Object.keys(p.feeds.failing); $("#feeds-note").textContent = `${p.feeds.posts} posts from ${Object.keys(p.feeds.sources).length} feeds.` + (bad.length ? ` Not answering: ${bad.join(", ")}.` : "");
+  const notes = s.notes || []; $("#notes").innerHTML = notes.length ? "<ul>" + notes.map(x => `<li>${esc(x)}</li>`).join("") + "</ul>" : `<span class="sub">None: the last run had nothing to report.</span>`;
+}
+
+Promise.all([fetch("api/data").then(r => r.json()), fetch("world.json").then(r => r.json())]).then(([d, w]) => {
+  D = d; W = w; overview(); M.init(); G.init(); pipeline(); tabs();
+}).catch(e => { $("#stamp").textContent = "Could not load the data: " + e; });
+</script>
+</body>
+</html>

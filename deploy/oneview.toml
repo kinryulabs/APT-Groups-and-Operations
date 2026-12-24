@@ -1,0 +1,41 @@
+# apt-sheet on clanker. The registered copy is /etc/oneview/lanes.d/apt-sheet.toml (the Oneview lane installs it).
+# Code: /srv/apt-sheet/app (outside the search path): stays in /etc/oneview/lanes.d.
+#
+# No output: /srv/apt-sheet is 0750 svc-apt, unreadable by the agent.
+
+spec = 1
+
+[lane]
+id          = "apt-sheet"
+description = "APT Groups and Operations V2 sheet, fortnightly refresh"
+# sensitivity absent = restricted: threat-actor data.
+# Paid (AI spend): "restart", the default, stated. Repair starts only what
+# systemd says failed, never re-runs a job (opt-in: repair = "rerun"), never
+# starts a .path unit or a timer that would run now (Persistent= catch-up).
+# Everything else goes to diagnosis. SPEC.md section 10.
+repair      = "restart"
+# Claude through Oneview's credential broker: the claude shim (in the container: entry.py with
+# ONEVIEW_AI_LANE and the bound aicred.sock; native unit: drop-in apt-sheet.service.d/oneview-ai.conf). API keys first; the CLAUDE_CODE_OAUTH_TOKEN
+# in /etc/apt-sheet/env is the fallback (broker trouble, limits, cyber safeguard).
+ai          = "claude"
+
+# The pipeline runs as a rootless Podman Quadlet in svc-apt's user manager since 2026-12-20
+# (deploy/container/). apt-sheet-run.timer: OnCalendar=Fri 04:00, RandomizedDelaySec=20min, Persistent.
+# It fires weekly but the service's ExecCondition= skips even epoch weeks, so it REALLY runs every 14d
+# (2026-12-25, 2027-01-08, ...). A skipped start is no activity: expect 14d. TimeoutStartSec=8h.
+# The native apt-sheet.timer and apt-sheet.service stay installed, disabled, as the way back
+# (deploy/container/install.sh --switch-back); they are not declared while they are off.
+[[job]]
+unit   = "apt-sheet-run.timer"
+user   = "svc-apt"
+expect = "14d"
+needs  = ["egress"]
+
+# The lane's dashboard: map, relationship graph and pipeline state. Read-only, loopback, served by svc-apt.
+[dashboard]
+port  = 8986
+title = "APT sheet"
+
+[[job]]
+unit = "apt-sheet-dash.service"
+kind = "service"

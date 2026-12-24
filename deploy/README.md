@@ -1,8 +1,12 @@
 # Running the pipeline on the server
 
 The workbook is published by a copy of this repository under `/srv/apt-sheet/app`, run by the `svc-apt` system user
-from `apt-sheet.timer` (Fridays 04:00, every second week). Configuration and credentials are in `/etc/apt-sheet/env`
-(template: `env.example`); none of them live in the repository.
+on Fridays at 04:00, every second week. Configuration and credentials are in `/etc/apt-sheet/env` (template:
+`env.example`); none of them live in the repository.
+
+**Form (clanker-server `RUNTIME.md` section 2):** the pipeline runs as a rootless Podman Quadlet container under
+`svc-apt`, at the owner's request of 2026-12-20; the dashboard runs as a native unit under `svc-apt`. Both are
+declared in `deploy/oneview.toml`.
 
 | Task | Command |
 |---|---|
@@ -10,7 +14,56 @@ from `apt-sheet.timer` (Fridays 04:00, every second week). Configuration and cre
 | Bring the pipeline's data back into this checkout | `deploy/pull-data.sh`, then commit |
 | Run a full refresh now | `sudo systemd-run --wait --pipe --uid=svc-apt --gid=svc-apt -p EnvironmentFile=/etc/apt-sheet/env -p Environment=HOME=/srv/apt-sheet -p WorkingDirectory=/srv/apt-sheet/app /srv/apt-sheet/app/.venv/bin/python /srv/apt-sheet/app/pipeline/run.py` |
 | Rebuild and publish without new research | the same line followed by `plan gate publish github notify` |
-| Logs | `journalctl -u apt-sheet.service` |
+| Logs | `sudo ls /srv/apt-sheet/app/work/logs/` (one file per run day, the last 26 kept); the journal has `sudo journalctl CONTAINER_NAME=apt-sheet-run`, as far back as the system journal reaches |
+| Build the image, install the container unit | `deploy/container/install.sh` (`--rebuild` to patch, `--switch` / `--switch-back` to move the schedule) |
+| Next scheduled run | `sudo systemctl --user -M svc-apt@ list-timers apt-sheet-run.timer` |
+| Dashboard | http://192.168.18.51:8790/d/apt-sheet/ (Oneview page login); service `apt-sheet-dash.service` |
+
+The "run now" lines start the pipeline natively from the same files and the same lock; they are for work by hand.
+The schedule runs the container.
+
+## The container
+
+- **What is in it.** `deploy/container/Containerfile`: Debian 13 slim pinned by digest, Python with openpyxl,
+  google-auth and requests from Debian's packages, git and ssh. Nothing of ours: the code, its data, the Claude CLI
+  (`/srv/apt-sheet/bin`) and the settings are bind-mounted, so `deploy/install.sh` stays the only way code reaches
+  the service and a code change needs no rebuild.
+- **The unit.** `deploy/container/apt-sheet-run.container`, installed root-owned as
+  `/etc/containers/systemd/users/975/apt-sheet-run.container` with `Image=` set to the built image's id. It becomes
+  `apt-sheet-run.service` in `svc-apt`'s user manager, started by `apt-sheet-run.timer`
+  (`/srv/apt-sheet/.config/systemd/user/`). Read-only root, no capabilities, no published port, `Timezone=local`
+  (the pipeline files its work under the local date).
+- **Secrets.** `/etc/apt-sheet` is mounted read-only and `deploy/container/entry.py` reads the settings file itself,
+  so no secret is in the unit, in `podman inspect` or in `systemctl show`. The file stays `root:svc-apt 0640`: the
+  service can read it and cannot change it.
+- **Claude.** Through Oneview's broker, as before: the unit keeps `svc-apt`'s `oneview-ai` group
+  (`GroupAdd=keep-groups`) and binds `aicred.sock`, the `oneview` client and its `claude` shim. The lane's own token
+  in the settings file is the fallback.
+- **Patching.** Monthly, and after a Debian security advisory for one of the packages:
+  `deploy/container/install.sh --rebuild`. For a newer base, pull `debian:13-slim`, put its digest in the
+  Containerfile, commit, then the same command.
+- **Back to the native unit.** `deploy/container/install.sh --switch-back`. The native `apt-sheet.service` and
+  `apt-sheet.timer` stay installed for that; only one of the two timers is ever enabled, and `deploy/install.sh`
+  keeps it so.
+- **Operating it.** `sudo systemctl --user -M svc-apt@ status apt-sheet-run.service`. Never
+  `loginctl terminate-user svc-apt` and never `podman system check --repair` (RUNTIME.md 4.15).
+- **One-time setup, done 2026-12-20** (RUNTIME.md 4.3): subordinate id slot 3 (700196608-700262143), lingering, the
+  Oneview user reporter.
+
+Checked on 2026-12-20 inside the container: the self-test (23 of 23), the stages `sync feeds plan gate` against the
+live files, one Claude call through the shim, the generated unit started by systemd, the off-week skip. Not checked:
+a scheduled full run (first on 2026-12-25), and the user timer across a reboot.
+
+## The dashboard
+
+`dashboard/serve.py` (Python standard library only) serves one page on `127.0.0.1:8986`: a world map of attributed
+origin, targets and cyber force units; a graph of the links between rows (the Overlaps cell and the correlate pass);
+the pipeline's stages, last results, costs and rotation. It reads the service's files and writes nothing. The LAN
+reaches it only through the Oneview hub, which adds the login. `dashboard/world.json` is Natural Earth 1:110m country
+outlines (public domain), as prepared by the kinryu-portal lane. `tests/test_dashboard.py` is its self-test; it is
+kept out of the gate's self-test so that a dashboard fault can never stop a publication.
+
+## Files, failures, wording
 
 Who owns which files:
 

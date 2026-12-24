@@ -1,0 +1,12 @@
+# User timer in svc-apt's manager (~/.config/systemd/user/). Same schedule as the native apt-sheet.timer it replaces.
+[Unit]
+Description=APT sheet refresh, Fridays 04:00 (the service itself skips even weeks)
+
+[Timer]
+OnCalendar=Fri 04:00
+RandomizedDelaySec=20min
+Persistent=true
+Unit=apt-sheet-run.service
+
+[Install]
+WantedBy=timers.target
