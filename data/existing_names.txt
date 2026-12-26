@@ -69,6 +69,7 @@ APT27 [China; State-sponsored contractor] :: Linen Typhoon, Emissary Panda, APT2
 APT28 [Russia; State] :: Forest Blizzard, Fancy Bear, APT28, LAKE RELIC, Fighting Ursa, IRON TWILIGHT, TA422, Sofacy, Sednit, Swallowtail, Pawn Storm, BlueDelta, Group 74, STRONTIUM (Microsoft legacy), Tsar Team, SIG40, TG-4127, SNAKEMACKEREL, ITG05, Blue Athena, FROZENLAKE, ATK5, Grizzly Steppe (US government umbrella term shared with APT29), GruesomeLarch (Volexity), UAC-0001, UAC-0028, Storm-2754 (Microsoft router/DNS-hijack subgroup, 2026), Zebrocy (sub-cluster / malware family), APT-C-20 (360), APT-Q-76 (Qi An Xin)
 APT29 [Russia; State] :: Midnight Blizzard, Cozy Bear, APT29 (GTIG: ICE RELIC since 2026), ICE RELIC, Cloaked Ursa, IRON HEMLOCK, TA421, CozyDuke, The Dukes, Fritillary, Earth Koshchei, BlueBravo, Group 100, NOBELIUM and YTTRIUM (Microsoft legacy), UNC2452, Dark Halo (Volexity), StellarParticle (CrowdStrike campaign name), SilverFish (PRODAFT), IRON RITUAL, Cozer, CozyCar, EuroAPT, Office Monkeys / TEMP.Monkeys, Minidionis, SeaDuke, Hammertoss, NobleBaron, UAC-0029, ITG11, Blue Kitsune, UNC3524 (suspected overlap), Cranefly (Symantec; overlap with UNC3524, link to APT29 not established), GTG-20006 (Anthropic; attribution described as consistent with public reporting linking the actor to Midnight Blizzard), UAC-0215 (CERT-UA, Oct 2024 rogue RDP file campaign), APT-C-25 (360), APT-Q-77 (Qi An Xin, per its 2026 mid-year report)
 APT3 [China; State-sponsored contractor] :: Brocade Typhoon, Gothic Panda, APT3, TG-0110, Buckeye, Group 6, UPS, UPS Team (iSight), Pirpi, BORON, Boyusec, OLDCARP, Red Sylvan, CYBRAN
+APT30 [China; State] :: APT30, ISTHMUS CASTLE
 APT31 [China; State-sponsored contractor] :: Violet Typhoon, Judgment Panda, APT31, TIDE CASTLE, BRONZE VINEWOOD, TA412, ZIRCONIUM, Hurricane Panda, TEMP.Avengers (iSight), Red Keres, Chameleon, WebFans, JungleBamboo (Volexity)
 APT32 (OceanLotus) [Vietnam; State-aligned] :: Canvas Cyclone, Ocean Buffalo, APT32, TIN WOODLAWN, OceanLotus, OceanLotus, BISMUTH, SeaLotus, APT-C-00, Cobalt Kitty, POND LOACH, ATK17, SectorF01, CyberOne Group (company named by Facebook in 2020; also CyberOne Security, CyberOne Technologies, Hanh Tinh Company Limited, Planet, Diacauso), 海莲花 (Chinese name), APT-Q-31 (Qi An Xin)
 APT33 [Iran; State] :: Peach Sandstorm, Refined Kitten, APT33, BLEAK ION, Curious Serpens, COBALT TRINITY, TA451, Elfin, HOLMIUM (Microsoft legacy), MAGNALLIUM (Dragos), Timberworm, ATK35
@@ -354,6 +355,7 @@ Gunra [Unattributed; eCrime] :: Golden Community (branding alias)
 Head Mare [Ukraine; Hacktivist] :: Head Mare, Rainbow Hyena (BI.ZONE), Fairy Trickster, UNG0901
 Hellhounds [Unattributed; Unknown] :: 
 Hellsing [China; State-aligned] :: Hellsing
+HenBox [China; State] :: 
 HiddenArt [Russia; State-aligned] :: 
 Higaisa [South Korea; Unknown] :: 
 Hitcore Corp [Russia; Unknown] :: Hitcore

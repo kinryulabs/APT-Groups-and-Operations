@@ -29,7 +29,7 @@ The schedule runs the container.
   (`/srv/apt-sheet/bin`) and the settings are bind-mounted, so `deploy/install.sh` stays the only way code reaches
   the service and a code change needs no rebuild.
 - **The unit.** `deploy/container/apt-sheet-run.container`, installed root-owned as
-  `/etc/containers/systemd/users/975/apt-sheet-run.container` with `Image=` set to the built image's id. It becomes
+  `/etc/containers/systemd/users/975/apt-sheet-run.container` with `Image=localhost/apt-sheet-runtime:current`. If the image is missing at start (a reset or damaged store), the unit builds it again before the run. It becomes
   `apt-sheet-run.service` in `svc-apt`'s user manager, started by `apt-sheet-run.timer`
   (`/srv/apt-sheet/.config/systemd/user/`). Read-only root, no capabilities, no published port, `Timezone=local`
   (the pipeline files its work under the local date).
@@ -53,6 +53,14 @@ The schedule runs the container.
 Checked on 2026-12-20 inside the container: the self-test (23 of 23), the stages `sync feeds plan gate` against the
 live files, one Claude call through the shim, the generated unit started by systemd, the off-week skip. Not checked:
 a scheduled full run (first on 2026-12-25), and the user timer across a reboot.
+
+## Link checking
+
+After the notification, a last stage (`links`) asks a rotating 1600 of the workbook's source links whether they still
+answer (`APT_LINKS`; 0 turns it off). It identifies itself honestly and never works round a refusal: a site that
+refuses or times out is not counted as dead. A link that is gone (404, 410, no such host) on two checks at least a
+week apart is written to `work/dead_links.json`, and the next plan gives its row to the fix pass with the dead
+addresses named. The stage cannot fail a run.
 
 ## The dashboard
 
@@ -81,6 +89,7 @@ and written to the log and `work/run_report.md`:
 | The network is down at the start | Waits up to 30 minutes for the Claude API (`APT_NET_WAIT`, seconds; 0 turns it off). |
 | More than half the feeds fail | Waits for the network and collects once more. |
 | A feed keeps failing | The listings session is told to read that source's own listing page instead. |
+| A session hits the Claude usage limit and the message names a reset time | If the reset is within 5 hours (`APT_LIMIT_WAIT`, seconds; 0 turns it off) and leaves the run half an hour inside the unit's 8 hours (`APT_RUN_TIMEOUT`, seconds), the run sleeps until three minutes after it and runs the same session again. That failure is not counted. Once in the research stage and once in the review; a later, further or unreadable limit is an ordinary failed session (the rows below). |
 | Some research sessions fail, or budget or time runs out | The unworked items stay at the front of the next cycle's lists. |
 | No research session succeeds | Publishes without new research, says so in the notification, keeps the look-back window open and runs again the next Friday. |
 | The review fails | Tries once more. If that fails too, the cycle's entries are held in `work/held/`, not published, and joined to the next run, which is brought forward a week. |
@@ -89,6 +98,14 @@ and written to the log and `work/run_report.md`:
 | A hand fix no longer finds its text | Logged only: the text it corrected has been rewritten. |
 | The gate fails | The cycle's files go to `work/rejected/`, the previous workbook stays published, and the pipeline runs again the next Friday. |
 | A stage crashes | A notification is sent and the pipeline runs again the next Friday. |
+
+The usage-limit wait: the reset time is read from the session's own message ("resets 9am (Asia/Singapore)",
+"resets 3:30pm", "resets Dec 27, 9am (Asia/Singapore)"); a zone in brackets is honoured, otherwise the time is local.
+The log has one line, "usage limit: waiting until HH:MM, then carrying on", and the run report and the notification
+say that it happened. Time spent waiting is added to the research stage's own limit (`APT_RESEARCH_TIMEOUT`), up to
+an hour before the unit's limit, which is kept for the review and the stages after it. `APT_RUN_TIMEOUT` (default
+28800) must follow `TimeoutStartSec` if that is ever changed. Added after 2026-12-25, when a weekly limit that reset
+four hours later cost the cycle a week.
 
 "Runs again the next Friday" is the file `work/retry`: the service normally skips every second week, and runs in the
 week between when that file exists. A full run removes it at the start.

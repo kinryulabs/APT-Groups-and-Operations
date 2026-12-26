@@ -203,3 +203,16 @@ def inputs(app):
     pats = ["build/actors.json", "build/forces.json", "build/merged.json", "CHANGELOG.md", "work/state.json", "work/checked.json",
             "work/retry", "work/ledger_*.json", "work/review_*.json", "work/logs/run_*.log", "data/add_20*_correlations.json"]
     return [q for p in pats for q in app.glob(p)]
+
+
+def public_payload(app):
+    """What the public page on kinryu.sh shows: the published rows in short form, the map and the links.
+    Nothing about the pipeline's runs, costs or files leaves through here."""
+    p = payload(app)
+    hist = p["pipeline"]["history"]
+    for row, a in zip(p["actors"], _json(Path(app) / "build" / "actors.json", [])):      # every other name, for the page's search
+        names = [str(a.get(k) or "") for k in VENDORS + ["other_names", "mitre_id"]]
+        row["k"] = "; ".join(n for n in names if n)
+    return {"generated": p["generated"][:10], "published": hist[-1]["date"] if hist else "", "counts": p["counts"],
+            "links": len(p["graph"]["edges"]), "actors": p["actors"], "geo": p["geo"], "graph": p["graph"],
+            "history": hist}

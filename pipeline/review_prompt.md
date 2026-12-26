@@ -43,9 +43,14 @@ For EVERY entry, in order:
    - who makes the claim is named, and it is the party the page names;
    - the item is about this actor (the page names it, or names an alias the row already has);
    - a vendor column holds that vendor's own current name; an alias is this actor's, not an overlap or a tool.
-3. For a new row also check: it is not already in `data/existing_names.txt` under another name; the actor type and
-   country follow from a source; confidence follows the SPEC rule (one vendor = Low; Confirmed needs a government
-   act named in the summary).
+3. For a new row also check: the actor is not already in the workbook under another name (grep
+   `data/existing_names.txt` for each of its names); the actor type and country follow from a source; confidence
+   follows the SPEC rule (one vendor = Low; Confirmed needs a government act named in the summary).
+   `data/existing_names.txt` is rebuilt from every data file, this cycle's included, so it may already hold the new
+   row itself. A line that begins with the new row's own common name is that row, not an earlier one: it is never a
+   reason to remove the row. The scope above says whether a row outside this cycle's files has the same common
+   name; go by that. A new row is "already present" only when a DIFFERENT line, a row with another common name,
+   lists one of its names as that actor's own name or alias, or when the scope above says so.
 4. Act on what you find, editing the two files directly with the Edit tool:
    - wrong detail: correct it to what the page says;
    - claim the page does not make: remove the sentence; if nothing sourced is left, remove the entry;

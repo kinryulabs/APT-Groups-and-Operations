@@ -25,12 +25,11 @@ if [[ "${1:-}" == "--rebuild" || -z "$have" ]]; then
     asvc podman build --pull=never -q -t "$tag" -f "$SRC/Containerfile" "$SRC"
     have="$tag"
 fi
-id="$(asvc podman image inspect --format '{{.Id}}' "$have")"
-echo "image $have  id $id"
+asvc podman tag "$have" localhost/apt-sheet-runtime:current
+echo "image $have (also tagged :current)"
 
 sudo install -d -m 0755 -o root -g root "$QDIR"
-sudo sed -e "s|^# IMAGE_TAG|# $have, built on this node|" -e "s|^Image=IMAGE_REF|Image=$id|" "$SRC/apt-sheet-run.container" \
-    | sudo install -m 0644 -o root -g root /dev/stdin "$QDIR/apt-sheet-run.container"
+sudo install -m 0644 -o root -g root "$SRC/apt-sheet-run.container" "$QDIR/apt-sheet-run.container"
 sudo install -m 0644 -o "$SVC" -g "$SVC" "$SRC/apt-sheet-run.timer" /srv/apt-sheet/.config/systemd/user/apt-sheet-run.timer
 asvc /usr/lib/systemd/system-generators/podman-system-generator --user --dryrun >/dev/null
 asvc systemctl --user daemon-reload

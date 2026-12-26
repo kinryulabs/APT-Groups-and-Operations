@@ -268,6 +268,121 @@ def test_review_that_fails_twice_holds_the_cycle_back_and_the_next_run_takes_it(
         assert m.state()["review"].startswith("ran")
 
 
+def test_limit_reset_time_is_read_from_the_message():
+    import datetime as dt, zoneinfo
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, "")
+    sg, ny = zoneinfo.ZoneInfo("Asia/Singapore"), zoneinfo.ZoneInfo("America/New_York")
+    now = dt.datetime(2026, 12, 25, 4, 41, 14, tzinfo=sg)
+    at = lambda text, now=now: m.limit_reset(text, now)
+    assert at("You've hit your weekly limit · resets 9am (Asia/Singapore)") == dt.datetime(2026, 12, 25, 9, 0, tzinfo=sg)
+    assert at("You've hit your 5-hour limit · resets 3:30pm") == dt.datetime(2026, 12, 25, 15, 30, tzinfo=sg)       # no zone: the clock's own
+    assert at("Usage limit reached. Resets 3am") == dt.datetime(2026, 12, 26, 3, 0, tzinfo=sg)                      # already past today
+    assert at("weekly limit · resets Dec 27, 9am (Asia/Singapore)") == dt.datetime(2026, 12, 27, 9, 0, tzinfo=sg)
+    assert at("usage limit · resets Jan 2 at 12am (UTC)") == dt.datetime(2027, 1, 2, 0, 0, tzinfo=dt.timezone.utc)
+    assert at("5-hour limit reached ∙ resets 12pm") == dt.datetime(2026, 12, 25, 12, 0, tzinfo=sg)
+    assert at("usage limit, resets 18:00 (UTC)") == dt.datetime(2026, 12, 26, 2, 0, tzinfo=sg)                      # it is 20:41 UTC on the 24th: the next 18:00 UTC
+    # the zone in brackets decides the day as well as the hour: 9am in New York, read at 04:41 in Singapore (15:41 there, the 24th)
+    assert at("weekly limit · resets 9am (America/New_York)") == dt.datetime(2026, 12, 25, 9, 0, tzinfo=ny)
+    assert at("usage limit · resets 4:40am") == dt.datetime(2026, 12, 25, 4, 40, tzinfo=sg), "a reset a minute ago has just passed"
+    assert at("Claude AI usage limit reached|1798160400") == dt.datetime(2026, 12, 25, 9, 0, tzinfo=sg)
+    naive = m.limit_reset("usage limit · resets 9am", dt.datetime(2026, 12, 25, 4, 41))                             # a naive time is local time
+    assert naive.tzinfo is not None and (naive.hour, naive.minute) == (9, 0)
+    for text in ("Credit balance is too low", "API Error: Connection error", "You've hit your weekly limit", "resets 9am",
+                 "weekly limit · resets 9", "weekly limit · resets 25pm", "weekly limit · resets 9am (Mars/Olympus)",
+                 "weekly limit · resets Foo 27, 9am", "weekly limit · resets Feb 30, 9am", "rate limit: resets soon", "", None):
+        assert at(text) is None, text
+
+
+def limit_script(tmp, after="2h", always=False):
+    """A stand-in claude that reports the usage limit on its first call (or always) and works after that. The reset
+    time is written the way the CLI writes it, `after` from now."""
+    import datetime as dt
+    t = dt.datetime.now() + dt.timedelta(hours=int(after[:-1]))
+    when = f"{t.hour % 12 or 12}:{t.minute:02d}{'pm' if t.hour >= 12 else 'am'}"
+    (Path(tmp) / "limit.json").write_text(json.dumps({"is_error": True, "total_cost_usd": 0, "num_turns": 1,
+                                                      "result": f"You've hit your weekly limit · resets {when}"}))
+    ok = """echo '{"is_error": false, "total_cost_usd": 0.1, "num_turns": 3}'"""
+    return f"""d=$(dirname "$0"); echo "$2" | grep -o -m1 'Pass [0-9]* of [0-9]*: [a-z]*' >> "$d/calls"
+if [ ! -f "$d/seen" ] || [ -n "{'1' if always else ''}" ]; then touch "$d/seen"; cat "$d/limit.json"; else {ok}; fi"""
+
+
+def test_usage_limit_that_resets_soon_is_waited_out_and_the_session_runs_again():
+    import time
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, limit_script(d))
+        (m.WORK / "plan.json").write_text(json.dumps({"refresh": [{"common_name": "Row 1"}]}))
+        slept = []; m.sleep_until = slept.append
+        m.research()
+        calls = (Path(d) / "calls").read_text().splitlines()
+        assert len(slept) == 1 and 7200 - 90 < slept[0] - time.time() <= 7200 + m.LIMIT_MARGIN + 5, (slept, time.time())
+        assert calls[0] == calls[1] == "Pass 1 of 2: listings" != calls[2], calls        # the same session again, not the next one
+        assert sum("usage limit: waiting until" in x and "then carrying on" in x for x in m.LOG) == 1, m.LOG
+        assert not any("FAILED" in x or "(retry)" in x and "listings" in x for x in m.LOG), m.LOG
+        s = m.state()
+        assert s["research"] == f"ran {m.TODAY}" and m.SPENT["failed"] == 0 and m.SPENT["errors"] == 0, (s, m.SPENT)
+        assert any("usage limit" in x and "waited until" in x for x in s["notes"]), s["notes"]
+        assert "usage limit" in (m.WORK / "run_report.md").read_text() and not (m.WORK / "retry").exists()
+        m.save_state(pending=dict(total=1, added=0, changed=0)); m.notify()
+        assert any(x.startswith("notify") and "usage limit was reached" in x and "waited until" in x for x in m.LOG), m.LOG
+
+
+def test_usage_limit_is_waited_for_once_a_stage_and_only_when_near_enough():
+    import os
+    with tempfile.TemporaryDirectory() as d:        # the limit is still there after the wait: counted as failures from then on
+        m = pipeline(d, limit_script(d, always=True))
+        slept = []; m.sleep_until = slept.append
+        m.research()
+        assert len(slept) == 1 and sum("FAILED" in x for x in m.LOG) == 3 and any("three sessions in a row failed" in x for x in m.LOG), m.LOG
+        assert m.state()["research"].startswith(f"failed {m.TODAY}: You've hit your weekly limit") and (m.WORK / "retry").exists()
+    for env, after in (({"APT_LIMIT_WAIT": "0"}, "2h"), ({}, "7h"), ({"APT_RUN_TIMEOUT": "9000"}, "2h")):
+        with tempfile.TemporaryDirectory() as d:    # switched off; too far away; the run's own time would be over
+            m = pipeline(d, limit_script(d, after=after, always=True))
+            os.environ.update(env)
+            slept = []; m.sleep_until = slept.append
+            try:
+                m.research()
+            finally:
+                for k in env:
+                    os.environ.pop(k)
+            assert not slept and sum("FAILED" in x for x in m.LOG) == 3 and not any("waiting until" in x for x in m.LOG), (env, after, m.LOG)
+            assert m.state()["research"].startswith(f"failed {m.TODAY}"), m.state()
+
+
+def test_review_waits_out_a_usage_limit_instead_of_holding_the_cycle():
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, limit_script(d))
+        f = m.DATA / f"add_{m.STAMP}_updates.json"; f.write_text(json.dumps([{"common_name": "Alpha", "recent_add": "2099-01: x."}]))
+        slept = []; m.sleep_until = slept.append
+        m.review()
+        assert len(slept) == 1 and f.exists() and not (m.WORK / "held").exists() and not (m.WORK / "retry").exists(), m.LOG
+        assert m.state()["review"].startswith("ran") and not any("trying once more" in x or "FAILED" in x for x in m.LOG), m.LOG
+        assert any("review stage" in x for x in m.state()["notes"]), m.state()
+
+
+def test_review_is_told_which_new_rows_an_earlier_row_really_carries():
+    with tempfile.TemporaryDirectory() as d:        # 2026-12-05: new rows were removed because the rebuilt names file listed them
+        m = pipeline(d, """printf '%s' "$2" > "$(dirname "$0")/prompt"; echo '{"is_error": false, "total_cost_usd": 0.1}'""")
+        new = lambda name: dict(common_name=name, actor_type="State", summary="s", links=["https://v.example/a"])
+        (m.DATA / f"add_{m.STAMP}.json").write_text(json.dumps([new("Alpha Bear"), new("Beta Cat")]))
+        (m.DATA / f"add_{m.STAMP}_updates.json").write_text(json.dumps([{"common_name": "Gamma Dog", "recent_add": "2099-01: x."}]))
+        (m.DATA / "old_rows.json").write_text(json.dumps([new("beta cat"), new("Gamma Dog")]))
+        (m.DATA / "add_20200101_updates.json").write_text(json.dumps([{"common_name": "Alpha Bear", "actor_type": "State"}]))    # an update is not a row
+        (m.DATA / "row_dates.json").write_text(json.dumps({"Alpha Bear": "2020-01-01"}))
+        (m.DATA / "existing_names.txt").write_text("Alpha Bear [X; State] :: A\nBeta Cat [X; State] :: B\nGamma Dog [X; State] :: G\n")
+        m.review()
+        said = (Path(d) / "prompt").read_text()
+        assert "New rows among them: Alpha Bear; Beta Cat." in said and "an earlier row is already called Beta Cat, so" in said, said[-900:]
+        (m.DATA / "old_rows.json").unlink(); m.save_state(reviewed={})
+        m.review()
+        said = (Path(d) / "prompt").read_text()
+        assert "no earlier row has any of these common names" in said and "is no reason to remove it" in said, said[-900:]
+        assert "never a\n   reason to remove the row" in said, "the prompt itself must say that a row's own line is not a duplicate"
+        (m.DATA / f"add_{m.STAMP}.json").unlink(); m.save_state(reviewed={})
+        m.review()
+        assert "New rows among them" not in (Path(d) / "prompt").read_text()
+
+
 def test_state_file_is_replaced_whole():
     with tempfile.TemporaryDirectory() as d:
         m = pipeline(d, "")

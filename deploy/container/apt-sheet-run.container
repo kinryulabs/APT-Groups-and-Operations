@@ -8,9 +8,10 @@ Description=APT Groups and Operations V2 fortnightly refresh (rootless container
 
 [Container]
 ContainerName=apt-sheet-run
-# Built on this node from deploy/container/Containerfile; the tag it was built under is in the comment.
-# IMAGE_TAG
-Image=IMAGE_REF
+# Built on this node from deploy/container/Containerfile (base pinned by digest there) by deploy/container/install.sh,
+# which tags it :current. A tag and not an image id, so that the unit can rebuild the image itself (ExecStartPre
+# below) when the store has been reset or damaged by a power cut; an id would leave the job failed until someone came.
+Image=localhost/apt-sheet-runtime:current
 Pull=never
 
 # The process is uid 975 inside and svc-apt outside; files it writes under /srv/apt-sheet stay svc-apt's.
@@ -57,5 +58,8 @@ Type=oneshot
 # Fortnightly: only in odd weeks counted from the Unix epoch (2026-12-25, 2027-01-08, ...), or when the last
 # run left work/retry. Runs on the host, before any container is made.
 ExecCondition=/bin/sh -c 'test -e /srv/apt-sheet/app/work/retry || test $$(( $$(date +%%s) / 604800 %% 2 )) -eq 1'
+# Self-repair: if the image is gone, build it again before the run. Needs the network for the base image and packages;
+# if that fails the unit fails, Oneview shows it, and the next Friday tries again.
+ExecStartPre=/bin/sh -c 'podman image exists localhost/apt-sheet-runtime:current || podman build -q -t localhost/apt-sheet-runtime:current -f /srv/apt-sheet/app/deploy/container/Containerfile /srv/apt-sheet/app/deploy/container'
 TimeoutStartSec=8h
 Restart=no

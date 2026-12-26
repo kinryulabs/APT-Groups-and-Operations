@@ -426,7 +426,16 @@ def cmd_plan(ar):
         v = [a[k] for k in ("microsoft", "crowdstrike", "mandiant", "gtig", "unit42", "secureworks", "proofpoint", "kaspersky", "eset",
                             "symantec", "trendmicro", "recordedfuture", "talos") if a.get(k)]
         return ", ".join(v + [x.strip() for x in a["other_names"].split(",")[:6] if x.strip()])[:400]
+    try:
+        DEAD_LINKS = {}
+        for d in json.loads((WORK / "dead_links.json").read_text()):
+            if d.get("kind") == "actor": DEAD_LINKS.setdefault(d["common_name"], []).append(d["url"])
+    except (OSError, ValueError, KeyError, TypeError):
+        DEAD_LINKS = {}
     def problem(a):
+        dead = DEAD_LINKS.get(a["common_name"])
+        if dead:      # scripts/linkcheck.py: gone on two checks a week or more apart
+            return "dead link(s), replace each with a live page that supports the same claim (an archive.org copy of the same page is fine) or drop it: " + ", ".join(dead[:4])
         act = a["sponsor"] + a["summary"] + a["recent"]
         if not a["links"]:
             return "no link: find and fetch a source for this row"

@@ -206,3 +206,11 @@ the same `country` and `unit` as an existing one replaces it; `{"country", "unit
 | `verified` | `false` if no fetched page other than a list or encyclopedia supports the entry; the tab then marks it "(unverified)". |
 
 At most three units per country (five for the largest): the main military one, and the main intelligence one.
+
+## Owner decisions on single rows
+
+- **PLATINUM stays filed under Singapore** (owner, 2026-12-26), as in the original sheet. Sponsor stays "Not publicly
+  identified" and confidence Medium unless a source names a state. No pass moves the row to another country tab or to
+  Unattributed.
+- **APT30 and HenBox are listed** (owner, 2026-12-26; `data/add_owner.json`). A review removed them on 2026-12-05 by
+  mistake. HenBox is a malware family that only the CFR tracker files as an actor; the row says so.
