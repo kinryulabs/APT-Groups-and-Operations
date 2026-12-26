@@ -30,11 +30,13 @@ echo "image $have (also tagged :current)"
 
 sudo install -d -m 0755 -o root -g root "$QDIR"
 sudo install -m 0644 -o root -g root "$SRC/apt-sheet-run.container" "$QDIR/apt-sheet-run.container"
-sudo install -m 0644 -o "$SVC" -g "$SVC" "$SRC/apt-sheet-run.timer" /srv/apt-sheet/.config/systemd/user/apt-sheet-run.timer
+sudo install -m 0644 -o "$SVC" -g "$SVC" "$SRC/apt-sheet-run.timer" "$SRC/apt-sheet-image.service" "$SRC/apt-sheet-image.timer" /srv/apt-sheet/.config/systemd/user/
 asvc /usr/lib/systemd/system-generators/podman-system-generator --user --dryrun >/dev/null
 asvc systemctl --user daemon-reload
 asvc systemd-analyze --user --generators=true verify apt-sheet-run.service
 echo "installed: $QDIR/apt-sheet-run.container"
+
+asvc systemctl --user enable --now apt-sheet-image.timer     # monthly rebuild for security updates
 
 case "${1:-}" in
 --switch)      # the container takes the schedule; the native unit stays installed as the way back

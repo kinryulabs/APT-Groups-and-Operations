@@ -1,0 +1,374 @@
+[
+ {
+  "common_name": "Sandworm",
+  "recent_add": "2026-12-15: Sophos CTU reported Cyclops Blink implants on compromised Cisco Firewall Management Center devices in April and May 2026. It has high confidence the implants are a Cyclops Blink variant. It said the malware is likely associated with IRON VIKING (Sandworm).",
+  "links": [
+   "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink"
+  ]
+ },
+ {
+  "common_name": "Evasive Panda",
+  "recent_add": "2026-12-16: ESET said Evasive Panda mass-exploited the IIS flaw CVE-2026-142748 and compromised targets in dozens of countries. ESET said only targets in Taiwan and Vietnam received a further payload.",
+  "links": [
+   "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/"
+  ]
+ },
+ {
+  "common_name": "Kimsuky",
+  "recent_add": "2026-12-08: JPCERT/CC reported Kimsuky spear-phishing against organisations in Japan in October 2026. Shortcut files in downloaded archives led to scripts that installed AnyDesk for remote control.",
+  "links": [
+   "https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html"
+  ]
+ },
+ {
+  "common_name": "Vapor Panda",
+  "recent_add": "2026-12-23: CrowdStrike said VAPOR PANDA's ARTEX campaign included credential spraying at nine compromised organisations. It also password-sprayed at least 12 more, including US think tanks and European government entities.",
+  "links": [
+   "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/"
+  ]
+ },
+ {
+  "common_name": "CNC",
+  "recent_add": "2026-11-17: Sekoia listed CNC, also tracked as APT-C-48, among India-nexus intrusion sets. It said more recent reporting treats CNC as distinct from but related to Patchwork. Sekoia calls such India attributions vendor assessments and found no government attribution.",
+  "links": [
+   "https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape"
+  ]
+ },
+ {
+  "common_name": "SilkParasite",
+  "recent_add": "2026-09: Hunt.io linked more infrastructure to hosts Bitdefender had tied to SilkParasite. Domains impersonated government, energy, rail and telecom bodies in Central Asia. Hunt.io said passive DNS suggests activity since at least mid-2022. It named no actor and said server detections do not show who operates them.",
+  "links": [
+   "https://hunt.io/blog/silkparasite-spicerat-central-asia-infrastructure"
+  ]
+ },
+ {
+  "common_name": "Transparent Tribe",
+  "recent_add": "2026-12-04: CYFIRMA described research.exe, a Windows downloader that fetches a second payload from vayusena[.]store. It links the activity to APT36 with moderate confidence. The second payload was unavailable and CYFIRMA named no victims.",
+  "links": [
+   "https://www.cyfirma.com/research/transparent-tribe-apt36/"
+  ]
+ },
+ {
+  "common_name": "SideCopy",
+  "recent_add": "2026-10-15: India's Cyber Swachhta Kendra warned of SideCopy spear-phishing against Indian organisations, including academic institutions. The emails delivered the ReverseRAT trojan.",
+  "links": [
+   "https://www.csk.gov.in/alerts/ReverseRAT-malware-SideCopy-Spear-Phishing-Campaign.html"
+  ]
+ },
+ {
+  "common_name": "Storm-1679",
+  "recent_add": "2026-10-18: Kyiv Post reported Bloomberg's review of 130 fake videos and front pages circulated from 10 September to 9 October. They focused almost entirely on US Democratic candidates. Antibot4Navalny said Matryoshka post views pointed to automated bot networks. 2026-11-04: The Insider reported Matryoshka fakes claiming Ukraine runs secret prisons. Antibot4Navalny supplied the examples. The fakes imitated outlets including France 24 and Euronews.",
+  "links": [
+   "https://theins.press/en/news/299171",
+   "https://www.kyivpost.com/post/87423"
+  ]
+ },
+ {
+  "common_name": "NightEagle",
+  "recent_add": "2026-09-18: Kaspersky said NightEagle (APT-Q-95) targeted manufacturing and construction organisations in Russia. It called this the group's first known shift outside Asia. In most incidents the attackers used stolen VPN credentials. They installed the GhostContainer backdoor on Exchange servers.",
+  "redact": {
+   "recent": [
+    "The 'North American' label and the NightEagle name are the summary's.",
+    "Kaspersky's own wording is not confirmed."
+   ]
+  },
+  "why": "Kaspersky's own press release of 2026-09-18 names NightEagle, so the caveat that its wording was unconfirmed is out of date.",
+  "set": {
+   "target_regions": "China, Russia",
+   "target_sectors": "High technology, semiconductors, AI, quantum, military industry, manufacturing, construction",
+   "tools": "Modified Chisel, memory-only Exchange implant, GhostContainer"
+  },
+  "links": [
+   "https://www.kaspersky.com/about/press-releases/kaspersky-identifies-nighteagle-campaign-targeting-organizations-in-russia"
+  ]
+ },
+ {
+  "common_name": "Candiru",
+  "recent_add": "2026-12-17: Citizen Lab said Candiru appears to have produced BADFRIEND, a zero-click exploit chain against WeChat for Android. Logs on an exposed server showed it fired at numbers in Israel, Finland, China and Yemen. The server appeared to be operated by Candiru. Citizen Lab assessed that a Candiru customer likely did not use it. It raised the possibility that AI helped build the exploit. Tencent has since fixed the attack on its servers and in the app.",
+  "links": [
+   "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+   "https://securityaffairs.com/205878/malware/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html"
+  ]
+ },
+ {
+  "common_name": "OilRig (APT34)",
+  "recent_add": "2026-11-03: Dream Security's findings on DarkBlinders were reported. The August to October 2026 activity targeted an Iraqi Kurdistan government cloud environment and a person in Israel. Dream has medium confidence in a possible relationship with UNC5187, which it places within APT34.",
+  "links": [
+   "https://gbhackers.com/darkblinders-apt-attack/",
+   "https://cybelangel.com/blog/darkblinders-iran-linked-actor-github-c2/"
+  ]
+ },
+ {
+  "common_name": "UTA0576",
+  "recent_add": "2026-10-29: Ivanti released fixes for two more Connect Secure flaws, CVE-2026-111357 and CVE-2026-118527, Rapid7 reported. CISA added both to its Known Exploited Vulnerabilities catalog on 30 October. Volexity had identified CVE-2026-111357 as part of the chain UTA0576 used.",
+  "links": [
+   "https://rapid7.com/blog/post/etr-additional-ivanti-connect-secure-zero-days-exploited-in-the-wild-cve-2026-111357-cve-2026-118527"
+  ]
+ },
+ {
+  "common_name": "Vortex Werewolf",
+  "recent_add": "2026-12-22: F6 listed SkyCloak among at least 11 pro-state groups that used AI against organisations in Russia and the CIS in 2026. F6 described its year-end results as preliminary.",
+  "links": [
+   "https://habr.com/ru/companies/F6/articles/1123148/"
+  ]
+ },
+ {
+  "common_name": "AITencShell APT",
+  "recent_add": "2026-12-22: F6 listed AITencShell APT among at least 11 pro-state groups that used AI against organisations in Russia and the CIS in 2026. F6 described its year-end results as preliminary.",
+  "links": [
+   "https://habr.com/ru/companies/F6/articles/1123148/"
+  ]
+ },
+ {
+  "common_name": "Paper Werewolf",
+  "recent_add": "2026-12-17: Kaspersky ICS CERT published its Q3 2026 roundup. A Threadlinqs summary of it says GOFFEE used WarpRAT, a Mythic agent called QwakMyAgent, and the ElfDoor and SWATSSHD Linux implants. 2026-12-22: F6 listed GOFFEE among at least 11 pro-state groups that used AI in 2026. Their targets were organisations in Russia and the CIS.",
+  "links": [
+   "https://intel.threadlinqs.com/threat/TL-2026-8733",
+   "https://habr.com/ru/companies/F6/articles/1123148/"
+  ]
+ },
+ {
+  "common_name": "Darkrace",
+  "recent_add": "2024-07-09: Cybersecurity News reported that Avast's decryptor for DoNex also covers DarkRace, which it named as a DoNex predecessor.",
+  "links": [
+   "https://cybersecuritynews.com/researchers-decrypt-donex-ransomware/",
+   "https://isc.sans.edu/diary/30812",
+   "https://cyble.com/blog/unmasking-the-darkrace-ransomware-gang/"
+  ]
+ },
+ {
+  "common_name": "GOLD MELODY (PROPHET SPIDER / UNC961)",
+  "set": {
+   "recent": "2025-07-08: Unit 42 reported that a cluster it tracks as TGR-CRI-0045 exploited leaked ASP.NET machine keys. It attributed the cluster to Gold Melody with medium confidence."
+  },
+  "links": [
+   "https://www.sophos.com/en-us/research/gold-melody-profile-of-an-initial-access-broker",
+   "https://unit42.paloaltonetworks.com/initial-access-broker-exploits-leaked-machine-keys/"
+  ]
+ },
+ {
+  "common_name": "Indian Cyber Force",
+  "recent_add": "2025-06-25: Silobreaker reported that the group claimed breaches of Pakistani institutions, including the Federal Board of Revenue. It described that breach as alleged.",
+  "redact": {
+   "recent": [
+    "; researchers assessed most hacktivist claims from both sides in that period as exaggerated"
+   ]
+  },
+  "why": "The cited sources do not support that researchers assessed most claims from both sides as exaggerated.",
+  "links": [
+   "https://www.silobreaker.com/blog/geopolitical/hacktivism-in-the-india-pakistan-conflict-analysis-of-recent-campaigns/",
+   "https://en.wikipedia.org/wiki/Indian_Cyber_Force"
+  ]
+ },
+ {
+  "common_name": "Mallox (TargetCompany)",
+  "recent_add": "2024-10-22: Gen Digital said Avast's decryptor recovers files from Mallox versions spread from about January 2023 to February 2024. The flaw was fixed around March 2024.",
+  "links": [
+   "https://www.trendaisecurity.com/en-gb/resources-insights/research/ransomware-spotlight-targetcompany",
+   "https://gendigital.com/blog/news/innovation/decrypted-mallox-ransomware",
+   "https://securityonline.info/mallox-expands-arsenal-targets-linux-with-modified-kryptina-ransomware/"
+  ]
+ },
+ {
+  "common_name": "RE#TURGENCE",
+  "redact": {
+   "recent": [
+    "Nothing further found."
+   ]
+  },
+  "why": "The sentence is a note about the research process, not a fact about the actor.",
+  "links": [
+   "https://www.securonix.com/blog/securonix-threat-research-security-advisory-new-returgence-attack-campaign-turkish-hackers-target-mssql-servers-to-deliver-domain-wide-mimic-ransomware/"
+  ]
+ },
+ {
+  "common_name": "Server Killers",
+  "recent_add": "2026-02-17: ZeroFox reported that NoName057(16) and Server Killers claimed coordinated DDoS attacks on Spanish government websites on 16 and 17 February. 2026-09-08: Cyjax reported a Server Killers campaign against Norway, with 36 claimed victims. The group declared a \"cyber war\" on Norway's government on 26 August. It cited Norway's drone deal with Ukraine.",
+  "set": {
+   "summary": "Cyjax describes Server Killers as a pro-Russian hacktivist group, active since at least August 2023. It announces DDoS attacks, mainly on Telegram. Cyjax does not attribute it to a state.",
+   "sponsor": "Not publicly identified",
+   "first_seen": "2023",
+   "last_seen": "2026",
+   "target_sectors": "Government, transportation, education, retail",
+   "target_regions": "Norway, Spain, United Kingdom, Poland, Denmark, Israel",
+   "tools": "KRAKEN (DDoS tool)",
+   "ttps": "DDoS attacks claimed mainly on Telegram. ZeroFox reported coordinated claims with NoName057(16)."
+  },
+  "links": [
+   "https://www.cyjax.com/resources/blog/serverkillers-conducts-pro-russian-hacktivist-campaign-against-norway",
+   "https://www.zerofox.com/intelligence/flash-report-ddos-attacks-target-spanish-government-websites/"
+  ]
+ },
+ {
+  "common_name": "Outrider Tiger",
+  "redact": {
+   "recent": [
+    " Later activity could not be verified."
+   ]
+  },
+  "why": "The sentence is out of date. Arctic Wolf's 2026-03-02 report, already in the cell, covers activity to January 2026.",
+  "links": [
+   "https://arcticwolf.com/resources/blog/sloppylemming-deploys-burrowshell-and-rust-based-rat-to-target-pakistan-and-bangladesh/"
+  ]
+ },
+ {
+  "common_name": "Sandman",
+  "redact": {
+   "summary": [
+    " Added from analyst knowledge;"
+   ]
+  },
+  "why": "The words are a note about how the row was written, not a fact about the actor.",
+  "links": [
+   "https://www.sentinelone.com/labs/sandman-apt-china-based-adversaries-embrace-lua/"
+  ]
+ },
+ {
+  "common_name": "TA428",
+  "redact": {
+   "summary": [
+    " Thin entry added from analyst knowledge;"
+   ]
+  },
+  "why": "The words are a note about how the row was written, not a fact about the actor.",
+  "links": [
+   "https://proofpoint.com/us/threat-insight/post/chinese-apt-operation-lagtime-it-targets-government-information-technology"
+  ]
+ },
+ {
+  "common_name": "Ikaruz Red Team",
+  "redact": {
+   "overlaps": [
+    " (unverified)"
+   ]
+  },
+  "why": "GBHackers, reporting SentinelOne's research, states the ties to Turk Hack Team and Anka and names Philippine Exodus.",
+  "links": [
+   "https://gbhackers.com/ikaruz-red-team-lockbit-ransomware-attacks/"
+  ]
+ },
+ {
+  "common_name": "UNC5537",
+  "redact": {
+   "recent": [
+    " (outcome not verified)"
+   ]
+  },
+  "why": "CyberScoop supports the plea and the 27 October sentencing date as scheduled. The marker is a note about checking.",
+  "links": [
+   "https://cyberscoop.com/connor-moucka-guilty-snowflake-attack-spree/"
+  ]
+ },
+ {
+  "common_name": "Evasive Panda",
+  "recent_add": "2026-12-10: Volexity reported StormBamboo phishing of Tibetan and Nepalese groups. Lures used the August 2026 Nepal-Tibet floods and came from a compromised Nepali provincial government account. Volexity saw over 200 targets. It also reported phishing that impersonated the Dalai Lama's office in April and from July to September 2026. Tools included HEADACHE, SLIVER, VSHELL and NIMPLANT. Volexity assesses with high confidence that StormBamboo has adopted VSHELL and NIMPLANT. Volexity assesses with medium confidence that StormBamboo comprises several working groups. It says HEADACHE may be shared by multiple Chinese operators.",
+  "links": [
+   "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/"
+  ]
+ },
+ {
+  "common_name": "UAT-7810",
+  "recent_add": "2026-12-04: JPCERT/CC reported CJDoor, a backdoor that abuses cjdns, found on two open-directory servers that Cisco Talos tied to UAT-7810. JPCERT/CC does not name who is behind CJDoor. It says the scale of CJDoor infections and its use in actual attacks remain unclear.",
+  "links": [
+   "https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html"
+  ]
+ },
+ {
+  "common_name": "Intellexa (Predator)",
+  "recent_add": "2026-12-14: Amnesty Security Lab reported on Intellexa's zero-day supply. It attributes the Smack iOS chain with high confidence to Kryptos Logic. It says this allows presumptive attribution of other Intellexa exploits to Kryptos Logic. Kryptos Logic says it stopped working with Intellexa in 2023 and did not write DarkSword. Intellexa replied that the claims behind Amnesty's inquiry raised concerns of selective and biased reporting. Amnesty says Intellexa used the DarkSword iOS chain in 2025 while it was a zero-day.",
+  "links": [
+   "https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/"
+  ]
+ },
+ {
+  "common_name": "UNC5792",
+  "recent_add": "2026-11-20: Le Monde reported a Signal phishing campaign against French civil society figures, a French lawmaker and journalists in Europe. Three Le Monde journalists received lure messages on 2026-11-17. Google's John Hultquist told Le Monde the activity corresponds to UNC5792. European security sources linked it to the FSB. The United24 Media account of the report gives little technical evidence.",
+  "links": [
+   "https://united24media.com/world/fsb-hackers-pose-as-pro-ukraine-ngo-to-target-french-journalists-and-mp-24577"
+  ]
+ },
+ {
+  "common_name": "NSO Group",
+  "recent_add": "2026-10-19: The Record reported that Judge Phyllis Hamilton denied WhatsApp's request to hold NSO in contempt of the 2025 injunction. She found WhatsApp had not given clear and convincing evidence of a violation. The evidence was one Meta declaration naming 23 new WhatsApp accounts with signatures Meta had linked to NSO.",
+  "links": [
+   "https://therecord.media/whatsapp-denied-appeal-alleged-nso-group-violation-injunction"
+  ]
+ },
+ {
+  "common_name": "Energetic Bear",
+  "recent_add": "2026-12-14: In announcing sanctions on FSB Centre 16, the UK government also said the unit was behind the December 2025 operation against Poland's energy grid. Militarnyi reports that the listing names Berserk Bear, Dragonfly, Energetic Bear and Static Tundra among the unit's aliases.",
+  "links": [
+   "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+   "https://militarnyi.com/uk/news/brytaniya-sanktsiyi-proty-16-go-tsentru-fsb/"
+  ]
+ },
+ {
+  "common_name": "Static Tundra",
+  "recent_add": "2026-12-14: The UK sanctioned FSB Centre 16, the unit Talos ties to this cluster. Militarnyi reports that the UK listing names Static Tundra among the unit's aliases. The UK government said the unit almost certainly carried out a June 2026 cyber-attack on a target in Britain's energy sector.",
+  "links": [
+   "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+   "https://militarnyi.com/uk/news/brytaniya-sanktsiyi-proty-16-go-tsentru-fsb/"
+  ]
+ },
+ {
+  "common_name": "Cavern Manticore",
+  "recent_add": "2026-07-20: Group-IB reported HOLLOWGRAPH, a tool that uses a compromised Microsoft 365 calendar as a dead drop. It links HOLLOWGRAPH to the Cavern framework with high confidence. It says it cannot attribute the activity to a known actor and sees a possible link to Lyceum with low confidence. Activity ran from 2026-06-03 to 2026-07-09, with a focus on Israeli entities. 2026-08-11: Kaspersky reported new Project CAV3RN components, including a C2 module that uses DNS and a Google Apps Script relay. Kaspersky keeps its low-confidence assessment that CAV3RN is associated with OilRig (unverified). Targets were in Israel.",
+  "links": [
+   "https://www.group-ib.com/blog/hollowgraph-microso",
+   "https://securelist.com/project-cav3rn-continues/120991/",
+   "https://thehackernews.com/2026/08/cavern-c2-uses-dns-and-google-apps.html"
+  ]
+ },
+ {
+  "common_name": "Mustang Panda",
+  "recent_add": "2026-06-28: Acronis Threat Research Unit reported two linked campaigns against Indian government bodies and the hydropower sector. Lures were about cooperation with Taiwanese institutions. Beaconing from compromised government systems ran from 2026-06-12 to 2026-06-22. Acronis attributes both campaigns to Mustang Panda with high confidence. It worked with CERT-In on victim notification.",
+  "links": [
+   "https://www.acronis.com/en/tru/posts/mustang-panda-targets-indias-government-and-energy-sectors/"
+  ]
+ },
+ {
+  "common_name": "Donot Team",
+  "recent_add": "2026-10: Hunt.io found an open directory with 48 files on a server it linked to APT-C-35 with medium-to-high confidence, per Daily CyberSecurity (2026-11-09). The scripts searched for files tied to nuclear, power and ICS targets in Pakistan. The evidence includes a backup C2 address tied to a domain StrikeReady Labs flagged in a July 2026 India-linked campaign. It also includes a staging folder and Pakistan targeting that match earlier DoNot reporting.",
+  "links": [
+   "https://securityonline.info/donot-apt-toolkit-targeting-pakistan/"
+  ]
+ },
+ {
+  "common_name": "Rybar",
+  "recent_add": "2026-10-09: OCCRP reported that Montenegro detained Rybar founder Mikhail Zvinchuk, his wife and three other Russians in Risan. Authorities then revoked their residency and ordered them expelled, citing threats to national security. Prime Minister Milojko Spajic called it a foreign interference operation. Rybar said the group was in Montenegro legally to film.",
+  "links": [
+   "https://www.occrp.org/en/news/montenegro-arrests-then-expels-russian-rybar-network-leader-associates"
+  ]
+ },
+ {
+  "common_name": "UNC5976",
+  "recent_add": "2026-08-21: Google GTIG published a report on UNC5976, which it has tracked since March 2026. GTIG says that within about three months of its first disruption, the cluster created at least twelve new domains and related infrastructure. GTIG disabled those cloud projects. It now assesses that the cluster is moving part of its phishing infrastructure away from Google to other providers. GTIG assesses with high confidence that UNC5976, UNC6293 and UNC7005 have a Russian nexus. It says UNC5976 may be aligned with other Russian intelligence services.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia"
+  ]
+ },
+ {
+  "common_name": "8220 Gang",
+  "links": [
+   "https://www.fortinet.com/resources/articles/8220-gangs-miner-botnet"
+  ]
+ },
+ {
+  "common_name": "BRAIN SPIDER",
+  "links": [
+   "https://www.crowdstrike.com/adversaries/brain-spider/"
+  ]
+ },
+ {
+  "common_name": "Carberp gang",
+  "links": [
+   "https://eset.com/blog/en/miscellaneous/win32carberp-gang-on-the-carpet/"
+  ]
+ },
+ {
+  "common_name": "CiphBit",
+  "links": [
+   "https://www.watchguard.com/wgrd-red-cell/ransomware-tracker/ciphbit"
+  ]
+ }
+]

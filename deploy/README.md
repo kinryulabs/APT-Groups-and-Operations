@@ -19,8 +19,9 @@ declared in `deploy/oneview.toml`.
 | Next scheduled run | `sudo systemctl --user -M svc-apt@ list-timers apt-sheet-run.timer` |
 | Dashboard | http://192.168.18.51:8790/d/apt-sheet/ (Oneview page login); service `apt-sheet-dash.service` |
 
-The "run now" lines start the pipeline natively from the same files and the same lock; they are for work by hand.
-The schedule runs the container.
+The "run now" lines start the pipeline natively from the same files and the same lock. To run it by hand in the
+container instead, flag a retry and start the unit: `sudo -u svc-apt touch /srv/apt-sheet/app/work/retry`, then
+`sudo systemctl --user -M svc-apt@ start --no-block apt-sheet-run.service`.
 
 ## The container
 
@@ -39,7 +40,7 @@ The schedule runs the container.
 - **Claude.** Through Oneview's broker, as before: the unit keeps `svc-apt`'s `oneview-ai` group
   (`GroupAdd=keep-groups`) and binds `aicred.sock`, the `oneview` client and its `claude` shim. The lane's own token
   in the settings file is the fallback.
-- **Patching.** Monthly, and after a Debian security advisory for one of the packages:
+- **Patching.** `apt-sheet-image.timer` rebuilds the image on the 9th of each month and keeps the old one if the build fails. By hand, after a Debian security advisory for one of the packages:
   `deploy/container/install.sh --rebuild`. For a newer base, pull `debian:13-slim`, put its digest in the
   Containerfile, commit, then the same command.
 - **Back to the native unit.** `deploy/container/install.sh --switch-back`. The native `apt-sheet.service` and

@@ -2,7 +2,7 @@
 Google Threat Intelligence | en | https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v
 Microsoft Security | en | https://www.microsoft.com/en-us/security/blog/feed/
 Unit 42 | en | https://unit42.paloaltonetworks.com/feed/
-Cisco Talos | en | https://blog.talosintelligence.com/rss/
+Cisco Talos | en | https://feeds.feedburner.com/feedburner/Talos
 ESET WeLiveSecurity | en | https://www.welivesecurity.com/en/rss/feed/
 Kaspersky Securelist | en | https://securelist.com/feed/
 Check Point Research | en | https://research.checkpoint.com/feed/

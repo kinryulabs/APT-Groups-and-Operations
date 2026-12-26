@@ -1,0 +1,12 @@
+# The 9th of each month at 03:00: never a Friday-04:00 clash with the pipeline's own timer by more than chance, and
+# a rebuild takes under a minute.
+[Unit]
+Description=APT sheet: monthly runtime image rebuild
+
+[Timer]
+OnCalendar=*-*-09 03:00
+RandomizedDelaySec=30min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

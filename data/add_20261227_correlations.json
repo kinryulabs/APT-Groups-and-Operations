@@ -1,0 +1,81 @@
+[
+ {
+  "op": "distinct",
+  "a": "TA558",
+  "b": "TA2541",
+  "why": "Neither row cites a source connecting them. The rows differ in targets (hotels and travel against aviation and transport). The shared AsyncRAT and Revenge RAT are commodity tools."
+ },
+ {
+  "op": "distinct",
+  "a": "SyTech",
+  "b": "0day Technologies",
+  "why": "Separate Moscow contractors with separate leaks (SyTech in July 2019, Fronton in March 2020). Both leaks were published by Digital Revolution. The rows cite no connection between the firms beyond that publisher."
+ },
+ {
+  "op": "relate",
+  "a": "110th Research Center (Technical Reconnaissance Bureau)",
+  "b": "APT38 (BlueNoroff)",
+  "text": "Mandiant assessed in March 2022 that APT38 is likely subordinate to Lab 110.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/mapping-dprk-groups-to-government"
+  ]
+ },
+ {
+  "op": "relate",
+  "a": "110th Research Center (Technical Reconnaissance Bureau)",
+  "b": "Andariel",
+  "text": "Mandiant assessed in March 2022 that Andariel is likely subordinate to Lab 110.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/mapping-dprk-groups-to-government"
+  ]
+ },
+ {
+  "op": "relate",
+  "a": "110th Research Center (Technical Reconnaissance Bureau)",
+  "b": "Lazarus Group",
+  "text": "US Treasury said in May 2023 that the Technical Reconnaissance Bureau, which oversees the 110th Research Center, has departments tied to the Lazarus Group.",
+  "links": [
+   "https://home.treasury.gov/news/press-releases/jy1498"
+  ]
+ },
+ {
+  "op": "relate",
+  "a": "APT-C-37",
+  "b": "Molerats",
+  "text": "AT&T Alien Labs said 2019 analyst reports confused Molerats and APT-C-37 because of their similarity, and it left three disputed 2019 campaigns unattributed.",
+  "links": [
+   "https://malware.news/t/alien-labs-2019-analysis-of-threat-groups-molerats-and-apt-c-37/36218",
+   "https://cybersecurity.att.com/blogs/labs-research/alien-labs-2019-analysis-of-threat-groups-molerats-and-apt-c-37"
+  ]
+ },
+ {
+  "op": "distinct",
+  "a": "APT-C-57",
+  "b": "Equation Group",
+  "why": "APT-C-57 is a separate 360 designation from APT-C-40, 360's name for the NSA activity. The APT-C-57 row records no stated link between them."
+ },
+ {
+  "op": "distinct",
+  "a": "APT-C-57",
+  "b": "Lamberts",
+  "why": "APT-C-57 is a separate 360 designation from APT-C-39, 360's name for the CIA activity. The APT-C-57 row records no stated link between them."
+ },
+ {
+  "op": "distinct",
+  "a": "LUNAR SPIDER",
+  "b": "Storm-0249",
+  "why": "Neither row cites a vendor or government source connecting them; the shared Brute Ratel C4 and Latrodectus are tools used by several actors."
+ },
+ {
+  "op": "distinct",
+  "a": "SilverTerrier",
+  "b": "TA558",
+  "why": "Different actors: Nigerian business-email-compromise actors versus a Latin American hotel-targeting group; FormBook and LokiBot are commodity tools."
+ },
+ {
+  "op": "distinct",
+  "a": "Storm-0249",
+  "b": "TA578",
+  "why": "Neither row cites a source mapping Microsoft's Storm-0249 to Proofpoint's TA578; the shared loaders are used by several actors."
+ }
+]

@@ -228,11 +228,37 @@ def have_claude():
     return bool(os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or os.environ.get("ANTHROPIC_API_KEY"))
 
 
+SPEC_PARTS = {      # which SPEC sections a pass is given (by the first word of the heading); the rest it never needs
+    "style": ("Writing",), "compress": ("Writing", "Analyst operations"),
+    "correlate": ("Rules", "Confidence", "Analyst rules", "Writing", "Analyst operations", "Owner"),
+    "redact": ("Rules", "Confidence", "Analyst rules", "Writing", "Analyst operations"),
+    "forces": ("Analyst rules", "Writing", "Cyber forces"),
+}
+SPEC_ROWS = ("APT Groups", "Output", "Rules", "Round 2", "Confidence", "Analyst rules", "Writing", "Analyst operations", "Owner")
+
+
+def spec_for(name):
+    """The parts of data/SPEC.md a pass needs, put into its prompt: a session that reads the whole file by itself pays for
+    it again on every later turn."""
+    try:
+        parts = re.split(r"(?m)^(?=#{1,2} )", (DATA / "SPEC.md").read_text(encoding="utf-8"))
+    except OSError:
+        return ""
+    key = name.split()[0]
+    want = SPEC_PARTS.get(key, SPEC_ROWS + (("Cyber forces",) if key == "review" else ()))
+    keep = [p.strip() for p in parts if p.strip() and p.lstrip("# ").startswith(want)]
+    return "\n\n## SPEC (from data/SPEC.md)\n\n" + "\n\n".join(q.replace("\n## ", "\n### ") if not q.startswith("## ") else "#" + q for q in keep) + "\n" if keep else ""
+
+
 def session(name, scope, budget, template="research_prompt.md", web=True):
     """One headless Claude Code session. Returns the parsed result dict, or None on timeout / unusable output."""
     floor = (dt.date.today() - dt.timedelta(days=16)).isoformat()      # look back at least 16 days
     last = min(state().get("last_research", floor), floor)
-    prompt = (ROOT / "pipeline" / template).read_text().format(today=TODAY, last_run=last, root=ROOT, stamp=STAMP, py=PY, scope=scope)
+    text = (ROOT / "pipeline" / template).read_text()
+    if not name.startswith("listings"):        # the long list of sources to read belongs to the listings pass alone
+        text = re.sub(r"<!--listings-->.*?<!--/listings-->\n", "", text, flags=re.S)
+    prompt = text.replace("<!--listings-->\n", "").replace("<!--/listings-->\n", "").format(
+        today=TODAY, last_run=last, root=ROOT, stamp=STAMP, py=PY, scope=scope) + spec_for(name)
     tools = [t for t in CLAUDE_TOOLS if web or not t.startswith("Web")]
     # Every turn re-reads the whole context, so what a session starts with is paid for on every turn. Offering only
     # the tools the work needs, and no skills or MCP servers, halves that start (18k -> 9k tokens, measured 2026-12-14).
@@ -640,7 +666,8 @@ def gate():
     if not base.exists():
         for q in WORK.glob("baseline_*.json"):
             q.unlink()
-        base.write_text(json.dumps(snapshot(), ensure_ascii=False))
+        pub = WORK / "published.json"         # rows as last published: a row added by hand since then counts as added
+        base.write_text(pub.read_text() if pub.exists() else json.dumps(snapshot(), ensure_ascii=False))
     old = {a["common_name"]: a for a in json.loads(base.read_text())}
     t = run([PY, str(ROOT / "tests/test_harness.py")])       # the harness checks itself before it touches the data
     log((t.stdout.strip() or t.stderr.strip())[-400:])
@@ -722,6 +749,7 @@ def publish():
         shutil.copy2(XLSX, d / XLSX.name); shutil.copy2(XLSX, d / f"APT_Groups_and_Operations_V2_{STAMP}.xlsx")
         log("published xlsx to", d)
     google_publish()
+    write(WORK / "published.json", json.dumps(snapshot(), ensure_ascii=False))      # what the next gate counts changes against
     save_state(last_ok=TODAY, last_result=f"published {TODAY}", published_at=time.time())
 
 

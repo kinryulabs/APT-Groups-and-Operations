@@ -28,6 +28,8 @@ Reference catalogues live under source/ (mitre/, misp/); they are untrusted down
 parsed here as JSON, never executed. Run with the venv python (-I is fine).
 """
 import argparse, json, os, random, re, subprocess, sys
+
+UA = "apt-sheet/1.0 (+https://kinryu.sh/apt/)"      # says what it is; a site that refuses it is left alone
 sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 from collections import Counter
 from pathlib import Path
@@ -596,7 +598,7 @@ def cmd_linkcheck(ar):
     random.seed(ar.seed); sample = random.sample(links, min(ar.n, len(links)))
     def probe(u):
         try:
-            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (link checker)"})
+            req = urllib.request.Request(u, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=15) as r:
                 return u, r.status
         except Exception as e:
@@ -625,7 +627,7 @@ def cmd_search(ar):
     import html, urllib.parse, urllib.request
     q = " ".join(ar.query)
     url = ENGINES[ar.engine].format(q=urllib.parse.quote(q))
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    req = urllib.request.Request(url, headers={"User-Agent": UA,
                                                "Accept-Language": "zh-CN,zh;q=0.9,ru;q=0.8,en;q=0.7"})
     try:
         page = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace")
@@ -724,7 +726,7 @@ def cmd_sourcecheck(ar):
     ix = {a["common_name"]: a for a in actors()}
     def page(u):
         try:
-            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36"})
+            req = urllib.request.Request(u, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=25) as r:
                 raw = r.read(3_000_000)
             return norm(html.unescape(raw.decode("utf-8", "replace")))

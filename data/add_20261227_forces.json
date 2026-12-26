@@ -1,0 +1,186 @@
+[
+ {
+  "country": "Mexico",
+  "unit": "Cyberspace Operations Center (SEDENA)",
+  "native_name": "Centro de Operaciones del Ciberespacio (C.O.C.)",
+  "parent": "Secretariat of National Defense; Subjefatura de Inteligencia of the Estado Mayor Conjunto de la Defensa Nacional (per R3D)",
+  "kind": "Military",
+  "established": "2016",
+  "mandate": "Defensive (stated)",
+  "summary": "Defence ministry cyber centre, in place since 2016 and built to protect the ministry's computer systems (Vanguardia, 2026-12-06). R3D reported in 2024, partly from leaked documents, that it also monitors social media users who criticise the armed forces or government. R3D says the documents' \"reactive defence\" means offensive operations.",
+  "links": [
+   "https://vanguardia.com.mx/noticias/mexico/escalan-74-ciberataques-contra-el-ejercito-mexicano-AA25340770",
+   "https://r3d.mx/2024/02/27/ejercito-de-bots-las-operaciones-militares-para-monitorear-las-criticas-en-redes-sociales-y-manipular-la-conversacion-digital/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Netherlands",
+  "unit": "Joint Sigint Cyber Unit (JSCU)",
+  "native_name": "",
+  "parent": "General Intelligence and Security Service (AIVD) and Military Intelligence and Security Service (MIVD)",
+  "kind": "Intelligence",
+  "established": "2014",
+  "mandate": "Not stated",
+  "summary": "Joint unit of the AIVD and MIVD that became operational on 15 June 2014 (Wikipedia). The AIVD says its work is mainly acquiring data and information. It says this acquisition can be offensive or defensive.",
+  "links": [
+   "https://www.aivd.nl/actueel/nieuws/2025/03/05/cyberhelden-gezocht-voor-de-jscu-summerschool-2025-van-de-aivd-de-mivd",
+   "https://magazines.defensie.nl/specials/2022/02/06_patricia-damen",
+   "https://en.wikipedia.org/wiki/Joint_Sigint_Cyber_Unit"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Sri Lanka",
+  "unit": "12th Regiment, Sri Lanka Signal Corps (Cyber Security)",
+  "native_name": "",
+  "parent": "Sri Lanka Army, Sri Lanka Signal Corps",
+  "kind": "Military",
+  "established": "2017",
+  "mandate": "Not stated",
+  "summary": "Army signals regiment inaugurated on 25 January 2017 at Panagoda. The Army says it handles cyber security matters for the Army and outside organisations.",
+  "links": [
+   "https://alt.army.lk/signaller/sri-lanka-signal-corps-12th-regiment-cs",
+   "https://defence.lk/Article/view_article/27045"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Sweden",
+  "unit": "Swedish Armed Forces IT Defence Unit (ITF)",
+  "remove": "Replaced by the 1. Cyberförsvarsförbandet entry, the name used in Armed Forces job advertisements with 2026 deadlines. No source read states that the unit was formally renamed."
+ },
+ {
+  "country": "Sweden",
+  "unit": "1st Cyber Defence Unit (1. CFF)",
+  "native_name": "1. Cyberförsvarsförbandet",
+  "parent": "Swedish Armed Forces (Försvarsmakten)",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Defensive (stated)",
+  "summary": "Enköping unit that an Armed Forces job advertisement describes as defending command support systems, as part of the capability for armed combat in cyberspace. SVT described an IT Defence Unit (ITF) with a similar defensive task in 2019. A renaming of ITF to 1. CFF is unconfirmed.",
+  "links": [
+   "https://vakanser.se/jobb/1+cyberforsvarsforbandet+soker+officer/",
+   "https://www.svt.se/nyheter/inrikes/forsvarsmakten-kallar-in-it-soldater-till-varnplikt"
+  ],
+  "verified": true
+ },
+ {
+  "country": "United States",
+  "unit": "CIA Center for Cyber Intelligence",
+  "native_name": "",
+  "parent": "Central Intelligence Agency",
+  "kind": "Intelligence",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "CIA mission center for cyber. The Record reported that it was raised in October 2025 from a unit of the Directorate of Digital Innovation to a mission center. A CIA spokeswoman said the change was meant to strengthen the agency's cyber operations.",
+  "links": [
+   "https://www.cia.gov/about/organization/",
+   "https://therecord.media/cia-director-elevated-agency-cyber-espionage-division"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Venezuela",
+  "unit": "Joint Cyber Defense Directorate",
+  "native_name": "Dirección Conjunta de Ciberdefensa",
+  "parent": "Ministry of Defense; listed among the joint directorates of the FANB Strategic Operational Command (per Spanish Wikipedia)",
+  "kind": "Military",
+  "established": "2015",
+  "mandate": "Defensive (stated)",
+  "summary": "Armed forces (FANB) directorate created through Official Gazette No. 40,655 to be responsible for cyber defense (Efecto Cocuyo, 2015-05-08). It replaced the FANB's joint directorate for IT security.",
+  "links": [
+   "https://efectococuyo.com/politica/ministerio-de-la-defensa-crea-la-direccion-conjunta-de-ciberdefensa/",
+   "https://globalvoices.org/2015/05/13/venezuela-creates-the-joint-%E2%80%8B%E2%80%8Bstaff-for-cyber-defense/",
+   "https://es.wikipedia.org/wiki/Comando_Estrat%C3%A9gico_Operacional_de_la_Fuerza_Armada_Nacional_Bolivariana"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Belarus",
+  "unit": "Operations and Analysis Center under the President (OAC)",
+  "native_name": "Оперативно-аналитический центр при Президенте Республики Беларусь",
+  "parent": "President of the Republic of Belarus",
+  "kind": "Intelligence",
+  "established": "2008",
+  "mandate": "Defensive (stated)",
+  "summary": "Presidential agency formed in 2008 from the State Center for Information Security to regulate protection of classified information (Wikipedia). On 2026-03-24, Reform.news reported that it had identified a threat of destructive activity in cyberspace, and that foreign access to shared hosting would be restricted from 24 to 26 March.",
+  "links": [
+   "https://reform.news/en/on-freedom-day-virtual-hosting-in-belarus-will-be-closed-to-users-from-abroad",
+   "https://en.wikipedia.org/wiki/Operations_and_Analysis_Center_under_the_President_of_the_Republic_of_Belarus"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Armenia",
+  "unit": "Unit 1991",
+  "native_name": "",
+  "parent": "Ministry of Defence",
+  "kind": "Military",
+  "established": "2019",
+  "mandate": "Not stated",
+  "summary": "Armenpress called it a cyber-security subdivision for research projects, announced on 30 September 2019 with a Defence Ministry memorandum with the Hi-Tech Cyber Security Center Foundation (unverified). In 2019 News.am gave its number as 19-91 and said the ministry's spokesperson described it as a cyber-security unit for conscripts (unverified).",
+  "links": [
+   "https://armenpress.am/en/article/989889",
+   "https://news.am/eng/news/536211.html"
+  ],
+  "verified": false
+ },
+ {
+  "country": "Ghana",
+  "unit": "Directorate of Cyber and Electronic Warfare Operations",
+  "native_name": "",
+  "parent": "Ghana Armed Forces",
+  "kind": "Military",
+  "established": "2023",
+  "mandate": "Defensive (stated)",
+  "summary": "Directorate the Ghana Armed Forces announced in November 2023. The Defence Post reports its main job is to protect the military from cyberattacks by improving its ability to detect and shut down malicious activity in cyberspace.",
+  "links": [
+   "https://www.thedefensepost.com/2023/11/15/ghana-armed-forces-cybersecurity/"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Hungary",
+  "unit": "HDF Cyber and Information Operations Centre (HDF CIOC)",
+  "native_name": "MH Kiber- és Információs Műveleti Központ (MH KIMK)",
+  "parent": "Hungarian Defence Forces Commander",
+  "kind": "Military",
+  "established": "2022",
+  "mandate": "Not stated",
+  "summary": "Hungarian Defence Forces unit in Szentendre. Defence Ministry instruction 32/2021 (VII. 23.) HM created it from 1 January 2022 as a budgetary body under the HDF Commander, to develop the military's cyberspace operational capabilities. It replaced the dissolved Civil-Military Cooperation and Psychological Operations Centre. The defence portal described it in April 2023 as the military's cyber defence centre.",
+  "links": [
+   "https://njt.jog.gov.hu/jogszabaly/2021-32-B0-15",
+   "https://www.defence.hu/news/strengthening-french-hungarian-relationship-in-cyber-defence.html"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Kenya",
+  "unit": "Cyber Branch, Directorate of Military Intelligence",
+  "native_name": "",
+  "parent": "Kenya Defence Forces, Directorate of Military Intelligence",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "Cyber element of Kenya Defence Forces military intelligence. A US Army account of an April 2023 US Africa Command workshop at the Military Intelligence Corps headquarters in Nairobi names its director and deputy director.",
+  "links": [
+   "https://www.army.mil/article/266358/u_s_army_cyber_command_supports_first_workshop_with_kenya_defense_forces"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Libya",
+  "unit": "National Information Security and Safety Authority (NISSA)",
+  "native_name": "",
+  "parent": "Government of Libya (parent body not stated)",
+  "kind": "Civilian agency",
+  "established": "2013",
+  "mandate": "Defensive (stated)",
+  "summary": "Civilian authority set up on 22 January 2013. The UNIDIR cyber policy database says it leads the Libyan government in protecting the confidentiality, integrity, availability and resiliency of ICT infrastructure, and that it aims to prevent, detect and respond to related risks.",
+  "links": [
+   "https://cyberdatabase.unidir.org/en/entity/vtbr55mzxl"
+  ],
+  "verified": true
+ }
+]

@@ -31,6 +31,13 @@ user   = "svc-apt"
 expect = "14d"
 needs  = ["egress"]
 
+# Monthly rebuild of the container image (Debian security updates), 9th of the month 03:00.
+[[job]]
+unit   = "apt-sheet-image.timer"
+user   = "svc-apt"
+expect = "31d"
+needs  = ["egress"]
+
 # The lane's dashboard: map, relationship graph and pipeline state. Read-only, loopback, served by svc-apt.
 [dashboard]
 port  = 8986

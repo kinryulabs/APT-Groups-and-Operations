@@ -31,7 +31,9 @@ An update with `redact` removes a statement from an existing row: check that `wh
 it claims the source does not support the statement). If the statement is in fact supported, remove the `redact`.
 {scope}
 
-Read `data/SPEC.md` first (row schema, confidence rule, "Analyst rules" at the end).
+The sections of `data/SPEC.md` you need are at the end of this message, under "SPEC"; do not read the file again.
+Work in few, full turns: every turn re-reads this whole conversation. Fetch the sources of all the entries you were
+given together in one message, then judge them, then write each file once.
 
 For EVERY entry, in order:
 1. (Rewording entries: no fetch, see above.) Fetch each link in the entry. If a page refuses the fetch, try one web search for its title; if you still cannot

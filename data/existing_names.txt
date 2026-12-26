@@ -404,7 +404,9 @@ KelvinSecurity [Venezuela; Hacktivist] :: Curious Jackal, KelvinSecTeam, Kelvin 
 Keymous+ [Unattributed; Hacktivist] :: Keymous Plus
 Killnet [Russia; Hacktivist] :: KillMilk (founder persona), Legion, Legion Spetsnaz RF, Cyber Spetsnaz, Cyber Special Forces RF, Blackside, Black Skills, Deanon Club (later owner); squads: Phoenix, Rayd, Vera, FasoninnGung, Mirai, Jacky, Sakurajima, Kratos, AKUR, DDOSGUNG, Impulse
 KillSec [Unattributed; eCrime] :: Kill Security, KillSec3
+KillSomeOne [China; State-aligned] :: KilllSomeOne (Sophos spelling)
 Kimsuky [North Korea; State] :: Emerald Sleet, Velvet Chollima, APT43, Sparkling Pisces, NICKEL KIMBALL, TA427, Kimsuky, Kimsuky, Springtail, Earth Kumiho, TAG-115, THALLIUM, Black Banshee, ARCHIPELAGO, SharpTongue, CloudDragon, KTA082, PatheticSlug, RGB-D5, Greendinosa, TA408, Kimsuki, DarkPlum (NTT Security), 김수키, SectorA05 (NSHC), Larva-25004 (AhnLab, Kimsuky-related), Larva-25010 (AhnLab name for the APT Down operator; attribution disputed), puNK-004 (S2W, DocSwap Android operators; Kimsuky link tentative), SeedpuNK (S2W, AppleSeed subgroup), Phisherman (KrCERT, per lazarus.day), Red Kim (KrCERT, per lazarus.day), APT-C-55 (360), APT-Q-2 (QiAnXin), ITG16 (IBM), Larva-24005 (AhnLab; Kimsuky sub-group)
+KINGDOM [Saudi Arabia; State] :: 
 KongTuke [Unattributed; eCrime] :: TAG-124, LandUpdate808, 404 TDS (overlap reported)
 Konni [North Korea; State] :: Opal Sleet, UNC4531, NICKEL JUNIPER, TA406, Konni, Konni, Vedalia, Earth Imp, OSMIUM, Planedown, Konni Group, 코니, SectorA07 (NSHC), puNK-001 (S2W, Konni-related), Crooked Pisces (Unit 42, 2021), Hermit (Tencent), puNK-003 (S2W cluster using Lilith RAT / CURKON; reported similarities to Konni, not confirmed identical)
 KryBit [Unattributed; eCrime] :: 
@@ -536,6 +538,7 @@ Pitty Tiger [China; Unknown] :: Pitty Panda, APT24 (FireEye's historical mapping
 PIZZO SPIDER [Unattributed; eCrime] :: PIZZO SPIDER
 PLATINUM [Singapore; State] :: Fallow Squall, Platinum, TwoForOne, PARASITE, RUBYVINE, GINGERSNAP
 Play [Russia / CIS; eCrime] :: Fiddling Scorpius, Balloonfly, PlayCrypt
+PLUME CASTLE [China; State-aligned] :: PLUME CASTLE, PLUME CASTLE, UNC6851 (former Google name)
 PLUMP SPIDER [Brazil; eCrime] :: PLUMP SPIDER, CL-CRI-1163, SHADOW-AETHER-064, BREEZE COMET
 PlushDaemon [China; State-aligned] :: PlushDaemon
 Poison Carp [China; State-aligned] :: Earth Empusa, Evil Eye (Volexity), EvilBamboo (Volexity)
@@ -600,6 +603,7 @@ Royal / BlackSuit / Chaos [Russia / Ukraine; eCrime] :: Ignoble Scorpius, Zeon (
 RTM [Russia; eCrime] :: RTM, Read The Manual
 Ruby Sleet [North Korea; State] :: Ruby Sleet, CERIUM
 RUBYCARP [Romania; eCrime] :: 
+Rusty Boots [Iran; State-aligned] :: Rusty Boots
 Rybar [Russia; State-sponsored contractor] :: Volga Flood, Storm-1841 (Microsoft legacy), Rybar LLC
 Sabre Panda [China; Unknown] :: Sabre Panda
 SafePay [Unattributed; eCrime] :: 
@@ -883,6 +887,7 @@ UTA0355 [Russia; State-aligned] ::
 UTA0388 [China; State-aligned] :: UNK_DropPitch
 UTA0533 [Unattributed; Unknown] :: 
 UTA0560 [China; State-aligned] :: 
+UTA0565 [China; State-aligned] :: 
 UTA0576 [Unattributed; Unknown] :: 
 UTG-Q-008 [Unattributed; Unknown] :: 
 UTG-Q-020 [Unattributed; Unknown] :: 

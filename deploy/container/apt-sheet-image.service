@@ -1,0 +1,9 @@
+# User unit in svc-apt's manager: rebuild the pipeline's runtime image so that Debian's security fixes reach it.
+# The new image replaces :current only if the build succeeds; a failed build leaves the working image in place.
+[Unit]
+Description=APT sheet: monthly rebuild of the runtime image (Debian security updates)
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'podman build --no-cache -q -t localhost/apt-sheet-runtime:next -f /srv/apt-sheet/app/deploy/container/Containerfile /srv/apt-sheet/app/deploy/container && podman tag localhost/apt-sheet-runtime:next localhost/apt-sheet-runtime:current && podman rmi localhost/apt-sheet-runtime:next && podman image prune -f'
+TimeoutStartSec=1h
