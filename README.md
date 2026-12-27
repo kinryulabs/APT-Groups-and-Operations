@@ -9,6 +9,9 @@ Kinryu Labs and updated every two weeks.
 **[Open the sheet](https://docs.google.com/spreadsheets/d/1zdtEE5aSoYZaEHVqmhwVpBo_MUDh-wZ15QC_brWqcr4/)** ·
 [Excel](APT_Groups_and_Operations_V2.xlsx) · [JSON](export/actors.json) · [Changelog](CHANGELOG.md)
 
+The sheet's page, with a map, a graph of the links between groups and a search by any name, is at
+**[kinryu.sh/apt](https://kinryu.sh/apt/)**.
+
 ## How to use it
 
 The Index tab has one line for every name and alias, A to Z. Press Ctrl+F, type any name, and click it to open
@@ -81,7 +84,7 @@ The rules it works to are in [data/SPEC.md](data/SPEC.md).
 
 ## Corrections
 
-Email contact@kinryu.sh with the row, what is wrong, and a link. Any language.
+Open an issue on this repository, or email contact@kinryu.sh, with the row, what is wrong, and a link. Any language.
 
 ## Credits
 
