@@ -213,6 +213,8 @@ def public_payload(app):
     for row, a in zip(p["actors"], _json(Path(app) / "build" / "actors.json", [])):      # every other name, for the page's search
         names = [str(a.get(k) or "") for k in VENDORS + ["other_names", "mitre_id"]]
         row["k"] = "; ".join(n for n in names if n)
+        row["o"] = countries.codes_of(a.get("country"))                 # origin and recorded targets as country codes,
+        row["tg"] = sorted(set(countries.mentioned(a.get("target_regions"))) - set(row["o"]))      # for "who targets whom"
     return {"generated": p["generated"][:10], "published": hist[-1]["date"] if hist else "", "counts": p["counts"],
             "links": len(p["graph"]["edges"]), "actors": p["actors"], "geo": p["geo"], "graph": p["graph"],
             "history": hist}
