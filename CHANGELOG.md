@@ -1,3 +1,205 @@
+## 2026-12-28
+964 actors (15 added, 49 updated).
+
+- Added: China: APT7
+- Added: China: APT8
+- Added: Unattributed: Copy-paste compromises (unnamed actor)
+- Added: China: GTG-14010
+- Added: China: GTG-14021
+- Added: China: GTG-14022
+- Added: Iran: GTG-34001
+- Added: Iran: GTG-34007
+- Added: Israel: GTG-54009
+- Added: China: O-UNC-103
+- Added: Iran: Pumpkin Sandstorm
+- Added: China: TA419
+- Added: Russia: TA499
+- Added: China: UNK_FistBump
+- Added: China: UNK_SparkyCarp
+- Updated: Taiwan: APT-C-01 (Poison Vine / GreenSpot)
+- Updated: Syria: APT-C-37
+- Updated: South Korea: APT-C-60
+- Updated: South Korea: APT-Q-11 (ShadowTiger)
+- Updated: South Korea: APT-Q-14 (ClickOnce)
+- Updated: South Korea: APT-Q-15
+- Updated: China: APT10
+- Updated: China: APT15
+- Updated: Russia: APT28
+- Updated: Russia: APT29
+- Updated: North Korea: APT38 (BlueNoroff)
+- Updated: Iran: APT42
+- Updated: China: BlackTech
+- Updated: Russia: COLDRIVER
+- Updated: Iran: Cavern Manticore
+- Updated: China: Chimera
+- Updated: China: Circle Typhoon
+- Updated: North Korea: Contagious Interview
+- Updated: Iran: CyberAv3ngers
+- Updated: China: Evasive Panda
+- Updated: Belarus: Ghostwriter
+- Updated: Kazakhstan: Golden Falcon
+- Updated: Russia: Hitcore Corp
+- Updated: Ukraine: IT Army of Ukraine
+- Updated: North Korea: Kimsuky
+- Updated: North Korea: Lazarus Group
+- Updated: China: Lotus Blossom
+- Updated: China: Poison Carp
+- Updated: Unattributed: Rare Werewolf
+- Updated: Russia: Sector16
+- Updated: Iran: Silent Librarian (Mabna Institute)
+- Updated: China: Silver Fox
+- Updated: China: Storm-0062
+- Updated: Russia: Storm-1679
+- Updated: Unattributed: TA516
+- Updated: Unattributed: TA571
+- Updated: Pakistan: Team Insane PK
+- Updated: Iran: Tortoiseshell (Imperial Kitten)
+- Updated: Unattributed: ToyMaker
+- Updated: North Korea: TraderTraitor
+- Updated: China: Tropic Trooper
+- Updated: Russia: Turla
+- Updated: Russia: TwoNet
+- Updated: China: UAT-4356 (ArcaneDoor)
+- Updated: China: UAT-7810
+- Updated: Unattributed: Unsafe
+- Updated: Iran: Void Manticore (Handala)
+- Updated: China: Volt Typhoon
+- Updated: Brazil: theMx0nday
+
+Researcher notes:
+Pass 1 (listings): added O-UNC-103; updated CyberAv3ngers, Sector16, TraderTraitor, Lazarus Group, Silver Fox. Feed triage was by title; only selected posts were opened. Lazarus item rests on the feed summary (The Hacker News returned 403).
+Not read: CERT-UA (no December entries retrievable), Securelist RU (connection reset). Step 1 vendor and government listings outside the feed file were not browsed.
+Failed or empty fetches, not recorded: Check Point 21 Dec weekly and NemesIIS actors post, Proofpoint UAE/Saudi hack-for-hire, Securelist Rekoobe, EU leaders' 24 Dec statement, PT Amnesia RAT.
+Left out for no state attribution: APT10051 (PT), Storm-3429, HashWhisker, Zscaler's Cairn actor, IIJ PlugX. ASEC November digest not used (Volant Manticore, others).
+Pass 3 (refresh 6-10): updated Doppelganger (Meduza, 2026-12-03) and APT38 (BlueNoroff) (Binance employee intrusions, 2026-12-26). No newer item found for Storm-1516, NoName057(16) or CARR.
+The Doppelganger item rests on Meduza's two anonymous sources. Meduza names the Social Design Agency team, not "Doppelganger".
+The Binance item comes from Coin Gabbar citing the Wall Street Journal. The Journal article itself was not found or read.
+Pass 2 (refresh 1-5): no updates. Searches and fetched pages showed nothing newer for UTA0565, Aquatic Panda, Salt Typhoon, APT29 or COLDRIVER.
+Left out: Recorded Future's November 2026 CVE landscape (2026-12-09) names APT29 as conducting espionage, but the text retrieved gave no detail.
+Not readable (HTTP 403): the SecurityWeek Salt Typhoon topic page and The Hacker News APT29 label page.
+Pass 4 (refresh 11-15): updated Contagious Interview (Security Alliance, 2026-12-10) and APT42 (GTIG, 2026-11-17).
+Nothing newer found for UNC1069 (CryptoCore), Andariel, or TraderTraitor (the 2026-12-17 FBI item was already recorded).
+The Wall Street Journal report on North Korean AI use was not read and is left out.
+Pass 5 (refresh 16-20): added one Handala item (2026-12-06 threats against Eisenkot's daughter). CyberAv3ngers, MuddyWater, Tonto Team, Tropic Trooper: nothing newer found.
+Not added: April 2026 Tropic Trooper home-router DNS hijack. Only a repost (hendryadrian.com) was readable; Dark Reading returned 403.
+Tonto Team: Malpedia lists 2025-2026 reports (e.g. F6, Rostelecom-Solar) that were not read, so whether they name the group is unchecked.
+Japanese, Korean and Traditional Chinese searches for Tonto Team returned nothing relevant.
+Pass 7 (refresh 26-30): checked UAT-9244, SlippyNunchucks, Titan Panda, Torch Panda and UAT-4356. Found nothing newer than each row's latest item; no rows or updates written.
+Titan Panda and Torch Panda: the CrowdStrike profile pages were fetched and the text returned was cut off. No dated activity after 2021 was seen on them.
+Pass 6 (refresh 21-25): FamousSparrow, Jewelbug, TA410, Liminal Panda, SneakyChef checked; nothing newer found, no rows changed.
+Eclypsium (2026-12-17) mentions Liminal Panda only in a look back at the 2021 LightBasin PAM backdoor; not added.
+Pass 8 (refresh 31-35): checked Pearl Sleet, Volant Manticore, Gorbag, CopperDragon and LEAKY CASTLE. Found nothing newer, so no rows or updates.
+Not added: QuoIntelligence (2026-12-09) says LEAKY CASTLE used AI for reconnaissance, scanning and exploit preparation. The GTIG page says this of PRC-nexus actors generally, not of LEAKY CASTLE.
+For a later compress or redact pass: the LEAKY CASTLE `recent` cell has two 2026-11-17 items that overlap.
+Pass 10 (refresh 41-45): updated Rare Werewolf and Kimsuky. No new rows.
+Nothing newer found for StingyBasilisk, Mysterious Werewolf or Turla.
+The Rare Werewolf figures come from a SecurityLab press article citing BI.ZONE via Izvestia; no BI.ZONE primary page was fetched.
+The Kimsuky 2026-12-12 item rests on one independent researcher's blog; no vendor confirmation was found.
+Pass 9 (refresh 36-40): updated Hitcore Corp. Nothing newer found for CL-STA-1238, SilentAir, IcePeony, ExCobalt.
+Hitcore: DOU, dev.ua and UA.News returned 403. A search summary says the developers disputed the infected-file account; not added.
+ExCobalt: Kaspersky ICS-CERT's Q1 2026 report (seen in search only) equates it with Shedding Zmiy and Red Likho; row not changed, worth a correlate check.
+Pass 11 (refresh 46-50): all five rows checked, nothing newer found for any of them.
+UAT-7810: withdrew the item dated 2026-12-08, because the JPCERT/CC post is dated 2026-12-04. Two overlapping 2026-12-04 items remain in the cell.
+## Pass 13 (refresh 56-60)
+- Updated Lazarus Group: mid-December BLINDINGCAN activity in Japan, from secondary coverage of Gen Threat Labs. The Gen post itself was not found.
+- Nothing newer found for UNC3569, PLUME CASTLE, UNC5221 or Red Heron.
+- Left out: a 2026-12-18 TechFlow report of a SlowMist alert (Lazarus fake company "Bros Labs"). The page returned HTTP 403, so only a search summary was seen.
+## Pass 15 (new_candidates 6-10)
+- New rows: GTG-14010 and GTG-14021 (China, Anthropic September 2026 report, single source, Low).
+- Left out: APT-C-30 and APT-C-33. The 360 pages showed only a title or did not load, and searches found no state attribution.
+- Left out: Attor. ESET describes a malware platform and names no state.
+Pass 14 (new_candidates 1-5): one new row, Copy-paste compromises (unnamed actor), Unattributed, Low. No updates.
+The advisory text was read from a mailing list copy (mailman.anu.edu.au), as cyber.gov.au refused the fetch.
+Left out: APT-C-31, APT-C-42 and BladeHawk (no state link in anything read; 360 pages were empty, QiAnXin returned 403).
+Left out: TwoSail Junk, already noted in the BrazenBamboo overlaps (Securelist pages could not be fetched).
+Pass 12 (refresh 51-55): APT28 got one item, Symantec's HOOKEDGE intrusions, read via Cyber Security News. Symantec's own report was not fetched.
+APT28: the older 2026-10 "details unverified" NATO sentence looks like the same report. It was left in place for a redact pass.
+BO Team: the 2026-11 Log4Shell item is still unverified. Secondary pages credit Kaspersky ICS CERT, but those fetched returned errors and no primary report was found.
+Volt Typhoon, UNC6201, TrueChaos: nothing newer found. A TrueConf installer compromise credited to Head Mare is a separate event and was not added.
+Pass 17 (new_candidates 16-20): new rows TA419 (China-aligned) and TA499 (Russia-aligned, Dormant; no 2024-2026 reporting found).
+Left out: GTG-84006 (MEK/NCRI-aligned, no state link indicated; Anthropic report section not read, the fetch tool refused that part of the page).
+Left out: Operation Poison Needles (campaign, no attribution found; 360 blog did not resolve) and TA866 / Asylum Ambuscade (eCrime, no state named in what was read).
+## Pass 16 (new_candidates 11-15)
+- New rows: GTG-14022, GTG-34001, GTG-34007, GTG-54009, all Low confidence (Anthropic only). No updates.
+- Left out GTG-30006: Anthropic calls it Iranian but names no state link.
+- The report was read through a summarising fetch tool, so wording is paraphrased. Its last part (past character 200,000) was not read.
+## Pass 18 (new_candidates 21-25)
+- Added UNK_FistBump and UNK_SparkyCarp (China-aligned per Proofpoint, Low). Noted Mandiant's UNC5291 on Volt Typhoon as an overlap, not an alias.
+- ViceLeaker left out: no attribution on the pages read; the Securelist report failed to load (connection reset).
+- DIZZY PANDA / LadyBoyle left out: only an aggregator listing (country CN, actor unknown); no primary source found.
+## Pass 19 (new_candidates 26-28)
+- New rows, all Low and Dormant: APT7, APT8, Pumpkin Sandstorm. No dated activity found for any, so first_seen, last_seen and recent are blank. Dormant is a judgement, not sourced.
+- The USCC 2022 chapter that search results say lists APT7/APT8 malware could not be fetched, so it is not cited.
+- APT8: the community sheet (China:76, Violin Panda, filed under APT20) calls it APT8. Mandiant's page lists APT8 and APT20 separately, so APT8 has its own row.
+- Pumpkin Sandstorm: the sheet's copy of Microsoft's 2023 table puts ZeroCleare beside DEV-0146. No fetched Microsoft page confirms it, so it is not linked to the ZeroCleare row.
+Pass 20 (fix 1-5): added source links for TA516, TA571, Team Insane PK, ToyMaker and TwoNet. TwoNet set to Historic after Forescout reported its shutdown notice.
+TA516: the Remcos RAT link is now marked (unverified). The SmokingDro alias was not found on the Malpedia page.
+ToyMaker: the Talos post returned 403. Details rest on Anvilogic's summary of it; the Talos link comes from search results.
+## Pass 22 (fix 11-15)
+- Set Unit 42 names for Chimera, Circle Typhoon, Evasive Panda and Ghostwriter from Unit 42's tracked-actors page; the tag pages did not name the actors. Moved White Lynx out of Ghostwriter's other_names.
+- Tropic Trooper: added alias Red Orthrus (Sophos profile, which credits it to PwC; no PwC page read).
+- Tropic Trooper mandiant column left empty: the APT23 entries read on Mandiant's page do not name Tropic Trooper, and the rest of the page mentions neither name.
+Pass 21 (fix 6-10): Unit 42 names set for COLDRIVER, Poison Carp, Silent Librarian and Tortoiseshell; UnSafe (eCrime, linter fix) sourced and marked Active.
+Nahr Elbard / Nahr el bared left off COLDRIVER: Sophos lists Lastline's Cold River under Iran's COBALT EDGEWATER (APT34). MISP naming collision.
+TA4900: Proofpoint uses it for COBALT DICKENS, a "related group" to TA407, so noted in overlaps, not added as an alias.
+DUSTYCAVE left out: search results only (SOCRadar page returned 403; Google report PDF unreadable here). Red Dev 16 rests on Malpedia only.
+Pass 23 (fix 16-20): set Microsoft names Shadow Typhoon, Oka Flood and Crystal Typhoon; old Storm names kept as aliases.
+Added aliases to APT-C-01 (Poison Ivy Group, 穷奇, 白海豚, 绿斑) and APT-C-37 (拍拍熊). No tools, campaigns or separate actors among them.
+360's own pages showed only a title, so the Chinese names rest on the MISP galaxy copy of 360's list.
+Antiy and Virus Bulletin pages could not be fetched (404 and 403).
+- Pass 24 (fix 21-25): added aliases for APT-Q-14, Golden Falcon, IT Army of Ukraine and APT29 (SolarStorm, ATK7, ICECAP).
+- Domestic Kitten unchanged: Bouncing Golf is a Trend Micro campaign name, and the link is "not definite".
+- APT29 "Solar Phoenix" left out: seen only in aggregator lists (MISP, Strobes), not in the Unit 42 group list as far as read.
+- The 360 report pages (168, 11) returned only a title; other sources were used.
+- Pass 25 (fix 26-30): added catalogue aliases to BlackTech, Lotus Blossom, APT10, APT15 and APT28. Set BlackTech unit42 to Manga Taurus and Lotus Blossom secureworks to BRONZE ELGIN. No new rows.
+- Some aliases rest only on the Malpedia list: Mobwork, Red Djinn, Red Salamander, Red Vulture, ATK1, ATK41, happyyongzi, Granite Taurus, T-APT-12, 奇幻熊 (there as a 360 article title). Manga Taurus also rests on Malpedia, which cites a Unit 42 page.
+- Unit 42 atom pages for Manga Taurus and Granite Taurus, and the 360 APT28 page, did not show the content when fetched.
+## Pass 27 (forces 6-8)
+- Checked Argentina's Joint Cyber Defense Command, Australian Signals Directorate and ADF Cyber Command. No entry changed.
+- Ámbito (2026-09-10, search summary only, page returned 403) reports the Argentine command's move degraded its defences. Not added.
+- The ASD offensive cyber page and two defence.gov.au news pages did not load. Other fetched pages were used instead.
+## Pass 29 (correlate 5-8)
+- APT-C-61 vs Bitter, Patchwork, SideWinder and Transparent Tribe: all four marked distinct. No rows changed.
+- The only tie on file is co-listing in 360's South Asia table. Searches found no source connecting APT-C-61 to any of the four.
+- Could not read either 360 annual report (2022 PDF returned unreadable, 2023 PDF too large), so the table listing was not re-checked.
+- Pass 26 (forces 1-5): added a Saudi unit (MoD General Department of Cybersecurity, sourced to Ajel); updated Bulgaria, Finland and Armenia, now marked verified. Albania unchanged.
+- Bulgaria: the 1 September 2021 formation date still rests on Wikipedia only and is marked unverified.
+- Armenia: mil.am (2020) names Subdivision 1991 but does not mention cyber; the cyber role stays unverified (Armenpress and News.am returned 403). No newer page on the unit was found.
+- Finland: the current evidence is a job notice reposted on duunitori.fi; puolustusvoimat.fi pages returned 403.
+Pass 28 (correlate 1-4): three relates (APT-C-60 with APT-Q-11, APT-Q-14, APT-Q-15) and one distinct (APT-C-59 / APT-C-62). No merges.
+The APT-C-60 links rest on Qi An Xin's APT-Q-12 overlaps plus Cyble's hedged "may" for APT-C-60 and APT-Q-12.
+Not read: the 360 2022 PDF (text not extractable). The Qi An Xin DevilTiger page returned 403, so a reprint on ctfiot was used.
+Pass 30 (redact 1-2): removed the unverified/unsourced markers on Cavern Manticore and theMx0nday; both statements are kept.
+Cavern: the Securelist pages did not load; support is VMTech's report of Kaspersky's low-confidence OilRig link, not Kaspersky's own page.
+theMx0nday: the Wordfence post came back empty; text was read from a copy on swiftupdates.ca. Wordfence infers the Brazil base.
+Pass 31 (compress): condensed Turla `recent`; all dated items kept in their original order, no research done and no sources re-checked.
+Dropped detail: ShadowWraith and STOCKSTAY internals, FrostyMorph, some older Qi An Xin tradecraft. Validator wording and compress checks pass (it counts the entry as "without link", as compress entries carry none).
+Review: 9 ok, 1 corrected, 0 removed, 0 unverified
+- UNK_FistBump (corrected): target_sectors listed semiconductor design, which Proofpoint's section on this cluster does not; now manufacturing, packaging, testing and supply chain.
+Review: 7 ok, 3 corrected, 0 removed, 0 unverified
+- GTG-14021 corrected: the state security bureau "requested" venue details; the entry said it "gathered" them.
+- GTG-34001 corrected: account telemetry was missing from the stated attribution basis.
+- GTG-54009 corrected: June 2026 was the ban date, not the start of activity. The page does not say Claude created the 255+ synthetic accounts.
+Review: 7 ok, 1 corrected, 0 removed, 2 unverified
+- TraderTraitor (corrected): the entry said the repository malware stole credentials and cryptocurrency. The FBI says it gave access to devices and the actors then stole.
+Review: 7 ok, 3 corrected, 0 removed, 0 unverified
+- Cyber Division, Finnish Defence Forces C5 Agency: ICDS PDF unreadable, so the January 2015 sentence is marked unverified and established is blank.
+- Unit 1991: "Armed Forces unit" not found on mil.am; News.am refused the fetch, so its undated sentence and link were removed; established is blank.
+- CyberAv3ngers: the Lashgarian sanction was missing and the description of their post is The Record's.
+Review: 6 ok, 4 corrected, 0 removed, 0 unverified
+- Lazarus Group: the item did not say the Lazarus link is Gen's suspicion; "latest activity" was really the latest detection.
+- Volt Typhoon: the recent item omitted Mandiant's medium-confidence qualifier on UNC5291.
+- TA516: "Financially motivated" is not stated on the cited Proofpoint page.
+- TwoNet: the sentence dated the announcement more firmly than Forescout's wording does.
+Review: 10 ok, 0 corrected, 0 removed, 0 unverified
+Review: 7 ok, 3 corrected, 0 removed, 0 unverified
+- APT-C-01 (Poison Vine / GreenSpot): removed recent_add that dated an undated Malpedia/MISP listing as 2026-12; aliases kept.
+- APT-C-37: removed recent_add that dated an undated MISP listing as 2026-12; alias kept.
+- APT-Q-14 (ClickOnce): removed redundant alias 旺刺组织 (row already has 旺刺); link kept.
+Review: 4 ok, 2 corrected, 0 removed, 0 unverified
+- APT28 (corrected): alias 奇幻熊 was not found on either linked page; removed.
+- theMx0nday (corrected): the day in 2022-03-01 was not on any page read, now 2022-03; swiftupdates.ca link returned an empty page and was removed.
+
 ## 2026-12-27
 949 actors (5 added, 52 updated).
 

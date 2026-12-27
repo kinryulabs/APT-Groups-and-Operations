@@ -202,6 +202,8 @@ def pipeline(tmp, claude_script):
     os.environ.update(CLAUDE_BIN=str(fake), CLAUDE_CODE_OAUTH_TOKEN="test", APT_NET_WAIT="0", ONEVIEW_NOTIFY_OFF="1")
     for k in [k for k in os.environ if k.startswith(("APT_", "TG_")) and k not in ("APT_NET_WAIT",)]:
         os.environ.pop(k, None)             # the gate runs this inside the service's environment: none of its settings may leak in
+    os.environ["APT_PARALLEL"] = "1"        # one session after another, unless a test asks for more
+    os.environ["APT_VENDOR_NAMES"] = "0"    # no downloads from a self-test
     spec = importlib.util.spec_from_file_location("apt_run", ROOT / "pipeline/run.py")
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     m.WORK, m.DATA = tmp / "work", tmp / "data"
@@ -414,6 +416,109 @@ def test_feed_fetch_retries_a_dropped_connection_but_not_a_refusal():
             assert len(calls) == 1, calls
     finally:
         feeds.urllib.request.urlopen = real
+
+
+PY_FAKE = """exec python3 -I - "$@" <<'PY'
+import json, os, re, sys, time, datetime
+prompt = sys.argv[2]
+trace = %r
+def mark(w):
+    with open(trace, "a") as f: f.write(f"{w} {time.time():.3f}\\n")
+m = re.search(r"Write only inside `([^`]+)/`", prompt)
+d = m.group(1) if m else None
+stamp = datetime.date.today().strftime("%%Y%%m%%d")
+mark("start"); time.sleep(0.25)
+%s
+mark("end")
+print(json.dumps({"is_error": False, "total_cost_usd": 0.1, "num_turns": 3}))
+PY"""
+
+
+def most_at_once(trace):
+    n = top = 0
+    for w, _ in sorted((l.split() for l in Path(trace).read_text().splitlines()), key=lambda x: (float(x[1]), x[0] == "start")):
+        n += 1 if w == "start" else -1; top = max(top, n)
+    return top
+
+
+def test_research_side_by_side_merges_each_sessions_own_files():
+    import os
+    with tempfile.TemporaryDirectory() as d:
+        body = """
+assert d, "a side-by-side session must be told its own folder"
+rows = re.findall(r'"common_name": "(Row [0-9]+)"', prompt)
+if rows:
+    json.dump({r: {"checked": ["q"], "result": "nothing newer"} for r in rows}, open(f"{d}/ledger_{stamp}.json", "w"))
+    json.dump([{"common_name": rows[0], "recent_add": "2099-01: x."}], open(f"{d}/add_{stamp}_updates.json", "w"))
+    json.dump([{"common_name": "Same Actor", "actor_type": "State", "summary": rows[0]}], open(f"{d}/add_{stamp}.json", "w"))
+    open(f"{d}/run_notes.md", "w").write("note from " + rows[0] + "\\n")
+"""
+        m = pipeline(d, PY_FAKE % (str(Path(d) / "trace"), body))
+        os.environ["APT_PARALLEL"] = "4"
+        m.research()
+        assert most_at_once(Path(d) / "trace") >= 3, "sessions did not run at the same time"
+        led = json.loads((m.WORK / f"ledger_{m.STAMP}.json").read_text())
+        assert len(led) == 40 and all(m.done(v) for v in led.values()), len(led)
+        assert len(json.loads((m.WORK / "checked.json").read_text())) == 40
+        upd = json.loads((m.DATA / f"add_{m.STAMP}_updates.json").read_text())
+        assert sorted(u["common_name"] for u in upd) == sorted(f"Row {i}" for i in range(0, 40, 5)), upd
+        new = json.loads((m.DATA / f"add_{m.STAMP}.json").read_text())
+        assert [r["common_name"] for r in new] == ["Same Actor"], "the same new row from two sessions must be kept once"
+        assert sum("the first stands" in x for x in m.LOG) == 7, m.LOG
+        assert (m.WORK / "run_notes.md").read_text().count("note from") == 8
+        assert not list(m.WORK.glob("w[0-9][0-9]")), "session folders must not be left behind"
+        assert m.state()["research"] == f"ran {m.TODAY}" and m.SPENT["failed"] == 0 and abs(m.SPENT["held"]) < 1e-9, m.SPENT
+        assert any("4 sessions at a time" in x for x in m.LOG)
+
+
+def test_review_side_by_side_changes_the_files_only_when_every_session_ends_well():
+    import os
+    rows = [{"common_name": n, "recent_add": "2099-01: x."} for n in ("Alpha", "Bad One", "Gamma", "Delta", "Fail Me", "Zeta", "Eta")]
+    body = """
+assert d and "hold only the entries you are to check" in prompt
+if "Fail Me" in prompt and os.environ.get("FAKE_FAIL"):
+    print(json.dumps({"is_error": True, "result": "API Error", "total_cost_usd": 0})); sys.exit(0)
+for f in os.listdir(d):
+    if f.startswith("add_"):
+        es = json.load(open(f"{d}/{f}"))
+        json.dump([e for e in es if e["common_name"] != "Bad One"], open(f"{d}/{f}", "w"))
+json.dump([{"common_name": "x", "verdict": "ok", "why": "y"}], open(f"{d}/review_{stamp}.json", "w"))
+"""
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, PY_FAKE % (str(Path(d) / "trace"), body))
+        os.environ.update(APT_PARALLEL="3", APT_REVIEW_CHUNK="3")
+        f = m.DATA / f"add_{m.STAMP}_updates.json"; f.write_text(json.dumps(rows))
+        m.review()
+        left = [e["common_name"] for e in json.loads(f.read_text())]
+        assert left == ["Alpha", "Gamma", "Delta", "Fail Me", "Zeta", "Eta"], left
+        assert most_at_once(Path(d) / "trace") >= 2 and m.state()["review"] == f"ran {m.TODAY}: 7 in, 6 out", m.state()
+        assert len(json.loads((m.WORK / f"review_{m.STAMP}.json").read_text())) == 3 and not list(m.WORK.glob("r[0-9][0-9]"))
+    with tempfile.TemporaryDirectory() as d:        # one session of three fails, twice: nothing is half-applied, the cycle is held
+        m = pipeline(d, PY_FAKE % (str(Path(d) / "trace"), body))
+        os.environ.update(APT_PARALLEL="3", APT_REVIEW_CHUNK="3", FAKE_FAIL="1")
+        try:
+            f = m.DATA / f"add_{m.STAMP}_updates.json"; f.write_text(json.dumps(rows))
+            m.review()
+        finally:
+            os.environ.pop("FAKE_FAIL")
+        held = m.WORK / "held" / f.name
+        assert not f.exists() and json.loads(held.read_text()) == rows, "a half-finished review must leave the entries as the researcher wrote them"
+        assert m.state()["review"].startswith("held") and not list(m.WORK.glob("r[0-9][0-9]"))
+
+
+def test_sessions_that_hit_one_usage_limit_together_share_one_wait():
+    import time
+    import datetime as dt
+    with tempfile.TemporaryDirectory() as d:
+        m = pipeline(d, "true")
+        slept = []; m.sleep_until = slept.append
+        at = (dt.datetime.now().astimezone() + dt.timedelta(hours=2)).strftime("%-I:%M%p").lower()
+        msg = f"You've hit your weekly limit · resets {at}"
+        began = time.time() - 5
+        assert m.limit_wait("refresh 1-5", msg, began) is True and len(slept) == 1
+        assert m.limit_wait("refresh 6-10", msg, began) is True and len(slept) == 1, "a session caught by the same limit runs again without a second wait"
+        assert m.limit_wait("refresh 11-15", msg, time.time() + 1) is False and len(slept) == 1, "the limit is still there after the wait: a failure"
+        assert m.limit_wait("refresh 1-5", "API Error: Connection error", began) is False
 
 
 if __name__ == "__main__":

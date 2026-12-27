@@ -1,10 +1,20 @@
-# name | language | feed URL        (one per line; a feed that fails is logged and skipped)
+# name | language | feed URL | options
+#
+# One feed per line. The fourth column is optional and holds any of, separated by spaces:
+#   filtered   a general feed (news, press releases, a whole company blog): a post is kept only if it names a row
+#              already in the sheet or reads as state activity (STATE in feeds.py)
+#   cap=N      at most N posts from this feed per run (default 40)
+#   stale=N    days without a new item before the feed is reported stale (default 45); for slow publishers
+# A feed that fails, or answers with nothing recent, is logged, counted in work/feed_health.json and handed to the
+# listings pass, which reads that source's own pages instead. A site that refuses the reader stays listed as refusing.
+
+# --- vendor research
 Google Threat Intelligence | en | https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v
 Microsoft Security | en | https://www.microsoft.com/en-us/security/blog/feed/
 Unit 42 | en | https://unit42.paloaltonetworks.com/feed/
 Cisco Talos | en | https://feeds.feedburner.com/feedburner/Talos
 ESET WeLiveSecurity | en | https://www.welivesecurity.com/en/rss/feed/
-Kaspersky Securelist | en | https://securelist.com/feed/
+Kaspersky Securelist | en | https://feeds.feedburner.com/Securelist
 Check Point Research | en | https://research.checkpoint.com/feed/
 Trend Micro Research | en | https://feeds.feedburner.com/TrendMicroResearch
 Sophos | en | https://news.sophos.com/en-us/category/threat-research/feed/
@@ -21,10 +31,104 @@ Seqrite | en | https://www.seqrite.com/blog/feed/
 Sekoia | en | https://blog.sekoia.io/feed/
 Citizen Lab | en | https://citizenlab.ca/feed/
 Amnesty Security Lab | en | https://securitylab.amnesty.org/feed/
+Fortinet FortiGuard Labs | en | https://feeds.fortinet.com/fortinet/blog/threat-research
+HarfangLab | en | https://harfanglab.io/insidethelab/feed/
+Silent Push | en | https://www.silentpush.com/feed/
+QuoIntelligence | en | https://quointelligence.eu/feed/
+Natto Thoughts | en | https://nattothoughts.substack.com/feed
+Bitdefender Labs | en | https://www.bitdefender.com/blog/api/rss/labs/ | stale=75
+Sygnia | en | https://www.sygnia.co/feed/
+Cloudflare Cloudforce One | en | https://blog.cloudflare.com/tag/cloudforce-one/rss/ | stale=75
+The DFIR Report | en | https://thedfirreport.com/feed/ | stale=90
+Dragos | en | https://www.dragos.com/blog.rss | stale=90
+DomainTools | en | https://rss.app/feeds/_22lRQJMKndkBEjVr.xml
+DomainTools Investigations | en | https://rss.app/feeds/_6EavJGnrhVEC22vA.xml
+Validin | en | https://www.validin.com/index.xml | cap=10 stale=75
+XLab (Qi An Xin) | en | https://blog.xlab.qianxin.com/rss/ | stale=75
+ThreatBook | en | https://threatbook.io/blog/rss.xml | stale=90
+Cyble | en | https://cyble.com/feed/ | filtered
+Team Cymru | en | https://www.team-cymru.com/post/rss.xml | filtered cap=15
+Rapid7 | en | https://blog.rapid7.com/rss/ | filtered cap=15
+Huntress | en | https://www.huntress.com/blog/rss.xml | filtered cap=15
+Censys | en | https://censys.com/feed/ | filtered cap=15
+GreyNoise | en | https://www.greynoise.io/blog/rss.xml | filtered cap=15
+Arctic Wolf | en | https://arcticwolf.com/resources/blog/feed/ | filtered cap=15
+Malwarebytes | en | https://www.malwarebytes.com/blog/feed/index.xml | filtered cap=15
+Eclypsium | en | https://eclypsium.com/feed/ | filtered cap=15
+Darktrace | en | https://www.darktrace.com/blog/rss.xml | filtered cap=15
+Intel 471 | en | https://intel471.com/blog/feed | filtered cap=15
+Flashpoint | en | https://flashpoint.io/feed/ | filtered cap=15
+SOCRadar | en | https://socradar.io/feed/ | filtered cap=15
+Bitsight | en | https://www.bitsight.com/blog/rss.xml | filtered cap=15
+Okta Security | en | https://sec.okta.com/rss.xml | filtered cap=15
+NSFOCUS | en | https://nsfocusglobal.com/feed/ | filtered cap=15
+Access Now | en | https://www.accessnow.org/feed/ | filtered cap=15
+
+# --- governments: CERTs, justice, sanctions
 CISA advisories | en | https://www.cisa.gov/cybersecurity-advisories/all.xml
 NCSC-UK | en | https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
+US DoJ National Security Division | en | https://www.justice.gov/news/rss?type=press_release&f%5B0%5D=facet_components%3A361 | filtered cap=20
+US DoJ cybercrime releases | en | https://www.justice.gov/news/rss?type=press_release&f%5B0%5D=facet_topics%3A3911 | filtered cap=20
+FBI press releases | en | https://www.fbi.gov/feeds/national-press-releases/rss.xml | filtered cap=20
+FBI IC3 announcements | en | https://www.ic3.gov/PSA/RSS | filtered stale=90
+Canada CCCS | en | https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en | filtered cap=15
+Australia ACSC advisories | en | https://www.cyber.gov.au/rss/advisories | stale=120
+Australia ACSC alerts | en | https://www.cyber.gov.au/rss/alerts | filtered cap=15
+CERT-EU threat intelligence | en | https://cert.europa.eu/publications/threat-intelligence-rss | stale=90
+CERT-FR CTI | fr | https://www.cert.ssi.gouv.fr/cti/feed/ | stale=90
+CERT Polska | en | https://cert.pl/en/rss.xml | filtered cap=15
+NUKIB Czechia | cs | https://nukib.gov.cz/rss.xml | filtered cap=15
+BSI Germany press | de | https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_Presse_Veranstaltungen.xml | filtered cap=15
+UK National Crime Agency | en | https://www.nationalcrimeagency.gov.uk/news?format=feed&type=rss | filtered cap=15
+UK OFSI sanctions | en | https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation.atom | filtered cap=15
+UK FCDO on cyber | en | https://www.gov.uk/search/news-and-communications.atom?keywords=cyber&organisations%5B%5D=foreign-commonwealth-development-office | filtered cap=15
+EU Council press | en | https://www.consilium.europa.eu/en/rss/pressreleases.ashx | filtered cap=15
+
+# --- news (filtered, except the one section feed that is already about state activity)
+The Record nation-state | en | https://therecord.media/news/nation-state/feed | cap=15
+The Record | en | https://therecord.media/feed | filtered cap=15
+CyberScoop | en | https://cyberscoop.com/feed/ | filtered cap=15
+The Hacker News | en | https://feeds.feedburner.com/TheHackersNews | filtered cap=15
+Risky Business News | en | https://news.risky.biz/rss/ | filtered cap=15
+BleepingComputer | en | https://www.bleepingcomputer.com/feed/ | filtered cap=15
+NK News | en | https://www.nknews.org/feed/ | filtered cap=10
+
+# --- Ukrainian, Russian
 CERT-UA | uk | https://cert.gov.ua/api/articles/rss
+Securelist RU | ru | https://securelist.ru/feed/
+Positive Technologies (Habr) | ru | https://habr.com/ru/rss/companies/pt/articles/ | filtered cap=15
+F6 (Habr) | ru | https://habr.com/ru/rss/companies/f6/articles/ | filtered cap=15
+BI.ZONE (Habr) | ru | https://habr.com/ru/rss/companies/bizone/articles/ | filtered cap=15
+Solar (Habr) | ru | https://habr.com/ru/rss/companies/solarsecurity/articles/ | filtered cap=15
+Kaspersky (Habr) | ru | https://habr.com/ru/rss/companies/kaspersky/articles/ | filtered cap=15
+SecurityLab.ru | ru | https://www.securitylab.ru/_services/export/rss/ | filtered cap=15
+Xakep | ru | https://xakep.ru/feed/ | filtered cap=15
+
+# --- Japanese
 JPCERT/CC Eyes | en | https://blogs.jpcert.or.jp/en/atom.xml
+JPCERT/CC Eyes (Japanese) | ja | https://blogs.jpcert.or.jp/ja/atom.xml
+IIJ SECT | ja | https://sect.iij.ad.jp/index.xml | stale=120
+Macnica | ja | https://security.macnica.co.jp/atom.xml | stale=120
+LAC | ja | https://www.lac.co.jp/lacwatch/feed.xml | filtered cap=15
+IIJ wizSafe | ja | https://wizsafe.iij.ad.jp/feed/ | filtered cap=15
+NRI Secure | ja | https://www.nri-secure.co.jp/blog/rss.xml | filtered cap=15
+piyolog | ja | https://piyolog.hatenadiary.jp/feed | filtered cap=15
+ScanNetSecurity | ja | https://scan.netsecurity.ne.jp/rss/index.rdf | filtered cap=15
+
+# --- Korean
 AhnLab ASEC | en | https://asec.ahnlab.com/en/feed/
 Genians | ko | https://www.genians.co.kr/blog/rss.xml
-Securelist RU | ru | https://securelist.ru/feed/
+AhnLab ASEC (Korean) | ko | https://asec.ahnlab.com/ko/feed/ | filtered cap=15
+ESTsecurity Alyac | ko | https://blog.alyac.co.kr/rss | filtered cap=15
+KISA KrCERT notices | ko | https://www.boho.or.kr/kr/rss.do?bbsId=B0000133 | filtered cap=15
+DailySecu | ko | https://www.dailysecu.com/rss/allArticle.xml | filtered cap=15
+
+# --- Chinese, Taiwanese
+TWCERT/CC news | zh-TW | https://www.twcert.org.tw/tw/rss-104-1.xml
+iThome security | zh-TW | https://www.ithome.com.tw/rss/security | filtered cap=15
+4hou | zh | https://www.4hou.com/feed | filtered cap=15
+
+# --- Hebrew, Persian, Vietnamese (general technology news; nothing narrower answers the reader)
+Ynet technology | he | https://www.ynet.co.il/Integration/StoryRss544.xml | filtered cap=10
+Zoomit | fa | https://www.zoomit.ir/feed/ | filtered cap=10
+VnExpress technology | vi | https://vnexpress.net/rss/so-hoa.rss | filtered cap=10

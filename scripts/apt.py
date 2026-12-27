@@ -6,6 +6,8 @@
   apt.py show NAME...               print full rows
   apt.py validate FILE...           schema / enum / link / duplicate check of researcher output
   apt.py gaps mitre|ms|misp [-v]    actors in a reference catalogue that have no row
+  apt.py gaps catalogues [-v]       the catalogues (ATT&CK enterprise/ICS/mobile, MISP galaxy, 360 list): entries with no row and
+                                    synonyms that rows lack; both feed `plan` (new_candidates and fix)
   apt.py batch misp N [--per K]     split the MISP gap list into N research batches (work/batch_*.json)
   apt.py brief BATCHFILE OUT.json   print a ready-to-send researcher brief for one batch
   apt.py plan                       state-focused work list for one refresh cycle (work/plan.json)
@@ -302,6 +304,22 @@ def misp_missing(ix):
 
 
 def cmd_gaps(ar):
+    if ar.source == "catalogues":
+        A = actors()
+        entries, status = load_catalogues()
+        cands, gaps, stats = catalogue_work(A, entries)
+        for key, label, rel, _, _, _ in CATALOGUE_FILES:
+            st = stats.get(label)
+            print(f"{label:24} {status.get(key, '')}" + (f": {st['in_scope']} in scope, {st['matched']} are an existing row, {st['covered']} known by a synonym or on several rows, "
+                  f"{st['no_row']} with no row ({st['candidates']} candidates, {st['out_of_scope']} out of scope), {st['alias_rows']} rows lack synonyms" if st else ""))
+        print(f"{len(cands)} candidates after merging the same actor across catalogues; {len(gaps)} rows lack catalogue synonyms"
+              f" ({sum(1 for g in gaps.values() if alias_tier(g['row']) == 0)} of them state rows with no vendor name and no ATT&CK ID)")
+        if ar.verbose:
+            for m in cands:
+                print(f"  NEW   {m['source']:28} | {m['country'] or '?':14} | {m['name']} | {', '.join(m['synonyms'][:4])} | refs {len(m['refs'])} | {m['scope']}")
+            for n, g in sorted(gaps.items(), key=lambda kv: (alias_tier(kv[1]['row']), kv[0])):
+                print(f"  ALIAS tier {alias_tier(g['row'])} | {n} | " + "; ".join(f"{k}: {', '.join(v[:ALIAS_CAP])}" for k, v in g["missing"].items()))
+        return
     ix = Index(actors())
     if ar.source == "misp":
         miss = misp_missing(ix)
@@ -393,6 +411,417 @@ STATE_TYPES = ("State", "State-sponsored contractor", "State-aligned", "Hacktivi
 CRIME_HINT = re.compile(r"\bSPIDER\b|^GOLD |^TA\d|ransom|^Storm-|Tempest|stealer|\bBEC\b|carding|hacktivis|leak|\bSec\b|Team$|cryptomin|phishing kit|access broker", re.I)
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# Further actor catalogues. They feed the plan only: a catalogue entry with no row becomes a `new_candidates` item, and
+# synonyms a catalogue lists for an existing row become a `fix` item. Nothing here writes a row; the research passes
+# check every name against a primary source. The files are untrusted downloads (pipeline/run.py sync): json.loads
+# only, every value type-checked and cut to length before it reaches a plan that a research session will read.
+#
+# Licence / terms per catalogue, checked 2026-12-28:
+#   MITRE ATT&CK enterprise, ICS, mobile   royalty-free for research, development and commercial use, with MITRE's
+#                                          copyright line on any copy (mitre/cti LICENSE.txt)
+#   360.net APT list, MISP threat actors   from MISP/misp-galaxy: CC0 1.0 or BSD 2-clause
+# Not wired, on purpose:
+#   ETDA / ThaiCERT Threat Group Cards     apt.etda.or.th/robots.txt disallows the export (/cgi-bin/getmisp.cgi) for
+#                                          robots; the data is CC BY-NC-SA 4.0, which this CC BY sheet cannot take from
+#   Malpedia actors                        CC BY-NC-SA 3.0, and all but 3 of its 1,139 actors are MISP galaxy entries:
+#                                          no candidate the galaxy does not give
+#   StrangerealIntel/EternalLiberty        no licence in its repository
+#   MISP tidal-groups                      no synonyms; ATT&CK again plus ransomware
+#   MISP microsoft-activity-group          a copy of the Microsoft list already used
+# parse_galaxy still reads the Malpedia and ETDA layouts (a dict of entries; several names in one value), which costs
+# nothing and is covered by the self-test, should the owner obtain either under other terms.
+import unicodedata
+
+# key, name given as `source` in the plan, file under ROOT, format, how the entry's own name is split into names,
+# whether entries with no row are proposed as candidates. The MISP galaxy's are also proposed by misp_missing above,
+# with an older and looser test; the two are merged by name, so an actor is one item.
+CATALOGUE_FILES = [
+    ("mitre", "MITRE ATT&CK", "source/mitre/enterprise-attack.json", "stix", None, True),
+    ("mitre-ics", "MITRE ATT&CK ICS", "source/mitre/ics-attack.json", "stix", None, True),
+    ("mitre-mobile", "MITRE ATT&CK Mobile", "source/mitre/mobile-attack.json", "stix", None, True),
+    ("360net", "360 APT list", "source/misp/360net.json", "galaxy", r"\s+-\s+", True),
+    ("misp", "MISP", "source/misp/threat-actor.json", "galaxy", None, True),
+]
+CATALOGUE_STATE_LISTS = {"360net"}         # a list of state-linked groups by its own definition
+CATALOGUE_LEAD_ONLY = set()                # keys whose text is NC-SA: a lead, never copied (none wired today)
+ALIAS_CAP = 8                              # synonyms named per row in one fix item
+ISO_MORE = {"GB": "United Kingdom", "UK": "United Kingdom", "TW": "Taiwan", "ES": "Spain", "MY": "Malaysia", "SA": "Saudi Arabia",
+            "CO": "Colombia", "MX": "Mexico", "AU": "Australia", "AT": "Austria", "DE": "Germany", "NL": "Netherlands",
+            "JP": "Japan", "SG": "Singapore", "UZ": "Uzbekistan", "YE": "Yemen", "CA": "Canada", "QA": "Qatar", "JO": "Jordan",
+            "BD": "Bangladesh", "TH": "Thailand", "PH": "Philippines", "MM": "Myanmar", "NP": "Nepal", "LK": "Sri Lanka",
+            "AZ": "Azerbaijan", "AM": "Armenia", "GE": "Georgia", "CU": "Cuba", "VE": "Venezuela", "ET": "Ethiopia",
+            "ZA": "South Africa", "SD": "Sudan", "BH": "Bahrain", "KW": "Kuwait", "OM": "Oman", "PL": "Poland", "GR": "Greece",
+            "AMERICA": "United States", "USA": "United States", "UAE": "United Arab Emirates"}
+FIN_MOTIVE = re.compile(r"financ|cyber ?crime|extortion|business email|ransom", re.I)
+STATE_MOTIVE = re.compile(r"espionage|sabotage|destruction|information operations", re.I)
+CRIME_NAME = re.compile(r"\bSPIDER\b|\bJACKAL\b|^GOLD |^TA[58]\d\d\b|^TA2\d{3}\b|^FIN\d|ransom|^Storm-|Tempest$|stealer|\bBEC\b|locker\b|\bSec\b|Sec$|Team$|Anonymous|Cyber Army", re.I)
+CRIME_TEXT = re.compile(r"ransomware|financially[- ]motivated|financial gain|cyber ?crim|e-?crime\b|extortion|carding|banking (?:trojan|malware)|"
+                        r"crypto ?(?:min|jack)|access broker|stealer|\bBEC\b|business email compromise|skimm|fraud|hacktivis|defac|"
+                        r"DDoS|script kiddie|malware[- ]as[- ]a[- ]service|phishing[- ](?:kit|as[- ]a[- ]service)|point[- ]of[- ]sale|\bcriminal|"
+                        r"economically motivated|botnet|malvertis|\bscam|data breach|credit card|\bclaim(?:s|ed|ing)\b|"
+                        r"sell(?:s|ing) (?:unauthori[sz]ed |initial )?access|\bhacker who\b", re.I)
+STATE_TEXT = re.compile(r"espionage|state[- ](?:sponsored|backed|aligned|linked|affiliated|nexus)|nation[- ]state|government[- ](?:backed|sponsored|linked)|"
+                        r"intelligence (?:service|agency|agencies|directorate|bureau|organi[sz]ation)|\bAPT\b|\bAPT[- ]?[C\d]|"
+                        r"\b(?:GRU|FSB|SVR|MSS|PLA|IRGC|MOIS|RGB|ISI)\b|surveillance|spyware|\w-(?:nexus|aligned|linked|backed)\b|"
+                        # vendor naming conventions that say "state": CrowdStrike animals, Microsoft weather, Unit 42 constellations
+                        r"\b(?:Panda|Bear|Kitten|Chollima|Leopard|Buffalo|Crane|Typhoon|Blizzard|Sandstorm|Sleet|Taurus|Ursa|Serpens|Pisces|Draco)\b", re.I)
+# a state body, not a group: those belong on the Cyber forces tab (SPEC, "Cyber forces"), never in a group row
+ORG_NAME = re.compile(r"\b(?:Command|Directorate|Ministry|Agency|Bureau|Department|Service|Headquarters)\b|^Unnamed\b", re.I)
+REGIONS_360 = {"mideast", "southeast", "namerica", "samerica", "europe", "eastasia", "korea", "asia", "africa", "unknown", "other"}
+
+
+def cat_text(s, n):
+    """A catalogue value as one line of plain text, at most n characters; anything that is not text becomes ''."""
+    if not isinstance(s, (str, int)) or isinstance(s, bool):
+        return ""
+    return " ".join(re.sub(r"[\x00-\x1f\x7f-\x9f\u200b-\u200f\u2028-\u202f\ufeff]", " ", str(s)).split())[:n].strip()
+
+
+def cat_strs(x, n=160, most=200):
+    """A catalogue value that should be a list of strings (or one string), cleaned; nested or other types are dropped."""
+    x = [x] if isinstance(x, str) else x if isinstance(x, list) else []
+    return [t for t in (cat_text(v, n) for v in x[:most] if isinstance(v, str)) if t]
+
+
+def cat_norm(s):
+    """Comparison form of a name: case, spacing, punctuation and width ignored; letters of any script kept
+    ('APT 28' = 'apt-28' = 'ＡＰＴ28'; '海莲花' stays, where norm() would leave nothing)."""
+    return "".join(ch for ch in unicodedata.normalize("NFKC", str(s)).casefold() if ch.isalnum())
+
+
+def cat_words(s):
+    return re.findall(r"\w+", unicodedata.normalize("NFKC", str(s)).casefold())
+
+
+def name_ok(n):
+    return n not in GENERIC and (len(n) >= 4 or (len(n) >= 2 and not n.isascii()))
+
+
+_BRACKET = re.compile(r"[(\[（][^)\]）]*[)\]）]")
+
+
+def name_variants(s, loose=False):
+    """Comparison forms of one name. Strict: the name itself, the name without a bracketed qualifier ('Cosmic Leopard
+    (GravityRAT)' -> 'Cosmic Leopard'), without a leading 'The' and without a trailing 'Group', 'Team' or 'Gang'.
+    Loose adds the bracketed part and the parts of a compound ('A / B', 'A, B', 'A aka B'): enough to say a name is
+    already known somewhere, not enough to say which row an entry is."""
+    s = re.sub(r"^\s*subgroup:\s*", "", cat_text(s, 200), flags=re.I)
+    bare = _BRACKET.sub(" ", s)
+    forms = [s, bare]
+    if loose:
+        forms += [m[1:-1] for m in _BRACKET.findall(s)] + re.split(r"\s+(?:aka|a\.k\.a\.)\s+|\s[-–/]\s|[,;/]", bare)
+        forms += [re.sub(r"^\s*operation\s+", "", f, flags=re.I) for f in list(forms)]
+    out = set()
+    for f in forms:
+        f = re.sub(r"^\s*the\s+", "", f.strip(), flags=re.I)
+        short = re.sub(r"\s+(?:group|team|gang|crew|actors?|apt)\s*$", "", f, flags=re.I)
+        for x in (f, short if len(cat_norm(short)) >= 5 else f):
+            n = cat_norm(x)
+            if name_ok(n):
+                out.add(n)
+    return out
+
+
+class NameIndex:
+    """Every name and alias of every row, in comparison form, and the rows' MITRE IDs."""
+    def __init__(self, rows):
+        self.tok, self.ids = {}, {}
+        for a in rows:
+            forms = name_variants(a.get("common_name", ""), loose=True)
+            for k in NAME_KEYS:
+                for t in re.split(r"[,;/]|\s\(|\)|\(", str(a.get(k, ""))):
+                    forms |= name_variants(t)
+            for t in forms:
+                self.tok.setdefault(t, []).append(a)
+            for g in set(re.findall(r"G\d{4}", str(a.get("mitre_id", "")))):
+                self.ids.setdefault(g, []).append(a)
+        # as in Index: a token on 4+ rows is an annotation ("Microsoft legacy"), not a name
+        for t in [t for t, r in self.tok.items() if len(r) >= 4]:
+            del self.tok[t]
+        # for mentioned(): each row's name cells and operations as one string, and the tokens by first letter
+        self.blobs = [(a, cat_norm(t), " " + " ".join(cat_words(t)) + " ") for a in rows
+                      for t in [" ".join(str(a.get(k, "")) for k in NAME_KEYS + ["operations"])]]
+        self.by_initial = {}
+        for t in self.tok:
+            self.by_initial.setdefault(t[0], []).append(t)
+
+    def mentioned(self, names):
+        """Rows that carry one of the names inside a longer cell entry ('Billbug (formerly Thrip)', 'personas: Homeland
+        Justice', an operation in `operations`) or under a spelling one or two letters off ('POISONUS PANDA'). Enough
+        to say the sheet knows the name; never used to say an entry IS a row."""
+        import difflib
+        phrases = {" " + " ".join(cat_words(n)) + " " for n in names if name_ok(cat_norm(n)) and len(cat_norm(n)) >= 5}
+        res = [a for a, _, words in self.blobs if any(ph in words for ph in phrases)]       # as whole words: 'Attor' is not in 'Attorney'
+        for v in {v for n in names for v in name_variants(n, loose=True)}:
+            hits = [a for a, blob, _ in self.blobs if len(v) >= 8 and v in blob]
+            if not hits and len(v) >= 9 and v.isascii():
+                for t in difflib.get_close_matches(v, self.by_initial.get(v[0], []), n=2, cutoff=0.93):
+                    hits += self.tok[t]
+            for a in hits:
+                if not any(a is b for b in res):
+                    res.append(a)
+        return res
+
+    def rows(self, names, loose=False):
+        res = []
+        for n in names:
+            for v in name_variants(n, loose):
+                for a in self.tok.get(v, []):
+                    if not any(a is b for b in res):
+                        res.append(a)
+        return res
+
+
+def _entry(label, key, names, synonyms, country="", sponsor="", motivation=(), description="", refs=(), first_seen="", mitre_id=""):
+    names = [n for n in names if n]
+    ops = [x for x in synonyms if re.match(r"operation\b", x, re.I)]
+    gids = [x for x in synonyms if re.fullmatch(r"G\d{4}", x)]
+    have = {cat_norm(n) for n in names}
+    syn = []
+    for x in synonyms:
+        if x not in ops and x not in gids and cat_norm(x) not in have and name_ok(cat_norm(x)):
+            have.add(cat_norm(x)); syn.append(x)
+    c = cat_text(country, 40)
+    c = "" if c.lower() in REGIONS_360 else {"kaz": "Kazakhstan"}.get(c.lower(), c.title() if c.islower() and len(c) > 3 else c)
+    return dict(source=label, key=key, name=names[0], names=names, synonyms=syn[:60], operations=ops[:12],
+                mitre_id=mitre_id or (gids[0] if gids else ""), country=ISO.get(c.upper()) or ISO_MORE.get(c.upper()) or (c if len(c) > 3 else c.upper()),
+                sponsor="" if cat_norm(sponsor) in ("unknown", "none", "") else cat_text(sponsor, 200), motivation=list(motivation)[:8],
+                description=cat_text(description, 600), first_seen=cat_text(first_seen, 10),
+                refs=[u for u in refs if re.fullmatch(r"https?://[^\s<>\"']{4,300}", u)][:12])
+
+
+def parse_galaxy(d, label, key, split=None):
+    """MISP-galaxy cluster ({"values": [...]}) or Malpedia's actor list ({name: entry}); both use value/meta/synonyms."""
+    vals = d["values"] if isinstance(d.get("values"), list) else list(d.values())
+    out = []
+    for v in vals:
+        if not isinstance(v, dict):
+            continue
+        value = cat_text(v.get("value"), 160) if isinstance(v.get("value"), str) else ""
+        if not value or value.startswith("["):          # "[Unnamed group]", "[Vault 7/8]": placeholders, not actors
+            continue
+        m = v.get("meta") if isinstance(v.get("meta"), dict) else {}
+        names = [x.strip() for x in re.split(split, value)] if split else [value]
+        if key == "360net":                             # "海莲花 - APT-C-00": the APT-C number is the name the sheet files
+            names.sort(key=lambda x: not re.match(r"APT-C-\d", x))
+        out.append(_entry(label, key, names, cat_strs(m.get("synonyms")), m.get("country", ""), m.get("cfr-suspected-state-sponsor", ""),
+                          cat_strs(m.get("motivation")) + cat_strs(m.get("motive")) + cat_strs(m.get("cfr-type-of-incident")),
+                          v.get("description", ""), cat_strs(m.get("refs"), 300), m.get("date") or m.get("since") or ""))
+    return out
+
+
+def parse_stix(d, label, key):
+    """ATT&CK STIX bundle: its intrusion-set objects, without the revoked and deprecated ones."""
+    out = []
+    for o in d["objects"]:
+        if not isinstance(o, dict) or o.get("type") != "intrusion-set" or o.get("revoked") or o.get("x_mitre_deprecated"):
+            continue
+        name = cat_text(o.get("name"), 160)
+        ext = [r for r in o.get("external_references", []) if isinstance(r, dict)] if isinstance(o.get("external_references"), list) else []
+        gid = next((cat_text(r.get("external_id"), 8) for r in ext if r.get("source_name") == "mitre-attack"), "")
+        if not name:
+            continue
+        out.append(_entry(label, key, [name], cat_strs(o.get("aliases")), description=o.get("description", ""),
+                          refs=[u for u in (cat_text(r.get("url"), 300) for r in ext) if u], first_seen=str(o.get("first_seen") or "")[:4],
+                          mitre_id=gid if re.fullmatch(r"G\d{4}", gid) else ""))
+    return out
+
+
+def load_catalogues(root=None, only=None):
+    """-> (entries, status). A catalogue that is missing, unreadable or not the expected shape contributes nothing
+    and says why in status[key]; it never stops the plan."""
+    root = Path(root) if root else ROOT
+    entries, status = [], {}
+    for key, label, rel, fmt, split, _ in CATALOGUE_FILES:
+        if only and key not in only:
+            continue
+        p = root / rel
+        if not p.exists():
+            status[key] = "MISSING: run the sync stage"
+            continue
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+            got = parse_stix(d, label, key) if fmt == "stix" else parse_galaxy(d, label, key, split)
+            if not got:
+                raise ValueError("no actor entries in it")
+        except Exception as e:                              # untrusted file: any failure means "not used this time"
+            status[key] = f"UNREADABLE ({type(e).__name__}: {str(e)[:80]})"
+            continue
+        entries += got; status[key] = f"{len(got)} entries"
+    return entries, status
+
+
+def cat_scope(e):
+    """(in scope?, why). The sheet is about state-linked activity: an entry the catalogue marks as financially
+    motivated, or that reads as eCrime or hacktivism, is out unless the catalogue itself names a state sponsor; so is
+    an entry with nothing that points at a state."""
+    if any(ORG_NAME.search(n) for n in e["names"] + e["synonyms"]):
+        return False, "a state organisation or a placeholder, not a group (organisations go on the Cyber forces tab)"
+    if e["sponsor"]:
+        return True, "the catalogue names a sponsor: " + e["sponsor"][:80]
+    if e["key"] in CATALOGUE_STATE_LISTS:
+        return True, "listed as a state-linked group"
+    mot = "; ".join(e["motivation"])
+    if FIN_MOTIVE.search(mot) and not STATE_MOTIVE.search(mot):
+        return False, "the catalogue marks it as financially motivated"
+    text = " ".join(e["names"]) + " " + e["description"][:500]
+    if not STATE_MOTIVE.search(mot):
+        if any(CRIME_NAME.search(n) for n in e["names"]) or CRIME_TEXT.search(text):
+            return False, "reads as eCrime or hacktivism and the catalogue names no state"
+        if not (e["country"] or STATE_TEXT.search(text)):
+            return False, "no state link indicated"
+    return True, "motivation: " + mot if STATE_MOTIVE.search(mot) else "state link indicated" + (f" ({e['country']})" if e["country"] else "")
+
+
+def cat_match(e, nix):
+    """How a catalogue entry relates to the rows:
+       ("row", [r])       its own name is the name or an alias of exactly one row (or its ATT&CK ID is that row's): it IS that row.
+                          Also when one of its synonyms is a row's common name and none of its names touch another row
+       ("ambiguous", rs)  its own name(s) sit on several rows: not decided here (the correlation pass owns such pairs)
+       ("covered", rs)    only a synonym is known to the sheet: not a new actor, but not clearly one row either
+       ("none", [])       no row carries any of its names: a candidate"""
+    own, unsure = [], False
+    for n in e["names"]:                       # each of its own names separately (a '360 name - APT-C-nn' entry has two)
+        hit = nix.rows([n])
+        if len(hit) > 1:                       # several rows carry this name: the one that is CALLED that, if there is just one
+            called = [a for a in hit if name_variants(n) & name_variants(a.get("common_name", ""), loose=True)]
+            unsure |= len(called) != 1
+            hit = called if len(called) == 1 else hit
+        own += [a for a in hit if not any(a is b for b in own)]
+    for a in nix.ids.get(e["mitre_id"], []) if e["mitre_id"] else []:
+        if not any(a is b for b in own):
+            own.append(a)
+    if unsure or len(own) > 1:                 # its names point at different rows
+        return "ambiguous", own
+    if len(own) == 1:
+        rid = set(re.findall(r"G\d{4}", str(own[0].get("mitre_id", ""))))
+        if e["mitre_id"] and rid and e["mitre_id"] not in rid:       # same name, another ATT&CK group: not the same thing
+            return "covered", own
+        return "row", own
+    rest = nix.rows(e["names"] + e["synonyms"], loose=True)
+    if len(rest) == 1 and {v for n in e["synonyms"] for v in name_variants(n)} & name_variants(rest[0].get("common_name", ""), loose=True):
+        return "row", rest                     # the catalogue files this row's own name as a synonym of the entry, and no other row is involved
+    rest = rest or nix.mentioned(e["names"])
+    return ("covered", rest) if rest else ("none", [])
+
+
+_ROW_TEXT = ("overlaps", "summary", "notes", "operations", "tools", "sponsor", "recent", "ttps") + tuple(NAME_KEYS)
+
+
+def missing_aliases(e, row, nix):
+    """Synonyms of a catalogue entry that the row it matches does not carry. Left out: a name another row carries (that
+    is a question for the correlation pass), a name the row already mentions anywhere (as a tool, an operation, an
+    overlap: it was placed there on purpose), operation names and ATT&CK IDs."""
+    blob = cat_norm(" ".join(str(row.get(k, "")) for k in _ROW_TEXT))
+    out = []
+    for s in e["names"] + e["synonyms"]:
+        n = cat_norm(s)
+        if not name_ok(n) or len(s) > 60 or n in blob or nix.rows([s], loose=True):
+            continue
+        if not any(cat_norm(x) == n for x in out):
+            out.append(s)
+    return out
+
+
+def catalogue_work(A, entries, known=()):
+    """-> (candidates, gaps, stats).
+    candidates: in-scope entries with no row, one item per actor (the same actor in two catalogues is one item), in the
+                shape of the plan's other `new_candidates`; `known` are candidates the plan already has (MISP, Microsoft).
+    gaps:       common_name -> {"row", "missing": {catalogue: [synonym, ...]}, "refs": [...]}
+    stats:      per catalogue: entries, in_scope, matched (is an existing row), covered (a synonym or several rows
+                match), no_row, candidates (no row and in scope), out_of_scope (no row, not proposed), alias_rows."""
+    nix = NameIndex(A)
+    proposes = {k: c for k, _, _, _, _, c in CATALOGUE_FILES}
+    stats, gaps, cands, cix = {}, {}, [], {}
+    for m in known:
+        for v in {x for n in [m.get("name", "")] + [y for y in m.get("synonyms", []) if isinstance(y, str)] for x in name_variants(n, True)}:
+            cix.setdefault(v, m)
+    for e in entries:
+        st = stats.setdefault(e["source"], dict(entries=0, in_scope=0, matched=0, covered=0, no_row=0, candidates=0, out_of_scope=0, alias_rows=0))
+        st["entries"] += 1
+        ok, why = cat_scope(e)
+        st["in_scope"] += ok
+        kind, rows = cat_match(e, nix)
+        if kind == "row":
+            st["matched"] += 1
+            miss = missing_aliases(e, rows[0], nix)
+            if miss:
+                g = gaps.setdefault(rows[0]["common_name"], dict(row=rows[0], missing={}, refs=[]))
+                fresh = [s for s in miss if not any(cat_norm(s) == cat_norm(x) for v in g["missing"].values() for x in v)]
+                if e["source"] not in g["missing"]:
+                    st["alias_rows"] += 1
+                if fresh:
+                    g["missing"].setdefault(e["source"], []).extend(fresh)
+                elif e["source"] not in g["missing"]:
+                    g["missing"][e["source"]] = []          # the same names another catalogue already gave
+                g["refs"] += [u for u in e["refs"][:3] if u not in g["refs"]]
+            continue
+        if kind != "none":
+            st["covered"] += 1
+            continue
+        st["no_row"] += 1
+        if not ok or not proposes.get(e["key"], True):
+            st["out_of_scope"] += not ok
+            continue
+        st["candidates"] += 1
+        forms = {x for n in e["names"] + e["synonyms"] for x in name_variants(n, True)}
+        prev = next((cix[v] for v in sorted(forms) if v in cix), None)
+        if prev is not None:                               # the same actor from a second catalogue: one item, both named
+            if e["source"] not in prev["source"].split(", "):
+                prev["source"] += ", " + e["source"]
+            prev["synonyms"] = prev.get("synonyms", []) + [s for s in e["names"] + e["synonyms"] if cat_norm(s) not in {cat_norm(x) for x in [prev["name"]] + [y for y in prev.get("synonyms", []) if isinstance(y, str)]}][:20]
+            prev["refs"] = (prev.get("refs", []) + [u for u in e["refs"] if u not in prev.get("refs", [])])[:12]
+            for k in ("country", "state_sponsor"):
+                prev[k] = prev.get(k) or (e["sponsor"] if k == "state_sponsor" else e["country"])
+            item = prev
+        else:
+            item = dict(source=e["source"], name=e["name"], synonyms=(e["names"][1:] + e["synonyms"])[:20], country=e["country"],
+                        description=e["description"], refs=e["refs"], state_sponsor=e["sponsor"], motivation=e["motivation"],
+                        first_seen=e["first_seen"], mitre_id=e["mitre_id"], operations=e["operations"][:6], scope=why)
+            if e["key"] in CATALOGUE_LEAD_ONLY:
+                item["note"] = "catalogue text is a lead only (CC BY-NC-SA): do not copy it; take facts from the refs"
+            cands.append(item)
+        for v in forms:
+            cix.setdefault(v, item)
+    for g in gaps.values():
+        g["missing"] = {k: v for k, v in g["missing"].items() if v}
+    # a candidate that another catalogue files as a synonym of an existing row is not proposed as new: the alias item
+    # of that row asks the question instead
+    asked = {v for g in gaps.values() for names in g["missing"].values() for s in names for v in name_variants(s)}
+    for m in [m for m in cands if name_variants(m["name"]) & asked]:
+        cands.remove(m)
+        for src in m["source"].split(", "):
+            if src in stats:
+                stats[src]["candidates"] -= 1; stats[src]["covered"] += 1; stats[src]["no_row"] -= 1
+    # the strongest first: a sponsor named, then a country given, then listed by more catalogues, then better referenced
+    cands.sort(key=lambda m: (not m["state_sponsor"], not m["country"], -m["source"].count(","), -len(m["refs"]), m["name"].lower()))
+    return cands, gaps, stats
+
+
+def alias_problem(g):
+    """The `problem` text of a fix item for a row that lacks catalogue synonyms."""
+    flat = [(src, s) for src, v in g["missing"].items() for s in v]
+    shown, parts = flat[:ALIAS_CAP], []
+    for src in g["missing"]:
+        names = [s for c, s in shown if c == src]
+        if names:
+            parts.append(f"{src}: {', '.join(names)}")
+    more = f" (and {len(flat) - len(shown)} more)" if len(flat) > len(shown) else ""
+    return ("catalogue aliases not on this row: " + "; ".join(parts) + more + ". Verify each against a source (the row's links, then `refs`). "
+            "Add what a source confirms: a vendor's own name in that vendor's column if it is empty, any other name with add_aliases. "
+            "Leave out tools, campaigns and separate actors; say which in the ledger.")
+
+
+def alias_tier(a):
+    """0: a state row with no vendor name and no ATT&CK ID (the rows that are hardest to find under another name);
+    1: other state rows; 2: the rest."""
+    statey = a["actor_type"] in STATE_TYPES and a["actor_type"] != "Unknown"
+    named = a.get("mitre_id") or any(a.get(k) for k in NAME_KEYS[1:-1])
+    return 0 if statey and not named else 1 if statey else 2
+
+
+
 def cmd_plan(ar):
     """Deterministic, state-focused work list for one refresh cycle."""
     A = actors(); ix = Index(A)
@@ -406,6 +835,29 @@ def cmd_plan(ar):
     for m in t["microsoft_renames"]:
         if m["current"] and not ix.hit([m["current"], m["previous"]] + m["other_names"].split(",")) and not re.search(r"financ|development", m["origin"], re.I) and m["origin"]:
             cands.append(dict(source="Microsoft", name=m["current"], country=m["origin"], synonyms=[m["previous"], m["other_names"]]))
+    # the catalogues (ATT&CK enterprise/ICS/mobile, MISP galaxy, 360 list): entries with no row, and synonyms rows lack
+    cat_entries, cat_status = load_catalogues()
+    cat_cands, cat_gaps, _ = catalogue_work(A, cat_entries, known=cands)
+    cands += cat_cands
+    # the vendors' own published name lists (scripts/vendor_names.py -> work/vendor_gaps.json): a name the vendor gives
+    # an existing row that the row's column lacks, a name the vendor no longer lists, and a listed name with no row
+    vend = {}
+    try:
+        vg = json.loads((WORK / "vendor_gaps.json").read_text())
+        for m in vg.get("missing", []):
+            if m.get("strength") == "strong" and m.get("kind") == "empty" and m.get("column"):
+                vend.setdefault(m["common_name"], []).append((f"{m['vendor']} lists \"{m['name']}\" for this actor (matched on {', '.join(m.get('matched_on', [])[:3])}) and the "
+                    f"{m['column']} column is empty: fetch {m['evidence_url']} and, if the page gives that name for this actor, set the column", m["evidence_url"]))
+        for m in vg.get("stale", []):
+            vend.setdefault(m["common_name"], []).append((f"{m['vendor']} no longer lists \"{m['name']}\" ({m.get('reason', '')}"
+                + (f"; now an alias of {m['listed_as_alias_of']}" if m.get("listed_as_alias_of") else "") + f"): check {m['evidence_url']} and, if the name "
+                f"is retired, move it from the {m['column']} column to other_names and set the vendor's current name", m["evidence_url"]))
+        have = {c["name"].lower() for c in cands}
+        for m in vg.get("unlisted", []):
+            if not m.get("criminal") and m.get("column") and m["name"].lower() not in have and not re.match(r"Storm-\d", m["name"]) and not ix.hit([m["name"]] + list(m.get("aliases", []))):
+                cands.append(dict(source=m["vendor"] + " naming list", name=m["name"], country=m.get("origin", ""), synonyms=list(m.get("aliases", [])), refs=[m["evidence_url"]]))
+    except (OSError, ValueError, KeyError, TypeError):
+        vend = {}
     S = [a for a in A if a["actor_type"] in STATE_TYPES]
     def latest(a):
         d = re.findall(r"(20\d\d)-(\d\d)", a["recent"])
@@ -465,9 +917,27 @@ def cmd_plan(ar):
     # a flagged row that was looked at and left as it is (no source settles it) is not sent again for twelve weeks;
     # before this the same handful of rows were re-researched every cycle
     fix_cut = (__import__("datetime").date.today() - __import__("datetime").timedelta(days=84)).isoformat()
-    fix, bare = ([a for a in rows if seen.get("fix:" + a["common_name"], "") < fix_cut] for rows in (fix, bare))
-    nfix = len(fix) + len(bare)
-    fix = fix[:max(0, ar.fix - min(ar.unsourced, len(bare)))] + bare[:ar.unsourced]
+    # rows that lack synonyms a catalogue lists for them go to the same pass, after the linter's rows; the state rows
+    # with no vendor name and no ATT&CK ID first. They share the fix limit: `--aliases` of its places are kept for them.
+    ali = sorted([a for a in A if (a["common_name"] in cat_gaps or a["common_name"] in vend) and a["actor_type"] not in ("eCrime", "Hacktivist") and not problem(a)],
+                 key=lambda a: (a["common_name"] not in vend, alias_tier(a), seen.get("fix:" + a["common_name"], ""),
+                                -sum(len(v) for v in cat_gaps.get(a["common_name"], {"missing": {}})["missing"].values()), a["common_name"]))
+    fix, bare, ali = ([a for a in rows if seen.get("fix:" + a["common_name"], "") < fix_cut] for rows in (fix, bare, ali))
+    nfix, nali = len(fix) + len(bare), len(ali)
+    room = max(0, ar.fix - min(ar.unsourced, len(bare)))
+    fix = fix[:max(0, room - min(ar.aliases, len(ali)))]
+    ali = ali[:room - len(fix)]
+    fix = fix + bare[:ar.unsourced]
+    def fix_item(a):
+        g = cat_gaps.get(a["common_name"])
+        v = vend.get(a["common_name"], [])
+        p = problem(a)
+        if (g or v) and a["actor_type"] not in ("eCrime", "Hacktivist"):
+            parts = [x for x in [p] + [t for t, _ in v[:3]] + ([alias_problem(g)] if g else []) if x]
+            return dict(common_name=a["common_name"], country=a["country"], problem=". Also: ".join(parts),
+                        source=", ".join((["vendor naming lists"] if v else []) + (list(g["missing"]) if g else [])),
+                        refs=([u for _, u in v[:3]] + (g["refs"] if g else []))[:4])
+        return dict(common_name=a["common_name"], country=a["country"], problem=p)
     # state cyber forces: re-check a few units each cycle (unverified first, then the longest unchecked), and look for a
     # unit in the countries that have attributed groups but no force listed
     import forces as _fo
@@ -509,10 +979,14 @@ def cmd_plan(ar):
     for (x, y), n in shared.items():
         if n >= 2 and not says(x, y) and not says(y, x):
             pairs.setdefault(pkey(x, y), (1, x, y, "both rows list the tools " + ", ".join(sorted(tok_rows[(x, y)])[:4]) + " and neither mentions the other"))
+    # one compiled pattern per row name, built once: built inside the loop below it was compiled 340,000 times (re
+    # caches 512 patterns), which was nearly all of the plan's running time. The plain `in` test comes first because
+    # the pattern is the literal name with boundaries, so it cannot match where the name does not occur.
+    whole = {b["common_name"]: re.compile(r"(?<![\w-])" + re.escape(b["common_name"]) + r"(?![\w-])") for b in A if len(b["common_name"]) >= 6}
     for a in S:                                # a state row names another row in its overlaps; that row says nothing back
         for b in A:
             n = b["common_name"]
-            if b is not a and len(n) >= 6 and re.search(r"(?<![\w-])" + re.escape(n) + r"(?![\w-])", a["overlaps"]) and not says(n, a["common_name"]):
+            if b is not a and len(n) >= 6 and n in a["overlaps"] and whole[n].search(a["overlaps"]) and not says(n, a["common_name"]):
                 pairs.setdefault(pkey(a["common_name"], n), (2, a["common_name"], n, f"the {a['common_name']} row links itself to {n} ('{a['overlaps'][:200]}') but the {n} row does not mention {a['common_name']}"))
     def brief(n):
         r = byname[n]
@@ -534,10 +1008,13 @@ def cmd_plan(ar):
     plan = {"forces": forces_list, "style": style_list, "correlate": correlate_list, "redact": redact_list, "compress": compress_list, "new_candidates": cands[:ar.new],
             "refresh": [dict(common_name=a["common_name"], country=a["country"], names=names(a), languages=LANGS.get(a["country"], ""),
                              latest=a["recent"][-300:]) for a in refresh[:ar.refresh]],
-            "fix": [dict(common_name=a["common_name"], country=a["country"], problem=problem(a)) for a in fix[:ar.fix]]}
+            "fix": [fix_item(a) for a in (fix + ali)[:ar.fix]]}
     out = Path(ar.out); out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(plan, ensure_ascii=False, indent=1))
-    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {nfix} fix, {len(forces_list)} of {len(F) + len(gap)} cyber forces, {len(style_list)} of {len(sty)} wording, {len(correlate_list)} of {len(cor)} correlation pairs, {len(redact_list)} of {len(red)} unverified, {len(compress_list)} of {len(big)} to condense")
+    for key, label, _, _, _, _ in CATALOGUE_FILES:
+        if not cat_status.get(key, "").endswith("entries"):
+            print(f"plan: catalogue {label} not used: {cat_status.get(key, 'no status')}", file=sys.stderr)
+    print(f"plan -> {out}: {len(plan['new_candidates'])} of {len(cands)} new candidates, {len(plan['refresh'])} of {len(refresh)} refresh, {len(plan['fix'])} of {nfix + nali} fix ({len(ali)} of {nali} of them catalogue aliases), {len(forces_list)} of {len(F) + len(gap)} cyber forces, {len(style_list)} of {len(sty)} wording, {len(correlate_list)} of {len(cor)} correlation pairs, {len(redact_list)} of {len(red)} unverified, {len(compress_list)} of {len(big)} to condense")
 
 
 def cmd_lint(_):
@@ -796,10 +1273,10 @@ def main():
     p = sp.add_parser("find"); p.add_argument("terms", nargs="+"); p.set_defaults(fn=cmd_find)
     p = sp.add_parser("show"); p.add_argument("terms", nargs="+"); p.set_defaults(fn=cmd_show)
     p = sp.add_parser("validate"); p.add_argument("files", nargs="+"); p.add_argument("--style", action="store_true"); p.set_defaults(fn=cmd_validate)
-    p = sp.add_parser("gaps"); p.add_argument("source", choices=["mitre", "ms", "misp"]); p.add_argument("-v", "--verbose", action="store_true"); p.set_defaults(fn=cmd_gaps)
+    p = sp.add_parser("gaps"); p.add_argument("source", choices=["mitre", "ms", "misp", "catalogues"]); p.add_argument("-v", "--verbose", action="store_true"); p.set_defaults(fn=cmd_gaps)
     p = sp.add_parser("batch"); p.add_argument("source", choices=["misp"]); p.add_argument("n", type=int); p.set_defaults(fn=cmd_batch)
     p = sp.add_parser("brief"); p.add_argument("batch"); p.add_argument("out"); p.add_argument("--budget", type=int, default=25); p.add_argument("--today", default="2026-11-27"); p.set_defaults(fn=cmd_brief)
-    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--forces", type=int, default=8); p.add_argument("--unsourced", type=int, default=6); p.add_argument("--correlate", type=int, default=int(os.environ.get("APT_CORRELATE", "8"))); p.add_argument("--redact", type=int, default=int(os.environ.get("APT_REDACT", "5"))); p.add_argument("--compress", type=int, default=int(os.environ.get("APT_COMPRESS", "4"))); p.add_argument("--style", type=int, default=int(os.environ.get("APT_STYLE_ROWS", "24"))); p.set_defaults(fn=cmd_plan)
+    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--aliases", type=int, default=int(os.environ.get("APT_ALIASES", "12"))); p.add_argument("--forces", type=int, default=8); p.add_argument("--unsourced", type=int, default=6); p.add_argument("--correlate", type=int, default=int(os.environ.get("APT_CORRELATE", "8"))); p.add_argument("--redact", type=int, default=int(os.environ.get("APT_REDACT", "5"))); p.add_argument("--compress", type=int, default=int(os.environ.get("APT_COMPRESS", "4"))); p.add_argument("--style", type=int, default=int(os.environ.get("APT_STYLE_ROWS", "24"))); p.set_defaults(fn=cmd_plan)
     sp.add_parser("lint").set_defaults(fn=cmd_lint)
     p = sp.add_parser("style"); p.add_argument("-v", action="store_true"); p.set_defaults(fn=cmd_style)
     p = sp.add_parser("stale"); p.add_argument("--n", type=int, default=40); p.set_defaults(fn=cmd_stale)

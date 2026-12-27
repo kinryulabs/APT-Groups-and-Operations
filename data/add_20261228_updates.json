@@ -1,0 +1,455 @@
+[
+ {
+  "common_name": "CyberAv3ngers",
+  "recent_add": "2026-12-14: The Record reported that the EU sanctioned Shahid Kaveh, an IRGC cyber unit, and Hamid Reza Lashgarian. It called Lashgarian head of the IRGC Electronic and Cyber Center, which runs the unit. It said US agencies have linked the unit to the CyberAv3ngers persona.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://therecord.media/iran-cyberattacks-france-eu"
+  ]
+ },
+ {
+  "common_name": "Sector16",
+  "recent_add": "2026-12-17: The US Justice Department said Artem Revenskii was sentenced to 100 months in prison for conspiring with Sector16. It called Sector16 a Russian government-sponsored hacking group.",
+  "set": {
+   "actor_type": "Hacktivist persona (state-linked)",
+   "sponsor": "Russian government, per the US Justice Department (2026)",
+   "confidence": "Confirmed",
+   "summary": "Pro-Russia hacking group that targets industrial control systems. In December 2026 the US Justice Department called it Russian government-sponsored, in announcing a co-conspirator's prison sentence."
+  },
+  "links": [
+   "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas"
+  ]
+ },
+ {
+  "common_name": "TraderTraitor",
+  "recent_add": "2026-12-17: The FBI said TraderTraitor ran a front company called CITA Lab, posing as a blockchain infrastructure provider. Recruiters asked DevOps staff at blockchain and crypto firms to run a repository as a skills test. The repository held malware that gave the actors access to victim devices. The actors then stole credentials and cryptocurrency.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.ic3.gov/PSA/2026/PSA261217"
+  ]
+ },
+ {
+  "common_name": "Lazarus Group",
+  "recent_add": "2026-12-25: The Hacker News reported that researchers found a rewritten version of the BLINDINGCAN backdoor (unverified). It said the North Korea-linked Lazarus Group used it against a machine in Japan in November 2026 (unverified).",
+  "links": [
+   "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+  ]
+ },
+ {
+  "common_name": "Silver Fox",
+  "recent_add": "2026-12-15: Kaspersky reported a ValleyRAT infection on a victim in Belarus, seen in October 2026 (unverified). The chain began with a Telegram phishing message (unverified). Kaspersky said ValleyRAT is typically linked to Silver Fox (unverified).",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
+  ]
+ },
+ {
+  "common_name": "APT38 (BlueNoroff)",
+  "recent_add": "2026-12-26: Coin Gabbar, citing the Wall Street Journal, reported that the group behind FaceStealer hacked computers of at least five Binance employees, including two executives. The intrusions date back nearly a year. A Binance spokesman said it fixed the problem at the time and found no evidence of lost funds. The FBI links FaceStealer to Sapphire Sleet, also known as BlueNoroff.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://coingabbar.com/en/binance-employees-hacked-second-north-korean-team"
+  ]
+ },
+ {
+  "common_name": "Contagious Interview",
+  "recent_add": "2026-12-10: Security Alliance reported that Git and ClickFix lures led to the same OtterCandy malware infrastructure. The Git lure runs a script when a developer runs commands such as git status. Security Alliance attributes the operator to Contagious Interview with moderate confidence.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://radar.securityalliance.org/tracing-contagious-interviews-git-and-clickfix-attacks-to-the-same-ottercandy-infrastructure"
+  ]
+ },
+ {
+  "common_name": "APT42",
+  "recent_add": "2026-11-17: Google Threat Intelligence Group said CALANQUE ION, previously tracked as APT42, continued to use LLMs, including Gemini. The group used them to support reconnaissance and targeted social engineering.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+  ]
+ },
+ {
+  "common_name": "Void Manticore (Handala)",
+  "recent_add": "2026-12-06: The Times of Israel reported that Handala posted death threats against Gadi Eisenkot's daughter on Telegram, with images said to be her identity documents. Handala claimed to hold military plans written by Eisenkot. The report said it was unclear whether any private accounts had been accessed.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.timesofisrael.com/iran-linked-hackers-threaten-eisenkots-daughter-publish-personal-photos/"
+  ]
+ },
+ {
+  "common_name": "Rare Werewolf",
+  "recent_add": "2026-11-30: SecurityLab reported BI.ZONE findings that Rare Werewolf compromised the IT infrastructure of more than 250 Russian organisations since the start of 2026. BI.ZONE linked over 500,000 phishing emails to the group. It estimated the group made up to 50% of the cyber-espionage attacks it recorded in 2026.",
+  "links": [
+   "https://www.securitylab.ru/news/584891.php"
+  ]
+ },
+ {
+  "common_name": "Kimsuky",
+  "recent_add": "2026-12-12: The independent researcher wh0arn1 described a Kakao Mail lure from early December 2026 and attributed it to Kimsuky. A ZIP attachment held a shortcut file that ran PowerShell. A later script collected system information and uploaded it to Backblaze B2. The author cites overlap with a Genians report. The post names no victims.",
+  "links": [
+   "https://wh0arn1.github.io/posts/2026-12-12-kimsuky-sends-a-policy-report-comment-form-via-kakao-mail-and-uses-a-public-notepad-as-c2"
+  ]
+ },
+ {
+  "common_name": "Hitcore Corp",
+  "recent_add": "2026-11-03: Novaya Gazeta Europe, citing Mash, reported that Hitcore claimed the hack and said it got in through an employee's computer (unverified). 2026-11-13: Ajax Systems said there was unauthorised access to the Air Alert operator interface overnight on 1 November. Its post did not say how access was gained or name an attacker.",
+  "links": [
+   "https://ajax.systems/ua/blog/the-air-alert-app-is-fully-operational-again/",
+   "https://novayagazeta.eu/articles/2026/11/03/kholodilniki-molokozavody-i-iadernaia-trevoga"
+  ]
+ },
+ {
+  "common_name": "UAT-7810",
+  "redact": {
+   "recent": [
+    "2026-12-08: JPCERT/CC found CJDoor, a 64-bit MIPS Linux ELF backdoor built on an old cjdns v20 codebase, on two malware-distribution servers linked to UAT-7810's LapDogs infrastructure (per Talos's July 2026 reporting). It joins an attacker-run cjdns encrypted overlay network and listens for inbound connections rather than beaconing out. CJDoor's LinkCommandSender module adds 14 commands, including shell command execution and a reverse shell. Changes to existing cjdns modules add 24 more. The Rekoobe backdoor and a MIPS TUN/TAP kernel module were found on the same servers, suggesting joint use. JPCERT/CC said the scale of CJDoor infections and its use in real attacks remain unclear."
+   ]
+  },
+  "why": "Wrong date: the JPCERT/CC post is dated 2026-12-04, not 2026-12-08. The 2026-12-04 items in the same cell already report it.",
+  "links": [
+   "https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html"
+  ]
+ },
+ {
+  "common_name": "Lazarus Group",
+  "recent_add": "2026-12: Daily CyberSecurity reported Gen Threat Labs findings on a rewritten BLINDINGCAN backdoor. Gen suspects North Korea-linked Lazarus, based on code traits. The latest detection was in mid-December, on a second machine in Japan.",
+  "links": [
+   "https://securityonline.info/lazarus-blindingcan-backdoor/"
+  ]
+ },
+ {
+  "common_name": "APT28",
+  "recent_add": "2026-10: Symantec reported HOOKEDGE activity at three organizations in two NATO states, according to Cyber Security News. The victims were a naval shipbuilder in one state. In the other, they were a law enforcement agency and a military aircraft engine maker. At the shipbuilder, a malicious Word document was opened on 24 July 2026. The intrusion there lasted at least two months. The final payload was not recovered, so its purpose is unknown.",
+  "links": [
+   "https://cybersecuritynews.com/apt28-hackers/"
+  ]
+ },
+ {
+  "common_name": "Volt Typhoon",
+  "set": {
+   "overlaps": "SYLVANITE (Dragos; initial-access cluster that hands access to Voltzite). Redfly (Symantec) and SparrowDoor are not this actor. Mandiant assessed in April 2024, with medium confidence, that its UNC5291 probing cluster is Volt Typhoon."
+  },
+  "recent_add": "2024-04: Mandiant said UNC5291, which it assessed with medium confidence to be Volt Typhoon, targeted Citrix NetScaler ADC in December 2023 and probed Ivanti Connect Secure in January 2024. Mandiant had not directly observed a successful Ivanti compromise by Volt Typhoon.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/ivanti-post-exploitation-lateral-movement"
+  ]
+ },
+ {
+  "common_name": "TA516",
+  "set": {
+   "summary": "Actor that Proofpoint tracks as TA516.Proofpoint reported in November 2017 that it typically distributes the SmokeLoader downloader, which fetches further malware, often banking trojans.",
+   "tools": "SmokeLoader, Panda Banker, Remcos RAT (unverified)",
+   "ttps": "Proofpoint said in 2017 that it used macro documents and malicious JavaScript to deliver SmokeLoader.",
+   "last_seen": "2017"
+  },
+  "links": [
+   "https://www.proofpoint.com/au/blog/threat-insight/dialing-dollars-coinminers-appearing-malware-components-standalone-threats",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/ta516"
+  ]
+ },
+ {
+  "common_name": "TA571",
+  "links": [
+   "https://www.proofpoint.com/us/blog/threat-insight/security-brief-ta571-delivers-icedid-forked-loader",
+   "https://www.proofpoint.com/us/blog/threat-insight/clipboard-compromise-powershell-self-pwn"
+  ]
+ },
+ {
+  "common_name": "Team Insane PK",
+  "set": {
+   "summary": "Religiously motivated hacktivist collective, allegedly based in Pakistan per Radware. It has targeted Indian government and business websites since early 2023. No state link is publicly established."
+  },
+  "redact": {
+   "recent": [
+    "; researchers assessed most hacktivist claims in that period as exaggerated"
+   ]
+  },
+  "why": "The exaggeration note is replaced by a dated, attributed item.",
+  "recent_add": "2025-05: CloudSEK found that most hacktivist claims in the India-Pakistan confrontation were overstated or unsupported.",
+  "links": [
+   "https://www.radware.com/cyberpedia/ddos-attacks/hacktivist-group-team-insane-pk/",
+   "https://www.silobreaker.com/blog/geopolitical/hacktivism-in-the-india-pakistan-conflict-analysis-of-recent-campaigns/",
+   "https://cloudsek.com/blog/brief-disruptions-bold-claims-the-tactical-reality-behind-the-india-pakistan-hacktivist-surge"
+  ]
+ },
+ {
+  "common_name": "ToyMaker",
+  "set": {
+   "summary": "Initial access broker described by Cisco Talos in April 2025. It compromised a critical infrastructure organisation in 2023 and handed the access to a Cactus ransomware affiliate."
+  },
+  "links": [
+   "https://www.anvilogic.com/threat-reports/cactus-iab-lagtoy-attack",
+   "https://blog.talosintelligence.com/introducing-toymaker-an-initial-access-broker/"
+  ]
+ },
+ {
+  "common_name": "TwoNet",
+  "set": {
+   "summary": "Pro-Russia hacktivist group that appeared in January 2025, initially running DDoS attacks. It claimed an intrusion at a water utility that was in fact a Forescout honeypot.",
+   "status": "Historic"
+  },
+  "recent_add": "2025-10-09: Forescout reported that TwoNet announced it was ceasing operations on 30 September 2025. Forescout noted that such operators often persist by rebranding.",
+  "links": [
+   "https://www.forescout.com/blog/anatomy-of-a-hacktivist-attack-russian-aligned-group-targets-otics/"
+  ]
+ },
+ {
+  "common_name": "Tropic Trooper",
+  "add_aliases": "Red Orthrus",
+  "links": [
+   "https://www.sophos.com/fr-fr/threat-profiles/bronze-hobart"
+  ]
+ },
+ {
+  "common_name": "Chimera",
+  "set": {
+   "unit42": "Nuclear Taurus"
+  },
+  "links": [
+   "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/"
+  ]
+ },
+ {
+  "common_name": "Circle Typhoon",
+  "set": {
+   "unit42": "Charging Taurus"
+  },
+  "links": [
+   "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/"
+  ]
+ },
+ {
+  "common_name": "Evasive Panda",
+  "set": {
+   "unit42": "Digging Taurus"
+  },
+  "links": [
+   "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/"
+  ]
+ },
+ {
+  "common_name": "Ghostwriter",
+  "set": {
+   "unit42": "White Lynx",
+   "other_names": "DEV-0257 (Microsoft legacy), UAC-0057, PUSHCHA (Google TAG), Blue Dev 4 (PwC), RepeatingUmbra (CrowdStrike legacy cluster name)"
+  },
+  "links": [
+   "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/"
+  ]
+ },
+ {
+  "common_name": "Unsafe",
+  "recent_add": "2026-07: WatchGuard's tracker says UnSafe reemerged in June 2026. Its latest listed victim is dated 2026-07-25.",
+  "set": {
+   "summary": "UnSafe is a leak site that WatchGuard describes as a data broker, not a crypto-ransomware group. WatchGuard dates its first sighting to October 2022. JUMPSEC reported that most of its victims had earlier been hit by ransomware, mainly REvil or BlackCat.",
+   "first_seen": "2022",
+   "last_seen": "2026",
+   "status": "Active"
+  },
+  "links": [
+   "https://www.watchguard.com/de/wgrd-red-cell/ransomware-tracker/unsafe",
+   "https://www.jumpsec.com/?p=7962"
+  ]
+ },
+ {
+  "common_name": "COLDRIVER",
+  "set": {
+   "unit42": "Mythic Ursa"
+  },
+  "links": [
+   "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/"
+  ]
+ },
+ {
+  "common_name": "Poison Carp",
+  "set": {
+   "unit42": "Sentinel Taurus"
+  },
+  "add_aliases": "Red Dev 16",
+  "links": [
+   "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/poison_carp"
+  ]
+ },
+ {
+  "common_name": "Silent Librarian (Mabna Institute)",
+  "set": {
+   "unit42": "Academic Serpens",
+   "overlaps": "Proofpoint (January 2020) called COBALT DICKENS a related group and tracked it as TA4900."
+  },
+  "links": [
+   "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/",
+   "https://www.proofpoint.com/us/corporate-blog/post/iranian-state-sponsored-and-aligned-attacks-what-you-need-know-and-steps-protect"
+  ]
+ },
+ {
+  "common_name": "Tortoiseshell (Imperial Kitten)",
+  "set": {
+   "unit42": "Devious Serpens"
+  },
+  "links": [
+   "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/"
+  ]
+ },
+ {
+  "common_name": "Storm-0062",
+  "set": {
+   "microsoft": "Shadow Typhoon"
+  },
+  "add_aliases": "Storm-0062",
+  "recent_add": "2026-12-18: Microsoft's naming page, as updated on this date, lists this China-origin actor as Shadow Typhoon, with Storm-0062 as another name.",
+  "links": [
+   "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "Storm-1679",
+  "set": {
+   "microsoft": "Oka Flood"
+  },
+  "add_aliases": "Storm-1679",
+  "recent_add": "2026-12-18: Microsoft's naming page, as updated on this date, lists this Russian influence actor as Oka Flood, with Storm-1679 as another name.",
+  "links": [
+   "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "UAT-4356 (ArcaneDoor)",
+  "set": {
+   "microsoft": "Crystal Typhoon"
+  },
+  "add_aliases": "Storm-1849",
+  "recent_add": "2026-12-18: Microsoft's naming page, as updated on this date, lists Crystal Typhoon with origin China, and Storm-1849 and UAT4356 as other names.",
+  "links": [
+   "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "APT-C-01 (Poison Vine / GreenSpot)",
+  "add_aliases": "Poison Ivy Group, 穷奇, 白海豚, 绿斑",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/greenspot",
+   "https://www.misp-galaxy.org/360net/"
+  ]
+ },
+ {
+  "common_name": "APT-C-37",
+  "add_aliases": "拍拍熊",
+  "links": [
+   "https://www.misp-galaxy.org/360net/"
+  ]
+ },
+ {
+  "common_name": "APT-Q-14 (ClickOnce)",
+  "links": [
+   "https://www.secrss.com/articles/80087"
+  ]
+ },
+ {
+  "common_name": "Golden Falcon",
+  "add_aliases": "黄金雕 (360)",
+  "links": [
+   "http://m.ikanchai.com/pcarticle/322110"
+  ]
+ },
+ {
+  "common_name": "IT Army of Ukraine",
+  "add_aliases": "Ukrainian IT Army",
+  "links": [
+   "https://www.cfr.org/cyber-operations/ukrainian-it-army"
+  ]
+ },
+ {
+  "common_name": "APT29",
+  "add_aliases": "SolarStorm (Unit 42), ATK7, ICECAP",
+  "links": [
+   "https://attack.mitre.org/groups/G0016",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/apt29"
+  ]
+ },
+ {
+  "common_name": "BlackTech",
+  "set": {
+   "unit42": "Manga Taurus"
+  },
+  "add_aliases": "T-APT-03, Red Djinn, Mobwork",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/blacktech",
+   "https://www.secrss.com/articles/245"
+  ]
+ },
+ {
+  "common_name": "Lotus Blossom",
+  "set": {
+   "secureworks": "BRONZE ELGIN"
+  },
+  "add_aliases": "Bilbug, ATK1, Red Salamander",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-elgin",
+   "https://attack.mitre.org/groups/G0030",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/billbug"
+  ]
+ },
+ {
+  "common_name": "APT10",
+  "add_aliases": "Granite Taurus, ATK41, happyyongzi",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/apt10"
+  ]
+ },
+ {
+  "common_name": "APT15",
+  "add_aliases": "BRONZE DAVENPORT, BRONZE IDLEWOOD, Red Vulture",
+  "links": [
+   "https://www.sophos.com/en-gb/threat-profiles/bronze-palace",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/apt15"
+  ]
+ },
+ {
+  "common_name": "APT28",
+  "add_aliases": "Threat Group-4127, T-APT-12",
+  "links": [
+   "https://attack.mitre.org/groups/G0007",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/apt28"
+  ]
+ },
+ {
+  "common_name": "Cavern Manticore",
+  "redact": {
+   "recent": [
+    " (unverified)"
+   ]
+  },
+  "why": "The statement is now sourced: VMTech (2026-08-17) reports that Kaspersky linked Cavern, also known as Cav3rn, to OilRig with low confidence.",
+  "links": [
+   "https://vmtech.rs/en/instagram-insights/cavern-c2-dns-google-apps-script"
+  ]
+ },
+ {
+  "common_name": "theMx0nday",
+  "redact": {
+   "summary": [
+    " (a single unsourced claim)"
+   ]
+  },
+  "why": "The Brazil base is sourced: Wordfence said the group is based in Brazil.",
+  "recent_add": "2022-03:Wordfence said theMx0nday, based in Brazil, compromised Ukrainian university websites. It said the group had stated publicly that it supports Russia in the conflict.",
+  "links": [
+   "https://www.wordfence.com/blog/2022/03/ukraine-universities-hacked-by-brazilian-via-finland-as-russian-invasion-started/",
+   "https://securityaffairs.com/128613/cyber-warfare-2/ukrainian-wordpress-sites-attacks.html"
+  ]
+ }
+]

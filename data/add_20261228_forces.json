@@ -1,0 +1,48 @@
+[
+ {
+  "country": "Bulgaria",
+  "unit": "Communications and Information Support and Cyber-Defence Command",
+  "native_name": "Командване за комуникационно-информационна поддръжка и киберотбрана",
+  "parent": "Bulgarian Armed Forces",
+  "kind": "Military",
+  "established": "2021",
+  "mandate": "Not stated",
+  "summary": "A decree of 20 August 2024 in the State Gazette appointed a commander of this command from 28 August 2024. The Ministry of Defence publishes the commander's biography. The command is reported as formed on 1 September 2021 from the Stationary Communications and Information System (unverified).",
+  "links": [
+   "https://www.mod.bg/biography17",
+   "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp;jsessionid=E1BE1221498A971D0994142CD39950FC?idMat=226502",
+   "https://en.wikipedia.org/wiki/Bulgarian_Armed_Forces"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Finland",
+  "unit": "Cyber Division, Finnish Defence Forces C5 Agency",
+  "native_name": "Puolustusvoimien johtamisjärjestelmäkeskus, Kyberosasto",
+  "parent": "Finnish Defence Forces (Defence Command)",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "A Defence Forces job notice published on 4 December 2026 names this division at the C5 Agency in Jyväskylä. The advertised post helps produce and share the Defence Forces' cyber situational picture. A 2018 ICDS study said the division was founded in January 2015 (unverified).",
+  "links": [
+   "https://duunitori.fi/tyopaikat/tyo/ict-erityisasiantuntija-kyber-spsuo-20783463",
+   "https://icds.ee/wp-content/uploads/2018/12/ICDS_Report_Preparing_for_Cyber_Conflict_Piret_Pernik_December_2018.pdf"
+  ],
+  "verified": true
+ },
+ {
+  "country": "Armenia",
+  "unit": "Unit 1991",
+  "native_name": "",
+  "parent": "Ministry of Defence",
+  "kind": "Military",
+  "established": "",
+  "mandate": "Not stated",
+  "summary": "A Ministry of Defence page of 10 February 2020 called Subdivision 1991 newly created and said it would carry out research projects and analysis. Armenpress called it a cyber-security subdivision, announced on 30 September 2019 (unverified).",
+  "links": [
+   "https://www.mil.am/en/news/7446",
+   "https://armenpress.am/en/article/989889"
+  ],
+  "verified": true
+ }
+]

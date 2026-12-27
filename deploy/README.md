@@ -55,6 +55,32 @@ Checked on 2026-12-20 inside the container: the self-test (23 of 23), the stages
 live files, one Claude call through the shim, the generated unit started by systemd, the off-week skip. Not checked:
 a scheduled full run (first on 2026-12-25), and the user timer across a reboot.
 
+## Sessions side by side
+
+Research and review sessions run `APT_PARALLEL` at a time (default 4; 1 is one after another, as before 2026-12-28).
+Each session gets its own folder under `work/` (`w01`, `r01`, ...) for the files it writes, and the pipeline joins
+them to the cycle's real files when the session ends, so no two sessions edit one file. The listings pass runs
+first and alone, the list passes then run together, and the wording passes run last. A review changes the real
+files only when every review session has ended well. One usage-limit wait and one budget are shared by all
+sessions. Side by side costs the same tokens: it shortens the run, not the bill.
+
+## Sources
+
+`pipeline/feeds.txt` lists the feeds, 109 of them since 2026-12-28. A fourth column can say `filtered` (general
+news and press feeds: only posts that name a row or a state actor are kept), `cap=N` and `stale=N` (days). They are
+fetched ten at a time. `work/feed_health.json` records each feed as ok, stale or failed; a feed that is bad three
+runs in a row is named in the run notes.
+
+`sync` downloads the catalogues (ATT&CK enterprise, ICS and mobile, the MISP galaxy and its copy of 360's list,
+Microsoft's naming list). Entries with no row become new candidates and synonyms a row lacks become fix items.
+The ThaiCERT cards and Malpedia are left out on purpose: the first disallows the download in robots.txt, the
+second is licensed non-commercial.
+
+Before each plan, `scripts/vendor_names.py` compares the vendors' own name lists (Microsoft, Mandiant, Google,
+Unit 42) with the sheet and writes `work/vendor_gaps.json`; the plan turns it into fix items and candidates.
+CrowdStrike, Sophos and Dragos publish lists too, but their site terms forbid automated reading, so they are
+off unless `APT_VENDOR_RESTRICTED=1`. `APT_VENDOR_NAMES=0` turns the whole check off.
+
 ## Link checking
 
 After the notification, a last stage (`links`) asks a rotating 1600 of the workbook's source links whether they still

@@ -152,7 +152,7 @@ def pipeline(app):
     stages = []
     for s in STAGES:
         detail = {"research": st.get("research", ""), "review": st.get("review", ""), "publish": st.get("last_result", ""),
-                  "feeds": ("failing: " + ", ".join(st["feed_fails"])) if st.get("feed_fails") else ""}.get(s, "")
+                  "feeds": ("failing or stale: " + ", ".join(sorted(st["feeds_unhealthy"]))) if st.get("feeds_unhealthy") else ""}.get(s, "")
         stages.append({"id": s, "text": STAGE_TEXT[s], "at": seen.get(s, ""), "detail": str(detail)})
     ledgers = sorted(work.glob("ledger_*.json"))
     led = _json(ledgers[-1], {}) if ledgers else {}
@@ -173,7 +173,7 @@ def pipeline(app):
         "ledger": {"cycle": ledgers[-1].stem[7:] if ledgers else "", "items": len(led), "kinds": dict(kinds.most_common())},
         "review": {"cycle": reviews[-1].stem[7:] if reviews else "", "verdicts": dict(verdicts.most_common())},
         "rotation": dict(rota.most_common()), "feeds": {"posts": sum(by_source.values()), "sources": dict(by_source.most_common()),
-                                                        "failing": st.get("feed_fails") or {}},
+                                                        "failing": st.get("feeds_unhealthy") or {}},
         "held": len(list((work / "held").glob("*.json"))) if (work / "held").is_dir() else 0,
         "history": history(app),
     }

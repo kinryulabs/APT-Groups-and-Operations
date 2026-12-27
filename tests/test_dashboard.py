@@ -49,7 +49,7 @@ def test_links_come_from_overlaps_and_judged_pairs_and_skip_shared_or_generic_na
 
 def test_pipeline_reads_state_logs_and_changelog_and_survives_missing_files():
     assert data.payload(app([]))["pipeline"]["stages"][3]["id"] == "research"
-    d = app([], files={"work/state.json": {"research": "ran 2026-12-25", "feed_fails": {"Cisco Talos": 1}},
+    d = app([], files={"work/state.json": {"research": "ran 2026-12-25", "feeds_unhealthy": {"Cisco Talos": "HTTP 403"}},
                        "work/logs/run_20261225.log": "04:10:00 == stage feeds\n04:12:00 == stage research\n04:20:00 research: pass refresh: USD 1.25, 14 turns, tokens k: 9 re-read, 2 new, 1 out\n04:21:00 research: pass fix: FAILED: timeout\n",
                        "CHANGELOG.md": "## 2026-12-25\n943 actors (1 added, 20 updated).\n\n- Merged: A into B\n", "work/retry": "why"})
     p = data.payload(d)["pipeline"]

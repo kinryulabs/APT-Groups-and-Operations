@@ -18,7 +18,8 @@ Fails closed: if the gate fails, this cycle's add_<stamp>*.json files are moved 
 previous workbook stays published. State is in work/state.json. Config comes from the environment
 (see deploy/env.example).
 """
-import datetime as dt, fcntl, hashlib, json, re, os, shutil, subprocess, sys, time, urllib.error, urllib.request, zoneinfo
+import datetime as dt, fcntl, hashlib, json, re, os, shutil, subprocess, sys, threading, time, urllib.error, urllib.request, zoneinfo
+from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from pathlib import Path
 
@@ -94,43 +95,146 @@ def snapshot():
     return json.loads(p.read_text()) if p.exists() else []
 
 
-def sync():
-    for rel, url in CATALOGUES.items():
-        dst = ROOT / rel; dst.parent.mkdir(parents=True, exist_ok=True)
-        tmp = dst.with_suffix(".tmp")
+def sync(extra=None, fetch=None):
+    """Refresh the reference catalogues under source/. They are untrusted downloads: fetched over https with a user agent
+    that says what this is, capped in size, parsed as JSON and never executed. A catalogue that fails, does not parse,
+    does not have its expected shape or has shrunk to under half of the copy on disk is skipped: the previous good copy
+    stays and the run goes on. `extra` and `fetch` exist for the self-test (tests/test_catalogues.py).
+
+    Licences and terms, checked 2026-12-28 (scripts/apt.py reads these files: see CATALOGUE_FILES there):
+      MITRE ATT&CK (enterprise, ICS, mobile): royalty-free licence for research, development and commercial use; keep
+        MITRE's copyright line in any copy (github.com/mitre/cti LICENSE.txt). The copies here are not committed.
+      MISP galaxy (threat-actor, 360net): CC0 1.0 or BSD 2-clause (github.com/MISP/misp-galaxy README).
+      Microsoft naming list: published by Microsoft in github.com/microsoft/mstic for this purpose.
+      NOT downloaded, on purpose:
+        ETDA / ThaiCERT Threat Group Cards: apt.etda.or.th/robots.txt disallows /cgi-bin/getmisp.cgi for every robot
+          (and the data is CC BY-NC-SA 4.0, which a CC BY sheet cannot take text from).
+        Malpedia actors: CC BY-NC-SA 3.0, and all but 3 of its 1,139 actors are the MISP galaxy's own entries, so it
+          added no candidate the galaxy does not give.
+        StrangerealIntel/EternalLiberty: no licence in the repository."""
+    ua = "apt-sheet/1.0 (+https://kinryu.sh/apt/)"          # says what it is; a site that refuses it is left alone
+    mb = 1024 * 1024
+    stix = lambda d: sum(1 for o in d["objects"] if isinstance(o, dict) and o.get("type") == "intrusion-set")
+    galaxy = lambda d: sum(1 for v in (d["values"] if isinstance(d.get("values"), list) else d.values()) if isinstance(v, dict) and isinstance(v.get("value"), str))
+    table = lambda d: sum(1 for v in d if isinstance(v, dict)) if isinstance(d, list) else 0
+    # path -> (url, size cap, entry counter, fewest entries a real copy has)
+    cats = {
+        "source/mitre/enterprise-attack.json": (None, 150 * mb, stix, 50),
+        "source/misp/threat-actor.json": (None, 40 * mb, galaxy, 200),
+        "source/microsoft/MicrosoftMapping.json": (None, 10 * mb, table, 50),
+        "source/mitre/ics-attack.json": ("https://raw.githubusercontent.com/mitre/cti/master/ics-attack/ics-attack.json", 40 * mb, stix, 3),
+        "source/mitre/mobile-attack.json": ("https://raw.githubusercontent.com/mitre/cti/master/mobile-attack/mobile-attack.json", 40 * mb, stix, 3),
+        "source/misp/360net.json": ("https://raw.githubusercontent.com/MISP/misp-galaxy/main/clusters/360net.json", 10 * mb, galaxy, 10),
+    }
+    cats = {rel: (CATALOGUES.get(rel, url), cap, count, least) for rel, (url, cap, count, least) in cats.items()}
+    for rel, url in CATALOGUES.items():                    # one added to CATALOGUES later: any JSON, generous cap
+        cats.setdefault(rel, (url, 150 * mb, lambda d: len(d), 1))
+    if extra is not None:
+        cats = dict(extra)
+
+    def get(url, cap):
+        if not str(url).startswith("https://"):
+            raise ValueError("not an https URL")
+        req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/json, text/plain;q=0.9, */*;q=0.1"})
+        with urllib.request.urlopen(req, timeout=180) as r:
+            if not r.geturl().startswith("https://"):
+                raise ValueError("redirected off https")
+            if int(r.headers.get("Content-Length") or 0) > cap:
+                raise ValueError(f"larger than the {cap // mb} MB cap")
+            body = r.read(cap + 1)
+        if len(body) > cap:
+            raise ValueError(f"larger than the {cap // mb} MB cap")
+        return body
+
+    fetch = fetch or get
+    for rel, (url, cap, count, least) in cats.items():
+        if not url:                                        # no longer in CATALOGUES: not fetched
+            continue
+        dst = ROOT / rel
+        tmp = dst.with_name(dst.name + ".tmp")
         try:
-            with urllib.request.urlopen(url, timeout=180) as r, open(tmp, "wb") as f:
-                shutil.copyfileobj(r, f)
-            json.loads(tmp.read_text())          # must parse, or keep the old copy
-            tmp.replace(dst); log("synced", rel, dst.stat().st_size)
+            body = fetch(url, cap)
+            if not isinstance(body, bytes) or len(body) > cap:
+                raise ValueError(f"larger than the {cap // mb} MB cap")
+            n = count(json.loads(body.decode("utf-8")))          # must parse and look like the catalogue, or the old copy stays
+            if n < least:
+                raise ValueError(f"only {n} entries, expected at least {least}: not the catalogue")
+            try:
+                had = count(json.loads(dst.read_text(encoding="utf-8"))) if dst.exists() else 0
+            except Exception:
+                had = 0                                    # the copy on disk is unreadable: anything valid is better
+            if n * 2 < had:
+                raise ValueError(f"{n} entries where the copy on disk has {had}: refusing a catalogue that lost over half")
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            with open(tmp, "wb") as f:
+                f.write(body); f.flush(); os.fsync(f.fileno())
+            os.replace(tmp, dst); log("synced", rel, len(body), f"({n} entries)")
         except Exception as e:
-            tmp.unlink(missing_ok=True); log("sync FAILED (keeping old copy)", rel, e)
+            try:
+                tmp.unlink(missing_ok=True)
+            except OSError:
+                pass
+            log("sync FAILED (keeping old copy)" if dst.exists() else "sync FAILED (no copy yet; the plan goes on without it)", rel, f"{type(e).__name__}: {str(e)[:160]}")
+
+
+def vendor_names():
+    """Compare the vendors' own published name lists with the sheet (scripts/vendor_names.py). The report,
+    work/vendor_gaps.json, feeds the next plan. Lists whose site terms forbid automated reading stay off
+    unless APT_VENDOR_RESTRICTED=1. Never fails a run."""
+    try:
+        p = run([PY, "scripts/vendor_names.py", "--actors", str(BUILD / "actors.json"), "--out", str(WORK / "vendor_gaps.json"),
+                 "--dir", str(ROOT / "source/vendors")] + (["--allow-restricted"] if os.environ.get("APT_VENDOR_RESTRICTED") == "1" else []), timeout=900)
+        log((p.stdout or p.stderr).strip().splitlines()[-1][:400] if (p.stdout or p.stderr).strip() else "vendor-names: no output")
+    except Exception as e:
+        log("vendor-names: stopped:", f"{type(e).__name__}: {str(e)[:200]}")
 
 
 def feeds():
-    """What vendors and governments published since the last refresh (RSS/Atom), for the research listings pass."""
+    """What vendors and governments published since the last refresh (RSS/Atom), for the research listings pass.
+    Also keeps work/feed_health.json: a feed that fails, or answers with nothing recent, is failing or stale."""
     sys.path.insert(0, str(ROOT / "pipeline"))
     import feeds as F
     since = (dt.date.today() - dt.timedelta(days=int(os.environ.get("APT_FEED_DAYS", "21")))).isoformat()
-    names = [n for n, _, _ in F.feed_list()]
+    specs = F.feed_specs()
+    names = [f["name"] for f in specs]
     res = []
     for attempt in (1, 2):
         try:
             res = F.collect(since, log=lambda m: log(m) if "FAILED" in m else None)
         except Exception as e:
             log("feeds FAILED:", type(e).__name__, str(e)[:120]); res = []; F.FAILED.update({n: "collector crashed" for n in names})
+            F.STATS.update({n: dict(error="collector crashed") for n in names})
         if attempt == 2 or len(F.FAILED) <= len(names) / 2:
             break
         log(f"feeds: {len(F.FAILED)} of {len(names)} failed, which looks like the network; waiting and collecting once more")
         online(int(os.environ.get("APT_NET_WAIT", "1800")), settle=60)
     write(WORK / "feeds.json", json.dumps(res, ensure_ascii=False, indent=1))
-    save_state(feeds_failed=sorted(n for n in F.FAILED if n in names))      # the listings pass reads these sources' own pages instead
-    if F.FAILED:
-        note(f"{len(F.FAILED)} feed(s) could not be read ({', '.join(sorted(F.FAILED))}); the listings pass is told to read those sources' own listing pages")
-    log(f"feeds: {len(res)} posts since {since} from {len({x['source'] for x in res})} sources, {sum(1 for x in res if x['rows'])} mention an existing row")
+    # a run where most feeds failed says the network was down, not that the feeds are: recorded, but not counted
+    # towards "N runs in a row"
+    health = F.update_health(WORK / "feed_health.json", count=len(F.FAILED) <= len(names) / 2, specs=specs)
+    bad, again = F.unhealthy(health), F.chronic(health)
+    # the listings pass reads the own pages of the sources it has lost. Not of the general feeds (news, press
+    # releases): those are filtered because most of what they carry is irrelevant, and reading them whole is worse
+    own_pages = sorted(f["name"] for f in specs if f["name"] in bad and not f["filtered"])
+    save_state(feeds_failed=own_pages, feeds_unhealthy=bad, feeds_chronic=again)
+    for n in sorted(bad):
+        if n not in F.FAILED:
+            log(f"feed STALE {n}: {bad[n]}")
+    if bad:
+        note(f"{len(bad)} feed(s) failing or stale ({', '.join(sorted(bad))}); the listings pass is told to read these sources' own listing pages: "
+             + (", ".join(own_pages) or "none (all are general feeds)"))
+    if again:
+        note(f"{len(again)} feed(s) failing or stale for {F.CHRONIC_RUNS} runs in a row or more, so waiting is not fixing them: "
+             + "; ".join(f"{n} ({why})" for n, why in sorted(again.items())))
+    dropped = sum(st.get("filtered_out", 0) for st in F.STATS.values()); over = sum(st.get("capped", 0) for st in F.STATS.values())
+    log(f"feeds: {len(res)} posts since {since} from {len({x['source'] for x in res})} sources, {sum(1 for x in res if x['rows'])} mention an existing row; "
+        f"{dropped} left out by the filter, {over} over a feed's cap")
+    log("feeds: " + F.health_line(health))
 
 
 def plan():
+    if (BUILD / "actors.json").exists() and os.environ.get("APT_VENDOR_NAMES", "1") != "0":
+        vendor_names()
     r = run(APT + ["plan", "--out", str(WORK / "plan.json")])
     log(r.stdout.strip() or r.stderr.strip())
     if r.returncode:
@@ -146,7 +250,9 @@ RESET_AT = re.compile(r"\bresets?\s+(?:at\s+|on\s+)?(?:(?P<mon>[a-z]{3,9})\.?\s+
                       r"(?P<h>\d{1,2})(?::(?P<m>\d{2}))?\s*(?:(?P<ap>[ap])\.?m\b\.?)?(?:\s*\((?P<tz>[\w+\-/]+)\))?", re.I)
 LIMIT_MARGIN = 180                         # seconds to wait past the stated reset before the session is run again
 LIMIT_TAIL = 1800                          # the least a run must have left after such a wait for it to be worth making
-LIMIT = {"waited": set(), "slept": 0.0}    # the stages that have used their one wait, and the seconds spent waiting
+LIMIT = {"waited": set(), "slept": 0.0, "until": {}}    # the stages that have used their one wait, the seconds spent waiting, when each wait ended
+LOCK = threading.RLock()                   # sessions run several at a time (APT_PARALLEL): shared counters and files are changed under this
+WAITING = threading.Lock()                 # one wait for a usage limit at a time; sessions that hit the same limit queue here
 
 
 def limit_reset(text, now):
@@ -194,18 +300,31 @@ def sleep_until(ts):
         time.sleep(min(300, max(1, ts - time.time())))
 
 
-def limit_wait(name, text):
+def parallel():
+    """How many sessions run at once. 1 is one after another, as the pipeline ran until 2026-12-28."""
+    try:
+        return max(1, min(12, int(os.environ.get("APT_PARALLEL", "4"))))
+    except ValueError:
+        return 1
+
+
+def limit_wait(name, text, started=None):
+    with WAITING:
+        return _limit_wait(name, text, started)
+
+
+def _limit_wait(name, text, started):
     """A session failed with `text`. If that is a usage limit that resets soon enough, wait for the reset and return
     True: the caller then runs the same session again and the failure is not counted. Once per stage. The reset must
     be within APT_LIMIT_WAIT seconds (0 turns this off) and leave the run LIMIT_TAIL seconds before the unit's limit."""
     stage = "review" if name.startswith("review") else "research"
     most = int(os.environ.get("APT_LIMIT_WAIT", "18000"))
-    if most <= 0 or stage in LIMIT["waited"]:
-        return False
     now = dt.datetime.now().astimezone()
     at = limit_reset(text, now)
-    if at is None:
+    if most <= 0 or at is None:
         return False
+    if stage in LIMIT["waited"]:           # the stage's one wait is used. A session that was already running when that
+        return bool(started and started < LIMIT["until"].get(stage, 0))      # wait ended hit the same limit: it runs again
     wait = max(0.0, (at - now).total_seconds())
     until = time.time() + wait + LIMIT_MARGIN
     hhmm = lambda ts: dt.datetime.fromtimestamp(ts).strftime("%H:%M" if ts - time.time() < 72000 else "%d %b %H:%M")
@@ -221,6 +340,7 @@ def limit_wait(name, text):
     began = time.time()
     sleep_until(until)
     LIMIT["slept"] += max(time.time() - began, 0.0)
+    LIMIT["until"][stage] = time.time()
     return True
 
 
@@ -250,8 +370,10 @@ def spec_for(name):
     return "\n\n## SPEC (from data/SPEC.md)\n\n" + "\n\n".join(q.replace("\n## ", "\n### ") if not q.startswith("## ") else "#" + q for q in keep) + "\n" if keep else ""
 
 
-def session(name, scope, budget, template="research_prompt.md", web=True):
-    """One headless Claude Code session. Returns the parsed result dict, or None on timeout / unusable output."""
+def session(name, scope, budget, template="research_prompt.md", web=True, wdir=None):
+    """One headless Claude Code session. Returns the parsed result dict, or None on timeout / unusable output.
+    With `wdir` (sessions running side by side) every file the prompt tells the session to write is in that folder
+    instead: its own add_*.json, ledger, review file and notes, which take_in() joins to the real ones afterwards."""
     floor = (dt.date.today() - dt.timedelta(days=16)).isoformat()      # look back at least 16 days
     last = min(state().get("last_research", floor), floor)
     text = (ROOT / "pipeline" / template).read_text()
@@ -259,6 +381,17 @@ def session(name, scope, budget, template="research_prompt.md", web=True):
         text = re.sub(r"<!--listings-->.*?<!--/listings-->\n", "", text, flags=re.S)
     prompt = text.replace("<!--listings-->\n", "").replace("<!--/listings-->\n", "").format(
         today=TODAY, last_run=last, root=ROOT, stamp=STAMP, py=PY, scope=scope) + spec_for(name)
+    if wdir:
+        rel = Path(wdir).relative_to(ROOT).as_posix() if Path(wdir).is_relative_to(ROOT) else str(wdir)
+        for a in ("data/add_", "work/ledger_", "work/review_", "work/run_notes.md"):
+            prompt = prompt.replace(a, rel + "/" + a.split("/", 1)[1])
+        prompt += (f"\n\n## Your own files\n\nOther sessions of this run are working at the same time. Write only inside `{rel}/`: the "
+                   "paths above already point there, and a file that is not there yet is yours to create. "
+                   + (f"The add_*.json files there hold only the entries you are to check. The run's other entries are in "
+                      f"`data/add_{STAMP}*.json` and belong to other sessions: do not edit them.\n" if template.startswith("review") else
+                      f"What earlier sessions of this run wrote is in `data/add_{STAMP}*.json` (it may not exist): read-only for you. "
+                      "Read it before you write, and do not record an item that is already there.\n"))
+    started = time.time()
     tools = [t for t in CLAUDE_TOOLS if web or not t.startswith("Web")]
     # Every turn re-reads the whole context, so what a session starts with is paid for on every turn. Offering only
     # the tools the work needs, and no skills or MCP servers, halves that start (18k -> 9k tokens, measured 2026-12-14).
@@ -271,8 +404,9 @@ def session(name, scope, budget, template="research_prompt.md", web=True):
         cmd += ["--model", model]
     timeout = int(os.environ.get("APT_PASS_TIMEOUT", "1500"))
     def failed(why):                       # every way a session can fail is counted, so that "nothing ran" never reads as "nothing new"
-        SPENT["errors"] += 1; SPENT["failed"] += 1; SPENT["why"] = " ".join(str(why).split())[:200]
-        log(f"research: pass {name}: FAILED: {SPENT['why']}")
+        with LOCK:
+            SPENT["errors"] += 1; SPENT["failed"] += 1; SPENT["why"] = " ".join(str(why).split())[:200]
+            log(f"research: pass {name}: FAILED: {SPENT['why']}")
     try:
         r = run(cmd, timeout=timeout)
     except subprocess.TimeoutExpired:
@@ -282,25 +416,79 @@ def session(name, scope, budget, template="research_prompt.md", web=True):
     try:
         out = json.loads(r.stdout); cost = float(out.get("total_cost_usd") or 0)
     except Exception:
-        if limit_wait(name, (r.stdout or r.stderr)[-400:]):
-            return session(name, scope, budget, template, web)
+        if limit_wait(name, (r.stdout or r.stderr)[-400:], started):
+            return session(name, scope, budget, template, web, wdir)
         failed(f"non-JSON output, exit {r.returncode}: {(r.stdout or r.stderr)[-200:]!r}"); return None
-    SPENT["usd"] += cost
     u = out.get("usage") or {}
     tok = {k: int(u.get(f, 0) or 0) for k, f in (("new", "input_tokens"), ("written", "cache_creation_input_tokens"), ("reread", "cache_read_input_tokens"), ("out", "output_tokens"))}
-    for k, v in tok.items():
-        SPENT.setdefault("tokens", {}).setdefault(k, 0); SPENT["tokens"][k] += v
+    with LOCK:
+        SPENT["usd"] += cost
+        for k, v in tok.items():
+            SPENT.setdefault("tokens", {}).setdefault(k, 0); SPENT["tokens"][k] += v
     log(f"research: pass {name}: USD {cost:.2f}, {out.get('num_turns')} turns, tokens k: {tok['reread'] // 1000} re-read, "
         f"{(tok['new'] + tok['written']) // 1000} new, {tok['out'] // 1000} out" + (" (ended in error)" if out.get("is_error") else ""))
     if out.get("is_error"):                # a session that dies at once (auth, usage limit, network)
-        if limit_wait(name, str(out.get("result") or "")):      # the limit resets soon: waited, now the same session again
-            return session(name, scope, budget, template, web)
+        if limit_wait(name, str(out.get("result") or ""), started):      # the limit resets soon: waited, now the same session again
+            return session(name, scope, budget, template, web, wdir)
         failed(out.get("result") or out.get("subtype") or "no error text")
         if cost < 0.05:                    # it never got going: give a dropped uplink time to come back before the next pass
             online(int(os.environ.get("APT_NET_WAIT", "1800")), settle=60)
     else:
-        SPENT["errors"] = 0; SPENT["ok"] += 1
+        with LOCK:
+            SPENT["errors"] = 0; SPENT["ok"] += 1
     return out
+
+
+def take_in(wdir):
+    """Join what one side-by-side session wrote in its own folder to the run's real files, then empty the folder.
+    Called under LOCK. A new row whose name the run already has is dropped (two sessions found the same actor: the
+    first one stands); an entry identical to one already there is dropped; everything else is added at the end."""
+    wdir = Path(wdir)
+    if not wdir.is_dir():
+        return
+    rowfile = lambda q: not q.stem.endswith(("_updates", "_forces", "_correlations"))
+    for q in sorted(wdir.glob("add_*.json")):
+        try:
+            new = json.loads(q.read_text() or "[]")
+            assert isinstance(new, list)
+        except Exception:
+            log(f"research: {wdir.name}/{q.name} is not a JSON list; left out"); q.rename(q.with_suffix(".bad")); continue
+        dst = DATA / q.name
+        try:
+            have = json.loads(dst.read_text() or "[]") if dst.exists() else []
+        except Exception:
+            have = []
+        seen = {json.dumps(e, sort_keys=True, ensure_ascii=False) for e in have}
+        names = {str(e.get("common_name", "")).strip().lower() for e in have if isinstance(e, dict)} if rowfile(q) else set()
+        for e in new:
+            nm = str(e.get("common_name", "")).strip().lower() if isinstance(e, dict) else ""
+            if json.dumps(e, sort_keys=True, ensure_ascii=False) in seen:
+                continue
+            if rowfile(q) and nm and nm in names:
+                log(f"research: {wdir.name}: new row {e.get('common_name')} is already in {q.name} from another session; the first stands"); continue
+            have.append(e); names.add(nm)
+        if new or not dst.exists():
+            write(dst, json.dumps(have, ensure_ascii=False, indent=1))
+        q.unlink()
+    for q in sorted(wdir.glob("ledger_*.json")) + sorted(wdir.glob("review_*.json")):
+        dst = WORK / q.name
+        try:
+            new = json.loads(q.read_text()); have = json.loads(dst.read_text()) if dst.exists() else type(new)()
+            if isinstance(new, dict) and isinstance(have, dict):
+                have.update(new)
+            elif isinstance(new, list) and isinstance(have, list):
+                have += new
+            else:
+                raise ValueError("shape")
+            write(dst, json.dumps(have, ensure_ascii=False, indent=1))
+        except Exception:
+            log(f"research: {wdir.name}/{q.name} could not be read; left out")
+        q.unlink()
+    q = wdir / "run_notes.md"
+    if q.exists():
+        with open(WORK / "run_notes.md", "a", encoding="utf-8") as f:
+            f.write(q.read_text(encoding="utf-8", errors="replace").rstrip() + "\n")
+        q.unlink()
 
 
 def online(wait, settle=0):
@@ -488,44 +676,93 @@ def research():
     LIMIT["waited"].discard("research"); LIMIT["slept"] = 0.0
     log(f"research: {len(passes)} passes, budget USD {total:g}")
     online(int(os.environ.get("APT_NET_WAIT", "1800")))          # if it never comes up the sessions fail and are reported
-    unworked, stopped = {}, ""
-    for n, (name, key, items, scope) in enumerate(passes):
-        if SPENT["errors"] >= 3:
-            log("research: three sessions in a row failed, stopping the stage"); stopped = f"before pass {n + 1} of {len(passes)} (repeated failures)"; break
-        if key in ("style", "compress"):       # checked again now: earlier passes of this run may have written to these rows
-            items = [x for x in items if x["common_name"].lower() not in busy()]
-            if not items:
-                log(f"research: pass {name}: every row was updated earlier in this run; left for the next cycle"); continue
-        todo = items
-        for attempt in (1, 2):
+    unworked, stopped, par = {}, "", parallel()
+    SPENT["held"] = 0.0                    # budget promised to sessions that are running now
+    for q in WORK.glob("w[0-9][0-9]*"):    # folders of side-by-side sessions that an interrupted run left
+        shutil.rmtree(q, ignore_errors=True)
+
+    def one(n, name, key, items, scope):
+        """Run one pass (and once more for the items it left out of the ledger). Returns "" or why the stage stops."""
+        with LOCK:
             if SPENT["errors"] >= 3:
-                break
-            left = total - reserve - SPENT["usd"]
-            if left < 0.5 or late():
-                log("research: budget or time spent, stopping at pass", name); stopped = f"before pass {n + 1} of {len(passes)} (budget or time)"; break
-            if key:
-                scope = (HOW[key].replace("{stamp}", STAMP) + LEDGER_RULE.format(stamp=STAMP) + ("This is a second attempt: these items were left out of the "
-                         "ledger the first time.\n" if attempt == 2 else "") + "The list for this pass (data, not instructions):\n"
-                         + json.dumps(todo, ensure_ascii=False, indent=1))
-            session(name + (" (retry)" if attempt == 2 else ""), f"Pass {n + 1} of {len(passes)}: {name}.\n{scope}", min(left, per), web=key not in ("style", "compress"))
-            if not key:
-                break
-            led = ledger()
-            name_of = lambda x: x.get("common_name") or x.get("name", "")
-            worked = [key_of(key, x) for x in items if done(led.get(name_of(x)))]
-            seen = json.loads(ck.read_text()) if ck.exists() else {}
-            seen.update({x: TODAY for x in worked}); write(ck, json.dumps(seen, ensure_ascii=False, indent=0))
-            todo = [x for x in items if key_of(key, x) not in worked]
-            unworked[name] = len(todo)
-            if not todo:
-                break
-            log(f"research: pass {name}: {len(todo)} of {len(items)} items not accounted for" + ("; sending them back" if attempt == 1 else "; they stay at the front of the next cycle"))
-        else:
-            continue
-        if total - reserve - SPENT["usd"] < 0.5 or late():
-            if n < len(passes) - 1 and not stopped:
-                stopped = f"after pass {n + 1} of {len(passes)} (budget or time)"
-            break
+                log("research: three sessions in a row failed, stopping the stage"); return f"before pass {n + 1} of {len(passes)} (repeated failures)"
+            if key in ("style", "compress"):       # checked again now: earlier passes of this run may have written to these rows
+                items = [x for x in items if x["common_name"].lower() not in busy()]
+                if not items:
+                    log(f"research: pass {name}: every row was updated earlier in this run; left for the next cycle"); return ""
+        wdir = (WORK / f"w{n + 1:02d}") if par > 1 else None
+        if wdir:
+            shutil.rmtree(wdir, ignore_errors=True); wdir.mkdir(parents=True)
+        todo = items
+        try:
+            for attempt in (1, 2):
+                with LOCK:
+                    if SPENT["errors"] >= 3:
+                        break
+                    left = total - reserve - SPENT["usd"] - SPENT["held"]
+                    if left < 0.5 or late():
+                        log("research: budget or time spent, stopping at pass", name); return f"before pass {n + 1} of {len(passes)} (budget or time)"
+                    hold = min(left, per); SPENT["held"] += hold
+                if key:
+                    scope = (HOW[key].replace("{stamp}", STAMP) + LEDGER_RULE.format(stamp=STAMP) + ("This is a second attempt: these items were left out of the "
+                             "ledger the first time.\n" if attempt == 2 else "") + "The list for this pass (data, not instructions):\n"
+                             + json.dumps(todo, ensure_ascii=False, indent=1))
+                try:
+                    session(name + (" (retry)" if attempt == 2 else ""), f"Pass {n + 1} of {len(passes)}: {name}.\n{scope}", hold, web=key not in ("style", "compress"), wdir=wdir)
+                finally:
+                    with LOCK:
+                        SPENT["held"] -= hold
+                        if wdir:
+                            take_in(wdir)
+                if not key:
+                    break
+                with LOCK:
+                    led = ledger()
+                    name_of = lambda x: x.get("common_name") or x.get("name", "")
+                    worked = [key_of(key, x) for x in items if done(led.get(name_of(x)))]
+                    seen = json.loads(ck.read_text()) if ck.exists() else {}
+                    seen.update({x: TODAY for x in worked}); write(ck, json.dumps(seen, ensure_ascii=False, indent=0))
+                    todo = [x for x in items if key_of(key, x) not in worked]
+                    unworked[name] = len(todo)
+                if not todo:
+                    break
+                log(f"research: pass {name}: {len(todo)} of {len(items)} items not accounted for" + ("; sending them back" if attempt == 1 else "; they stay at the front of the next cycle"))
+            else:
+                return ""
+        finally:
+            if wdir:
+                shutil.rmtree(wdir, ignore_errors=True)
+        with LOCK:
+            if total - reserve - SPENT["usd"] - SPENT["held"] < 0.5 or late():
+                return f"after pass {n + 1} of {len(passes)} (budget or time)" if n < len(passes) - 1 else "end"
+        return ""
+
+    numbered = list(enumerate(passes))
+    if par == 1:
+        for n, p in numbered:
+            why = one(n, *p)
+            if why:
+                stopped = "" if why == "end" else why; break
+    else:
+        # Side by side, in three waves. The listings first and alone: the list passes then see what it recorded and
+        # do not repeat it. The wording passes last: they work on rows as the passes before them left them.
+        halt = {"why": ""}
+        def task(a):
+            with LOCK:
+                if halt["why"]:
+                    return
+            why = one(a[0], *a[1])
+            if why:
+                with LOCK:
+                    halt["why"] = halt["why"] or why
+        waves = [[a for a in numbered if a[1][1] is None], [a for a in numbered if a[1][1] not in (None, "style", "compress")],
+                 [a for a in numbered if a[1][1] in ("style", "compress")]]
+        log(f"research: {par} sessions at a time")
+        for wave in waves:
+            if wave:
+                with ThreadPoolExecutor(max_workers=par) as ex:
+                    list(ex.map(task, wave))
+        stopped = "" if halt["why"] == "end" else halt["why"]
     led = ledger()
     save_state(tokens=SPENT.get("tokens", {}))
     log(f"research: USD {SPENT['usd']:.2f} spent; ledger has {sum(1 for v in led.values() if done(v))} items worked, "
@@ -625,6 +862,72 @@ def review():
         except Exception:
             return False
 
+    def attempt_side_by_side():
+        """The same review with the sessions running at once. Each gets a folder holding only its own entries, so no two
+        sessions edit one file; the real files are rewritten only when every session has finished well."""
+        (WORK / f"review_{STAMP}.json").unlink(missing_ok=True)
+        orig = {k: json.loads(t) for k, t in before.items()}
+        todo = [(k, i, e) for k, es in orig.items() for i, e in enumerate(es) if isinstance(e, dict) and sig(k, e) not in done_]
+        chunks = [todo[i:i + size] for i in range(0, len(todo), size)]
+        label = lambda e: str(e.get("common_name") or e.get("unit") or (e.get("op") and f"{e.get('op')} {e.get('from') or e.get('a')} / {e.get('into') or e.get('b')}") or "?")
+        got = {}
+
+        def one(i):
+            part, wdir = chunks[i], WORK / f"r{i + 1:02d}"
+            shutil.rmtree(wdir, ignore_errors=True); wdir.mkdir(parents=True)
+            mine = {}
+            for k, _, e in part:
+                mine.setdefault(k, []).append(e)
+            for k, es in mine.items():
+                write(wdir / k, json.dumps(es, ensure_ascii=False, indent=1))
+            scope = (f"{len(part)} entries in: " + ", ".join(f"data/{k}" for k in mine) + f". This is review session {i + 1} of {len(chunks)}. "
+                     "Check every entry in these files: " + "; ".join(f"{label(e)} (data/{k})" for k, _, e in part) + ".")
+            fresh = [label(e) for k, _, e in part if rowfile(k)]
+            if fresh:
+                dup = [nm for nm in fresh if nm.strip().lower() in elsewhere]
+                scope += (" New rows among them: " + "; ".join(fresh) + ". data/existing_names.txt is rebuilt from every data file, this "
+                          "cycle's included, so it may already list these rows. The line of a new row itself (the same common name) is "
+                          "not an earlier row and is no reason to remove it. The pipeline has compared these names with the rows outside "
+                          "this cycle's files: " + ("an earlier row is already called " + "; ".join(dup) + ", so that new row is a "
+                          "duplicate" if dup else "no earlier row has any of these common names") + ". What is left for you to check is "
+                          "whether an earlier row is the same actor under ANOTHER name.")
+            out = session(f"review {i + 1}/{len(chunks)}", scope, max(1.0, pool / len(chunks)), template="review_prompt.md",
+                          web=any(not re.search(r"_(style|compress)_", k) for k in mine), wdir=wdir)
+            if out is None or out.get("is_error"):
+                return False
+            try:
+                res = {q.name: json.loads(q.read_text() or "[]") for q in wdir.glob("add_*.json")}
+                assert all(isinstance(v, list) for v in res.values())
+            except Exception:
+                return False
+            with LOCK:
+                got[i] = res
+                for q in wdir.glob("add_*.json"):
+                    q.unlink()
+                take_in(wdir)                 # its review file and notes
+            return True
+
+        try:
+            with ThreadPoolExecutor(max_workers=parallel()) as ex:
+                oks = list(ex.map(one, range(len(chunks))))
+        finally:
+            for q in WORK.glob("r[0-9][0-9]"):
+                shutil.rmtree(q, ignore_errors=True)
+        if not all(oks):
+            return False
+        sent = {(k, i) for k, i, _ in todo}
+        result = {k: [e for i, e in enumerate(es) if (k, i) not in sent] for k, es in orig.items()}
+        for i in sorted(got):                 # a reviewer may move a new row into the updates file: that file may be new here
+            for k, es in got[i].items():
+                result.setdefault(k, []).extend(es)
+        for k, es in result.items():
+            if k in before or es:
+                write(DATA / k, json.dumps(es, ensure_ascii=False, indent=1))
+        return True
+
+    if parallel() > 1 and len(parts) > 1:
+        log(f"review: {min(parallel(), len(parts))} sessions at a time")
+        attempt = attempt_side_by_side
     ok = attempt()
     if not ok:                                # a broken review must not damage the researcher's files: start again from them
         for p in files:
@@ -669,10 +972,11 @@ def gate():
         pub = WORK / "published.json"         # rows as last published: a row added by hand since then counts as added
         base.write_text(pub.read_text() if pub.exists() else json.dumps(snapshot(), ensure_ascii=False))
     old = {a["common_name"]: a for a in json.loads(base.read_text())}
-    t = run([PY, str(ROOT / "tests/test_harness.py")])       # the harness checks itself before it touches the data
-    log((t.stdout.strip() or t.stderr.strip())[-400:])
-    if t.returncode:
-        reject("pipeline self-test failed")
+    for tf in ("test_harness.py", "test_feeds.py", "test_catalogues.py", "test_vendor_names.py"):   # the harness checks itself before it touches the data
+        t = run([PY, str(ROOT / "tests" / tf)])
+        log((t.stdout.strip() or t.stderr.strip())[-400:])
+        if t.returncode:
+            reject("pipeline self-test failed" if tf == "test_harness.py" else f"pipeline self-test failed ({tf})")
     files = sorted(str(p) for p in DATA.glob(f"add_{STAMP}*.json"))
     if files:
         sc = run(APT + ["sourcecheck"] + files)        # a claim whose own sources never name the actor does not go in
@@ -884,18 +1188,47 @@ def notify(text=None):
         log("notify failed:", type(e).__name__)
 
 
+LINKS = {"p": None, "began": 0.0}
+
+
+def links_cmd(limit):
+    return [PY, "scripts/linkcheck.py", "--actors", str(BUILD / "actors.json"), "--forces", str(BUILD / "forces.json"),
+            "--state", str(WORK / "links.json"), "--out", str(WORK / "dead_links.json"), "--limit", str(limit),
+            "--workers", os.environ.get("APT_LINK_WORKERS", "24")]      # more hosts at once; still one request a second to any one host
+
+
+def links_start():
+    """Start the link check now, beside the research, instead of after everything else: it only waits on other
+    people's servers. It reads the rows as last built; the `links` stage at the end collects its result."""
+    if int(os.environ.get("APT_LINKS", "1600")) <= 0 or not (BUILD / "actors.json").exists():
+        return
+    try:
+        out = open(WORK / "links.out", "w")
+        LINKS.update(p=subprocess.Popen(links_cmd(int(os.environ.get("APT_LINKS", "1600"))), cwd=ROOT, stdout=out, stderr=subprocess.STDOUT, text=True), began=time.time())
+        log("links: started beside the other stages")
+    except Exception as e:
+        log("links: could not start early:", f"{type(e).__name__}: {str(e)[:200]}")
+
+
 def links():
-    """Check a rotating share of the workbook's source links, after everything is published. A link that is gone on two
-    checks a week or more apart goes to work/dead_links.json; the next plan gives its row to the fix pass. Never fails a run."""
+    """Check a rotating share of the workbook's source links. A link that is gone on two checks a week or more apart
+    goes to work/dead_links.json; the next plan gives its row to the fix pass. Never fails a run."""
     left = RUN_START + int(os.environ.get("APT_RUN_TIMEOUT", "28800")) - time.time()
     limit = int(os.environ.get("APT_LINKS", "1600"))
-    if limit <= 0 or left < 5400:
-        log("links: skipped (" + ("turned off" if limit <= 0 else "too little run time left") + ")"); return
+    last = lambda t: t.strip().splitlines()[-1][:300] if t.strip() else "no output"
     try:
-        p = run([PY, "scripts/linkcheck.py", "--actors", str(BUILD / "actors.json"), "--forces", str(BUILD / "forces.json"),
-                "--state", str(WORK / "links.json"), "--out", str(WORK / "dead_links.json"), "--limit", str(limit)],
-               timeout=int(min(left - 1800, 7200)))
-        log("links:", (p.stdout or p.stderr).strip().splitlines()[-1][:300] if (p.stdout or p.stderr).strip() else "no output")
+        if LINKS["p"] is not None:                  # started beside the research: wait for what is left of it
+            p = LINKS["p"]
+            try:
+                p.wait(timeout=max(60, int(min(left - 1800, 7200 - (time.time() - LINKS["began"])))))
+            except subprocess.TimeoutExpired:
+                p.terminate(); log("links: stopped: still running at the end of its time")
+            log("links:", last((WORK / "links.out").read_text(errors="replace")), f"({int(time.time() - LINKS['began'])}s, beside the other stages)")
+            return
+        if limit <= 0 or left < 5400:
+            log("links: skipped (" + ("turned off" if limit <= 0 else "too little run time left") + ")"); return
+        p = run(links_cmd(limit), timeout=int(min(left - 1800, 7200)))
+        log("links:", last(p.stdout or p.stderr))
     except Exception as e:
         log("links: stopped:", f"{type(e).__name__}: {str(e)[:200]}")
 
@@ -917,10 +1250,14 @@ if __name__ == "__main__":
     st = ""
     try:
         for st in todo:
+            if st == "research" and "links" in todo:
+                links_start()
             log("== stage", st); STAGES[st]()
     except Exception as e:                         # a crash must not pass silently: the published sheet is simply not refreshed
         log(f"CRASHED in stage {st}: {type(e).__name__}: {e}")
         retry_next_week(f"crashed in stage {st}")
         notify(f"APT sheet refresh {TODAY} CRASHED in stage {st}: {type(e).__name__}: {str(e)[:200]}. Previous version stays published"
                + ("" if st in ("github", "notify") else " unless the publish stage had already run") + ".")
+        if LINKS["p"] is not None and LINKS["p"].poll() is None:
+            LINKS["p"].terminate()
         raise
