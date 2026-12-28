@@ -1,5 +1,5 @@
 ## 2026-12-28
-973 actors (24 added, 138 updated).
+973 actors (24 added, 153 updated).
 
 - Added: China: APT7
 - Added: China: APT8
@@ -28,14 +28,12 @@
 - Updated: Taiwan: APT-C-01 (Poison Vine / GreenSpot)
 - Updated: Syria: APT-C-37
 - Updated: Unattributed: APT-C-44
-- Updated: South Korea: APT-C-60
-- Updated: South Korea: APT-Q-11 (ShadowTiger)
-- Updated: South Korea: APT-Q-15
 - Updated: China: APT10
 - Updated: China: APT15
 - Updated: China: APT18
 - Updated: China: APT2
 - Updated: China: APT20
+- Updated: China: APT27
 - Updated: Russia: APT28
 - Updated: Russia: APT29
 - Updated: China: APT3
@@ -43,15 +41,20 @@
 - Updated: North Korea: APT38 (BlueNoroff)
 - Updated: China: APT4
 - Updated: China: APT40
+- Updated: China: APT41
 - Updated: Iran: APT42
 - Updated: Iran: Agrius
 - Updated: China: Aquatic Panda
 - Updated: Palestine: Arid Viper
+- Updated: Serbia: BIA (NoviSpy operators)
 - Updated: India: Bahamut
 - Updated: China: BlackTech
+- Updated: China: CL-STA-1087
+- Updated: China: CL-UNK-1068
 - Updated: Russia: COLDRIVER
 - Updated: China: Calypso
 - Updated: Iran: Cavern Manticore
+- Updated: Israel: Cellebrite
 - Updated: Iran: Chafer (APT39)
 - Updated: China: Chimera
 - Updated: China: Circle Typhoon
@@ -79,6 +82,7 @@
 - Updated: Russia: Hitcore Corp
 - Updated: Italy: IPS Intelligence
 - Updated: Ukraine: IT Army of Ukraine
+- Updated: Greece: Intellexa (Predator)
 - Updated: China: IronHusky
 - Updated: China: Jackpot Panda
 - Updated: North Korea: Kimsuky
@@ -90,14 +94,18 @@
 - Updated: Spain: Mollitiam Industries
 - Updated: Iran: MuddyWater
 - Updated: China: Mustang Panda
+- Updated: India: Mysterious Elephant
 - Updated: China: Naikon
 - Updated: Italy: Negg Group
 - Updated: China: Nightshade Panda
 - Updated: Unattributed: Obstinate Mogwai
 - Updated: Yemen: OilAlpha
+- Updated: Unattributed: Operation ForumTroll
+- Updated: Unattributed: Operation GriefLure (unnamed actor)
 - Updated: Unattributed: Operation HollowQuill
 - Updated: Singapore: PLATINUM
 - Updated: Lebanon: POLONIUM
+- Updated: Israel: Paragon Solutions
 - Updated: China: PassCV
 - Updated: China: Pitty Tiger
 - Updated: China: Poison Carp
@@ -116,15 +124,18 @@
 - Updated: Iran: Silent Librarian (Mabna Institute)
 - Updated: China: Silk Typhoon
 - Updated: China: Silver Fox
+- Updated: Russia: Solntsepek
 - Updated: China: Storm-0062
 - Updated: Iran: Storm-1084 (DarkBit)
 - Updated: Russia: Storm-1679
 - Updated: Turkey: StrongPity
 - Updated: Unattributed: TA516
 - Updated: Unattributed: TA571
+- Updated: China: TGR-STA-1030
 - Updated: China: Taidoor
 - Updated: Pakistan: Team Insane PK
 - Updated: Russia: TeamSpy Crew
+- Updated: Unattributed: Telemancon
 - Updated: China: Tick
 - Updated: Israel: Toka
 - Updated: Kazakhstan: Tomiris
@@ -140,11 +151,14 @@
 - Updated: Russia: UAC-0050
 - Updated: Russia: UAC-0063
 - Updated: Russia: UAC-0184
+- Updated: Russia: UAC-0226
+- Updated: Unattributed: UAC-0244
 - Updated: China: UAT-4356 (ArcaneDoor)
 - Updated: China: UAT-6382
 - Updated: China: UAT-7810
 - Updated: China: UAT-9686
 - Updated: North Korea: UNC1069 (CryptoCore)
+- Updated: Russia: UNC4221
 - Updated: China: UNC5174
 - Updated: China: UNC5221
 - Updated: China: UNC5325
@@ -159,74 +173,76 @@
 - Updated: Lebanon: Volatile Cedar
 - Updated: China: Volt Typhoon
 - Updated: Unattributed: WindShift
+- Updated: Kazakhstan: YoroTrooper
 - Updated: Russia: Zarya
 - Updated: Unattributed: ZooPark
 - Updated: China: admin@338
 - Updated: Brazil: theMx0nday
 
 Researcher notes:
-Pass 1 (listings): added RubySerpent (ESET) and a TA393 update on Bahamut (Proofpoint). Most other state items seen were already in data/.
-Feed posts were screened by title and link; only selected ones were opened, so not all 327 were read.
-Not read: Securelist Verus-Ethereum and Rekoobe posts, securelist.ru (connection reset), SentinelLabs (429), Check Point 21 December report and Talos NemesIIS post (empty or refused). The CERT-UA API showed nothing after April 2026, so December CERT-UA items are unchecked.
-Only partly covered: Treasury/DoJ/EU listings, Chinese-language sources; Trend Micro, TeamT5, AhnLab, Genians, BI.ZONE, ClearSky, INCD and Persian listings were not opened.
-Left out for lack of a state link or named actor: Zscaler Cairn campaign, PT's APT10051 (no country given), IIJ PlugX variant, Microsoft DEUTZ supply-chain attack.
-Pass 2 (refresh 1-5): checked UNK_FistBump, UNK_SparkyCarp, GTG-14010, GTG-14021 and GTG-14022. Found nothing newer, so no rows or updates.
-UNK pair: Malpedia lists only Proofpoint's 2025-07-16 report. Searches in English, Japanese, Korean and Traditional Chinese showed no later activity.
-GTG trio: searches showed no report after Anthropic's September 2026 one. The last part of that page (past 200,000 characters) was not read.
-Pass 3 (refresh 6-10): checked GTG-34001, GTG-34007, GTG-54009, TA419 and Sector16. Found nothing newer, so no rows or updates.
-TA419: the Proofpoint post is dated 1 October 2026 and its latest dated activity is July 2026.
-GTG rows: searches returned only September 2026 coverage. An IranWire feature on Iran's AI use returned HTTP 403, so its date and content are unchecked.
-Pass 4 (refresh 11-15): updated Operation HollowQuill with F6's 2025-04-03 medium-confidence link to FakeTicketer; summary corrected to match.
-Nothing newer found for Storm-0062, O-UNC-103 or APT31.
-Glacial Panda: search results describe trojanised OpenSSH tooling (ShieldSlide) reported in August 2025, but The Hacker News and SC Media returned 403 and the report PDF was unreadable. Not added.
-Glacial Panda: an IMDA advisory, reportedly dated May 2025, returned no text. If so, it predates the row's "2025 Threat Hunting Report cycle" wording. Worth checking.
-FakeTicketer has no row; F6's post was not checked for a state link.
-Pass 5 (refresh 16-20): updated RCS Lab (2025-10-02 MEP letter naming parent Cy4Gate) and Negg Group (2025 report that Italy replaced Paragon with NEGG). No new rows.
-Nothing newer found for Swan Vector, Blackwood or Protect Electronic Systems. Meta's H2 2026 threat report PDF (mirror copy) was not readable, so it is unchecked for Protect, Negg and RCS Lab.
-Negg item is single-sourced (Ynetnews citing Intelligence Online, original not read). The page shows no date, so only the year 2025 is given, inferred from the events it describes.
-Left out: an EU grant to Negg, seen only second-hand (Osservatorio Nessuno citing The Register, which was not read).
-Pass 6 (refresh 21-25): updated IPS Intelligence, TrueL IT, Mollitiam Industries (now Historic) and UNC5325. Nothing newer found for BlackJack.
-TrueL IT: TechCrunch calls it a startup in Italy, while the row (per Meta) files it under Spain. Country left unchanged; worth an owner check.
-IPS: the IrpiMedia article itself was not opened; the November item rests on the Security Affairs summary.
-Pass 8 (refresh 31-35): OilAlpha updated from a FalconFeeds.io press release (2026-09-29, single vendor, not independently confirmed).
-UTA0137, Hellhounds and SparklingGoblin: searches found nothing newer.
-GuardZoo: left out a personal GitHub repository (screem500/oilalpha-guardzoo-tracking). It says Lookout's two C2 hostnames still resolved on 2026-12-11 and were suspended after a report to No-IP; not verified.
-SparklingGoblin: two Trend Micro 2026 report PDFs could not be read, so an Earth Baku mention in them is not ruled out.
-Pass 10 (refresh 41-45), 2026-12-28:
-- GoldenJackal, UAC-0218, BackdoorDiplomacy, Gelsemium, TAG-112: searches found nothing newer; no rows added or updated.
-- The fetched ESET APT activity reports dated 2026-05-28 and 2026-10-28 showed no mention of GoldenJackal, Gelsemium or BackdoorDiplomacy.
-- UAC-0218: the primary CERT-UA alert did not appear in the searches and was not fetched.
-Pass 7 (refresh 26-30): updated Cosmic Leopard (Lookout, 2026-11-17) and Obstinate Mogwai (December 2026 press on Kaspersky's report). Nothing newer for UNC5330 or LilacSquid.
-Crowdfense: left out an NDAY Security partnership release (N-Day feed from Q2 2026) because its page would not load and no date was seen.
-Securelist original (securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/) would not load; Obstinate Mogwai text rests on Security Affairs and TechTimes.
-For the correlate pass: TechTimes says IAmTheKing is also called Obstinate Mogwai (both have rows); confirm with a Positive Technologies or Kaspersky page.
-Old "No later reporting found" wording in the two updated rows was not redacted here (text did not match the current cell); check the built cells.
-Pass 9 (refresh 36-40): all five checked. Crimson Palace updated with Unit 42's 2026-03-26 report; the other four had nothing newer found.
-Not added: December 2026 Kaspersky report on EAGERBEE/PhantomNet (CoughingDown) in Russia and Belarus. Securelist reset and The Hacker News returned 403, so its Cluster Alpha reference is unverified.
-Follow-up: that Kaspersky report may belong on a CoughingDown row (secondary coverage: https://cybersecuritynews.com/chinese-speaking-hackers/).
-Sefid Flood: a search summary gave Storm-1364 as its former name; Microsoft's naming page and mapping file show no other name, so no alias added.
-Positive Technologies: its recent cell still holds a process note ("No new government action found ... in this pass"), left for an editing pass.
-Pass 13 (refresh 56-60): updated IronHusky (December 2026 EAGERBEE reporting, not new IronHusky activity) and APT10 (CYFIRMA Q3 2026 data, single vendor). No new rows.
-Nothing newer found for UNC3782, UAC-0219 or Sapphire Werewolf. The TechNadu page for UNC3782 returned HTTP 403, so it is unchecked.
-The Securelist EAGERBEE report did not load (connection reset); the IronHusky item rests on Security Affairs and SecurityOnline.
-Pass 14 (refresh 61-65): one update, UAC-0063 (Check Point's Caspian Raven comparison with TAG-110, December 2026). No new rows.
-Careto, TA-ShadowCricket, Chaya_004 and Earth Ammit: searches found nothing newer.
-The Check Point report page returned no text. The update rests on The Record's 2026-12-10 account.
-Pass 16 (refresh 71-75): one update, to the US intrusions (CNCERT cases) row, from a Global Times article of 2026-08-27 citing an unnamed expert.
-Nothing newer found for UAT-5918, Lab Dookhtegan, Yemen Cyber Army or Naikon. All five items were checked.
-Left out: a TechShots item of unclear date on CNCERT and US attacks. Its victims match the 2025-01 reports already in the row.
-Pass 11 (refresh 46-50): updated Toka with a February 2026 car-tool report (Middle East Monitor relaying Haaretz; original not read).
-Nothing newer found for FlyingYeti, Earth Minotaur, El Machete or Vermin.
-Left out: Toka's reported February 2026 move to Columbia, Maryland (seen only in a search summary of a social-media thread).
-Not read: TechSpot on Toka (HTTP 403); 360's 2025 annual report (too large to fetch), so any APT-C-46 entry in it is unchecked.
-Pass 12 (refresh 51-55): checked Pioneer Kitten, Lamberts, APT-C-68, Weaver Ant and UNK_CraftyCamel. Found nothing newer to add.
-Lamberts, APT-C-68: 360's 2025 annual APT report could not be read (file over the fetch size limit), so it may mention either one.
-Pioneer Kitten: SentinelOne's midyear Iran assessment returned HTTP 429 twice and was not read.
-UNK_CraftyCamel: the Brandefense "Crafty Camel" PDF (December 2025) could not be read, so its link to this cluster is unchecked.
-Weaver Ant: the 28 August 2026 Cybersecurity News item found by first_look shows a 2025-03-24 date on the page and only recaps Sygnia.
-Pass 17 (refresh 76-80): one update (UTA0388, CyCraft analysis dated 2025-12-30); no new rows.
-No newer item found for RedNovember, Phantom Taurus, GhostRedirector or UAC-0245; all five list items were checked.
-The Lithuanian NKSC CTAC 2025 report (may mention RedNovember, per a search summary) returned HTTP 403 and was not read.
+Pass 4 (refresh 16-20): one update, Solntsepek (2024-04-04 SBU case on the Kyivstar hack). No 2025-2026 Solntsepek item found.
+Nothing newer found for Evasive Panda, Yulong Flood, UNC5812 or Unfading Sea Haze.
+Unverified: a search summary dated a CTX Threat News item on Unfading Sea Haze to 2026-07-18; the page returned 403, so it was left out.
+Pass 3 (refresh 11-15): updated BIA (NoviSpy operators) with the 2026-10-19 Pegasus findings. That report does not mention BIA.
+Agrius, Ravin Academy, Scarred Manticore (UNC1860) and BrazenBamboo: found nothing newer. All five list items were checked.
+Pass 2 (refresh 6-10): updated UAC-0226 (ESET on Gorbag and GIFTEDCROOK) and Mysterious Elephant (SentinelLABS, 2026-07-09, older than the row's 07-22 item but missing). No new rows.
+Nothing newer found for APT33, LongNosedGoblin or CloudSorcerer.
+The SentinelLABS page returned 429; the Mysterious Elephant item rests on TechTimes' account of it. Secondary pages disagree on the Remcos dates, so none are given.
+The Hacker News (Gorbag and Balochistan articles) and the Talos UAT-8302 page returned 403 and were not read.
+Pass 1 (refresh 1-5): Operation ForumTroll got Kaspersky's 2025-12-17 campaign; APT27 had a research note redacted from `recent`.
+Nothing newer found for Memento Labs, APT-C-67 or Outrider Tiger. No new APT27 activity report found for 2026.
+Left out: LevelBlue's 2026-02-16 Linux SysUpdate analysis names no actor, so it was not added to APT27.
+Pass 6 (refresh 26-30): updated TGR-STA-1030 (Unit 42, 2026-04-24) and Telemancon (Malspark, 2026-12-14); no new rows.
+Nothing newer found for Amaranth-Dragon, TheWizards or UAT-9921.
+Telemancon: the Ukraine-aligned sponsor view is Malspark's alone (medium confidence), so country and sponsor are unchanged; Herald Werewolf alias is from Malspark, not a BI.ZONE page.
+Not opened: techora.ru Telemancon article (connection reset) and 3dnews.ru TheWizards page (HTTP 401).
+## Pass 5 (refresh 21-25)
+- Updated APT41, APT40, APT15 (sponsor now cites Intrusion Truth's unconfirmed PLA claim, via TechTimes) and YoroTrooper. Cyber Toufan: nothing newer found.
+- Not read at source: Talos UAT-6275 post, Kaspersky BlackX report, Breakglass report, Intrusion Truth post. Entries rely on secondary pages.
+- APT40's new item is CYFIRMA campaign counts only. No new primary campaign report was found.
+- Left out: a claimed "no direct overlap" caveat between UAT-6275 and YoroTrooper (The Hacker News page returned 403).
+Pass 8 (refresh 36-40): updated CL-UNK-1068 (CyCraft summary, 2026-05-22) and Silk Typhoon (CrowdStrike, 2026-06-09). No new rows.
+Nothing newer found for UNC6353, IT Army of Ukraine or Charming Kitten (APT35).
+December 2026 Coruna/DarkSword posts from VirusTotal and Kaspersky do not name UNC6353, so they were not added to that row.
+Could not open threatcluster.io (UNC6353) or SecurityWeek's Silk Typhoon topic page (403).
+Pass 7 (refresh 31-35): updated Emennet Pasargad (US reward, French attribution), Arid Viper (ESET leaves Asin unattributed) and CL-STA-1087 (Unit 42 primary source). No new rows.
+Nothing newer found for Radiant. Unit 8200: left out an alumni data leak (Calcalistech, 2026-12-23) and unverified hacktivist claims, as they are not operations by the unit.
+The Asin item rests on secondary reports (HKLUG archive); The Hacker News returned 403, aviatrix.ai did not resolve and ESET's own post was not found.
+Emennet: the US reward date is not confirmed (GBHackers article dated 2026-09-08). ANSSI's report was read only through The Record.
+Pass 12 (fix 1-5): added dated items for Hollow Panda (2026-05-14) and Cipher Panda (year only, from its undated CrowdStrike profile).
+BRONZE BARTON and Frantic Tiger unchanged: no dated recent activity found, so their Active status is still unsupported by a dated item.
+Mollitiam Industries: already set to Historic by an earlier pass; not re-fetched here.
+The CrowdStrike 2026 Threat Hunting Report PDF (Carahsoft copy) was not readable, so it was not checked for these names.
+Pass 10 (refresh 46-50): updated UAC-0184 (Synaptic ZR Agent, 2026-12-27) and Cellebrite (Statewatch, 2026-12-03).
+Nothing newer found for L3Harris Trenchant, Bloody Wolf or ChainedShark.
+The Kaspersky ICS CERT Q1 2026 report did not load, so its Stan Ghouls text was not checked.
+The last 1,608 characters of the Synaptic post were not read.
+Pass 9 (refresh 41-45): updated Paragon Solutions, UAC-0244 and UNC5174; no new rows.
+Nothing newer found for SHADOW-EARTH-053 or Unicorn.
+The Zscaler report does not attribute its campaign to UNC5174; the update says so. The UAC-0244 item rests on one independent researcher.
+Left out: an October 2026 WIRED interview with Paragon's CEO, seen only in a search summary (dig.watch returned 403).
+Kaspersky ICS-CERT Q2 2026 report (Unicorn) could not be fetched (connection reset).
+Pass 11: updated Intellexa (21-23 Dec appeal hearings; removed one article-note sentence), GriefLure (QUICSILVER link) and UNC4221 (FBI/CISA 26 June PSA). Nothing newer for Storm-2035 or UAT-8302.
+Owner check: Seqrite assesses GriefLure as China-nexus, but the row stays on Unattributed because updates cannot set country.
+UNC4221: NÚKIB's 13 October page does not name it, so it was not added.
+Not opened: GreekReporter and AP pieces on the 23 December hearing (403); that item rests on To Vima.
+Pass 13 (fix 6-6): xHunt got Hunter Serpens in the Unit 42 column, sourced to Malpedia and ETDA, which both credit Palo Alto.
+Unit 42's own Hunter Serpens page could not be read: the fetched content did not mention the name.
+"xHunt campaign" was not added as an alias: it is a campaign name, and the row is already called xHunt.
+Review: 5 ok, 3 corrected, 0 removed, 0 unverified
+- Cellebrite: journalist phone case lacked "seized" and did not say how it involved Cellebrite (now the lawyer's allegation).
+- Intellexa (Predator): Tech Times government-position item misdated 2026-12-22, now 2026-12-23.
+- Operation GriefLure (unnamed actor): summary said St. Luke's senior executives were targeted; the page names administration, audit and compliance staff.
+Review: 6 ok, 3 corrected, 1 removed, 0 unverified
+- APT15 (corrected): "inference from those records, not confirmed" was not the page's wording; now says the identification rests on Intrusion Truth's research alone.
+- Silk Typhoon (corrected): the April 2025 to March 2026 range is the report's coverage period, not the dated window of the password spraying.
+- Emennet Pasargad (Cotton Sandstorm) (corrected): Yaryab's direction of IRGC-CEC components is an accusation, not an established fact.
+- Arid Viper (removed): the Asin article does not mention Arid Viper and says ESET has not attributed the spyware. The existing row's recent cell still carries an older Aviatrix-sourced Asin sentence, which may merit a redaction check.
+Review: 7 ok, 3 corrected, 0 removed, 0 unverified
+- BIA (NoviSpy operators), corrected: removed the recent item, which was about Pegasus and undetermined spyware and not about BIA. last_seen 2026 and the link are kept.
+- UAC-0226, corrected: the last two sentences used process wording about "the page"; replaced with one statement of fact.
+- APT40, corrected: the item omitted CYFIRMA's caveat that none of the 3 campaigns was first seen in July to September 2026.
+
 ## Pass 18 (refresh 81-85)
 - Checked CL-STA-1009, UAC-0227, UAC-0239, Tortoiseshell and GTG-1002. Found no sourced item newer than each row's latest, so there are no new rows or updates.
 - Tortoiseshell: Group-IB's 2026-08-26 report is already reflected in the row. The THN first-look page returned HTTP 403.

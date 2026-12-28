@@ -502,7 +502,7 @@ elif rows:
         led = json.loads((m.WORK / f"ledger_{m.STAMP}.json").read_text())
         assert len(led) == 12 and led["Row 2"]["result"] == "nothing newer (first look)" and all(m.done(v) for v in led.values()), led
         assert len(json.loads((m.WORK / "checked.json").read_text())) == 12
-        assert any("first look: 12 rows, 1 named in a feed post, 11 looked at in 2 session(s): 4 have nothing newer" in x for x in m.LOG), m.LOG
+        assert any("first look: 12 rows, 1 named in a feed post or undated, 11 looked at in 2 session(s): 4 have nothing newer" in x for x in m.LOG), m.LOG
         os.environ.update(APT_LOOK="0"); os.environ.pop("APT_PASSES", None)
 
 

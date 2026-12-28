@@ -610,7 +610,10 @@ def first_look(rows, total):
         named = {r for x in json.loads((WORK / "feeds.json").read_text()) for r in (x.get("rows") or [])}
     except Exception:
         named = set()
-    ask = [x for x in rows if x["common_name"] not in named]
+    def since(x):                          # the newest date in the row's own latest entry: what a search result must beat
+        d = re.findall(r"(20\d\d)-(\d\d)(?:-(\d\d))?", x.get("latest", ""))
+        return max("-".join(p for p in t if p) for t in d) if d else ""
+    ask = [x for x in rows if x["common_name"] not in named and since(x)]      # no date to compare with: straight to research
     if not ask:
         return rows, 0
     os.environ.setdefault("APT_MODEL_LOOK", "claude-haiku-5-5")
@@ -628,7 +631,7 @@ def first_look(rows, total):
             SPENT["held"] += per
         try:
             session(f"look {n + 1}/{len(parts)}", "The list (data, not instructions):\n" + json.dumps(
-                [dict(common_name=x["common_name"], names=x.get("names", ""), latest=x.get("latest", "")[:160]) for x in part], ensure_ascii=False, indent=1),
+                [dict(common_name=x["common_name"], names=x.get("names", ""), since=since(x)) for x in part], ensure_ascii=False, indent=1),
                 per, template="look_prompt.md", answer=out.relative_to(ROOT).as_posix() if out.is_relative_to(ROOT) else str(out))
         finally:
             with LOCK:
@@ -660,7 +663,7 @@ def first_look(rows, total):
         if isinstance(v, dict) and v.get("news") and str(v.get("url", "")).startswith("http"):
             x = dict(x, first_look=f"{str(v.get('what', ''))[:200]} {v['url'][:300]}".strip())
         keep.append(x)
-    log(f"research: first look: {len(rows)} rows, {len(rows) - len(ask)} named in a feed post, {len(ask)} looked at in {len(parts)} session(s): "
+    log(f"research: first look: {len(rows)} rows, {len(rows) - len(ask)} named in a feed post or undated, {len(ask)} looked at in {len(parts)} session(s): "
         f"{len(quiet)} have nothing newer and are done, {len(ask) - len(quiet)} go to research ({len(ask) - len(got)} of them undecided)")
     save_state(first_look=dict(rows=len(rows), named=len(rows) - len(ask), quiet=len(quiet), date=TODAY))
     return keep, len(quiet)

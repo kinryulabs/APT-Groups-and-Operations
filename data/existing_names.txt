@@ -773,7 +773,7 @@ TeamPCP [Australia; eCrime] :: Storm-2999, ALTERED SPIDER, UNC6780, SHADOW-WATER
 TeamSpy Crew [Russia; Unknown] :: IRON LYRIC, TeamSpy Crew, SIG39, Team Bear
 TeamTNT [Germany; eCrime] :: Adept Libra
 Teleboyi [China; Unknown] :: 
-Telemancon [Unattributed; Unknown] :: 
+Telemancon [Unattributed; Unknown] :: Herald Werewolf
 TEMP.Veles [Russia; State-sponsored contractor] :: TEMP.Veles, XENOTIME (Dragos), TRITON actor, ATK91
 TEMP_Heretic [China; Unknown] :: 
 Tempting Cedar [Lebanon; Unknown] :: 
@@ -960,7 +960,7 @@ XakNet Team [Russia; Hacktivist persona (state-linked)] :: XakNet
 XCPE botnet (Videostrong) [Unattributed; eCrime] :: x.cpe, Videostrong Technology Co., com.oemservice
 XDSpy [Unattributed; Unknown] :: XDSpy, XDSpy, Silent Werewolf (BI.ZONE; equivalence inferred from the shared XDigo malware)
 XE Group [Vietnam; eCrime] :: 
-xHunt [Iran; State] :: COBALT KATANA, Hive0081 (IBM), SectorD01 (NHSC)
+xHunt [Iran; State] :: Hunter Serpens, COBALT KATANA, Hive0081 (IBM), SectorD01 (NHSC)
 Yanbian Gang [China; eCrime] :: Yanbian
 Yanluowang [Russia; eCrime] :: Yanluowang ransomware
 Yemen Cyber Army [Yemen; Hacktivist persona (state-linked)] :: 

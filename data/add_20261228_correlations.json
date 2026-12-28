@@ -28,26 +28,5 @@
   "a": "APT-C-59",
   "b": "APT-C-62",
   "why": "360 gives them separate designations. The rows record only that 360 listed both as East Asian groups active in 2021, which does not connect them as actors."
- },
- {
-  "op": "relate",
-  "a": "APT-C-60",
-  "b": "APT-Q-11 (ShadowTiger)",
-  "text": "Qi An Xin says APT-Q-11 (ShadowTiger) overlaps APT-Q-12 (Pseudo Hunter) and places both under DarkHotel. Cyble, citing earlier research, says APT-C-60 may share infrastructure, tools and targeting with APT-Q-12.",
-  "links": [
-   "https://www.ctfiot.com/201382.html",
-   "https://cyble.com/blog/apt-c-60-deploys-updated-spyglace-malware-in-japan/"
-  ]
- },
- {
-  "op": "relate",
-  "a": "APT-C-60",
-  "b": "APT-Q-15",
-  "text": "Qi An Xin says APT-Q-15 overlaps APT-Q-12 (Pseudo Hunter) and places both under DarkHotel. Cyble, citing earlier research, says APT-C-60 may share infrastructure, tools and targeting with APT-Q-12.",
-  "links": [
-   "https://www.secrss.com/articles/80087",
-   "https://www.ctfiot.com/201382.html",
-   "https://cyble.com/blog/apt-c-60-deploys-updated-spyglace-malware-in-japan/"
-  ]
  }
 ]

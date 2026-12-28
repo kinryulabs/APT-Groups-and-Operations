@@ -1309,5 +1309,255 @@
   "links": [
    "https://malpedia.caad.fkie.fraunhofer.de/actor/windshift"
   ]
+ },
+ {
+  "common_name": "Solntsepek",
+  "recent_add": "2024-04-04: The Record reported that the SBU was building a case on the Kyivstar hack for the International Criminal Court. Solntsepek had claimed that attack. SBU cyber chief Illia Vitiuk said the group is also linked to Sandworm.",
+  "links": [
+   "https://therecord.media/kyivstar-cyberattack-war-crimes-prosecution-ukraine"
+  ]
+ },
+ {
+  "common_name": "BIA (NoviSpy operators)",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://cyberscoop.com/?p=91163"
+  ]
+ },
+ {
+  "common_name": "UAC-0226",
+  "recent_add": "2026-11-03: ESET described a Russia-aligned group it calls Gorbag, whose tooling includes the GIFTEDCROOK stealer. ESET noted that CERT-UA attributes GIFTEDCROOK to UAC-0226. ESET did not state that Gorbag and UAC-0226 are the same actor.",
+  "links": [
+   "https://www.eset.com/blog/en/research/gorbag-orcs-border-harvesting-intelligence-ukraine/"
+  ]
+ },
+ {
+  "common_name": "Mysterious Elephant",
+  "recent_add": "2026-07-09: SentinelLABS reported a Remcos intrusion against Pakistan's Balochistan Police. It attributed the activity with lower confidence to an India-aligned actor that Recorded Future tracks as TAG-179. It said TAG-179 overlaps to varying degrees with Mysterious Elephant, Bitter and SideWinder.",
+  "links": [
+   "https://www.techtimes.com/articles/320200/20260712/china-india-hackers-weaponized-pakistan-police-portal-hit-civilians-officers.htm",
+   "https://www.sentinelone.com/labs/one-target-china-india-espionage-converge-on-pakistani-law-enforcement/"
+  ]
+ },
+ {
+  "common_name": "Operation ForumTroll",
+  "recent_add": "2025-12-17: Kaspersky reported a further ForumTroll phishing campaign, detected in October 2025. It targeted political scientists, international relations experts and economists at Russian academic and research institutions. Emails carried fake plagiarism reports. The final malware was Tuoni, a commercially available security testing tool.",
+  "links": [
+   "https://www.kaspersky.com/about/press-releases/kaspersky-great-identifies-new-forumtroll-campaign-targeting-russian-political-scientists"
+  ]
+ },
+ {
+  "common_name": "APT27",
+  "redact": {
+   "recent": [
+    "No APT27-specific reporting for 2026 verified."
+   ]
+  },
+  "why": "The sentence is a note about research, not a fact about the actor."
+ },
+ {
+  "common_name": "TGR-STA-1030",
+  "recent_add": "2026-04-24: Unit 42 said TGR-STA-1030 remains an active threat. It reported widespread activity by the group in multiple countries since February. The most recent efforts appear heavily focused on Central and South America.",
+  "links": [
+   "https://unit42.paloaltonetworks.com/new-activity-central-south-america.md"
+  ]
+ },
+ {
+  "common_name": "Telemancon",
+  "recent_add": "2026-12-14: Malspark reported a new TMCShell PowerShell variant, attributed to Telemancon with high confidence, and said the operation was active on 13 December. It tied the KisMe Android spyware and fake soldier-aid sites to the same operator. It rated KisMe's role as Telemancon's mobile tool at medium confidence. Malspark assesses with medium confidence that the sponsor is Ukraine-aligned, and says no public source names a state sponsor.",
+  "set": {
+   "last_seen": "2026",
+   "tools": "TMCDropper, TMCShell, KisMe (role assessed by Malspark with medium confidence)",
+   "target_sectors": "Industrial and machine-building enterprises, defence-industry suppliers, government bodies, soldiers and their families"
+  },
+  "add_aliases": "Herald Werewolf",
+  "links": [
+   "https://malspark.com/blog/telemancon-russian-arms-makers-soldiers"
+  ]
+ },
+ {
+  "common_name": "APT41",
+  "recent_add": "2026-03: Check Point described a cluster it calls Silver Dragon, targeting government bodies mainly in Southeast Asia, with some victims in Europe. It assessed with high confidence a link to a China-nexus actor, likely within the APT41 umbrella. 2026-04-15: Daily CyberSecurity reported Breakglass Intelligence findings on a Linux backdoor attributed to APT41. It targets cloud workloads, steals cloud credentials and uses SMTP port 25 for command traffic. 2026-10-22: Daily CyberSecurity reported that Kaspersky attributed the BlackX UEFI bootkit to APT41 with medium confidence. The intrusions hit diplomatic targets in Tajikistan, Uzbekistan and Turkmenistan in early 2026.",
+  "links": [
+   "https://research.checkpoint.com/2026/silver-dragon-targets-organizations-in-southeast-asia-and-europe/",
+   "https://securityonline.info/blackx-uefi-bootkit-apt41-espionage/",
+   "https://securityonline.info/apt41-winnti-linux-elf-backdoor-smtp-c2-cloud/"
+  ]
+ },
+ {
+  "common_name": "APT40",
+  "recent_add": "2026-10-08: CYFIRMA said its data linked Leviathan (APT40) to 3 campaigns from July to September 2026. None of the 3 was first seen in that quarter. It attributed 1 of the 3 to Leviathan alone.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "redact": {
+   "recent": [
+    " No new campaign reporting for 2026 verified."
+   ]
+  },
+  "why": "CYFIRMA reported APT40 campaigns from July to September 2026. The sentence is also a note about research.",
+  "links": [
+   "https://www.cyfirma.com/research/adversary-unmasked-apt-quarterly-report/"
+  ]
+ },
+ {
+  "common_name": "APT15",
+  "recent_add": "2026-07-27: The research group Intrusion Truth linked APT15 to the RedRelay covert network, TechTimes reported. It tied a supplier, Guangdong Chanming, to a military customer through PLA procurement records. It named APT15 as Unit 61046 and the 8th Technical Reconnaissance Base of the PLA Cyberspace Force. The APT15 identification rests on Intrusion Truth's research alone.",
+  "set": {
+   "sponsor": "PLA Cyberspace Force, 8th Technical Reconnaissance Base, per the research group Intrusion Truth (July 2026, single source)"
+  },
+  "links": [
+   "https://www.techtimes.com/articles/322063/20260729/guangdong-chanming-sold-spy-botnet-pla-nearly-dozen-chinese-hacking-groups.htm"
+  ]
+ },
+ {
+  "common_name": "YoroTrooper",
+  "recent_add": "2026-10: Cisco Talos reported UAT-6275, which overlaps with Silent Lynx, hitting government agencies in nine CIS and Central Asian countries. The report covers June 2025 to August 2026. Talos assessed a Kazakhstan nexus with medium confidence, Daily CyberSecurity reported. It placed the activity within a broader cluster linked to YoroTrooper. 2026-11-11: CloudSEK described an exposed server it tied to a Silent Lynx operator with high confidence. The operator had domain access at Tajikistan's national railway and used an AI agent for reconnaissance, data collection and log cleanup.",
+  "set": {
+   "summary": "Espionage actor targeting CIS states. Cisco Talos assessed in October 2023 that the operators are likely based in Kazakhstan. In 2026, Recorded Future assessed that the related TAG-193 (Silent Lynx) activity likely operates from Kazakhstan. It said organisational affiliation and state sponsorship are unresolved."
+  },
+  "links": [
+   "https://securityonline.info/uat-6275-threat-actor-cis-espionage/",
+   "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server",
+   "https://www.recordedfuture.com/blog/tag193-regional-espionage-operations"
+  ]
+ },
+ {
+  "common_name": "CL-UNK-1068",
+  "recent_add": "2026-05-22: CyCraft published a summary of the cluster. It described web shell access, DLL side-loading and credential theft against Asian targets. It said the cluster is not yet attributed to a numbered threat actor.",
+  "links": [
+   "https://www.cycraft.com/en/post/cl-unk-1068-en-20260522"
+  ]
+ },
+ {
+  "common_name": "Silk Typhoon",
+  "recent_add": "2026-06-09: CrowdStrike said Murky Panda password-sprayed more than 340 primarily US-based organisations. It said technology firms were among the hardest hit. The report covers April 2025 to March 2026.",
+  "links": [
+   "https://www.crowdstrike.com/en-us/blog/crowdstrike-2026-technology-threat-landscape-report/"
+  ]
+ },
+ {
+  "common_name": "Emennet Pasargad (Cotton Sandstorm)",
+  "recent_add": "2026-09-08: GBHackers reported that US Rewards for Justice offered up to $10 million for information on Amir Yaryab of IRGC-CEC. It said Yaryab is accused of directing IRGC-CEC components including Shahid Shushtari. 2026-11-09: The Record reported that France's ANSSI attributed earlier attacks on French interests to Shahid Shoostari, also known as Emennet Pasargad. These included the defacement of the Charlie Hebdo website. ANSSI said the unit tried to hijack advertising displays during the 2024 Paris Olympics. The Record said the intrusion was detected before anything was displayed. 2026-11-10: France's foreign ministry attributed October cyber attacks to the IRGC unit Shahid Kaveh. It said Emennet Pasargad contributed to conducting them.",
+  "links": [
+   "https://diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france",
+   "https://therecord.media/france-blames-iran-for-fridge-cyberattacks",
+   "https://gbhackers.com/u-s-offers-10-million-reward-for-iranian-irgc-cyber-chief/"
+  ]
+ },
+ {
+  "common_name": "CL-STA-1087",
+  "set": {
+   "summary": "Espionage cluster that Unit 42 reported in March 2026, targeting Southeast Asian military organisations since at least 2020. Unit 42 calls it state-sponsored and assesses with moderate confidence that it operates out of China.",
+   "tools": "AppleChris, MemFun, Getpass"
+  },
+  "recent_add": "2026-03-12: Unit 42 said the operators searched for files on meeting records, joint military activities and operational capability assessments. They used the AppleChris and MemFun backdoors and Getpass, a modified Mimikatz. Unit 42 said the initial infection vector remains undetermined.",
+  "links": [
+   "https://unit42.paloaltonetworks.com/espionage-campaign-against-military-targets/"
+  ]
+ },
+ {
+  "common_name": "Hollow Panda",
+  "recent_add": "2026-05-14: CrowdStrike said Hollow Panda conducted intrusions at financial institutions in the Philippines, Indonesia and Brazil.",
+  "links": [
+   "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-2026-financial-services-threat-landscape-report/"
+  ]
+ },
+ {
+  "common_name": "Cipher Panda",
+  "recent_add": "2026: CrowdStrike's profile says Cipher Panda has been active since at least 2026. It names academic and government targets in Southeast Asia, South Asia and South America.",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/cipher-panda/"
+  ]
+ },
+ {
+  "common_name": "UAC-0184",
+  "recent_add": "2026-12-27: Robin Dost of Synaptic Security reported a new Rust remote access agent, which Dost named ZR Agent, in place of Remcos. It came in two archive sets built on 22 and 23 December, with Ukrainian and Russian file names. Dost rates the link to UAC-0184 as medium to high confidence. The analysis was static only.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://blog.synapticsystems.de/uac-0184-goodbye-remcos-hello-zr-agent/"
+  ]
+ },
+ {
+  "common_name": "Cellebrite",
+  "recent_add": "2026-12-03: Statewatch reported that public authorities in the EU, UK and Norway held Cellebrite contracts worth 69 million euros between 2023 and mid-2026. It also reported that Bavarian police seized and searched a journalist's phone after the journalist covered a protest. The journalist's lawyer alleged abusive use of Cellebrite technology in the case.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://statewatch.org/news/2026/december/from-elite-idf-units-to-european-police-concerns-mount-over-use-of-cellebrite-tech/"
+  ]
+ },
+ {
+  "common_name": "Paragon Solutions",
+  "recent_add": "2026-12-10: Citizen Lab attributed with high confidence to Paragon spyware the hacking of the iPhone of Natthaphong Ruengpanyawut, leader of Thailand's opposition People's Party. It observed infections around 4 and 9 February 2026 and later exploitation around March, May and June. It did not attribute the attack to a particular Paragon customer.",
+  "links": [
+   "https://citizenlab.ca/research/thai-opposition-leader-hacked-with-paragon-spyware-during-2026-elections/"
+  ]
+ },
+ {
+  "common_name": "UAC-0244",
+  "recent_add": "2026-12-13: Researcher Robin Dost (Synaptic Security blog) described a campaign using a fake \"Ukrainian Queens\" dating and modelling platform as a lure. It delivers the SilentLoop PowerShell RAT and a SOCKS proxy implant on Windows, and the CamelSpy stealer on Android. Dost ties it to UAC-0244 with medium to high confidence. Dost notes the infrastructure does not overlap with CERT-UA's documented infrastructure.",
+  "links": [
+   "https://blog.synapticsystems.de/swipe-right-for-silentloop-inside-uac-0244s-ukrainian-queens-campaign"
+  ]
+ },
+ {
+  "common_name": "UNC5174",
+  "recent_add": "2026-12-09: Zscaler ThreatLabz reported an AI-assisted campaign by an unidentified Chinese-speaking actor, active from September to November 2026. The actor used SNOWLIGHT and VShell. Zscaler said the tactics overlap with UNC5174 but did not attribute the campaign to any known intrusion set.",
+  "links": [
+   "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack"
+  ]
+ },
+ {
+  "common_name": "Intellexa (Predator)",
+  "recent_add": "2026-12-21: Protothema reported that Tal Dilian's defence filed five Predator export licences in the Athens appeal court. Tech Times reported that a filed certificate says Predator was for EYP's exclusive use. Former EYP chief Panagiotis Kontoleon declined to confirm the signature, citing confidentiality. The court has not ruled on the documents. 2026-12-23: Tech Times reported the government's position that the prime minister was told no purchase occurred. 2026-12-23: To Vima reported that the court ordered the arrest of a former senior aide to the prime minister for refusing to testify. The aide was later released. The trial was adjourned to 12 January.",
+  "redact": {
+   "recent": [
+    "Per Protothema, the article did not report any response from the Greek government or from Kontoleon to these claims."
+   ]
+  },
+  "why": "The sentence is a note about one article's content, and the government and Kontoleon have since responded in reporting.",
+  "links": [
+   "https://en.protothema.gr/2026/12/21/predator-export-licences-read-out-in-greek-court-as-former-intelligence-chief-invokes-duty-of-confidentiality/",
+   "https://www.tovima.com/politics/predator-trial-live-dimitriadis-takes-center-stage/",
+   "https://www.techtimes.com/articles/332908/20261223/predator-spyware-hack-filings-name-kyriakos-mitsotakis-spy-agency-buyer-he-heard-otherwise.htm"
+  ]
+ },
+ {
+  "common_name": "Operation GriefLure (unnamed actor)",
+  "recent_add": "2026-08-17: Seqrite reported Operation QUICSILVER, a campaign against government and other targets in Myanmar using a Go backdoor. It assessed the actor as China-nexus with moderate confidence. It said QUICSILVER shares a builder hostname with GriefLure.",
+  "set": {
+   "sponsor": "Not publicly identified",
+   "summary": "Campaign name from Seqrite for an espionage operation aimed at senior executives of Viettel Group (Vietnam's military-run telecom) and at staff of St. Luke's Medical Center in the Philippines. Seqrite assesses with moderate-to-high confidence that it is the work of a China-nexus cluster. It does not name a sponsor."
+  },
+  "links": [
+   "https://www.seqrite.com/blog/operation-grieflure-dissecting-an-apt-campaign-targeting-vietnams-military-telecom-philippine-healthcare/",
+   "https://www.seqrite.com/blog/?p=11162"
+  ]
+ },
+ {
+  "common_name": "UNC4221",
+  "recent_add": "2026-06-26: An FBI and CISA announcement said Russian intelligence actors were phishing users of messaging apps. It said the activity has been publicly tracked as UNC5792 and UNC4221.",
+  "set": {
+   "summary": "Russia-aligned cluster focused on Ukrainian military users of Signal, WhatsApp and Telegram, described by Google in February 2025 and by CERT-UA as UAC-0185. In June 2026 the US government named UNC4221 in an FBI and CISA announcement and a Rewards for Justice reward offer."
+  },
+  "links": [
+   "https://www.ic3.gov/PSA/2026/PSA260626"
+  ]
+ },
+ {
+  "common_name": "xHunt",
+  "set": {
+   "unit42": "Hunter Serpens"
+  },
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/cobalt_katana",
+   "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=xHunt"
+  ]
  }
 ]

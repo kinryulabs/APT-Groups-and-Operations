@@ -874,7 +874,9 @@ def cmd_plan(ar):
     recent_cut = (__import__("datetime").date.today() - __import__("datetime").timedelta(days=180)).isoformat()
     cands = [m for m in cands if seen.get("new:" + m["name"], "") < recent_cut]      # decided in the last six months: not again yet
     cands.sort(key=lambda m: seen.get("new:" + m["name"], ""))
-    refresh = sorted([a for a in S if a["status"] == "Active"], key=lambda a: (seen.get(a["common_name"], ""), latest(a), rank.get(a["confidence"], 4)))
+    fresh_cut = (__import__("datetime").date.today() - __import__("datetime").timedelta(days=14)).isoformat()
+    # a row written in the last two weeks was researched then: it is not refreshed again yet (new rows used to head the list)
+    refresh = sorted([a for a in S if a["status"] == "Active" and not (str(a.get("updated", "")) >= fresh_cut and not seen.get(a["common_name"]))], key=lambda a: (seen.get(a["common_name"], ""), latest(a), rank.get(a["confidence"], 4)))
     import fixups as _fx
     # which side reports on an actor in its own language: the bloc it attacks (see pipeline/research_prompt.md, step 1)
     LANGS = {"China": "Chinese-language reporting is unlikely; try Japanese, Korean, Traditional Chinese (Taiwan)",
