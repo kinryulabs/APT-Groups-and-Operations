@@ -451,5 +451,863 @@
    "https://www.wordfence.com/blog/2022/03/ukraine-universities-hacked-by-brazilian-via-finland-as-russian-invasion-started/",
    "https://securityaffairs.com/128613/cyber-warfare-2/ukrainian-wordpress-sites-attacks.html"
   ]
+ },
+ {
+  "common_name": "Bahamut",
+  "recent_add": "2026-12-16: Proofpoint reported TA393, a suspected hack-for-hire group that overlaps with the group Bellingcat reported as Bahamut. Proofpoint has tracked TA393 since November 2025 and has not identified its clients. TA393 targeted government, energy and finance organisations in the UAE and Saudi Arabia with credential phishing.",
+  "set": {
+   "last_seen": "2026",
+   "status": "Active"
+  },
+  "links": [
+   "https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing"
+  ]
+ },
+ {
+  "common_name": "Operation HollowQuill",
+  "recent_add": "2025-04-03: F6 linked HollowQuill to the FakeTicketer group with medium confidence. It cited overlaps in dropper code and domain naming.",
+  "set": {
+   "overlaps": "F6 links the campaign to the FakeTicketer group with medium confidence.",
+   "summary": "Campaign name given by Seqrite Labs in 2025 to an intrusion set targeting the Baltic State Technical University (Voenmekh) and related Russian research and defence networks. F6 links it to the FakeTicketer group with medium confidence. No sponsor has been identified."
+  },
+  "links": [
+   "https://habr.com/ru/post/897066"
+  ]
+ },
+ {
+  "common_name": "RCS Lab",
+  "recent_add": "2025-10-02: The Record reported that 39 Members of the European Parliament wrote to the European Commission about EU funding of spyware firms. Their letter named Cy4Gate, RCS Lab's parent, among firms whose technology has been linked to unlawful surveillance. Follow the Money had reported that Cy4Gate received at least €3.8 million in EU money over four years to 2024. Cy4Gate reportedly said the funds were only for cybersecurity research.",
+  "links": [
+   "https://therecord.media/european-parliament-stop-funding-spyware"
+  ]
+ },
+ {
+  "common_name": "Negg Group",
+  "recent_add": "2025: Ynetnews, citing the French outlet Intelligence Online, said Italian authorities have reportedly replaced Paragon with NEGG. It described NEGG as an Italian offensive cyber firm.",
+  "links": [
+   "https://www.ynetnews.com/article/hj7zeypqlg"
+  ]
+ },
+ {
+  "common_name": "IPS Intelligence",
+  "recent_add": "2026-04-23: Osservatorio Nessuno reported Morpheus, an Android spyware, and linked it to IPS through infrastructure and company records. TechCrunch said IPS did not respond to its request for comment. 2026-11: IrpiMedia attributed a fake Interior Ministry app that spied on phones and targeted asylum seekers to IPS, per Security Affairs. Police deny any link to the app. Who ordered the operation is not known.",
+  "set": {
+   "last_seen": "2026",
+   "tools": "Morpheus (Android spyware, linked to IPS by Osservatorio Nessuno)"
+  },
+  "links": [
+   "https://osservatorionessuno.org/blog/2026/04/morpheus-a-new-spyware-linked-to-ips-intelligence/",
+   "https://www.securityaffairs.com/204142/intelligence/fake-government-app-exposes-italys-expanding-spyware-surveillance-industry.html",
+   "https://techcrunch.com/2026/04/24/another-spyware-maker-caught-distributing-fake-android-snooping-apps/"
+  ]
+ },
+ {
+  "common_name": "TrueL IT",
+  "recent_add": "2024-02-15: TechCrunch reported that Variston acquired Truel IT, a research startup in Italy, in 2018, citing Italian business records. Former staff and market sources said Variston was shutting down. 2025-02-13: TechCrunch reported that a legal notice showed Variston had shut. That report does not mention Truel IT.",
+  "links": [
+   "https://techcrunch.com/?p=2665164",
+   "https://techcrunch.com/2025/02/13/barcelona-based-spyware-startup-variston-reportedly-shuts-down/"
+  ]
+ },
+ {
+  "common_name": "Mollitiam Industries",
+  "recent_add": "2025-02-19: TechCrunch reported that Mollitiam was shutting down. Business records show it filed for bankruptcy on January 23, 2025. Intelligence Online first reported the closure and attributed it to financial problems.",
+  "set": {
+   "status": "Historic"
+  },
+  "links": [
+   "https://techcrunch.com/2025/02/19/spanish-spyware-startup-mollitiam-industries-shuts-down"
+  ]
+ },
+ {
+  "common_name": "UNC5325",
+  "recent_add": "2024-04-05: Mandiant again described UNC5325 as a suspected China-nexus espionage actor. It referred to its earlier report on the group's targeting of Ivanti Connect Secure appliances.",
+  "redact": {
+   "recent": [
+    "No later public reporting found."
+   ]
+  },
+  "why": "Mandiant named UNC5325 again on 2024-04-05. The sentence is also a note about research.",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/ivanti-post-exploitation-lateral-movement"
+  ]
+ },
+ {
+  "common_name": "OilAlpha",
+  "recent_add": "2026-09-29: FalconFeeds.io said in a press release that OilAlpha remained active. It reported two previously unreported Android spyware samples built on SpyMax/SpyNote. It said a KSrelief-themed WhatsApp lure circulated among Yemeni users in May 2026. It assesses with high confidence that the group was active as of August 2026.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.einpresswire.com/article/946063591/falconfeeds-io-confirms-pro-houthi-espionage-group-oilalpha-is-active-in-2026"
+  ]
+ },
+ {
+  "common_name": "Cosmic Leopard (GravityRAT)",
+  "recent_add": "2026-11-17: Lookout reported a GravityRAT campaign using fake recruitment and software sites, attributed to Pakistan-aligned actors tracked as SpaceCobra and Cosmic Leopard. Its main targets are people in India seeking jobs with foreign defence contractors. Lookout detected it on 14 devices in India.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://security.lookout.com/threat-intelligence/article/gravityrat-spyware",
+   "https://cyberscoop.com/pakistani-hackers-defense-workers-fake-job-sites/"
+  ]
+ },
+ {
+  "common_name": "Obstinate Mogwai",
+  "recent_add": "2026-12-03: Kaspersky reported backdoor attacks on Russia and Belarus. It tied the toolset to the Chinese-speaking group CoughingDown, but said the overlaps apply only to certain HelloNet episodes. Attribution remains uncertain, and other researchers associate similar attacks with Obstinate Mogwai and others. TechTimes reported that Kaspersky cites Positive Technologies as linking related ViPNet attacks to IAmTheKing, also called Obstinate Mogwai.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
+   "https://www.techtimes.com/articles/332233/20261205/chinese-speaking-hackers-kaspersky-links-three-backdoors-vipnet-attacks-russia.htm"
+  ]
+ },
+ {
+  "common_name": "Crimson Palace (STAC1248 / STAC1870 / STAC1305)",
+  "recent_add": "2026-03-26: Unit 42 reported activity clusters at a Southeast Asian government target. It said CL-STA-1048 is potentially linked to Cluster Charlie of Crimson Palace. It said some CL-STA-1049 tooling overlaps with Cluster Bravo.",
+  "links": [
+   "https://unit42.paloaltonetworks.com/espionage-campaigns-target-se-asian-government-org/"
+  ]
+ },
+ {
+  "common_name": "IronHusky",
+  "recent_add": "2026-12-04: Security Affairs reported Kaspersky research on an EAGERBEE toolset used against Russia and Belarus. Kaspersky links the tools to CoughingDown but said attribution remains uncertain. Other researchers associate similar attacks with IronHusky and other groups. SecurityOnline reported that Solar 4RAYS tied 2021 ViPNet intrusions to IronHusky.",
+  "links": [
+   "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
+   "https://securityonline.info/phantomnet-backdoor-2026-eagerbee-hellonet/"
+  ]
+ },
+ {
+  "common_name": "APT10",
+  "recent_add": "2026-10-08: CYFIRMA said its data linked Stone Panda (APT10) to 8 campaigns from July to September 2026. It attributed 3 of the 8 to Stone Panda alone.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.cyfirma.com/research/adversary-unmasked-apt-quarterly-report/"
+  ]
+ },
+ {
+  "common_name": "UAC-0063",
+  "recent_add": "2026-12: Check Point reported similarities between the techniques of a cluster it calls Caspian Raven and those of TAG-110. It assessed Caspian Raven as likely state-aligned and did not attribute it to a specific government.",
+  "links": [
+   "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
+   "https://research.checkpoint.com/2026/caspian-raven/"
+  ]
+ },
+ {
+  "common_name": "Toka",
+  "recent_add": "2026-02: Middle East Monitor, citing a Haaretz investigation, reported that Toka developed an \"offensive\" tool against cars. It can locate and track a specific vehicle and access its microphones and cameras. The article names no clients or victims.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://www.middleeastmonitor.com/20260217-israeli-firms-use-advanced-cyber-tools-to-spy-on-cars-track-movement-report/"
+  ]
+ },
+ {
+  "common_name": "UTA0388",
+  "recent_add": "2025-12-30: CyCraft published an analysis calling UTA0388 Chinese-linked. It described spear-phishing since June 2025 with the GOVERSHELL backdoor, focused mainly on Asia.",
+  "links": [
+   "https://www.cycraft.com/en/post/uta0388-en-20251230"
+  ]
+ },
+ {
+  "common_name": "UAT-9686",
+  "recent_add": "2026-01-15: Cisco updated its advisory and listed fixed software releases. It said its investigation found evidence of a persistence mechanism on compromised appliances. Cisco said the fixed software removes it. The advisory refers only to \"threat actors\" and links to the Talos report on UAT-9686.",
+  "set": {
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sma-attack-N9bf4"
+  ]
+ },
+ {
+  "common_name": "UserSec",
+  "recent_add": "2024: Cyble listed UserSec among hacktivist groups that joined forces in an anti-NATO campaign around the Washington summit.",
+  "set": {
+   "sponsor": "Not publicly identified",
+   "summary": "Pro-Russia hacktivist group active since at least 2022, per Malpedia. It is known for DDoS attacks and has worked with other pro-Russia hacktivist groups. Malpedia says it announced a campaign against NATO member states in May 2023 and joined KillNet in attacks on NATO."
+  },
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/usersec",
+   "https://cyble.com/blog/natos-75th-anniversary-washington-summit-draws-ire-of-hacktivist-groups/"
+  ]
+ },
+ {
+  "common_name": "Zarya",
+  "set": {
+   "sponsor": "Not publicly identified",
+   "summary": "Pro-Russia hacktivist group that emerged in March 2022, per Malpedia. It began as a unit under Killnet and later became independent. It is known for DDoS attacks, website defacements and data leaks.",
+   "overlaps": "Former Killnet unit. Zero Day reported on 2023-04-09 that a leaked US intelligence briefing described Zarya receiving instructions from a presumed FSB officer. Zero Day could not independently verify the claims."
+  },
+  "links": [
+   "https://zetter-zeroday.com/leaked-pentagon-document-claims-russian",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/zarya"
+  ]
+ },
+ {
+  "common_name": "Predatory Sparrow (Gonjeshke Darande)",
+  "set": {
+   "secureworks": "COASTLIGHT"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/coastlight"
+  ]
+ },
+ {
+  "common_name": "UAC-0050",
+  "set": {
+   "crowdstrike": "Renaissance Spider",
+   "overlaps": "CERT-UA associates the group with Russian law-enforcement-linked operators; Positive Technologies noted overlap with Sticky Werewolf / PhaseShifters tooling. CrowdStrike calls it a Russia-based eCrime adversary with likely financial and intelligence-gathering motives. CrowdStrike assesses with moderate confidence that it acts in coordination with or under the direction of Russian intelligence services."
+  },
+  "add_aliases": "Mercenary Akula",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/renaissance-spider/"
+  ]
+ },
+ {
+  "common_name": "UAC-0184",
+  "set": {
+   "crowdstrike": "Crude Bear",
+   "overlaps": "CrowdStrike calls Crude Bear a highly likely Russian state-nexus targeted intrusion adversary, active since at least November 2023. CrowdStrike also lists Hive0156 and UAC-0245 as identifiers for it."
+  },
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/crude-bear/"
+  ]
+ },
+ {
+  "common_name": "Aquatic Panda",
+  "add_aliases": "Red Dev 10, Red Scylla",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-university"
+  ]
+ },
+ {
+  "common_name": "DarkHotel",
+  "set": {
+   "secureworks": "TUNGSTEN BRIDGE"
+  },
+  "add_aliases": "ATK52, CTG-1948",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/tungsten-bridge"
+  ]
+ },
+ {
+  "common_name": "APT3",
+  "set": {
+   "secureworks": "BRONZE MAYFAIR"
+  },
+  "add_aliases": "TG-0110, Threat Group-0110",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-mayfair",
+   "https://attack.mitre.org/groups/G0022/"
+  ]
+ },
+ {
+  "common_name": "Arid Viper",
+  "set": {
+   "secureworks": "ALUMINUM SHADYSIDE"
+  },
+  "add_aliases": "NIOBIUM, Scimitar",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/aluminum-shadyside",
+   "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "Roaming Tiger",
+  "set": {
+   "secureworks": "BRONZE WOODLAND"
+  },
+  "add_aliases": "Rotten Tomato, CTG-7273",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-woodland"
+  ]
+ },
+ {
+  "common_name": "Silk Typhoon",
+  "set": {
+   "secureworks": "BRONZE SATIN"
+  },
+  "add_aliases": "Red Dev 13, ATK233",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-satin",
+   "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Hafnium",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/hafnium"
+  ]
+ },
+ {
+  "common_name": "APT4",
+  "set": {
+   "secureworks": "BRONZE EDISON"
+  },
+  "add_aliases": "TG-0623",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-edison"
+  ]
+ },
+ {
+  "common_name": "Equation Group",
+  "set": {
+   "secureworks": "PLATINUM COLONY"
+  },
+  "add_aliases": "方程式",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/platinum-colony",
+   "https://zh.wikipedia.org/wiki/%E6%96%B9%E7%A8%8B%E5%BC%8F%E7%BB%84%E7%BB%87"
+  ]
+ },
+ {
+  "common_name": "Flax Typhoon",
+  "set": {
+   "secureworks": "BRONZE FLAXEN"
+  },
+  "add_aliases": "Storm-0919",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-flaxen",
+   "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+  ]
+ },
+ {
+  "common_name": "Lamberts",
+  "set": {
+   "secureworks": "PLATINUM TERMINAL"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/platinum-terminal"
+  ]
+ },
+ {
+  "common_name": "Jackpot Panda",
+  "set": {
+   "unit42": "Dicing Taurus"
+  },
+  "links": [
+   "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/"
+  ]
+ },
+ {
+  "common_name": "PassCV",
+  "set": {
+   "secureworks": "BRONZE EXPORT",
+   "other_names": "TG-3279, Winnti Umbrella, China Cracking Group"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-export"
+  ]
+ },
+ {
+  "common_name": "Red Menshen",
+  "set": {
+   "secureworks": "BRONZE SIESTA"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-siesta"
+  ]
+ },
+ {
+  "common_name": "RomCom",
+  "set": {
+   "secureworks": "GOLD FLAMINGO",
+   "overlaps": "Overlaps the Cuba and Underground ransomware operations (eCrime). Trend Micro tracks similar late-2025 activity as SHADOW-VOID-042 pending a firm link. Sophos describes GOLD FLAMINGO as a financially motivated group that operated Cuba ransomware."
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/gold-flamingo"
+  ]
+ },
+ {
+  "common_name": "Salt Typhoon",
+  "set": {
+   "secureworks": "BRONZE TIGER"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-tiger"
+  ]
+ },
+ {
+  "common_name": "UNG0002",
+  "recent_add": "2026-05-20: Seqrite attributed Operation Dragon Whistle to UNG0002 with medium-high confidence. Phishing emails with a fake fitness test notice targeted Changzhou University in China and delivered Cobalt Strike. Seqrite said the infrastructure anchors the actor's operational base within China.",
+  "set": {
+   "last_seen": "2026",
+   "sponsor": "Not publicly identified",
+   "summary": "Espionage cluster tracked by Seqrite Labs since 2024 against Chinese, Hong Kong and Pakistani organisations. Seqrite first assessed a South or Southeast Asian origin. In May 2026 it said infrastructure points to an operational base within China.",
+   "operations": "Operation Cobalt Whisper (May-Sep 2024); Operation AmberMist (Jan-May 2025); Operation Dragon Whistle (2026)"
+  },
+  "links": [
+   "https://www.seqrite.com/blog/operation-dragon-whistle-ung002-targets-chinese-academia-via-weaponized-institutional-lure/"
+  ]
+ },
+ {
+  "common_name": "UAT-6382",
+  "recent_add": "2026-05-05: Cisco Talos, reporting on UAT-8302, listed UAT-6382 among China-nexus clusters sharing the SNOWLIGHT stager, according to a Ciphers Security summary.",
+  "links": [
+   "https://cipherssecurity.com/?p=12612"
+  ]
+ },
+ {
+  "common_name": "LuoYu",
+  "set": {
+   "crowdstrike": "Cascade Panda"
+  },
+  "add_aliases": "Red Nue",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/cascade-panda/",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/red_nue"
+  ]
+ },
+ {
+  "common_name": "Void Blizzard",
+  "set": {
+   "secureworks": "IRON HALO",
+   "proofpoint": "TA488"
+  },
+  "recent_add": "2026-07-29: Proofpoint said TA488 (Void Blizzard) began exploiting CVE-2026-42897 in Outlook Web Access on 22 July. Opening a malicious email was enough to install a browser implant it calls OWAReaper. Targets included US and European government bodies. Proofpoint said it is feasible the flaw was used as a zero-day.",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/iron-halo",
+   "https://www.proofpoint.com/us/blog/threat-insight/cleaning-out-inboxes-ta488-comes-outlook-another-half-click-exploit"
+  ]
+ },
+ {
+  "common_name": "Confucius",
+  "set": {
+   "crowdstrike": "Mirage Tiger"
+  },
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/mirage-tiger/"
+  ]
+ },
+ {
+  "common_name": "Deep Panda",
+  "set": {
+   "secureworks": "BRONZE FIRESTONE"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-firestone"
+  ]
+ },
+ {
+  "common_name": "Emennet Pasargad (Cotton Sandstorm)",
+  "set": {
+   "secureworks": "COBALT OBELISK"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/cobalt-obelisk"
+  ]
+ },
+ {
+  "common_name": "Storm-1084 (DarkBit)",
+  "set": {
+   "secureworks": "COBALT AZTEC"
+  },
+  "add_aliases": "GOLD AZTEC",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/cobalt-aztec"
+  ]
+ },
+ {
+  "common_name": "TraderTraitor",
+  "set": {
+   "secureworks": "NICKEL BAZAAR"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/nickel-bazaar"
+  ]
+ },
+ {
+  "common_name": "UNC5174",
+  "set": {
+   "secureworks": "BRONZE SNOWDROP"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-snowdrop"
+  ]
+ },
+ {
+  "common_name": "UNC5221",
+  "set": {
+   "secureworks": "BRONZE VINEYARD"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-vineyard"
+  ]
+ },
+ {
+  "common_name": "Ember Bear",
+  "set": {
+   "overlaps": "Same GRU unit as the physical sabotage and assassination teams. Storm-1516 influence operation has been linked to a Unit 29155 officer. Distinct from APT28 and Sandworm. MITRE ATT&CK tracks Saint Bear (G1031) as a separate cluster that has previously been confused with Ember Bear. MITRE lists Storm-0587, TA471, UAC-0056 and Lorec53 under Saint Bear."
+  },
+  "links": [
+   "https://attack.mitre.org/groups/G1031/"
+  ]
+ },
+ {
+  "common_name": "Energetic Bear",
+  "add_aliases": "TG-4192",
+  "links": [
+   "https://www.sophos.com/research/resurgent-iron-liberty-targeting-energy-sector",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/energetic_bear"
+  ]
+ },
+ {
+  "common_name": "Gamaredon",
+  "add_aliases": "NastyShrew, Blue Otso",
+  "links": [
+   "https://attack.mitre.org/groups/G0047/",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/gamaredon_group"
+  ]
+ },
+ {
+  "common_name": "Mustang Panda",
+  "set": {
+   "overlaps": "UNC6384 (Google; assessed as associated and listed as an alias by MITRE). Kaspersky assesses with medium to high confidence that LuminousMoth is connected to HoneyMyte (Mustang Panda). Microsoft lists LuminousMoth as another name for Twill Typhoon. 2026-04: Proofpoint tracks UNK_SteadySplit as a second cluster, separate from TA416. Proofpoint reports historical technical overlaps between the two. 2026-08-20: IBM X-Force said its ITG27 activity overlaps with activity publicly reported as Mustang Panda and UNK_SteadySplit."
+  },
+  "links": [
+   "https://www.proofpoint.com/us/blog/threat-insight/id-come-running-back-eu-again-ta416-resumes-european-government-espionage",
+   "https://www.ibm.com/think/x-force/trapping-a-mustang-panda"
+  ]
+ },
+ {
+  "common_name": "Tick",
+  "set": {
+   "unit42": "Stalker Taurus"
+  },
+  "add_aliases": "Nian",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/tick"
+  ]
+ },
+ {
+  "common_name": "POLONIUM",
+  "set": {
+   "crowdstrike": "INCENDIARY JACKAL"
+  },
+  "add_aliases": "UNC4453, GREATRIFT",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/incendiary-jackal/"
+  ]
+ },
+ {
+  "common_name": "APT18",
+  "add_aliases": "Threat Group-0416",
+  "links": [
+   "https://attack.mitre.org/groups/G0026"
+  ]
+ },
+ {
+  "common_name": "APT2",
+  "add_aliases": "4H Crew, SULPHUR",
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/putter-panda/"
+  ]
+ },
+ {
+  "common_name": "APT40",
+  "add_aliases": "ATK29, ITG09",
+  "links": [
+   "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Leviathan%2C+APT+40%2C+TEMP.Periscope&n=1"
+  ]
+ },
+ {
+  "common_name": "DragonOK",
+  "set": {
+   "secureworks": "BRONZE OVERBROOK",
+   "unit42": "Shallow Taurus"
+  },
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-overbrook"
+  ]
+ },
+ {
+  "common_name": "UNC5792",
+  "set": {
+   "crowdstrike": "Sentry Bear",
+   "sponsor": "FSB Border Guard Service (per US State Department Rewards for Justice, 2026-06). CrowdStrike says an association with the FSB Border Service is highly likely.",
+   "summary": "Google described UNC5792 in February 2025 as a suspected Russian espionage cluster that altered Signal group invite pages to link victims' accounts to attacker devices. Google says it partially overlaps with CERT-UA's UAC-0195. In June 2026, the US State Department's Rewards for Justice offered a reward for information on its members."
+  },
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/sentry-bear/",
+   "https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger"
+  ]
+ },
+ {
+  "common_name": "ZooPark",
+  "set": {
+   "secureworks": "COBALT JUNO",
+   "summary": "Android-focused espionage campaign described by Kaspersky in May 2018 and by Qihoo 360 as APT-C-38. Sophos CTU says COBALT JUNO is linked to a private security company in Iran. CTU assesses with moderate confidence that the group also operated ZooPark."
+  },
+  "add_aliases": "TG-2884",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/cobalt-juno"
+  ]
+ },
+ {
+  "common_name": "Lyceum (HEXANE)",
+  "set": {
+   "crowdstrike": "Chrono Kitten"
+  },
+  "links": [
+   "https://crowdstrike.com/adversaries/chrono-kitten"
+  ]
+ },
+ {
+  "common_name": "MuddyWater",
+  "add_aliases": "MUDDYCOAST",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/"
+  ]
+ },
+ {
+  "common_name": "Naikon",
+  "add_aliases": "BRONZE STERLING",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-geneva"
+  ]
+ },
+ {
+  "common_name": "Nightshade Panda",
+  "add_aliases": "Red Pegasus",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/apt9"
+  ]
+ },
+ {
+  "common_name": "PLATINUM",
+  "add_aliases": "ATK33",
+  "links": [
+   "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Platinum"
+  ]
+ },
+ {
+  "common_name": "RANCOR",
+  "set": {
+   "unit42": "Rancor Taurus"
+  },
+  "links": [
+   "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Rancor"
+  ]
+ },
+ {
+  "common_name": "APT37 (ScarCruft)",
+  "add_aliases": "ATK4",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/apt37"
+  ]
+ },
+ {
+  "common_name": "Agrius",
+  "set": {
+   "overlaps": "Israel's National Cyber Directorate said the 2023 Ziv hospital attack was carried out with Hezbollah-linked Lebanese Cedar. BlackShadow and Malek Team are leak personas. Malpedia lists UNC2428 among Agrius aliases."
+  },
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/agrius"
+  ]
+ },
+ {
+  "common_name": "Calypso",
+  "add_aliases": "Red Lamassu",
+  "recent_add": "2026-05: SecurityOnline reported PwC research on Red Lamassu, also known as Calypso APT. PwC described a Windows backdoor it calls JFMBackdoor. The report says the group targets telecom providers in Asia. It says the primary targets are reportedly Kazakhstan, Afghanistan and India.",
+  "set": {
+   "status": "Active",
+   "last_seen": "2026"
+  },
+  "links": [
+   "https://securityonline.info/red-lamassu-threat-actor-jfmbackdoor/",
+   "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/red-lamassu-open-season.html"
+  ]
+ },
+ {
+  "common_name": "Chafer (APT39)",
+  "set": {
+   "proofpoint": "TA454"
+  },
+  "links": [
+   "https://www.proofpoint.com/us/corporate-blog/post/iranian-state-sponsored-and-aligned-attacks-what-you-need-know-and-steps-protect"
+  ]
+ },
+ {
+  "common_name": "DarkHydrus",
+  "recent_add": "2024-10-04: Unit 42 referred to the group as Obscure Serpens (aka DarkHydrus). It said the group used DNS tunneling against government agencies and educational institutions in the Middle East in 2016.",
+  "set": {
+   "unit42": "Obscure Serpens"
+  },
+  "links": [
+   "https://unit42.paloaltonetworks.com/detecting-dns-tunneling-campaigns/"
+  ]
+ },
+ {
+  "common_name": "Gelsemium",
+  "add_aliases": "狼毒草 (VenusTech)",
+  "set": {
+   "overlaps": "FireWood descends from Project Wood, also the ancestor of Blackwood's NSPX30. VenusTech reported on a group it called 狼毒草 on 2018-08-15. ESET's 2021 Gelsemium white paper links to that report."
+  },
+  "links": [
+   "https://www.venustech.com.cn/uploads/2018/08/231401512426.pdf",
+   "https://web-assets.esetstatic.com/wls/2021/06/eset_gelsemium.pdf"
+  ]
+ },
+ {
+  "common_name": "SandCat",
+  "add_aliases": "APT-C-32",
+  "links": [
+   "https://www.misp-galaxy.org/360net/"
+  ]
+ },
+ {
+  "common_name": "Sandworm",
+  "add_aliases": "沙虫",
+  "links": [
+   "https://www.misp-galaxy.org/360net/"
+  ]
+ },
+ {
+  "common_name": "Scarlet Mimic",
+  "add_aliases": "Golfing Taurus",
+  "links": [
+   "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=Scarlet+Mimic",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/scarlet_mimic"
+  ]
+ },
+ {
+  "common_name": "Volatile Cedar",
+  "add_aliases": "VolcanicTimber",
+  "links": [
+   "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+  ]
+ },
+ {
+  "common_name": "admin@338",
+  "add_aliases": "MAGNESIUM",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/temper_panda"
+  ]
+ },
+ {
+  "common_name": "TeamSpy Crew",
+  "add_aliases": "Team Bear",
+  "set": {
+   "secureworks": "IRON LYRIC",
+   "sponsor": "Unit not publicly identified. Secureworks CTU analysis (September 2018) suggests a Russian intelligence service.",
+   "last_seen": "2013",
+   "summary": "Surveillance operation exposed by CrySyS Lab and Kaspersky in 2013. Secureworks CTU tracks it as IRON LYRIC. CTU's September 2018 analysis suggests a Russian intelligence service operated it."
+  },
+  "links": [
+   "https://www.sophos.com/en-gb/research/resurgent-iron-liberty-targeting-energy-sector",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/teamspy_crew"
+  ]
+ },
+ {
+  "common_name": "APT-C-44",
+  "add_aliases": "北非狐",
+  "set": {
+   "summary": "Qihoo 360 designation for a group it places in Algeria, as quoted by MISP galaxy. 360 says it conducts cyber espionage, mainly against the Middle East, with activity from November 2017."
+  },
+  "links": [
+   "https://www.misp-galaxy.org/360net/"
+  ]
+ },
+ {
+  "common_name": "Taidoor",
+  "set": {
+   "symantec": "Budminer"
+  },
+  "links": [
+   "https://www.security.com/threat-intelligence/taiwan-cyberespionage-backdoor-trojan"
+  ]
+ },
+ {
+  "common_name": "Tonto Team",
+  "add_aliases": "Red Beifang",
+  "links": [
+   "https://www.sophos.com/en-us/threat-profiles/bronze-huntley"
+  ]
+ },
+ {
+  "common_name": "Transparent Tribe",
+  "add_aliases": "TMP.Lapis",
+  "links": [
+   "https://www.cfr.org/cyber-operations/apt-36"
+  ]
+ },
+ {
+  "common_name": "UNC1069 (CryptoCore)",
+  "add_aliases": "MASAN",
+  "links": [
+   "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools/"
+  ]
+ },
+ {
+  "common_name": "Cloud Atlas",
+  "add_aliases": "OXYGEN",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/inception_framework"
+  ]
+ },
+ {
+  "common_name": "DarkUniverse",
+  "add_aliases": "SIG27",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/darkuniverse"
+  ]
+ },
+ {
+  "common_name": "Pitty Tiger",
+  "add_aliases": "Temp.Pittytiger",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/apt24"
+  ]
+ },
+ {
+  "common_name": "StrongPity",
+  "add_aliases": "蓝色魔眼",
+  "links": [
+   "https://www.163.com/tech/article/FQ7076U800098IEO.html",
+   "https://t.cj.sina.com.cn/articles/view/1686546714/6486a91a020018rj9"
+  ]
+ },
+ {
+  "common_name": "Turla",
+  "add_aliases": "BELUGASTURGEON",
+  "links": [
+   "https://attack.mitre.org/groups/G0010"
+  ]
+ },
+ {
+  "common_name": "APT20",
+  "set": {
+   "unit42": "Crawling Taurus"
+  },
+  "links": [
+   "https://apt.etda.or.th/cgi-bin/showcard.cgi?g=APT+20,+Violin+Panda",
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/apt20"
+  ]
+ },
+ {
+  "common_name": "Tomiris",
+  "add_aliases": "UNC2849",
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/storm-0473"
+  ]
+ },
+ {
+  "common_name": "Vapor Panda",
+  "add_aliases": "VexatiousTemper",
+  "set": {
+   "overlaps": "CrowdStrike's adversary page lists Earth Estries as a community identifier for VAPOR PANDA. Earth Estries is also listed as an alias of Salt Typhoon."
+  },
+  "links": [
+   "https://www.crowdstrike.com/en-us/adversaries/vapor-panda/"
+  ]
+ },
+ {
+  "common_name": "WindShift",
+  "set": {
+   "unit42": "Windy Phoenix"
+  },
+  "links": [
+   "https://malpedia.caad.fkie.fraunhofer.de/actor/windshift"
+  ]
  }
 ]

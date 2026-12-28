@@ -78,8 +78,20 @@ second is licensed non-commercial.
 
 Before each plan, `scripts/vendor_names.py` compares the vendors' own name lists (Microsoft, Mandiant, Google,
 Unit 42) with the sheet and writes `work/vendor_gaps.json`; the plan turns it into fix items and candidates.
-CrowdStrike, Sophos and Dragos publish lists too, but their site terms forbid automated reading, so they are
-off unless `APT_VENDOR_RESTRICTED=1`. `APT_VENDOR_NAMES=0` turns the whole check off.
+CrowdStrike, Sophos and Dragos publish lists too. Their site terms forbid automated reading though robots.txt
+allows the pages, so the code leaves them off unless `APT_VENDOR_RESTRICTED=1`. The owner turned them on for this
+box on 2026-12-28 (set in `/etc/apt-sheet/env`); one fetch per run, half a second apart, stopping at the first refusal. `APT_VENDOR_NAMES=0` turns the whole check off.
+
+## First look and quality check
+
+Before the refresh pass a small model (`APT_MODEL_LOOK`) runs two searches per row and says whether anything is
+newer than the row's latest entry. A row with nothing newer is recorded as checked and skips research; a row a
+feed post names, or one the look did not decide, goes to research as before. `APT_LOOK=0` turns it off.
+
+The gate runs `scripts/quality.py` after the build. It compares each row with the sheet as last published and
+with `data/golden.json`, a list of facts about well-known rows. Updates that emptied a filled cell, changed a
+country or dropped live links are taken back and the sheet rebuilt; the rows come round again later. A fixed
+fact that is still broken after that rejects the cycle. `work/quality.json` keeps the counts per run.
 
 ## Link checking
 

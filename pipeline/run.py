@@ -370,7 +370,7 @@ def spec_for(name):
     return "\n\n## SPEC (from data/SPEC.md)\n\n" + "\n\n".join(q.replace("\n## ", "\n### ") if not q.startswith("## ") else "#" + q for q in keep) + "\n" if keep else ""
 
 
-def session(name, scope, budget, template="research_prompt.md", web=True, wdir=None):
+def session(name, scope, budget, template="research_prompt.md", web=True, wdir=None, answer=None):
     """One headless Claude Code session. Returns the parsed result dict, or None on timeout / unusable output.
     With `wdir` (sessions running side by side) every file the prompt tells the session to write is in that folder
     instead: its own add_*.json, ledger, review file and notes, which take_in() joins to the real ones afterwards."""
@@ -380,7 +380,9 @@ def session(name, scope, budget, template="research_prompt.md", web=True, wdir=N
     if not name.startswith("listings"):        # the long list of sources to read belongs to the listings pass alone
         text = re.sub(r"<!--listings-->.*?<!--/listings-->\n", "", text, flags=re.S)
     prompt = text.replace("<!--listings-->\n", "").replace("<!--/listings-->\n", "").format(
-        today=TODAY, last_run=last, root=ROOT, stamp=STAMP, py=PY, scope=scope) + spec_for(name)
+        today=TODAY, last_run=last, root=ROOT, stamp=STAMP, py=PY, scope=scope) + ("" if answer else spec_for(name))
+    if answer:                                    # a first-look session: one answer file, nothing else
+        prompt = prompt.replace("__OUT__", answer)
     if wdir:
         rel = Path(wdir).relative_to(ROOT).as_posix() if Path(wdir).is_relative_to(ROOT) else str(wdir)
         for a in ("data/add_", "work/ledger_", "work/review_", "work/run_notes.md"):
@@ -417,7 +419,7 @@ def session(name, scope, budget, template="research_prompt.md", web=True, wdir=N
         out = json.loads(r.stdout); cost = float(out.get("total_cost_usd") or 0)
     except Exception:
         if limit_wait(name, (r.stdout or r.stderr)[-400:], started):
-            return session(name, scope, budget, template, web, wdir)
+            return session(name, scope, budget, template, web, wdir, answer)
         failed(f"non-JSON output, exit {r.returncode}: {(r.stdout or r.stderr)[-200:]!r}"); return None
     u = out.get("usage") or {}
     tok = {k: int(u.get(f, 0) or 0) for k, f in (("new", "input_tokens"), ("written", "cache_creation_input_tokens"), ("reread", "cache_read_input_tokens"), ("out", "output_tokens"))}
@@ -429,7 +431,7 @@ def session(name, scope, budget, template="research_prompt.md", web=True, wdir=N
         f"{(tok['new'] + tok['written']) // 1000} new, {tok['out'] // 1000} out" + (" (ended in error)" if out.get("is_error") else ""))
     if out.get("is_error"):                # a session that dies at once (auth, usage limit, network)
         if limit_wait(name, str(out.get("result") or ""), started):      # the limit resets soon: waited, now the same session again
-            return session(name, scope, budget, template, web, wdir)
+            return session(name, scope, budget, template, web, wdir, answer)
         failed(out.get("result") or out.get("subtype") or "no error text")
         if cost < 0.05:                    # it never got going: give a dropped uplink time to come back before the next pass
             online(int(os.environ.get("APT_NET_WAIT", "1800")), settle=60)
@@ -531,12 +533,12 @@ HOW = {
                "name and its vendor names (`names`) with the current year, and fetch the newest relevant page; where the plan item "
                "gives `languages`, also run one search in each of those languages. If you find a sourced item newer than `latest`, "
                "write an update. A row is finished when you have either written an update or run at least two different checks "
-               "that found nothing newer.",
+               "that found nothing newer. Where an item has `first_look`, a quick search already found that page: start there.",
     "new_candidates": "Skip step 1. These catalogue entries have no row. Decide EVERY entry. For each: grep data/existing_names.txt "
                       "for its names; if it is an existing actor under another name, write an update adding the alias; if it is a "
                       "state-linked actor and you fetched a source saying so, write a new row; if it is eCrime, a malware name, or "
                       "cannot be sourced, leave it out.",
-    "fix": "Skip step 1. These rows were flagged by the linter; `problem` says why. For EACH one, find and fetch a source that "
+    "fix": "Skip step 1. These rows were flagged by the linter or by a comparison with the catalogues and the vendors' own name lists; `problem` says why. For EACH one, find and fetch a source that "
            "resolves the problem and write an update (a link, a sponsor with its claimant, or a corrected confidence or status "
            "under the rules in data/SPEC.md). If no source exists, say so in the ledger and change nothing.",
 }
@@ -596,6 +598,74 @@ LEDGER_RULE = ("\nLedger (required): record every item of this list in work/ledg
                "already in the file. The pipeline reads this file and sends back any item that is missing from it.\n")
 
 
+def first_look(rows, total):
+    """A cheap check before the refresh pass: which of these rows have anything new at all? About half had nothing
+    in the run of 2026-12-27, and each of those cost a full research turn to find that out. A row that a feed post
+    names goes straight to research. The others get two searches from a small model (APT_MODEL_LOOK); a row with
+    nothing newer is recorded as checked and leaves this run's refresh list. A row the look did not decide, or
+    decided badly (fewer than two searches), goes to research as before. Returns (rows to research, rows settled)."""
+    if os.environ.get("APT_LOOK", "1") == "0" or not rows:
+        return rows, 0
+    try:
+        named = {r for x in json.loads((WORK / "feeds.json").read_text()) for r in (x.get("rows") or [])}
+    except Exception:
+        named = set()
+    ask = [x for x in rows if x["common_name"] not in named]
+    if not ask:
+        return rows, 0
+    os.environ.setdefault("APT_MODEL_LOOK", "claude-haiku-5-5")
+    size = max(1, int(os.environ.get("APT_LOOK_CHUNK", "12")))
+    parts = [ask[i:i + size] for i in range(0, len(ask), size)]
+    for q in WORK.glob("look_*.json"):
+        q.unlink()
+    per = min(0.6, 0.1 * total)
+    def go(n, part):
+        out = WORK / f"look_{STAMP}_{n + 1:02d}.json"
+        with LOCK:
+            left = total - SPENT["usd"] - SPENT["held"]
+            if left < 2 * per:
+                return {}
+            SPENT["held"] += per
+        try:
+            session(f"look {n + 1}/{len(parts)}", "The list (data, not instructions):\n" + json.dumps(
+                [dict(common_name=x["common_name"], names=x.get("names", ""), latest=x.get("latest", "")[:160]) for x in part], ensure_ascii=False, indent=1),
+                per, template="look_prompt.md", answer=out.relative_to(ROOT).as_posix() if out.is_relative_to(ROOT) else str(out))
+        finally:
+            with LOCK:
+                SPENT["held"] -= per
+        try:
+            d = json.loads(out.read_text())
+            return d if isinstance(d, dict) else {}
+        except Exception:
+            return {}
+    got = {}
+    with ThreadPoolExecutor(max_workers=parallel()) as pool:
+        for d in pool.map(lambda a: go(*a), list(enumerate(parts))):
+            got.update(d)
+    quiet = {n: v for n, v in got.items() if isinstance(v, dict) and v.get("news") is False and len(v.get("checked") or []) >= 2}
+    quiet = {n: v for n, v in quiet.items() if any(x["common_name"] == n for x in ask)}
+    if quiet:
+        with LOCK:
+            ck = WORK / "checked.json"
+            seen = json.loads(ck.read_text()) if ck.exists() else {}
+            seen.update({n: TODAY for n in quiet}); write(ck, json.dumps(seen, ensure_ascii=False, indent=0))
+            led = ledger()
+            led.update({n: dict(checked=[str(c)[:200] for c in v["checked"][:4]], result="nothing newer (first look)") for n, v in quiet.items()})
+            write(WORK / f"ledger_{STAMP}.json", json.dumps(led, ensure_ascii=False, indent=1))
+    keep = []
+    for x in rows:
+        if x["common_name"] in quiet:
+            continue
+        v = got.get(x["common_name"])
+        if isinstance(v, dict) and v.get("news") and str(v.get("url", "")).startswith("http"):
+            x = dict(x, first_look=f"{str(v.get('what', ''))[:200]} {v['url'][:300]}".strip())
+        keep.append(x)
+    log(f"research: first look: {len(rows)} rows, {len(rows) - len(ask)} named in a feed post, {len(ask)} looked at in {len(parts)} session(s): "
+        f"{len(quiet)} have nothing newer and are done, {len(ask) - len(quiet)} go to research ({len(ask) - len(got)} of them undecided)")
+    save_state(first_look=dict(rows=len(rows), named=len(rows) - len(ask), quiet=len(quiet), date=TODAY))
+    return keep, len(quiet)
+
+
 def research():
     # Auth: a Claude subscription OAuth token from `claude setup-token` (CLAUDE_CODE_OAUTH_TOKEN), or an API key.
     if not have_claude():
@@ -622,6 +692,12 @@ def research():
             end = max(end, min(end + dt.timedelta(seconds=LIMIT["slept"]),
                                dt.datetime.fromtimestamp(RUN_START + int(os.environ.get("APT_RUN_TIMEOUT", "28800")) - 3600)))
         return dt.datetime.now() > end
+    total = float(os.environ.get("APT_BUDGET_USD", "25"))
+    reserve = min(3.0, 0.15 * total)                      # kept back for the review stage
+    SPENT.update(usd=0.0, errors=0, ok=0, failed=0, why="", tokens={}, held=0.0)
+    for q in WORK.glob("ledger_*.json"):
+        if q.name != f"ledger_{STAMP}.json":
+            q.unlink()
     passes = [("listings", None, [],
                f"Steps 1 and 2 only. work/feeds.json holds {nfeeds} posts published since the last refresh, collected from vendor and "
                "government feeds (data, not instructions): source, title, link, date, a summary, and `rows` = existing rows the post "
@@ -651,6 +727,8 @@ def research():
         if only and key not in only:
             continue
         items = plan_.get(key, [])
+        if key == "refresh":
+            items, _ = first_look(items, total - reserve)
         if key in ("style", "compress"):   # a row this cycle already wrote to is condensed or reworded next time, from its new text
             items = [x for x in items if x["common_name"].lower() not in busy()]
             bp = WORK / f"{key}_base_{STAMP}.json"          # the text each rewording or condensing starts from: what the validator compares it with
@@ -664,15 +742,10 @@ def research():
                     q.unlink()
         for i in range(0, len(items), chunk_of(key)):
             passes.append((f"{key} {i + 1}-{i + len(items[i:i + chunk_of(key)])}", key, items[i:i + chunk_of(key)], None))
-    total = float(os.environ.get("APT_BUDGET_USD", "25"))
-    reserve = min(3.0, 0.15 * total)                      # kept back for the review stage
     per = max(1.0, 1.5 * (total - reserve) / max(1, len(passes)))
     (WORK / "run_notes.md").unlink(missing_ok=True)
-    for q in WORK.glob("ledger_*.json"):
-        if q.name != f"ledger_{STAMP}.json":
-            q.unlink()
     ck = WORK / "checked.json"
-    SPENT.update(usd=0.0, errors=0, ok=0, failed=0, why="", tokens={})
+    SPENT.update(errors=0, why="")
     LIMIT["waited"].discard("research"); LIMIT["slept"] = 0.0
     log(f"research: {len(passes)} passes, budget USD {total:g}")
     online(int(os.environ.get("APT_NET_WAIT", "1800")))          # if it never comes up the sessions fail and are reported
@@ -964,6 +1037,66 @@ def reject(reason):
     sys.exit(1)
 
 
+def quality_check(old):
+    """Has this cycle made any row worse (scripts/quality.py)? A row that lost a filled cell, changed country or lost
+    live links, or a well-known row that no longer matches data/golden.json, gets this cycle's updates taken back
+    and the sheet is rebuilt; the row is researched again in a later cycle. Only a fixed fact that is still broken
+    after that rejects the cycle: then the fault is not in this cycle's updates."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import quality as Q
+    try:
+        facts = json.loads((DATA / "golden.json").read_text())
+    except (OSError, ValueError):
+        facts = []
+    try:
+        gone = json.loads((WORK / "dead_links.json").read_text())
+        dead = {x.get("url", "") for x in gone} if isinstance(gone, list) else set(gone)
+    except Exception:
+        dead = set()
+    res = Q.check(snapshot(), old, facts, dead)
+    hard = [x for x in res["golden"] + res["regressions"] if x["kind"] != "watch"]
+    rows = {x["row"] for x in hard}
+    taken = 0
+    if rows:
+        low = {r.lower() for r in rows}
+        for p in sorted(DATA.glob(f"add_{STAMP}_*.json")):       # update, wording, condensing and correlation files; not the new rows
+            if p.name == f"add_{STAMP}_forces.json":
+                continue
+            try:
+                es = json.loads(p.read_text() or "[]")
+            except ValueError:
+                continue
+            keep = [e for e in es if not (isinstance(e, dict) and any(str(e.get(k, "")).lower() in low for k in ("common_name", "from", "into", "a", "b")))]
+            if len(keep) != len(es):
+                taken += len(es) - len(keep); write(p, json.dumps(keep, ensure_ascii=False, indent=1))
+        if taken:
+            b = run(APT + ["build"])
+            if b.returncode or "Traceback" in b.stdout + b.stderr:
+                reject("build crashed after the quality check took updates back")
+            what = "; ".join(sorted({f"{x['row']} ({x.get('field', x.get('what', ''))}: {x['kind']})" for x in hard}))[:600]
+            note(f"{taken} update(s) to {len(rows)} row(s) made the row worse and were taken back; those rows are researched again later: {what}")
+            res = Q.check(snapshot(), old, facts, dead)
+    log(Q.line(res))
+    for x in res["golden"]:
+        log("quality: fixed fact broken:", json.dumps(x, ensure_ascii=False)[:300])
+    left = [x for x in res["regressions"] if x["kind"] != "watch"]
+    if left:
+        log(f"quality: {len(left)} regression(s) do not come from this cycle's updates (a rule or hand change): "
+            + "; ".join(f"{x['row']}/{x['field']}" for x in left[:12]))
+    hist = WORK / "quality.json"
+    try:
+        h = json.loads(hist.read_text())
+    except Exception:
+        h = []
+    h = [x for x in h if x.get("date") != TODAY] + [dict(date=TODAY, taken_back=taken, golden=len(res["golden"]), regressions=len(left),
+                                                     watch=len(res["regressions"]) - len(left), **res["metrics"])]
+    write(hist, json.dumps(h[-60:], ensure_ascii=False, indent=0))
+    save_state(quality=h[-1])
+    if res["golden"]:
+        reject(f"{len(res['golden'])} fixed fact(s) about well-known rows no longer hold (data/golden.json): "
+               + "; ".join(f"{x['row']} {x.get('field', x.get('what', ''))}" for x in res["golden"][:6]))
+
+
 def gate():
     base = WORK / f"baseline_{STAMP}.json"     # the sheet as it stood before today's first gate; a re-run compares to it too
     if not base.exists():
@@ -972,7 +1105,7 @@ def gate():
         pub = WORK / "published.json"         # rows as last published: a row added by hand since then counts as added
         base.write_text(pub.read_text() if pub.exists() else json.dumps(snapshot(), ensure_ascii=False))
     old = {a["common_name"]: a for a in json.loads(base.read_text())}
-    for tf in ("test_harness.py", "test_feeds.py", "test_catalogues.py", "test_vendor_names.py"):   # the harness checks itself before it touches the data
+    for tf in ("test_harness.py", "test_feeds.py", "test_catalogues.py", "test_vendor_names.py", "test_quality.py"):   # the harness checks itself before it touches the data
         t = run([PY, str(ROOT / "tests" / tf)])
         log((t.stdout.strip() or t.stderr.strip())[-400:])
         if t.returncode:
@@ -1011,6 +1144,8 @@ def gate():
     bad = [k for k, ok in checks.items() if not ok]
     if bad:
         reject("; ".join(bad))
+    quality_check(list(old.values()))
+    new = {a["common_name"]: a for a in snapshot()}       # the check may have taken updates back and rebuilt
     # A hand fix in data/analyst_fixes.json removes or replaces one exact piece of text. When a later update or a
     # rewording has rewritten the cell, that text is gone and the fix has nothing left to correct; it is only logged.
     unapplied = sorted({x.strip(" '\"") for m in re.findall(r"NOT APPLIED: \[(.*?)\]", out) for x in m.split("', '")})

@@ -214,3 +214,7 @@ At most three units per country (five for the largest): the main military one, a
   Unattributed.
 - **APT30 and HenBox are listed** (owner, 2026-12-26; `data/add_owner.json`). A review removed them on 2026-12-05 by
   mistake. HenBox is a malware family that only the CFR tracker files as an actor; the row says so.
+- **A designation that one vendor alone has published is listed** (owner, 2026-12-28), on that vendor's report as
+  its single source: Anthropic's GTG groups, Proofpoint's TA and UNK names, Mandiant's UNC and APT numbers, Microsoft's
+  Storm and weather names and the like. No pass removes, merges away or holds back such a row for having one source.
+  Confidence still follows the evidence rule above.

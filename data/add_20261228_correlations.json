@@ -42,16 +42,6 @@
  {
   "op": "relate",
   "a": "APT-C-60",
-  "b": "APT-Q-14 (ClickOnce)",
-  "text": "Qi An Xin says APT-Q-14 (ClickOnce) overlaps APT-Q-12 (Pseudo Hunter) and places both under DarkHotel. Cyble, citing earlier research, says APT-C-60 may share infrastructure, tools and targeting with APT-Q-12.",
-  "links": [
-   "https://www.secrss.com/articles/80087",
-   "https://cyble.com/blog/apt-c-60-deploys-updated-spyglace-malware-in-japan/"
-  ]
- },
- {
-  "op": "relate",
-  "a": "APT-C-60",
   "b": "APT-Q-15",
   "text": "Qi An Xin says APT-Q-15 overlaps APT-Q-12 (Pseudo Hunter) and places both under DarkHotel. Cyble, citing earlier research, says APT-C-60 may share infrastructure, tools and targeting with APT-Q-12.",
   "links": [

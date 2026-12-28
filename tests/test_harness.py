@@ -204,6 +204,7 @@ def pipeline(tmp, claude_script):
         os.environ.pop(k, None)             # the gate runs this inside the service's environment: none of its settings may leak in
     os.environ["APT_PARALLEL"] = "1"        # one session after another, unless a test asks for more
     os.environ["APT_VENDOR_NAMES"] = "0"    # no downloads from a self-test
+    os.environ["APT_LOOK"] = "0"            # the first look has its own test
     spec = importlib.util.spec_from_file_location("apt_run", ROOT / "pipeline/run.py")
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     m.WORK, m.DATA = tmp / "work", tmp / "data"
@@ -469,6 +470,40 @@ if rows:
         assert not list(m.WORK.glob("w[0-9][0-9]")), "session folders must not be left behind"
         assert m.state()["research"] == f"ran {m.TODAY}" and m.SPENT["failed"] == 0 and abs(m.SPENT["held"]) < 1e-9, m.SPENT
         assert any("4 sessions at a time" in x for x in m.LOG)
+
+
+def test_first_look_settles_quiet_rows_and_sends_the_rest_to_research():
+    import os
+    with tempfile.TemporaryDirectory() as d:
+        body = """
+m = re.search(r"`[^`]*?(work/look_[0-9_]+\\.json)`", prompt)
+rows = re.findall(r'"common_name": "(Row [0-9]+)"', prompt)
+if m:                                      # a first-look session: even rows are quiet, Row 3 is answered badly, Row 5 not at all
+    assert "claude-haiku" in " ".join(sys.argv), sys.argv
+    ans = {r: {"news": int(r.split()[1]) %% 2 == 1, "checked": ["a", "b"], "url": "https://example.org/" + r.split()[1], "what": "w"} for r in rows}
+    ans["Row 4"] = {"news": False, "checked": ["only one"]}
+    ans.pop("Row 5", None)
+    json.dump(ans, open(os.path.join(%r, m.group(1)), "w"))
+elif rows:
+    open(%r, "a").write(" ".join(rows) + "|" + str("first_look" in prompt) + "\\n")
+    json.dump({r: {"checked": ["q"], "result": "nothing newer"} for r in rows}, open(f"{d}/ledger_{stamp}.json", "w"))
+""" % (d, str(Path(d) / "researched"))
+        m = pipeline(d, PY_FAKE % (str(Path(d) / "trace"), body))
+        m.write(m.WORK / "plan.json", json.dumps(dict(refresh=[dict(common_name=f"Row {i}", names="", latest="2026-01: x") for i in range(12)])))
+        m.write(m.WORK / "feeds.json", json.dumps([dict(source="s", rows=["Row 0"])]))
+        os.environ.update(APT_PARALLEL="3", APT_LOOK="1", APT_LOOK_CHUNK="6", APT_PASSES="refresh")
+        m.research()
+        sent = (Path(d) / "researched").read_text()
+        got = sorted(sent.replace("|True", "").replace("|False", "").split("\n")[:-1])
+        names = sorted(n for line in got for n in [" ".join(p) for p in zip(line.split()[::2], line.split()[1::2])])
+        # quiet and well answered: 2, 6, 8, 10. Row 0 is in a feed post, 4 was answered with one search, 5 not answered
+        assert names == sorted(f"Row {i}" for i in (0, 1, 3, 4, 5, 7, 9, 11)), names
+        assert "|True" in sent, "the page the first look found must reach the research session"
+        led = json.loads((m.WORK / f"ledger_{m.STAMP}.json").read_text())
+        assert len(led) == 12 and led["Row 2"]["result"] == "nothing newer (first look)" and all(m.done(v) for v in led.values()), led
+        assert len(json.loads((m.WORK / "checked.json").read_text())) == 12
+        assert any("first look: 12 rows, 1 named in a feed post, 11 looked at in 2 session(s): 4 have nothing newer" in x for x in m.LOG), m.LOG
+        os.environ.update(APT_LOOK="0"); os.environ.pop("APT_PASSES", None)
 
 
 def test_review_side_by_side_changes_the_files_only_when_every_session_ends_well():

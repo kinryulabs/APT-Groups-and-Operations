@@ -845,7 +845,13 @@ def cmd_plan(ar):
     try:
         vg = json.loads((WORK / "vendor_gaps.json").read_text())
         for m in vg.get("missing", []):
-            if m.get("strength") == "strong" and m.get("kind") == "empty" and m.get("column"):
+            if not m.get("column"):
+                continue
+            if m.get("strength") != "strong" or m.get("kind") != "empty":      # a weaker match, or the column holds another name
+                vend.setdefault(m["common_name"], []).append((f"{m['vendor']} lists \"{m['name']}\", which may be this actor (matched on {', '.join(m.get('matched_on', [])[:3])}); the "
+                    f"{m['column']} column holds \"{m.get('cell', '')}\". Fetch {m['evidence_url']}: if the vendor uses that name for this same actor, add it to the column "
+                    "(or to other_names if it is an older name); if it is a different group, change nothing and say so in the ledger", m["evidence_url"]))
+            else:
                 vend.setdefault(m["common_name"], []).append((f"{m['vendor']} lists \"{m['name']}\" for this actor (matched on {', '.join(m.get('matched_on', [])[:3])}) and the "
                     f"{m['column']} column is empty: fetch {m['evidence_url']} and, if the page gives that name for this actor, set the column", m["evidence_url"]))
         for m in vg.get("stale", []):
@@ -1276,7 +1282,7 @@ def main():
     p = sp.add_parser("gaps"); p.add_argument("source", choices=["mitre", "ms", "misp", "catalogues"]); p.add_argument("-v", "--verbose", action="store_true"); p.set_defaults(fn=cmd_gaps)
     p = sp.add_parser("batch"); p.add_argument("source", choices=["misp"]); p.add_argument("n", type=int); p.set_defaults(fn=cmd_batch)
     p = sp.add_parser("brief"); p.add_argument("batch"); p.add_argument("out"); p.add_argument("--budget", type=int, default=25); p.add_argument("--today", default="2026-11-27"); p.set_defaults(fn=cmd_brief)
-    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=40); p.add_argument("--refresh", type=int, default=60); p.add_argument("--fix", type=int, default=30); p.add_argument("--aliases", type=int, default=int(os.environ.get("APT_ALIASES", "12"))); p.add_argument("--forces", type=int, default=8); p.add_argument("--unsourced", type=int, default=6); p.add_argument("--correlate", type=int, default=int(os.environ.get("APT_CORRELATE", "8"))); p.add_argument("--redact", type=int, default=int(os.environ.get("APT_REDACT", "5"))); p.add_argument("--compress", type=int, default=int(os.environ.get("APT_COMPRESS", "4"))); p.add_argument("--style", type=int, default=int(os.environ.get("APT_STYLE_ROWS", "24"))); p.set_defaults(fn=cmd_plan)
+    p = sp.add_parser("plan"); p.add_argument("--out", default=str(WORK / "plan.json")); p.add_argument("--new", type=int, default=int(os.environ.get("APT_NEW", "40"))); p.add_argument("--refresh", type=int, default=int(os.environ.get("APT_REFRESH", "100"))); p.add_argument("--fix", type=int, default=int(os.environ.get("APT_FIX", "30"))); p.add_argument("--aliases", type=int, default=int(os.environ.get("APT_ALIASES", "12"))); p.add_argument("--forces", type=int, default=8); p.add_argument("--unsourced", type=int, default=6); p.add_argument("--correlate", type=int, default=int(os.environ.get("APT_CORRELATE", "8"))); p.add_argument("--redact", type=int, default=int(os.environ.get("APT_REDACT", "5"))); p.add_argument("--compress", type=int, default=int(os.environ.get("APT_COMPRESS", "4"))); p.add_argument("--style", type=int, default=int(os.environ.get("APT_STYLE_ROWS", "24"))); p.set_defaults(fn=cmd_plan)
     sp.add_parser("lint").set_defaults(fn=cmd_lint)
     p = sp.add_parser("style"); p.add_argument("-v", action="store_true"); p.set_defaults(fn=cmd_style)
     p = sp.add_parser("stale"); p.add_argument("--n", type=int, default=40); p.set_defaults(fn=cmd_stale)
